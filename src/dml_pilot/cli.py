@@ -28,7 +28,7 @@ def main():
         elif config["backend"] == "diffusion":
             from .diffusion_backend import DiffusionBackend
             backend = DiffusionBackend(config["checkpoint"], config["upstream"], config["env_metadata"],
-                                       device=config.get("device", "cpu"))
+                                       device=config.get("device", "cpu"), difficulty=config.get("difficulty"))
         else:
             raise ValueError("Unknown backend")
         try:

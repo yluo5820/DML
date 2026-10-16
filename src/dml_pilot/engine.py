@@ -138,8 +138,9 @@ def analyze(output, config=None):
                        "mixed_outcome_states": informative, "nominal_failure_with_successful_alternative": headroom,
                        "exploratory_target_mixed_states": 10, "exploratory_target_headroom_states": 5,
                        "research_hypotheses_tested": False},
-                   "limitations": ["Development pilot; never reuse these sources as the final research test set.",
-                       "Scores are negative controls only; no learned detector comparison has been performed.",
+                   "split": config.get("split", "pilot_development"),
+                   "limitations": ["Interpret according to the recorded episode split; never retune a protocol on held-out outcomes.",
+                       "This collection summary contains negative controls only; fitted-score comparisons are separate artifacts.",
                        "Hindsight best is based on single realized outcomes, not expected success probabilities.",
                        "Outcomes depend on the recorded policy, action semantics, execution horizon and continuation."]})
     atomic_json(output / "summary.json", result)
@@ -178,7 +179,9 @@ def collect(backend, config, output, resume=False):
     for episode_index in range(config["max_episodes"]):
         if accepted >= config["target_states"]:
             break
-        eid = f"episode-{episode_index:05d}"
+        episode_seed = config["seed"] + episode_index
+        identifier = episode_seed if config.get("episode_id_from_seed", False) else episode_index
+        eid = f"episode-{identifier:05d}"
         target = output / "episodes" / eid
         if target.exists():
             continue
@@ -194,7 +197,6 @@ def collect(backend, config, output, resume=False):
             stage.replace(archive)
         stage.mkdir()
         started = time.perf_counter()
-        episode_seed = config["seed"] + episode_index
         observation = backend.reset(episode_seed)
         ledger = dict(natural_transitions=0, branch_transitions=0, validation_transitions=0, rejected_states=0)
         def persist_attempt():
@@ -256,7 +258,7 @@ def collect(backend, config, output, resume=False):
                 snapshot_bytes = pickle.dumps(snapshot, protocol=5)
                 (state_dir / "snapshot.pkl").write_bytes(snapshot_bytes)
                 atomic_json(state_dir / "source.json", {"state_id": sid, "source_episode_id": eid, "source_seed": episode_seed,
-                    "source_step": t, "remaining_horizon": config["horizon"] - t, "split": "pilot_development",
+                    "source_step": t, "remaining_horizon": config["horizon"] - t, "split": config.get("split", "pilot_development"),
                     "snapshot_sha256": hashlib.sha256(snapshot_bytes).hexdigest(), "observation": source_observation.tolist(),
                     "nominal_action": nominal.tolist(), "snapshot_phase": "after_nominal_policy_query_before_execution",
                     **source_context})
@@ -264,7 +266,7 @@ def collect(backend, config, output, resume=False):
                     cid = candidate["candidate_id"]
                     outcome = outcomes[cid]
                     np.savez_compressed(state_dir / (cid + ".npz"), observations=outcome["observations"], actions=outcome["actions"])
-                    rows.append({"state_id": sid, "source_episode_id": eid, "source_step": t, "split": "pilot_development",
+                    rows.append({"state_id": sid, "source_episode_id": eid, "source_step": t, "split": config.get("split", "pilot_development"),
                         "candidate_id": cid, "family": candidate["family"], "action": candidate["action"].tolist(),
                         "clipped": candidate["clipped"], "action_distance": candidate["action_distance"],
                         "success": outcome["success"], "elapsed_steps": outcome["elapsed_steps"],

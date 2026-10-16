@@ -63,6 +63,12 @@ class DiffusionContractsTest(unittest.TestCase):
             np.testing.assert_array_equal(np.asarray(row['full_prediction'])[[0, 9]], full[[0, 9]])
         np.testing.assert_allclose(bank[2]['action'][:, 0] - bank[0]['action'][:, 0], .03, atol=1e-7)
         np.testing.assert_array_equal(bank[3]['action'][:, -1], -np.ones(8))
+        recovery = backend.candidate_bank(to_sim_actions(full[1:9]),
+                                         {'translation_meters': .03, 'candidate_bank': 'recovery_v1'})
+        self.assertEqual(len(recovery), 6)
+        self.assertTrue(torch.equal(rng, torch.get_rng_state()))
+        np.testing.assert_array_equal(np.asarray(recovery[-1]['full_prediction'])[[0, 9]], full[[0, 9]])
+        np.testing.assert_allclose(recovery[-1]['action'][:, 0] - recovery[0]['action'][:, 0], -.03, atol=1e-7)
 
 
 if __name__ == '__main__':

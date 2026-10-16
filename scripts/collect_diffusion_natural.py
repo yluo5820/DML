@@ -24,9 +24,11 @@ def main():
     config = json.loads(Path(args.config).read_text())
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)
-    backend = DiffusionBackend(config['checkpoint'], config['upstream'], config['env_metadata'])
+    backend = DiffusionBackend(config['checkpoint'], config['upstream'], config['env_metadata'],
+                               difficulty=config.get('difficulty'))
+    split = config.get('split', 'pilot_development_natural')
     try:
-        identity = {'episodes': args.episodes, 'seed': args.seed, 'split': 'pilot_development_natural',
+        identity = {'episodes': args.episodes, 'seed': args.seed, 'split': split,
                     'source_hash': source_hash(), 'driver_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                     'provenance': backend.provenance()}
         fingerprint = digest(identity)
@@ -67,7 +69,7 @@ def main():
                                 full_prediction=predictions)
             row = {'episode_id': path.name, 'seed': args.seed+i, 'success': success,
                    'steps': len(actions), 'seconds': time.perf_counter()-start,
-                   'split': 'pilot_development_natural'}
+                   'split': split}
             atomic_json(stage/'episode.json', row)
             stage.rename(path)
             episodes.append(row)
@@ -77,8 +79,8 @@ def main():
                        'failures': sum(not r['success'] for r in episodes),
                        'transitions': sum(r['steps'] for r in episodes),
                        'seconds': sum(r['seconds'] for r in episodes),
-                       'split': 'pilot_development_natural', 'seed_range': [args.seed, args.seed+args.episodes-1],
-                       'limitations': ['Development failure-prevalence check, not a held-out detector test.']}
+                       'split': split, 'seed_range': [args.seed, args.seed+args.episodes-1],
+                       'limitations': ['Small local cohort; uncertainty must be reported at episode level.']}
             atomic_json(output/'summary.json', summary)
             print(json.dumps(row), flush=True)
     finally:

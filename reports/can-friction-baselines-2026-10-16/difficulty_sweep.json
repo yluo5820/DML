@@ -1,0 +1,70 @@
+{
+  "0.15": {
+    "requested_episodes": 12,
+    "completed_episodes": 12,
+    "complete": true,
+    "successes": 12,
+    "failures": 0,
+    "transitions": 1239,
+    "seconds": 76.59883799788076,
+    "split": "difficulty_development",
+    "seed_range": [
+      2000,
+      2011
+    ],
+    "limitations": [
+      "Small local cohort; uncertainty must be reported at episode level."
+    ]
+  },
+  "0.08": {
+    "requested_episodes": 12,
+    "completed_episodes": 12,
+    "complete": true,
+    "successes": 10,
+    "failures": 2,
+    "transitions": 1826,
+    "seconds": 101.30601350212237,
+    "split": "difficulty_development",
+    "seed_range": [
+      2000,
+      2011
+    ],
+    "limitations": [
+      "Small local cohort; uncertainty must be reported at episode level."
+    ]
+  },
+  "0.07": {
+    "requested_episodes": 12,
+    "completed_episodes": 12,
+    "complete": true,
+    "successes": 9,
+    "failures": 3,
+    "transitions": 2097,
+    "seconds": 121.12679454201134,
+    "split": "difficulty_development",
+    "seed_range": [
+      2000,
+      2011
+    ],
+    "limitations": [
+      "Small local cohort; uncertainty must be reported at episode level."
+    ]
+  },
+  "0.05": {
+    "requested_episodes": 12,
+    "completed_episodes": 12,
+    "complete": true,
+    "successes": 2,
+    "failures": 10,
+    "transitions": 4199,
+    "seconds": 228.0731973311049,
+    "split": "difficulty_development",
+    "seed_range": [
+      2000,
+      2011
+    ],
+    "limitations": [
+      "Small local cohort; uncertainty must be reported at episode level."
+    ]
+  }
+}

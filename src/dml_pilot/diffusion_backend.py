@@ -86,13 +86,19 @@ class DiffusionBackend(RobomimicBackend):
     prediction_horizon = 10
     execution_start = 1
 
-    def __init__(self, checkpoint, upstream, env_metadata, device="cpu"):
+    def __init__(self, checkpoint, upstream, env_metadata, device="cpu", difficulty=None):
         import torch
         import mujoco
         import robosuite
         self._torch, self._mujoco = torch, mujoco
         torch.set_num_threads(1)
         self.device = torch.device(device)
+        self.difficulty = dict(difficulty or {})
+        if set(self.difficulty) - {"grip_friction_scale"}:
+            raise ValueError("Unknown difficulty parameter")
+        scale = self.difficulty.get("grip_friction_scale", 1.0)
+        if not np.isfinite(scale) or not 0 < scale <= 1:
+            raise ValueError("grip_friction_scale must be in (0, 1]")
         if self.device.type != "cpu":
             raise ValueError("This first diffusion adapter is validated on CPU only")
         self._versions = {p: importlib.metadata.version(p) for p in
@@ -115,6 +121,8 @@ class DiffusionBackend(RobomimicBackend):
         meta["env_kwargs"].update(has_renderer=False, has_offscreen_renderer=False,
                                   use_camera_obs=False, use_object_obs=True, ignore_done=True)
         self._raw = robosuite.make(meta["env_name"], **meta["env_kwargs"])
+        if not self._raw.hard_reset:
+            raise ValueError("Friction adaptation requires hard resets so multipliers do not accumulate")
         self._state_spec = mujoco.mjtState.mjSTATE_INTEGRATION
         self._seed = None
         self._episode_steps = 0
@@ -136,9 +144,18 @@ class DiffusionBackend(RobomimicBackend):
         self._torch.manual_seed(seed)
         self.policy.reset()
         self.obs = self._map_obs(self._raw.reset())
+        # robosuite hard-reset rebuilds the model each episode. Scale both sides
+        # of the contact: MuJoCo combines geom sliding friction by taking max.
+        # These static parameters remain fixed for every branch in the episode.
+        scale = self.difficulty.get("grip_friction_scale", 1.0)
+        model = self._raw.sim.model
+        names = self._raw.robots[0].gripper.contact_geoms
+        ids = list(self._raw.obj_geom_id["Can"]) + [model.geom_name2id(n) for n in names]
+        model.geom_friction[ids, 0] *= scale
         self._episode_steps = 0
         self._proposal_pending = False
-        self._model_digest = hashlib.sha256(self._raw.sim.model.get_xml().encode()).hexdigest()
+        self._model_digest = hashlib.sha256(self._raw.sim.model.get_xml().encode()
+            + model.geom_friction.tobytes() + json.dumps(self.difficulty, sort_keys=True).encode()).hexdigest()
         self._history = deque([self._flat_obs().copy()] * 2, maxlen=2)
         self._full_prediction = self._query_history = None
         return self._flat_obs()
@@ -203,6 +220,16 @@ class DiffusionBackend(RobomimicBackend):
         grip[1:9, -1] = np.where(grip[1:9, -1] >= 0, -1, 1)
         bank = [("nominal", "nominal", full), ("policy_sample", "policy_sample", alternate),
                 ("translation_x_positive", "translation_x", translated), ("gripper_flip", "gripper_flip", grip)]
+        if config.get("candidate_bank", "original_v1") == "recovery_v1":
+            with self._torch.random.fork_rng(devices=[]):
+                self._torch.manual_seed(self._seed * 1000003 + self._episode_steps + 15838)
+                alternate2 = self._predict(self._query_history)
+            negative = full.copy()
+            negative[1:9, 0] -= config["translation_meters"]
+            bank += [("policy_sample_2", "policy_sample", alternate2),
+                     ("translation_x_negative", "translation_x", negative)]
+        elif config.get("candidate_bank", "original_v1") != "original_v1":
+            raise ValueError("Unknown candidate bank")
         scale = self.policy.normalizer['action'].params_dict['scale'].detach().cpu().numpy()
         rows = []
         for cid, family, pred in bank:
@@ -216,6 +243,8 @@ class DiffusionBackend(RobomimicBackend):
 
     def provenance(self):
         return {"backend": self.name, "evidence_kind": self.evidence_kind,
+                "difficulty": self.difficulty,
+                "difficulty_semantics": "Fixed episode-wide Can and gripper-contact sliding-friction multiplier; other physics unchanged",
                 "versions": self._versions, "python": platform.python_version(), "platform": platform.platform(),
                 "device": str(self.device), "checkpoint_sha256": CHECKPOINT_SHA256,
                 "checkpoint_origin": CHECKPOINT_URL, "weight_selection": "ema_model",

@@ -1,0 +1,19 @@
+{
+  "replay": {
+    "passed": true,
+    "maximum_error": 0.0,
+    "reason": "matched"
+  },
+  "fresh_reset_restore": {
+    "passed": true,
+    "maximum_error": 0.0,
+    "reason": "matched"
+  },
+  "repeated_reset_friction_unchanged": true,
+  "different_friction_snapshot_rejected": true,
+  "branched_factual_equals_uninterrupted": {
+    "observations": true,
+    "actions": true,
+    "success": true
+  }
+}

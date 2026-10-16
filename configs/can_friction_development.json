@@ -1,0 +1,24 @@
+{
+  "backend": "diffusion",
+  "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+  "upstream": "artifacts/upstream/diffusion_policy",
+  "env_metadata": "configs/can_diffusion_env.json",
+  "device": "cpu",
+  "seed": 2000,
+  "horizon": 400,
+  "source_steps": [
+    40,
+    80
+  ],
+  "target_states": 12,
+  "max_episodes": 12,
+  "translation_meters": 0.03,
+  "order_check_states": 2,
+  "replay_tolerance": 1e-08,
+  "bootstrap_repetitions": 1000,
+  "difficulty": {
+    "grip_friction_scale": 0.08
+  },
+  "split": "difficulty_development",
+  "candidate_bank": "recovery_v1"
+}

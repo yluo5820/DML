@@ -1,0 +1,65 @@
+{
+  "frozen_utc": "2026-10-16T22:06:05.676293+00:00",
+  "collection_source_sha256": "dcdddd545e4344acf88b3b0a889cfcdf5d3cf9d5585e5b7924920a4043f94662",
+  "difficulty": {
+    "grip_friction_scale": 0.07
+  },
+  "selection_reason": "3/12 development failures, plus a replay-validated nominal-failure recovery at step 40",
+  "development_seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011
+  ],
+  "recovery_probe_seed": 2002,
+  "recovery_probe_sampling": "Diagnostic known failed development episode; not an unbiased recovery-frequency estimate",
+  "training_episode_seed_range": [
+    1000,
+    1059
+  ],
+  "validation_episode_seed_range": [
+    1060,
+    1079
+  ],
+  "calibration_episode_seed_range": [
+    3000,
+    3029
+  ],
+  "test_episode_seed_range": [
+    4000,
+    4031
+  ],
+  "training": "Success-only original-friction policy rollouts, 600 updates x batch 8, Adam 1e-4, seeds 11/22/33; best successful validation loss",
+  "primary_monitoring": "Failure AUROC/AP at fixed pre-action query step 40; no duration-dependent aggregation",
+  "calibration": "Successful hard-condition calibration episodes only; conservative upper order statistic at alpha=.1; strict > alarm",
+  "primary_action_selection": "One source at step 40 per episode, all six candidates retained; report chosen-action success, rescues, regressions, informative pair accuracy and paired episode bootstrap",
+  "candidate_bank": [
+    "nominal",
+    "policy_sample",
+    "translation_x_positive_3cm",
+    "gripper_flip",
+    "policy_sample_2",
+    "translation_x_negative_3cm"
+  ],
+  "test_shards": 4,
+  "test_states": 32,
+  "test_branches": 192,
+  "reverse_order_checks": "First state in each of four shards; nominal replay at every state",
+  "no_retuning": "Do not change physics, candidate bank, training budget, times, thresholds or sample count based on test outcomes",
+  "scope": "Preliminary local adaptation study, not paper reproduction or a powered research conclusion",
+  "config_sha256": {
+    "configs/can_friction_test_0.json": "5a32813b9711a653979379f9e497323ba93f865ec19cb2032e03ef24f65ad373",
+    "configs/can_friction_test_1.json": "41bdbf2d9d0a66fdb7afb80d7471b9b4f3ba9372f14ea54eea10ab1ed9d774eb",
+    "configs/can_friction_test_2.json": "c2322b301a70ad430bd2dd23d74b7d52088d38a104614a3e844d80ed20a233cb",
+    "configs/can_friction_test_3.json": "85d1ade7f6a52b787dd48374be294304a2a85320e3acee047882ece43e5892ef",
+    "configs/can_friction_calibration.json": "3c582ceb0367c9717e7c4303b4b64c904c090cfb5fb94a09fd9dd021c8aa2711"
+  }
+}
