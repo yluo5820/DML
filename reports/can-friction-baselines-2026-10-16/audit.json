@@ -1,0 +1,22 @@
+{
+  "frozen_protocol_unchanged": true,
+  "code_commit_before_test_results": "05f4c1d",
+  "test_episodes": 32,
+  "test_candidate_rollouts": 192,
+  "natural_successes": 19,
+  "exact_nominal_replays": 32,
+  "exact_reversed_candidate_replays": 24,
+  "snapshot_checksums_verified": 32,
+  "natural_and_nominal_branch_outcomes_agree": true,
+  "complete_episode_disjoint_calibration_and_test": true,
+  "six_completed_detector_fits": true,
+  "training_uses_no_failed_episode_or_branch_outcome_labels": true,
+  "training_and_validation_data_audit_sha256": "7b03a9d7bf6f26be1fcbcd72cda73e39fcc410fb6c97a5e84278b1543603f73d",
+  "nominal_monitoring_vs_branch_risk_max_error": {
+    "RND_11": 2.9206275939941406e-06,
+    "RND_22": 4.649162292480469e-06,
+    "RND_33": 2.5033950805664062e-06,
+    "diffusion_loss": 0.0
+  },
+  "h200_hours": 0
+}

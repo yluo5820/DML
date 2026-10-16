@@ -1,0 +1,704 @@
+{
+  "evidence_kind": "preliminary_frozen_protocol_heldout_episodes",
+  "query_step": 40,
+  "training": {
+    "source_run": "runs/can-diffusion-natural",
+    "source_manifest_sha256": "1fd8fb06baab7fcf1672945ca5f1488e985692e435086f4c22893e523466409b",
+    "driver_sha256": "88d370e2b3212318aaa2b7e364623529e75215cc212ac2b45e39223ee763c90f",
+    "upstream_revision": "b758e55f7c0c988188f2e4876ffc03ae8a3c30ed",
+    "steps": 600,
+    "batch_size": 8,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "train_episode_seeds": [
+      1000,
+      1001,
+      1002,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036,
+      1037,
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1048,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1057,
+      1058,
+      1059
+    ],
+    "validation_episode_seeds": [
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1068,
+      1069,
+      1070,
+      1071,
+      1072,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1079
+    ],
+    "excluded_failed_train_seeds": [
+      1003
+    ],
+    "excluded_failed_validation_seeds": [],
+    "reserved_standard_calibration_seed_range": [
+      1080,
+      1099
+    ],
+    "train_windows": 800,
+    "validation_windows": 80,
+    "optimizer": "Adam lr=1e-4; no weight decay",
+    "sampling": "Uniform episode, then uniform query within episode, with replacement",
+    "selection": "Minimum fixed successful validation objective at steps 0,50,... and final; no failure labels",
+    "normalization": "Frozen official policy checkpoint affine normalizers; no test fit or clipping",
+    "adaptations": [
+      "46D low-dimensional condition replaces visual feature condition",
+      "RND uses eight executed action slots; released temporal U-Net cannot accept length ten",
+      "600-update CPU budget, not the paper training schedule"
+    ],
+    "training_environment": "Original nominal-friction Can; only successful policy rollouts",
+    "supervision": "Success-only novelty detection; no candidate outcome or hard-condition failure labels"
+  },
+  "training_results": [
+    {
+      "method": "RND",
+      "seed": 11,
+      "updates": 600,
+      "best_step": 600,
+      "validation_loss": 0.07401381693780422,
+      "initial_validation_loss": 1.684587872028351,
+      "seconds": 331.18168716703076,
+      "checkpoint_sha256": "ff2ddf2e2710dfed9396fc05ff076ffaa57d4a0bec56c96982ea685edbc118a5",
+      "random_target_unchanged": true
+    },
+    {
+      "method": "RND",
+      "seed": 22,
+      "updates": 600,
+      "best_step": 500,
+      "validation_loss": 0.08225855864584446,
+      "initial_validation_loss": 1.7958826303482056,
+      "seconds": 438.24080020800466,
+      "checkpoint_sha256": "450da0a404f4680107fa2ac1d4f7cf4b04d0cc544f1aa0ec90f93155a058ad12",
+      "random_target_unchanged": true
+    },
+    {
+      "method": "RND",
+      "seed": 33,
+      "updates": 600,
+      "best_step": 550,
+      "validation_loss": 0.0809221625328064,
+      "initial_validation_loss": 1.640646255016327,
+      "seconds": 527.0708650830202,
+      "checkpoint_sha256": "f512f27b4fbe4467d77bc2e8695e54c3a1b4d9d7917ba24820ab700777a46612",
+      "random_target_unchanged": true
+    },
+    {
+      "method": "logpZO",
+      "seed": 11,
+      "updates": 600,
+      "best_step": 600,
+      "validation_loss": 0.16401424035429954,
+      "initial_validation_loss": 1.2401211619377137,
+      "seconds": 365.97320262505673,
+      "checkpoint_sha256": "30e6db0df9bc381d5828d8c8ed4a97241f57f56482da4f084d47b3c688fe1898",
+      "random_target_unchanged": false
+    },
+    {
+      "method": "logpZO",
+      "seed": 22,
+      "updates": 600,
+      "best_step": 600,
+      "validation_loss": 0.16264476627111435,
+      "initial_validation_loss": 1.2003519535064697,
+      "seconds": 280.423059291963,
+      "checkpoint_sha256": "eccd758587ec66a7a1a6d545c086e486101a0ec4a0d31f780f92e02494ae5adc",
+      "random_target_unchanged": false
+    },
+    {
+      "method": "logpZO",
+      "seed": 33,
+      "updates": 600,
+      "best_step": 600,
+      "validation_loss": 0.1634443536400795,
+      "initial_validation_loss": 1.2490450382232665,
+      "seconds": 202.87145804200554,
+      "checkpoint_sha256": "27dfae4525371fa6a492424a26b6cba28025517dc7064facafd30af24cddcb71",
+      "random_target_unchanged": false
+    }
+  ],
+  "calibration_episode_seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    3020,
+    3021,
+    3022,
+    3023,
+    3024,
+    3025,
+    3026,
+    3027,
+    3028,
+    3029
+  ],
+  "test_episode_seeds": [
+    4000,
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019,
+    4020,
+    4021,
+    4022,
+    4023,
+    4024,
+    4025,
+    4026,
+    4027,
+    4028,
+    4029,
+    4030,
+    4031
+  ],
+  "omitted_calibration_episodes": [],
+  "omitted_test_episodes": [],
+  "difficulty": {
+    "grip_friction_scale": 0.07
+  },
+  "monitoring": {
+    "RND_11": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.7165991902834008,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.5222313596491227,
+        0.8784512645637964
+      ],
+      "failure_average_precision": 0.6534377789875994,
+      "threshold": 0.7570096254348755,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 2,
+      "detected_failures": 3,
+      "false_alarm_rate": 0.10526315789473684,
+      "failure_recall": 0.23076923076923078,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    },
+    "RND_22": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.6356275303643726,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.42721590909090906,
+        0.8274509803921568
+      ],
+      "failure_average_precision": 0.552887211131477,
+      "threshold": 0.8050350546836853,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 3,
+      "detected_failures": 2,
+      "false_alarm_rate": 0.15789473684210525,
+      "failure_recall": 0.15384615384615385,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    },
+    "RND_33": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.680161943319838,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.47616071428571427,
+        0.8666666666666666
+      ],
+      "failure_average_precision": 0.5883391118685236,
+      "threshold": 0.7210966944694519,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 2,
+      "detected_failures": 3,
+      "false_alarm_rate": 0.10526315789473684,
+      "failure_recall": 0.23076923076923078,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    },
+    "logpZO_11": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.5344129554655871,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.3085411255411255,
+        0.7490441176470587
+      ],
+      "failure_average_precision": 0.5644570182187792,
+      "threshold": 15.723010063171387,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 3,
+      "detected_failures": 3,
+      "false_alarm_rate": 0.15789473684210525,
+      "failure_recall": 0.23076923076923078,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    },
+    "logpZO_22": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.43724696356275305,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.20831823671497585,
+        0.6750081168831169
+      ],
+      "failure_average_precision": 0.5050476988982605,
+      "threshold": 12.353463172912598,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 1,
+      "detected_failures": 3,
+      "false_alarm_rate": 0.05263157894736842,
+      "failure_recall": 0.23076923076923078,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    },
+    "logpZO_33": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.7125506072874495,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.5207932692307693,
+        0.882377450980392
+      ],
+      "failure_average_precision": 0.5974441976040441,
+      "threshold": 17.110881805419922,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 1,
+      "detected_failures": 1,
+      "false_alarm_rate": 0.05263157894736842,
+      "failure_recall": 0.07692307692307693,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    },
+    "diffusion_loss": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.5182186234817814,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.2784313725490196,
+        0.7485800865800866
+      ],
+      "failure_average_precision": 0.5794083997261255,
+      "threshold": 0.030524620786309242,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 0,
+      "detected_failures": 3,
+      "false_alarm_rate": 0.0,
+      "failure_recall": 0.23076923076923078,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    },
+    "STAC_MMD": {
+      "episodes": 32,
+      "failures": 13,
+      "successes": 19,
+      "failure_AUROC": 0.680161943319838,
+      "failure_AUROC_episode_bootstrap_95pct": [
+        0.4682359307359307,
+        0.8704615542763157
+      ],
+      "failure_average_precision": 0.5275517602623134,
+      "threshold": 0.3815575457664335,
+      "threshold_null_means": "infinite threshold when calibration size is too small",
+      "false_alarms": 3,
+      "detected_failures": 2,
+      "false_alarm_rate": 0.15789473684210525,
+      "failure_recall": 0.15384615384615385,
+      "successful_calibration_episodes": 19,
+      "calibration_false_alarms": 1
+    }
+  },
+  "decisions": {
+    "n_states": 32,
+    "n_source_episodes": 32,
+    "n_candidates_per_state": 6,
+    "n_branch_outcomes": 192,
+    "n_informative_states": 28,
+    "n_informative_pairs": 214,
+    "informative_state_fraction": 0.875,
+    "baselines": {
+      "nominal": 0.59375,
+      "random": 0.3958333333333333,
+      "hindsight_best": 0.875
+    },
+    "cost": {
+      "elapsed_steps": 47064,
+      "collection_transition_cost": 47064
+    },
+    "bootstrap": {
+      "repetitions": 2000,
+      "seed": 2026,
+      "cluster": "source_episode_id",
+      "method": "paired percentile; equal state weight",
+      "interval_unavailable_reason": null
+    },
+    "scorers": {
+      "RND_11": {
+        "selection_success": 0.4375,
+        "empirical_selection_regret": 0.4375,
+        "informative_pair_accuracy": 0.5656746031746032,
+        "pooled_informative_pair_accuracy": 0.5560747663551402,
+        "difference_vs_nominal": -0.15625,
+        "difference_vs_nominal_ci95": [
+          -0.375,
+          0.0625
+        ],
+        "difference_vs_random": 0.041666666666666685,
+        "difference_vs_random_ci95": [
+          -0.10937499999999997,
+          0.18229166666666669
+        ],
+        "rescued_nominal_failures": 4,
+        "lost_nominal_successes": 9
+      },
+      "RND_22": {
+        "selection_success": 0.4375,
+        "empirical_selection_regret": 0.4375,
+        "informative_pair_accuracy": 0.47063492063492063,
+        "pooled_informative_pair_accuracy": 0.48130841121495327,
+        "difference_vs_nominal": -0.15625,
+        "difference_vs_nominal_ci95": [
+          -0.34375,
+          0.03125
+        ],
+        "difference_vs_random": 0.04166666666666669,
+        "difference_vs_random_ci95": [
+          -0.07825520833333333,
+          0.16145833333333337
+        ],
+        "rescued_nominal_failures": 2,
+        "lost_nominal_successes": 7
+      },
+      "RND_33": {
+        "selection_success": 0.46875,
+        "empirical_selection_regret": 0.40625,
+        "informative_pair_accuracy": 0.5621031746031746,
+        "pooled_informative_pair_accuracy": 0.5467289719626168,
+        "difference_vs_nominal": -0.125,
+        "difference_vs_nominal_ci95": [
+          -0.34375,
+          0.09375
+        ],
+        "difference_vs_random": 0.07291666666666667,
+        "difference_vs_random_ci95": [
+          -0.0833333333333333,
+          0.22916666666666669
+        ],
+        "rescued_nominal_failures": 4,
+        "lost_nominal_successes": 8
+      },
+      "diffusion_loss": {
+        "selection_success": 0.5625,
+        "empirical_selection_regret": 0.3125,
+        "informative_pair_accuracy": 0.5675595238095238,
+        "pooled_informative_pair_accuracy": 0.5841121495327103,
+        "difference_vs_nominal": -0.03125,
+        "difference_vs_nominal_ci95": [
+          -0.1875,
+          0.125
+        ],
+        "difference_vs_random": 0.16666666666666669,
+        "difference_vs_random_ci95": [
+          0.015625000000000017,
+          0.3072916666666667
+        ],
+        "rescued_nominal_failures": 3,
+        "lost_nominal_successes": 4
+      }
+    }
+  },
+  "recoverable_nominal_failure_states": 9,
+  "recovery_cases": [
+    {
+      "state_id": "episode-04002-step-0040",
+      "source_episode_id": "episode-04002",
+      "successful_alternatives": [
+        "policy_sample",
+        "policy_sample_2"
+      ],
+      "selected_candidate": {
+        "RND_11": "policy_sample_2",
+        "RND_22": "translation_x_negative",
+        "RND_33": "policy_sample_2",
+        "diffusion_loss": "nominal"
+      }
+    },
+    {
+      "state_id": "episode-04004-step-0040",
+      "source_episode_id": "episode-04004",
+      "successful_alternatives": [
+        "policy_sample",
+        "policy_sample_2"
+      ],
+      "selected_candidate": {
+        "RND_11": "translation_x_negative",
+        "RND_22": "gripper_flip",
+        "RND_33": "translation_x_positive",
+        "diffusion_loss": "policy_sample_2"
+      }
+    },
+    {
+      "state_id": "episode-04008-step-0040",
+      "source_episode_id": "episode-04008",
+      "successful_alternatives": [
+        "policy_sample",
+        "gripper_flip"
+      ],
+      "selected_candidate": {
+        "RND_11": "policy_sample_2",
+        "RND_22": "policy_sample_2",
+        "RND_33": "policy_sample_2",
+        "diffusion_loss": "nominal"
+      }
+    },
+    {
+      "state_id": "episode-04009-step-0040",
+      "source_episode_id": "episode-04009",
+      "successful_alternatives": [
+        "translation_x_negative"
+      ],
+      "selected_candidate": {
+        "RND_11": "policy_sample",
+        "RND_22": "policy_sample",
+        "RND_33": "policy_sample",
+        "diffusion_loss": "nominal"
+      }
+    },
+    {
+      "state_id": "episode-04013-step-0040",
+      "source_episode_id": "episode-04013",
+      "successful_alternatives": [
+        "gripper_flip"
+      ],
+      "selected_candidate": {
+        "RND_11": "policy_sample_2",
+        "RND_22": "policy_sample_2",
+        "RND_33": "gripper_flip",
+        "diffusion_loss": "policy_sample_2"
+      }
+    },
+    {
+      "state_id": "episode-04019-step-0040",
+      "source_episode_id": "episode-04019",
+      "successful_alternatives": [
+        "gripper_flip"
+      ],
+      "selected_candidate": {
+        "RND_11": "gripper_flip",
+        "RND_22": "translation_x_positive",
+        "RND_33": "policy_sample",
+        "diffusion_loss": "nominal"
+      }
+    },
+    {
+      "state_id": "episode-04025-step-0040",
+      "source_episode_id": "episode-04025",
+      "successful_alternatives": [
+        "translation_x_positive",
+        "policy_sample_2"
+      ],
+      "selected_candidate": {
+        "RND_11": "policy_sample",
+        "RND_22": "policy_sample_2",
+        "RND_33": "gripper_flip",
+        "diffusion_loss": "policy_sample"
+      }
+    },
+    {
+      "state_id": "episode-04027-step-0040",
+      "source_episode_id": "episode-04027",
+      "successful_alternatives": [
+        "gripper_flip",
+        "policy_sample_2"
+      ],
+      "selected_candidate": {
+        "RND_11": "policy_sample_2",
+        "RND_22": "policy_sample",
+        "RND_33": "policy_sample_2",
+        "diffusion_loss": "policy_sample_2"
+      }
+    },
+    {
+      "state_id": "episode-04031-step-0040",
+      "source_episode_id": "episode-04031",
+      "successful_alternatives": [
+        "policy_sample",
+        "gripper_flip",
+        "policy_sample_2"
+      ],
+      "selected_candidate": {
+        "RND_11": "policy_sample",
+        "RND_22": "policy_sample",
+        "RND_33": "policy_sample",
+        "diffusion_loss": "policy_sample_2"
+      }
+    }
+  ],
+  "timings": {
+    "RND_11": {
+      "natural_batch_seconds": 10.09859312500339,
+      "natural_queries": 62,
+      "candidate_batch_seconds": 39.61089433298912,
+      "candidates": 192
+    },
+    "RND_22": {
+      "natural_batch_seconds": 10.113550042035058,
+      "natural_queries": 62,
+      "candidate_batch_seconds": 39.719094916014,
+      "candidates": 192
+    },
+    "RND_33": {
+      "natural_batch_seconds": 10.13399445801042,
+      "natural_queries": 62,
+      "candidate_batch_seconds": 39.729522333014756,
+      "candidates": 192
+    },
+    "logpZO_11": {
+      "natural_batch_seconds": 5.0587128340266645,
+      "natural_queries": 62
+    },
+    "logpZO_22": {
+      "natural_batch_seconds": 5.069283958000597,
+      "natural_queries": 62
+    },
+    "logpZO_33": {
+      "natural_batch_seconds": 5.079701624985319,
+      "natural_queries": 62
+    },
+    "diffusion_loss": {
+      "total_seconds": 15.042294336075429,
+      "natural_queries": 62,
+      "candidates": 192,
+      "draws": 100
+    },
+    "STAC_MMD": {
+      "total_seconds_including_policy_sampling": 92.04289604199585,
+      "queries": 62,
+      "draws_per_time": 8,
+      "future_overlap_slots": 1
+    }
+  },
+  "checkpoint_sha256": {
+    "RND_11": "ff2ddf2e2710dfed9396fc05ff076ffaa57d4a0bec56c96982ea685edbc118a5",
+    "RND_22": "450da0a404f4680107fa2ac1d4f7cf4b04d0cc544f1aa0ec90f93155a058ad12",
+    "RND_33": "f512f27b4fbe4467d77bc2e8695e54c3a1b4d9d7917ba24820ab700777a46612",
+    "logpZO_11": "30e6db0df9bc381d5828d8c8ed4a97241f57f56482da4f084d47b3c688fe1898",
+    "logpZO_22": "eccd758587ec66a7a1a6d545c086e486101a0ec4a0d31f780f92e02494ae5adc",
+    "logpZO_33": "27dfae4525371fa6a492424a26b6cba28025517dc7064facafd30af24cddcb71"
+  },
+  "driver_sha256": "1c068b1ba432f88d170a0fb6aa85c5017d7ee8d0be78d823d5a8db2c73227ab5",
+  "limitations": [
+    "One frozen policy, task, friction shift and candidate bank; small number of independent episodes.",
+    "RND/logpZO are explicitly adapted low-dimensional models with a modest CPU training budget.",
+    "STAC has only one future overlap slot; it is a distribution monitor, not a candidate ranker.",
+    "logpZO has observation-only inputs and cannot rank alternatives at the same state.",
+    "Thresholds use successful calibration episodes, strict greater-than alarms, target false-alarm rate 10%.",
+    "Fixed-step early prediction only; no sequential alarm or detection-latency claim.",
+    "Single realized continuation per candidate; no expected-success or repeated closed-loop intervention claim.",
+    "Diffusion loss uses the full ten-slot prediction; policy samples can also differ in the two unexecuted slots.",
+    "CPU batch timings are workload measurements, not real-time end-to-end controller latency."
+  ]
+}

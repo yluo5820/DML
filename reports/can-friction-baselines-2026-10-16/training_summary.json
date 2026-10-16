@@ -1,0 +1,68 @@
+[
+  {
+    "method": "RND",
+    "seed": 11,
+    "updates": 600,
+    "best_step": 600,
+    "validation_loss": 0.07401381693780422,
+    "initial_validation_loss": 1.684587872028351,
+    "seconds": 331.18168716703076,
+    "checkpoint_sha256": "ff2ddf2e2710dfed9396fc05ff076ffaa57d4a0bec56c96982ea685edbc118a5",
+    "random_target_unchanged": true
+  },
+  {
+    "method": "RND",
+    "seed": 22,
+    "updates": 600,
+    "best_step": 500,
+    "validation_loss": 0.08225855864584446,
+    "initial_validation_loss": 1.7958826303482056,
+    "seconds": 438.24080020800466,
+    "checkpoint_sha256": "450da0a404f4680107fa2ac1d4f7cf4b04d0cc544f1aa0ec90f93155a058ad12",
+    "random_target_unchanged": true
+  },
+  {
+    "method": "RND",
+    "seed": 33,
+    "updates": 600,
+    "best_step": 550,
+    "validation_loss": 0.0809221625328064,
+    "initial_validation_loss": 1.640646255016327,
+    "seconds": 527.0708650830202,
+    "checkpoint_sha256": "f512f27b4fbe4467d77bc2e8695e54c3a1b4d9d7917ba24820ab700777a46612",
+    "random_target_unchanged": true
+  },
+  {
+    "method": "logpZO",
+    "seed": 11,
+    "updates": 600,
+    "best_step": 600,
+    "validation_loss": 0.16401424035429954,
+    "initial_validation_loss": 1.2401211619377137,
+    "seconds": 365.97320262505673,
+    "checkpoint_sha256": "30e6db0df9bc381d5828d8c8ed4a97241f57f56482da4f084d47b3c688fe1898",
+    "random_target_unchanged": false
+  },
+  {
+    "method": "logpZO",
+    "seed": 22,
+    "updates": 600,
+    "best_step": 600,
+    "validation_loss": 0.16264476627111435,
+    "initial_validation_loss": 1.2003519535064697,
+    "seconds": 280.423059291963,
+    "checkpoint_sha256": "eccd758587ec66a7a1a6d545c086e486101a0ec4a0d31f780f92e02494ae5adc",
+    "random_target_unchanged": false
+  },
+  {
+    "method": "logpZO",
+    "seed": 33,
+    "updates": 600,
+    "best_step": 600,
+    "validation_loss": 0.1634443536400795,
+    "initial_validation_loss": 1.2490450382232665,
+    "seconds": 202.87145804200554,
+    "checkpoint_sha256": "27dfae4525371fa6a492424a26b6cba28025517dc7064facafd30af24cddcb71",
+    "random_target_unchanged": false
+  }
+]

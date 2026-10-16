@@ -3,8 +3,9 @@
 This repository implements the **development pilot** for the proposal. The first
 milestone is a trustworthy path from a frozen robot policy to restored states,
 executed alternatives, and measured outcomes. It includes a frozen Diffusion
-Policy adapter and initial raw-score verification; it does not yet test the
-three research hypotheses or provide calibrated, trained failure detectors.
+Policy adapter, raw-score verification, and a reproducible training/calibration
+workflow for existing failure detectors. The small local comparison is preliminary;
+it does not yet establish the three research hypotheses.
 
 Development happens locally. Commit tested changes here, then check out the same
 commit on ICE when cluster experiments become useful. Do not develop directly in
@@ -12,20 +13,27 @@ the cluster checkout or mix results from different revisions.
 
 **First local pilot completed, October 16, 2026:** 50 Can states, 200 branches,
 22 source episodes; all nominal replay checks passed exactly. All four candidates
-had the same outcome at every state, so this one-step candidate rule needs
-revision before detector training. See [the measured pilot report](reports/pilot-2026-10-16/README.md).
+had the same outcome at every state, which motivated the chunk-policy follow-up.
+See [the measured pilot report](reports/pilot-2026-10-16/README.md).
 
 **Diffusion follow-up:** the official Can transformer checkpoint now executes
 eight-step absolute-pose chunks locally. See the
 [diffusion pilot and baseline verification report](reports/diffusion-pilot-2026-10-16/README.md)
 for the measured result and remaining experimental limitations.
 
+**Harder Can follow-up:** a frozen grip-friction stress condition now supports
+six-action banks, success-only RND/logpZO training, and separate calibration and
+held-out episodes. The 32 held-out episodes yield 192 branches, 28 mixed banks,
+and nine states with a successful alternative to a failed nominal action.
+See the [trained-baseline comparison](reports/can-friction-baselines-2026-10-16/README.md)
+and its versioned protocol, uncertainty estimates and recovery examples.
+
 ## Architecture
 
 ```mermaid
 flowchart LR
   P[Frozen policy and simulator] --> S[Post-query source snapshot]
-  S --> C[Four pending action alternatives]
+  S --> C[Fixed bank of pending action alternatives]
   C --> B[Restore and execute each alternative]
   B --> F[Same continuation policy and deadline]
   F --> V[Replay and candidate-order checks]
@@ -42,6 +50,8 @@ flowchart LR
 | `metrics.py` | State-weighted utility, informative-pair accuracy and episode-clustered uncertainty |
 | `fixture_backend.py` | Deterministic software tests; never robot evidence |
 | `configs/` | Versioned pilot settings |
+| `scripts/train_can_baselines.py` | Released RND/logpZO networks with explicit low-dimensional adaptations and episode-disjoint validation |
+| `scripts/evaluate_can_baselines.py` | Fixed-prefix failure monitoring, successful-episode calibration and same-state action selection |
 | `cluster/` | Future ICE setup and execution from a committed checkout |
 
 The backend boundary is intentionally small: reset, propose, step, snapshot,
@@ -207,15 +217,13 @@ Baseline score caches live separately from the original collection artifacts.
 The [baseline verification and experiment plan](reports/baseline-experiment-plan.md)
 starts with released methods before designing a new detector:
 
-1. Add and validate a frozen chunk policy; revise the uninformative one-step
-   candidate design found in the first pilot.
-2. Verify FAIL-Detect RND/logpZO, Diff-DAgger's diffusion-loss score and Sentinel
-   STAC, recording adaptations and training/calibration requirements.
-3. Compare natural-rollout monitoring on common episodes, then compare
-   candidate-capable scores on executed alternatives from the same states.
-   Freeze episode-disjoint splits and report supervision and runtime differences.
-4. Study collection-budget allocation and held-out candidate families only after
-   the primary evaluation works.
+1. Expand the preliminary comparison with separate detector-selection validation
+   data and a larger, untouched test cohort. Keep the current held-out results
+   out of subsequent tuning.
+2. Repeat candidate continuations to distinguish robust action advantages from
+   single realized outcomes; add an explicitly supervised outcome predictor.
+3. Test collection-budget allocation and held-out candidate families, then
+   broaden beyond one policy, task and friction shift.
 
 The literature synthesis is in `output/pdf/robot_failure_literature_review.pdf`,
 with metadata and citations in `literature/`. The original `paper/` directory is

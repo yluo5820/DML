@@ -1,0 +1,88 @@
+{
+  "n_states": 32,
+  "n_source_episodes": 32,
+  "n_candidates_per_state": 6,
+  "n_branch_outcomes": 192,
+  "n_informative_states": 28,
+  "n_informative_pairs": 214,
+  "informative_state_fraction": 0.875,
+  "baselines": {
+    "nominal": 0.59375,
+    "random": 0.3958333333333333,
+    "hindsight_best": 0.875
+  },
+  "cost": {
+    "elapsed_steps": 47064,
+    "collection_transition_cost": 47064
+  },
+  "bootstrap": {
+    "repetitions": 1000,
+    "seed": 4000,
+    "cluster": "source_episode_id",
+    "method": "paired percentile; equal state weight",
+    "interval_unavailable_reason": null
+  },
+  "scorers": {
+    "constant": {
+      "selection_success": 0.59375,
+      "empirical_selection_regret": 0.28125,
+      "informative_pair_accuracy": 0.5,
+      "pooled_informative_pair_accuracy": 0.5,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.19791666666666669,
+      "difference_vs_random_ci95": [
+        0.07278645833333335,
+        0.328125
+      ]
+    },
+    "negative_action_distance": {
+      "selection_success": 0.59375,
+      "empirical_selection_regret": 0.28125,
+      "informative_pair_accuracy": 0.48447420634920635,
+      "pooled_informative_pair_accuracy": 0.48364485981308414,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.19791666666666669,
+      "difference_vs_random_ci95": [
+        0.07278645833333335,
+        0.328125
+      ]
+    }
+  },
+  "evidence_kind": "robot_simulation",
+  "complete": true,
+  "accepted_states": 32,
+  "requested_states": 32,
+  "source_episodes": 32,
+  "incomplete_collection_attempts": 0,
+  "collection_cost_is_lower_bound": false,
+  "collection_ledger": {
+    "natural_transitions": 7210,
+    "branch_transitions": 47064,
+    "validation_transitions": 11051,
+    "rejected_states": 0,
+    "seconds": 5542.301363624807
+  },
+  "pilot_gates": {
+    "snapshot_integrity": true,
+    "mixed_outcome_states": 28,
+    "nominal_failure_with_successful_alternative": 9,
+    "exploratory_target_mixed_states": 10,
+    "exploratory_target_headroom_states": 5,
+    "research_hypotheses_tested": false
+  },
+  "split": "heldout_test",
+  "limitations": [
+    "Interpret according to the recorded episode split; never retune a protocol on held-out outcomes.",
+    "This collection summary contains negative controls only; fitted-score comparisons are separate artifacts.",
+    "Hindsight best is based on single realized outcomes, not expected success probabilities.",
+    "Outcomes depend on the recorded policy, action semantics, execution horizon and continuation."
+  ]
+}

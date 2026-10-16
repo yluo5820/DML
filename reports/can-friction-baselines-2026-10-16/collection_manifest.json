@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "config": {
+    "backend": "diffusion",
+    "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "upstream": "artifacts/upstream/diffusion_policy",
+    "env_metadata": "configs/can_diffusion_env.json",
+    "device": "cpu",
+    "seed": 4000,
+    "horizon": 400,
+    "source_steps": [
+      40
+    ],
+    "target_states": 32,
+    "max_episodes": 32,
+    "translation_meters": 0.03,
+    "order_check_states": 1,
+    "replay_tolerance": 1e-08,
+    "bootstrap_repetitions": 1000,
+    "difficulty": {
+      "grip_friction_scale": 0.07
+    },
+    "split": "heldout_test",
+    "candidate_bank": "recovery_v1",
+    "episode_id_from_seed": true
+  },
+  "provenance": {
+    "backend": "robomimic_can_diffusion_transformer",
+    "evidence_kind": "robot_simulation",
+    "difficulty": {
+      "grip_friction_scale": 0.07
+    },
+    "difficulty_semantics": "Fixed episode-wide Can and gripper-contact sliding-friction multiplier; other physics unchanged",
+    "versions": {
+      "robomimic": "0.3.0",
+      "robosuite": "1.4.1",
+      "mujoco": "2.3.7",
+      "numpy": "1.26.4",
+      "torch": "2.5.1",
+      "diffusers": "0.11.1",
+      "hydra-core": "1.3.2",
+      "scipy": "1.12.0",
+      "einops": "0.8.0"
+    },
+    "python": "3.10.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu",
+    "checkpoint_sha256": "23301e7774109a0017eee1df8b292b0f2efbff386e2a447536665d7c72d78044",
+    "checkpoint_origin": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/can_ph/diffusion_policy_transformer/train_0/checkpoints/epoch=0800-test_mean_score=1.000.ckpt",
+    "weight_selection": "ema_model",
+    "upstream_revision": "5ba07ac6661db573af695b419a7947ecb704690f",
+    "env_metadata": {
+      "env_name": "PickPlaceCan",
+      "type": 1,
+      "env_kwargs": {
+        "has_renderer": false,
+        "has_offscreen_renderer": false,
+        "ignore_done": true,
+        "use_object_obs": true,
+        "use_camera_obs": false,
+        "control_freq": 20,
+        "controller_configs": {
+          "type": "OSC_POSE",
+          "input_max": 1,
+          "input_min": -1,
+          "output_max": [
+            0.05,
+            0.05,
+            0.05,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "output_min": [
+            -0.05,
+            -0.05,
+            -0.05,
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "kp": 150,
+          "damping": 1,
+          "impedance_mode": "fixed",
+          "kp_limits": [
+            0,
+            300
+          ],
+          "damping_limits": [
+            0,
+            10
+          ],
+          "position_limits": null,
+          "orientation_limits": null,
+          "uncouple_pos_ori": true,
+          "control_delta": true,
+          "interpolation": null,
+          "ramp_ratio": 0.2
+        },
+        "robots": [
+          "Panda"
+        ],
+        "camera_depths": false,
+        "camera_heights": 84,
+        "camera_widths": 84,
+        "reward_shaping": false
+      }
+    },
+    "env_override": "control_delta=false; rendering disabled",
+    "action_dim": 7,
+    "policy_action_dim": 10,
+    "action_horizon": 8,
+    "prediction_horizon": 10,
+    "executed_slice": [
+      1,
+      9
+    ],
+    "observation_history_steps": 2,
+    "observation_history_stride": "one simulator control step; reset repeats first observation",
+    "action_semantics": "Absolute world xyz (meters), axis-angle (radians), gripper; 8 steps at 20Hz",
+    "diffusion_sampler": "DDPM",
+    "diffusion_inference_steps": 100,
+    "torch_threads": 1,
+    "episode_deadline": 400,
+    "snapshot_schema": "diffusion-can-snapshot-v1"
+  },
+  "source_hash": "dcdddd545e4344acf88b3b0a889cfcdf5d3cf9d5585e5b7924920a4043f94662",
+  "cohort_kind": "analysis_only_composition_not_resumable_collection",
+  "composition": [
+    {
+      "path": "../can-friction-test-0",
+      "manifest_sha256": "093af0cc7800c517ef9c388b61b77ff154ac2b4fb868a06f5c2cfc1792a747fd",
+      "fingerprint": "bb4a76dc88d463eaf061c6679ddcfa2f07b787beb47b6150750312acb520ad21"
+    },
+    {
+      "path": "../can-friction-test-1",
+      "manifest_sha256": "f74ebf07047461f96078550f27de0a1576545cb7046dd41c23cd128494073fc5",
+      "fingerprint": "d56b88a82e2f7fb9729e63e6a9decb723d51aa9b1511ed72f7182bfc62374e1d"
+    },
+    {
+      "path": "../can-friction-test-2",
+      "manifest_sha256": "e339b09c58f68bfca62e66bb1ab8ebf45378dec94e1b48466f69df53c3671e94",
+      "fingerprint": "a46dc4e8949d54f54d2d9573139e6e5e1c4fe2bb680c843a4c830008586e4bde"
+    },
+    {
+      "path": "../can-friction-test-3",
+      "manifest_sha256": "a49d84998ca52915c4d69621d0f20e52af52428810d53269dc7ea4d907c1da62",
+      "fingerprint": "acc5db7957d9a5bf725ad8453629c206441542d24b20dabdc0638831228ce656"
+    }
+  ],
+  "fingerprint": "8a6deb7b4d89fefce3f730e7199b8135f34f3cdc42c6668a1d2a6c93ad526ac5"
+}

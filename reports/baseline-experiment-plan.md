@@ -5,8 +5,11 @@ Can pilot and the user's request to evaluate existing failure detectors first.
 The initial source audit has now been followed by local execution. See the
 [diffusion pilot report](diffusion-pilot-2026-10-16/README.md) for numerical checks
 of diffusion loss and STAC and forward/backward checks of released RND/logpZO
-networks. **Published detector effectiveness has not been reproduced**, and
-RND/logpZO still need proper training and calibration for this policy.
+networks. The [harder-Can comparison](can-friction-baselines-2026-10-16/README.md)
+adds three-seed RND/logpZO fitting, successful-episode calibration and a small
+frozen-protocol evaluation. **Published detector effectiveness has not been
+reproduced**: low-dimensional inputs and the CPU training budget are explicit
+adaptations. A larger detector-selection experiment remains future work.
 
 ## Research question
 
@@ -67,8 +70,8 @@ and is outside the first implementation scope.
   observation-embedding RND with action-chunk entropy and temporal aggregation.
 
 Released code is not evidence of a ready-to-use detector checkpoint for our
-policy. Model fitting, feature compatibility and calibration still need work.
-Pin upstream revisions and record any changes before executing the references.
+policy. The local fits are newly trained adaptations with pinned upstream
+revisions, rather than downloaded detector checkpoints with established accuracy.
 
 ## Implementation sequence
 

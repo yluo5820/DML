@@ -1,0 +1,24 @@
+{
+  "calibration": {
+    "files": 62,
+    "byte_identical": true
+  },
+  "test_shards": {
+    "0": {
+      "files": 98,
+      "byte_identical": true
+    },
+    "1": {
+      "files": 98,
+      "byte_identical": true
+    },
+    "2": {
+      "files": 98,
+      "byte_identical": true
+    },
+    "3": {
+      "files": 98,
+      "byte_identical": true
+    }
+  }
+}

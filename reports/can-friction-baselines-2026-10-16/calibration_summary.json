@@ -1,0 +1,17 @@
+{
+  "requested_episodes": 30,
+  "completed_episodes": 30,
+  "complete": true,
+  "successes": 19,
+  "failures": 11,
+  "transitions": 6378,
+  "seconds": 649.9079600431141,
+  "split": "calibration",
+  "seed_range": [
+    3000,
+    3029
+  ],
+  "limitations": [
+    "Small local cohort; uncertainty must be reported at episode level."
+  ]
+}
