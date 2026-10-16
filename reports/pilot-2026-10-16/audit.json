@@ -1,0 +1,873 @@
+{
+  "implementation_commit": "c99f452cf87fe5af869b98fada4be72d5c227c36",
+  "episodes": [
+    {
+      "episode_id": "episode-00000",
+      "seed": 200,
+      "natural_success": true,
+      "natural_steps": 97,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00001",
+      "seed": 201,
+      "natural_success": true,
+      "natural_steps": 117,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00002",
+      "seed": 202,
+      "natural_success": true,
+      "natural_steps": 105,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00003",
+      "seed": 203,
+      "natural_success": true,
+      "natural_steps": 135,
+      "source_states": 3
+    },
+    {
+      "episode_id": "episode-00004",
+      "seed": 204,
+      "natural_success": true,
+      "natural_steps": 106,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00005",
+      "seed": 205,
+      "natural_success": true,
+      "natural_steps": 106,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00006",
+      "seed": 206,
+      "natural_success": true,
+      "natural_steps": 102,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00007",
+      "seed": 207,
+      "natural_success": true,
+      "natural_steps": 96,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00008",
+      "seed": 208,
+      "natural_success": true,
+      "natural_steps": 109,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00009",
+      "seed": 209,
+      "natural_success": true,
+      "natural_steps": 114,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00010",
+      "seed": 210,
+      "natural_success": true,
+      "natural_steps": 100,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00011",
+      "seed": 211,
+      "natural_success": true,
+      "natural_steps": 106,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00012",
+      "seed": 212,
+      "natural_success": true,
+      "natural_steps": 92,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00013",
+      "seed": 213,
+      "natural_success": true,
+      "natural_steps": 102,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00014",
+      "seed": 214,
+      "natural_success": false,
+      "natural_steps": 400,
+      "source_states": 5
+    },
+    {
+      "episode_id": "episode-00015",
+      "seed": 215,
+      "natural_success": true,
+      "natural_steps": 133,
+      "source_states": 3
+    },
+    {
+      "episode_id": "episode-00016",
+      "seed": 216,
+      "natural_success": true,
+      "natural_steps": 104,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00017",
+      "seed": 217,
+      "natural_success": true,
+      "natural_steps": 122,
+      "source_states": 3
+    },
+    {
+      "episode_id": "episode-00018",
+      "seed": 218,
+      "natural_success": true,
+      "natural_steps": 111,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00019",
+      "seed": 219,
+      "natural_success": true,
+      "natural_steps": 124,
+      "source_states": 3
+    },
+    {
+      "episode_id": "episode-00020",
+      "seed": 220,
+      "natural_success": true,
+      "natural_steps": 118,
+      "source_states": 2
+    },
+    {
+      "episode_id": "episode-00021",
+      "seed": 221,
+      "natural_success": true,
+      "natural_steps": 100,
+      "source_states": 1
+    }
+  ],
+  "snapshot_checks": [
+    {
+      "state_id": "episode-00000-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": true,
+        "comparisons": [
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          }
+        ]
+      }
+    },
+    {
+      "state_id": "episode-00000-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": true,
+        "comparisons": [
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          }
+        ]
+      }
+    },
+    {
+      "state_id": "episode-00001-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": true,
+        "comparisons": [
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          }
+        ]
+      }
+    },
+    {
+      "state_id": "episode-00001-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": true,
+        "comparisons": [
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          }
+        ]
+      }
+    },
+    {
+      "state_id": "episode-00002-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": true,
+        "comparisons": [
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          },
+          {
+            "passed": true,
+            "maximum_error": 0.0,
+            "reason": "matched"
+          }
+        ]
+      }
+    },
+    {
+      "state_id": "episode-00002-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00003-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00003-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00003-step-0120",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00004-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00004-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00005-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00005-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00006-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00006-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00007-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00007-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00008-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00008-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00009-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00009-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00010-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00010-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00011-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00011-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00012-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00012-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00013-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00013-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00014-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00014-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00014-step-0120",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00014-step-0160",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00014-step-0200",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00015-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00015-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00015-step-0120",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00016-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00016-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00017-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00017-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00017-step-0120",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00018-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00018-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00019-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00019-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00019-step-0120",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00020-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00020-step-0080",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    },
+    {
+      "state_id": "episode-00021-step-0040",
+      "nominal_replay": {
+        "passed": true,
+        "maximum_error": 0.0,
+        "reason": "matched"
+      },
+      "candidate_order": {
+        "passed": true,
+        "checked": false
+      }
+    }
+  ],
+  "maximum_nominal_replay_error": 0.0,
+  "candidate_order_checks": 5
+}

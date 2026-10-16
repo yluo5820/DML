@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "config": {
+    "backend": "robomimic",
+    "checkpoint": "artifacts/checkpoints/can_ph_low_dim_epoch_1150_succ_100.pth",
+    "device": "cpu",
+    "seed": 200,
+    "horizon": 400,
+    "source_steps": [
+      40,
+      80,
+      120,
+      160,
+      200
+    ],
+    "target_states": 50,
+    "max_episodes": 50,
+    "perturbation_magnitude": 0.3,
+    "order_check_states": 5,
+    "replay_tolerance": 1e-08,
+    "bootstrap_repetitions": 1000
+  },
+  "provenance": {
+    "backend": "robomimic_can_bcrnn",
+    "evidence_kind": "robot_simulation",
+    "versions": {
+      "robomimic": "0.3.0",
+      "robosuite": "1.4.1",
+      "mujoco": "2.3.7",
+      "numpy": "1.26.4",
+      "torch": "2.5.1"
+    },
+    "python": "3.10.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu",
+    "checkpoint": "/Users/yluo/Downloads/Projects/DML/artifacts/checkpoints/can_ph_low_dim_epoch_1150_succ_100.pth",
+    "checkpoint_sha256": "7a0c9b63d38bc5f792dbd3f26f56a04147d11d65e4d9c468c30261f7d79f5e81",
+    "checkpoint_origin": "https://downloads.cs.stanford.edu/downloads/rt_benchmark/model_zoo/can/bc_rnn/can_ph_low_dim_epoch_1150_succ_100.pth",
+    "checkpoint_original_stack": "Published for robomimic v0.1 / robosuite offline_study; migration requires rollout validation.",
+    "config_migrations": [
+      "Added algo.transformer.enabled=false for legacy BC-RNN config.",
+      "Added train.frame_stack=1; legacy checkpoint consumes one observation per query."
+    ],
+    "environment_loader": "Native robosuite.make with checkpoint env_kwargs; avoids robomimic0.3 wrapper's unconditional mujoco_py import.",
+    "rendering": "Disabled; optional egl_probe rendering dependency is not required.",
+    "torch_threads": 1,
+    "env_name": "PickPlaceCan",
+    "observation_keys": [
+      "object",
+      "robot0_eef_pos",
+      "robot0_eef_quat",
+      "robot0_gripper_qpos"
+    ],
+    "observation_dim": 23,
+    "action_dim": 7,
+    "action_horizon": 1,
+    "action_semantics": "Normalized delta OSC_POSE: xyz, axis-angle rotation, gripper; one closed-loop control step.",
+    "control_frequency_hz": 20,
+    "episode_deadline": 400,
+    "snapshot_schema": "robomimic-can-snapshot-v1"
+  },
+  "source_hash": "e199454edb661ca513ed0029e5200f8fef7494d4a021f3d75fbd8f36eaee07ae",
+  "fingerprint": "deadbf8ea0ead3c8b0cff9da32297eb11e7e715974794a4144e1d8765a51c7b5",
+  "created_unix": 1792181071.696716,
+  "snapshot_warning": "Pickle snapshots are trusted local artifacts; never load untrusted files."
+}

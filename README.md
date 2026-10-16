@@ -9,6 +9,11 @@ Development happens locally. Commit tested changes here, then check out the same
 commit on ICE when cluster experiments become useful. Do not develop directly in
 the cluster checkout or mix results from different revisions.
 
+**First local pilot completed, October 16, 2026:** 50 Can states, 200 branches,
+22 source episodes; all nominal replay checks passed exactly. All four candidates
+had the same outcome at every state, so this one-step candidate rule needs
+revision before detector training. See [the measured pilot report](reports/pilot-2026-10-16/README.md).
+
 ## Architecture
 
 ```mermaid
@@ -79,6 +84,15 @@ Use a separate Python 3.10 or 3.11 environment. The exact local dependency setup
 and measured results are recorded under `reports/`; `requirements/robot.txt`
 contains the robot stack pins. Do not change the simulator version and append
 results to an existing run.
+
+```bash
+bash scripts/setup_local.sh /absolute/path/to/python3.11
+source .venv/bin/activate
+```
+
+Pass an existing Python 3.10 or 3.11 interpreter; the setup does not install a
+system Python or change another project's environment. On the current Mac, the
+validated project interpreter is `.venv/bin/python`.
 
 The official checkpoint is downloaded into the ignored `artifacts/checkpoints/`
 directory. Its source and checksum are recorded in `configs/checkpoint.json`.

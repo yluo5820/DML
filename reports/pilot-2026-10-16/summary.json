@@ -1,0 +1,87 @@
+{
+  "n_states": 50,
+  "n_source_episodes": 22,
+  "n_candidates_per_state": 4,
+  "n_branch_outcomes": 200,
+  "n_informative_states": 0,
+  "n_informative_pairs": 0,
+  "informative_state_fraction": 0.0,
+  "baselines": {
+    "nominal": 0.9,
+    "random": 0.9,
+    "hindsight_best": 0.9
+  },
+  "cost": {
+    "elapsed_steps": 13959,
+    "collection_transition_cost": 13959
+  },
+  "bootstrap": {
+    "repetitions": 1000,
+    "seed": 200,
+    "cluster": "source_episode_id",
+    "method": "paired percentile; equal state weight",
+    "interval_unavailable_reason": null
+  },
+  "scorers": {
+    "constant": {
+      "selection_success": 0.9,
+      "empirical_selection_regret": 0.0,
+      "informative_pair_accuracy": null,
+      "pooled_informative_pair_accuracy": null,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.0,
+      "difference_vs_random_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "negative_action_distance": {
+      "selection_success": 0.9,
+      "empirical_selection_regret": 0.0,
+      "informative_pair_accuracy": null,
+      "pooled_informative_pair_accuracy": null,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.0,
+      "difference_vs_random_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "evidence_kind": "robot_simulation",
+  "complete": true,
+  "accepted_states": 50,
+  "requested_states": 50,
+  "source_episodes": 22,
+  "incomplete_collection_attempts": 0,
+  "collection_cost_is_lower_bound": false,
+  "collection_ledger": {
+    "natural_transitions": 2699,
+    "branch_transitions": 13959,
+    "validation_transitions": 4504,
+    "rejected_states": 0,
+    "seconds": 126.98099412419833
+  },
+  "pilot_gates": {
+    "snapshot_integrity": true,
+    "mixed_outcome_states": 0,
+    "nominal_failure_with_successful_alternative": 0,
+    "exploratory_target_mixed_states": 10,
+    "exploratory_target_headroom_states": 5,
+    "research_hypotheses_tested": false
+  },
+  "limitations": [
+    "Development pilot; never reuse these sources as the final research test set.",
+    "Scores are negative controls only; no learned detector comparison has been performed.",
+    "Hindsight best is based on single realized outcomes, not expected success probabilities.",
+    "The BC-RNN adapter uses native one-step interventions, not Diffusion Policy action chunks."
+  ]
+}
