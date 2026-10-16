@@ -1,0 +1,512 @@
+{
+  "review_stream": "Decision-aware evaluation, counterfactual branching, and policy selection",
+  "as_of": "2026-10-16",
+  "scope": "Primary papers relevant to natural failure prediction versus same-state candidate selection; selective foundations before 2022 plus 2022–2026 papers. This is a structured review, not an exhaustive systematic review or a guarantee of novelty.",
+  "screened_papers": 12,
+  "recommended_zotero_import_count": 7,
+  "reading_depth_definition": "Targeted full text means the stated methods/results/appendices were read. It does not mean every proof, citation, or implementation was independently verified. No experiments were reproduced.",
+  "papers": [
+    {
+      "id": "xu2026curewm",
+      "title": "World Models Dream of Success: Diagnosing and Repairing Failure Insensitivity in Robot World Models",
+      "authors": [
+        "Jiuyi Xu",
+        "Xiao Hu",
+        "Meida Chen",
+        "Peng Gao",
+        "Yang Ye",
+        "Yangming Shi"
+      ],
+      "year": 2026,
+      "date": "2026-10-06",
+      "venue": "arXiv preprint",
+      "arxiv": "2610.09134",
+      "version_read": "v1",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.09134",
+        "https://arxiv.org/html/2610.09134v1",
+        "https://arxiv.org/pdf/2610.09134"
+      ],
+      "reading_depth": "Targeted full text: §§3–6; Appendices B, D.1–D.6, E.1–E.3, F.1–F.2.",
+      "recommended_zotero_import": true,
+      "priority": 1,
+      "evidence": [
+        "§3.3: verified replay construction. §3.2/G.2: video diagnostics need reference outcomes; native values are deployable.",
+        "D.1: branch-train demos 1–3; evaluation 4–9. D.5: 140 distinct failures/source; 242 records; 580 common successes; 2,000 official records; 7,500 steps. Policy collection: 8,000 episodes→238 failures.",
+        "Appendix B: state-only ambiguity. D.3: family×severity control. D.4: family holdout. F.2: source-cluster bootstrap. §6.4/E.3: control limitations."
+      ],
+      "source_quote": {
+        "locator": "D.1, third paragraph",
+        "text": "Most evaluation demonstrations also occur in the shared official training data."
+      },
+      "project_implication": "Branch supervision and shortcut diagnosis are insufficient originality. Test detector-selection utility and acquisition-budget allocation. Source-disjoint evaluation is a separate generalization axis.",
+      "code": {
+        "url": "https://github.com/jiuyixu25/CureWM",
+        "status_checked": "Public official repository; README and repository structure inspected, not executed.",
+        "license": "MIT",
+        "available": "Counterfactual generation, LIBERO/ManiSkill3 backends, training launchers, analysis, and tests.",
+        "not_distributed": "README says model weights, fine-tuned checkpoints, and simulator datasets are not redistributed."
+      },
+      "annotation": "The closest overlap with the proposed project, CureWM repairs released robot world models using executed perturbations of successful demonstrations while retaining the architecture and training objective. It compares counterfactual and fresh policy failures, studies perturbation transfer, and distinguishes predictive improvement from established control improvement. Evaluation branches are held out from counterfactual construction, although many nominal source demonstrations occur in shared training data; that is source familiarity, not proven branch-label leakage. Its matched failure comparison controls training quantities rather than simulator acquisition cost. These limits motivate testing actual detector-selection utility and branch-budget allocation rather than claiming branch supervision itself as new.",
+      "url": "https://arxiv.org/abs/2610.09134",
+      "pdf_url": "https://arxiv.org/pdf/2610.09134",
+      "doi": null
+    },
+    {
+      "id": "qiu2026adwm",
+      "title": "AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control",
+      "authors": [
+        "Jiabin Qiu",
+        "Zixuan Chen",
+        "Hongye Cao",
+        "Jieqi Shi",
+        "Jing Huo",
+        "Yang Gao"
+      ],
+      "year": 2026,
+      "date": "2026-09-24",
+      "venue": "arXiv preprint",
+      "arxiv": "2609.30264",
+      "version_read": "v1",
+      "source_urls": [
+        "https://arxiv.org/abs/2609.30264",
+        "https://arxiv.org/html/2609.30264v1",
+        "https://ad-wm.github.io/"
+      ],
+      "reading_depth": "Full main methods/results: §§III–V, Tables I–III, diagnostic protocol.",
+      "recommended_zotero_import": true,
+      "priority": 2,
+      "evidence": [
+        "§III: residual dynamics and action-recovery objectives; auxiliary heads discarded at deployment.",
+        "§III-E/IV-D/Table III: 64 shared cases×300 executed candidates; five variants×three seeds; elite k=30.",
+        "Costs use model-specific encoders. Fixed-bank diagnostics and correlations over related model-seed points have limited generality."
+      ],
+      "project_implication": "Direct precedent for mismatch, reset-matched candidate ranking, and regret. Differentiate via terminal success under a fixed policy continuation and validation-based detector selection. Make realized utility primary; whole-bank ranking can also be a weak proxy.",
+      "annotation": "AD-WM connects action-discriminative latent dynamics to model predictive control through inverse action recovery and a normalized recovery objective. Its diagnostic bank executes alternative candidates from identical simulator states, providing realized outcomes rather than merely imagined alternatives. The paper compares factual prediction error, global action ranking, and elite selection regret against control performance. Global ranking is not consistently aligned with control, making selected-action utility essential in our study. Its costs depend on each model's encoder, and fixed-bank diagnostics are narrower than adaptive planning. Our proposed distinction is terminal success under a frozen continuation policy and validation-based selection of lightweight detectors.",
+      "url": "https://arxiv.org/abs/2609.30264",
+      "pdf_url": "https://arxiv.org/pdf/2609.30264",
+      "doi": "10.48550/arXiv.2609.30264",
+      "metadata_note": "v2 dated 2026-09-25 exists; detailed reading used v1 and the v2 abstract was checked."
+    },
+    {
+      "id": "fu2021dope",
+      "title": "Benchmarks for Deep Off-Policy Evaluation",
+      "authors": [
+        "Justin Fu",
+        "Mohammad Norouzi",
+        "Ofir Nachum",
+        "George Tucker",
+        "Ziyu Wang",
+        "Alexander Novikov",
+        "Mengjiao Yang",
+        "Michael R. Zhang",
+        "Yutian Chen",
+        "Aviral Kumar",
+        "Cosmin Paduraru",
+        "Sergey Levine",
+        "Tom Le Paine"
+      ],
+      "year": 2021,
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "arxiv": "2103.16596",
+      "source_urls": [
+        "https://arxiv.org/abs/2103.16596",
+        "https://arxiv.org/pdf/2103.16596",
+        "https://openreview.net/forum?id=kWSeGEeHvF8",
+        "https://github.com/google-research/deep_ope"
+      ],
+      "reading_depth": "Targeted full text: §§3.1–3.2, 4, results and Figure 7.",
+      "recommended_zotero_import": true,
+      "priority": 3,
+      "evidence": [
+        "§3.2: absolute error, Spearman ranking, Regret@k; reference returns from at least 1,000 episodes.",
+        "§§4–6/Figure 7: coverage differences; collapsed estimates and overestimation of weak policies."
+      ],
+      "project_implication": "Ranking and selection regret already are established evaluation objects. Transfer the distinction to local candidate chunks, explicitly separating whole-policy OPE from reset-matched action selection. Report support strata and uncertainty, not only pooled correlation.",
+      "annotation": "DOPE provides a benchmark for evaluating entire policies from previously collected data. It explicitly separates numerical value error, policy ranking, and selection regret, establishing that these are different uses of an evaluator. The benchmark varies data coverage and distributional difficulty and compares estimates against extensive environment rollouts. Its evaluation objects are whole policies rather than local action chunks from an identical state. For this project, it supplies a metric-design precedent and a warning that support and dataset choice affect apparent evaluator quality. Report selected-candidate utility and uncertainty alongside ranking; do not present ranking or regret as newly invented metrics.",
+      "url": "https://arxiv.org/abs/2103.16596",
+      "pdf_url": "https://arxiv.org/pdf/2103.16596",
+      "doi": null
+    },
+    {
+      "id": "mandi2022rank",
+      "title": "Decision-Focused Learning: Through the Lens of Learning to Rank",
+      "authors": [
+        "Jayanta Mandi",
+        "Víctor Bucarey",
+        "Maxime Mulamba Ke Tchomba",
+        "Tias Guns"
+      ],
+      "year": 2022,
+      "venue": "Proceedings of the 39th International Conference on Machine Learning",
+      "series": "Proceedings of Machine Learning Research",
+      "volume": "162",
+      "pages": "14935–14947",
+      "arxiv": "2112.03609",
+      "source_urls": [
+        "https://proceedings.mlr.press/v162/mandi22a.html",
+        "https://proceedings.mlr.press/v162/mandi22a/mandi22a.pdf"
+      ],
+      "reading_depth": "Targeted full text: §§4.2–4.4, 5; Figure 2 and Tables 1–2.",
+      "recommended_zotero_import": true,
+      "priority": 4,
+      "evidence": [
+        "§§4.2–4.4: pointwise/pairwise/listwise objectives and solver-solution cache.",
+        "§5/Figure 2/Tables 1–2: regret versus prediction error; ten-trial optimization experiments."
+      ],
+      "project_implication": "A pairwise ranking loss alone is not an original contribution. It is a cheap ablation if architecture, labels, candidates, training budget, and validation selection are controlled.",
+      "annotation": "This paper interprets decision-focused learning as ranking feasible solutions and develops pointwise, pairwise, pairwise-difference, and listwise losses using a cache of solver-generated solutions. The important distinction is between estimating objective coefficients accurately and preserving which feasible decision is best. Experiments cover optimization problems such as shortest paths, scheduling, and matching, rather than executed robot interventions. This makes it a foundation for the objective but not a direct robot benchmark. A pairwise loss should therefore be a controlled optional ablation in our study, with fixed architecture, data, candidates, and optimization, rather than its principal novelty claim.",
+      "url": "https://proceedings.mlr.press/v162/mandi22a.html",
+      "pdf_url": "https://proceedings.mlr.press/v162/mandi22a/mandi22a.pdf",
+      "doi": null
+    },
+    {
+      "id": "irpan2019opc",
+      "title": "Off-Policy Evaluation via Off-Policy Classification",
+      "authors": [
+        "Alexander Irpan",
+        "Kanishka Rao",
+        "Konstantinos Bousmalis",
+        "Chris Harris",
+        "Julian Ibarz",
+        "Sergey Levine"
+      ],
+      "year": 2019,
+      "venue": "Advances in Neural Information Processing Systems 32 (NeurIPS)",
+      "arxiv": "1906.01624",
+      "source_urls": [
+        "https://papers.nips.cc/paper_files/paper/2019/hash/b5b03f06271f8917685d14cea7c6c50a-Abstract.html",
+        "https://papers.nips.cc/paper/8783-off-policy-evaluation-via-off-policy-classification.pdf",
+        "https://arxiv.org/abs/1906.01624"
+      ],
+      "reading_depth": "Targeted full text: §§2–6; Theorem 1 and §§3.1, 3.3.",
+      "recommended_zotero_import": true,
+      "priority": 5,
+      "evidence": [
+        "§§2–3/Theorem 1: binary reward and positive-unlabeled feasible-action interpretation.",
+        "§3.1: distributional proxy assumption. §3.3: offline metrics versus deployed policy returns."
+      ],
+      "project_implication": "Close foundation for evaluating prediction metrics by the policies they select. A fixed-continuation failure label measures eventual failure under that continuation, not irreversible failure or causal blame for a particular action.",
+      "annotation": "Off-Policy Classification assesses learned policies using classification-inspired metrics and binary terminal outcomes. It is an early robotic precedent for testing whether offline scores predict useful policies. A central labeling distinction is that successful trajectories establish feasible actions under a suitable continuation, whereas failure does not make every earlier action catastrophic. The method's connection between logged data and target-policy performance depends on distributional assumptions. Our candidate label should accordingly mean eventual success or failure after the specified chunk and continuation, not irreversible failure or causal blame. The paper also motivates evaluating the policy or detector selected by a score, rather than the score alone.",
+      "url": "https://papers.nips.cc/paper_files/paper/2019/hash/b5b03f06271f8917685d14cea7c6c50a-Abstract.html",
+      "pdf_url": "https://papers.nips.cc/paper/8783-off-policy-evaluation-via-off-policy-classification.pdf",
+      "doi": null
+    },
+    {
+      "id": "chen2023galileo",
+      "title": "Adversarial Counterfactual Environment Model Learning",
+      "authors": [
+        "Xiong-Hui Chen",
+        "Yang Yu",
+        "Zheng-Mao Zhu",
+        "Zhihua Yu",
+        "Zhenjun Chen",
+        "Chenghe Wang",
+        "Yinan Wu",
+        "Hongqiu Wu",
+        "Rong-Jun Qin",
+        "Ruijin Ding",
+        "Fangsheng Huang"
+      ],
+      "year": 2023,
+      "venue": "Advances in Neural Information Processing Systems 36 (NeurIPS)",
+      "arxiv": "2206.04890",
+      "doi": "10.52202/075280-3097",
+      "source_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/df927a06a0d9f5f06d9cd4a91ce58e56-Abstract.html",
+        "https://arxiv.org/abs/2206.04890",
+        "https://arxiv.org/html/2206.04890",
+        "https://github.com/xionghuichen/GALILEO"
+      ],
+      "metadata_note": "Author order/spelling follows the paper; the proceedings landing page has inconsistent name normalization.",
+      "reading_depth": "Targeted full text: introduction/Figure 1, §§2–5, Appendices B and E.1.",
+      "recommended_zotero_import": true,
+      "priority": 6,
+      "evidence": [
+        "Figure 1/§§2–5: selection bias, adversarial weighting, oracle versus practical offline GALILEO.",
+        "Appendices B/E.1: approximation limitations, support-assumption violations, behavior-policy variance floor."
+      ],
+      "project_implication": "Useful support/identification warning. Directly executing interventions in a trusted simulator labels the chosen branch distribution; it does not show that observational logged data identifies arbitrary unseen action effects.",
+      "annotation": "GALILEO studies how behavior-selection bias can leave environment models accurate on observed data but wrong about alternative actions. It proposes adversarially weighted learning and a practical offline approximation, with experiments spanning synthetic problems, continuous control, and food delivery. Its oracle variant and practical offline method have different access to counterfactual data, and the appendices discuss support and approximation limitations. For our project, this clarifies the distinction between observational generalization and executing an intervention in a trusted simulator. Verified branches directly label a specified candidate distribution; they do not establish unrestricted causal identification or reliable predictions for arbitrary unseen actions.",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/df927a06a0d9f5f06d9cd4a91ce58e56-Abstract.html",
+      "pdf_url": "https://arxiv.org/pdf/2206.04890"
+    },
+    {
+      "id": "lambert2020mismatch",
+      "title": "Objective Mismatch in Model-based Reinforcement Learning",
+      "authors": [
+        "Nathan Lambert",
+        "Brandon Amos",
+        "Omry Yadan",
+        "Roberto Calandra"
+      ],
+      "year": 2020,
+      "venue": "Proceedings of the 2nd Conference on Learning for Dynamics and Control",
+      "series": "Proceedings of Machine Learning Research",
+      "volume": "120",
+      "pages": "761–770",
+      "arxiv": "2002.04523",
+      "version_read": "arXiv v3 (2021-04-19); conference metadata from PMLR",
+      "source_urls": [
+        "https://proceedings.mlr.press/v120/lambert20a.html",
+        "https://proceedings.mlr.press/v120/lambert20a/lambert20a.pdf",
+        "https://arxiv.org/html/2002.04523"
+      ],
+      "reading_depth": "Full main text §§1–7, especially §§4.1–4.3 and 5.",
+      "recommended_zotero_import": true,
+      "priority": 7,
+      "evidence": [
+        "§4.1: 1,000 cartpole and 2,400 half-cheetah models. §4.2: validation checkpoint mismatch.",
+        "§4.3: likelihood-preserving control degradation. §5: task-proximity weighting with expert-trajectory caveats."
+      ],
+      "project_implication": "Generic prediction/control mismatch and even checkpoint mismatch are old findings. A quality contribution needs specific new evidence about failure-detector selection, controlled action branches, distribution shift, or acquisition budget rather than rediscovering this premise.",
+      "annotation": "This foundational empirical paper documents the mismatch between fitting transition predictions and obtaining good downstream control. It compares many dynamics models, studies validation loss and reward across training checkpoints, and constructs model changes that preserve likelihood while degrading control. A task-proximity weighting experiment explores a partial remedy, with limited-task and expert-information caveats. The proposal should therefore avoid claiming that prediction/control mismatch or checkpoint mismatch is new. A narrower contribution must establish how this issue manifests when selecting failure detectors for a particular action-selection interface, distinguish alternative explanations, and measure the realized cost of the validation choice.",
+      "url": "https://proceedings.mlr.press/v120/lambert20a.html",
+      "pdf_url": "https://proceedings.mlr.press/v120/lambert20a/lambert20a.pdf",
+      "doi": null
+    },
+    {
+      "id": "yu2026evaluationposition",
+      "title": "How Should World Models Be Evaluated? A Decision-Making-Centric Position",
+      "authors": [
+        "Yang Yu",
+        "Shiyuan Zhang",
+        "Yifei Sheng",
+        "Haoxiang Ren",
+        "Haoxin Lin"
+      ],
+      "year": 2026,
+      "date": "2026-06-13",
+      "venue": "arXiv preprint; position paper",
+      "arxiv": "2606.15032",
+      "version_read": "v1",
+      "source_urls": [
+        "https://arxiv.org/abs/2606.15032",
+        "https://arxiv.org/html/2606.15032v1"
+      ],
+      "reading_depth": "Targeted full text: §§2.4–2.5, 5–6; Tables 7–9.",
+      "recommended_zotero_import": false,
+      "priority": 8,
+      "evidence": [
+        "§§2.4–2.5/5 and Tables 7–9: L0–L7 claim/evidence taxonomy.",
+        "§6: reset-matched evaluation protocol; position/framework evidence, not a new quantitative experiment."
+      ],
+      "project_implication": "Use to organize claims and reporting. Neither decision-aligned evaluation nor reset-matched intervention evaluation is a new conceptual proposal here. Cite the framework itself rather than treating its literature summaries as primary empirical evidence.",
+      "annotation": "This position paper proposes a hierarchy linking world-model claims to the evidence needed to support them. Its framework includes intervention fidelity, decision utility, uncertainty, and exploitability, and its evaluation protocol explicitly discusses reset-matched branches. It is useful for structuring a study and deciding which claims its tests can support, rather than as empirical proof that a particular model succeeds or fails. Our report should distinguish imagined predictions, executed simulator outcomes, and control performance in the same spirit. Decision-centered evaluation and reset-matched comparisons are existing ideas; originality must come from a concrete protocol improvement or new controlled findings.",
+      "url": "https://arxiv.org/abs/2606.15032",
+      "pdf_url": "https://arxiv.org/pdf/2606.15032",
+      "doi": null
+    },
+    {
+      "id": "quevedo2025worldgym",
+      "title": "WorldGym: World Model as An Environment for Policy Evaluation",
+      "authors": [
+        "Julian Quevedo",
+        "Ansh Kumar Sharma",
+        "Yixiang Sun",
+        "Varad Suryavanshi",
+        "Percy Liang",
+        "Sherry Yang"
+      ],
+      "year": 2025,
+      "venue": "arXiv preprint; an ICLR 2026 version was located",
+      "arxiv": "2506.00613",
+      "version_read": "v3 (2025-09-30)",
+      "source_urls": [
+        "https://arxiv.org/abs/2506.00613",
+        "https://arxiv.org/html/2506.00613",
+        "https://world-model-eval.github.io/abstract.html",
+        "https://openreview.net/pdf/913efff29270838d2924f11b7df219c1a9227606.pdf"
+      ],
+      "metadata_note": "Reading used arXiv; conference PDF was located but not independently read throughout. Retain the arXiv record unless merging with verified conference metadata.",
+      "reading_depth": "Targeted full text: §§2, 3.1–3.2, 4.1–4.3.",
+      "recommended_zotero_import": false,
+      "priority": 9,
+      "evidence": [
+        "§§2/3.1–3.2: imagined full-policy Monte Carlo with video predictions and VLM rewards.",
+        "§§4.1–4.3: three policies, seventeen tasks, ten trials; reported task-level correlation 0.78."
+      ],
+      "project_implication": "Clarifies the whole-policy versus local-action evaluation distinction. Avoid assuming video fidelity or whole-policy correlation guarantees same-state selection. Reproducing the generative model is unnecessary for the proposed modest-compute study.",
+      "annotation": "WorldGym treats a learned video world model as an imagined environment for evaluating complete robot policies, using a visual language model for rewards. It compares imagined success estimates with real recordings across several policies and tasks, and separately investigates action control and visual quality. This interface differs from executing every local candidate from the same saved physical state. Its relevance is the broader problem of deciding whether a learned evaluator preserves useful policy comparisons. A policy-level correlation does not establish that the model can choose the best pending action. Reproducing its full generative pipeline is unnecessary for the proposed lightweight study.",
+      "url": "https://arxiv.org/abs/2506.00613",
+      "pdf_url": "https://arxiv.org/pdf/2506.00613v3",
+      "doi": null
+    },
+    {
+      "id": "badithela2026anyrank",
+      "title": "AnyRank: Reliable Anytime Policy Ranking via Sequential Testing",
+      "authors": [
+        "Apurva Badithela",
+        "David Snyder",
+        "Tenny Yin",
+        "Jade Sceats",
+        "George Pappas",
+        "Nikolai Matni",
+        "Masha Itkina",
+        "Haruki Nishimura",
+        "Anirudha Majumdar"
+      ],
+      "year": 2026,
+      "date": "2026-10-10",
+      "venue": "arXiv preprint",
+      "arxiv": "2610.14603",
+      "version_read": "v1",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.14603",
+        "https://arxiv.org/html/2610.14603v1",
+        "https://abadithela.github.io/anyrank-page/"
+      ],
+      "reading_depth": "Targeted full text: §§3–5, Theorem 1, Appendix C; proofs not independently checked.",
+      "recommended_zotero_import": false,
+      "priority": 10,
+      "evidence": [
+        "§§3–5/Theorem 1: sequential pairwise tests, fixed initial comparison graph, family-wise control.",
+        "Appendix C Remark 3: equality-safe two-sided correction. Independence concerns evaluation tasks/environments."
+      ],
+      "project_implication": "Useful warning against optional stopping and declaring complete rankings from small samples. A prespecified fixed budget with paired clustered intervals is a simpler project choice than reproducing sequential ranking.",
+      "annotation": "AnyRank formalizes policy ranking as sequential pairwise testing, controls family-wise error, and allows unresolved comparisons to remain a partial order. Its assumptions and treatment of two-sided testing matter when interpreting the guarantees, and the appendix supplies an equality-safe correction. The paper is relevant to the temptation to stop a small robotics experiment as soon as one policy appears superior, or to treat every rollout fragment as an independent sample. Our initial study can use a simpler prespecified budget and paired episode-cluster intervals. Avoid claiming a complete detector ordering when the available data only supports a few differences.",
+      "url": "https://arxiv.org/abs/2610.14603",
+      "pdf_url": "https://arxiv.org/pdf/2610.14603",
+      "doi": null
+    },
+    {
+      "id": "zhang2026drivingcounterfactual",
+      "title": "How Can Driving World Models Do Counterfactual Prediction?",
+      "authors": [
+        "Jiaru Zhang",
+        "Can Cui",
+        "Yi Xu",
+        "Xin Ye",
+        "Ruqi Zhang",
+        "Ziran Wang"
+      ],
+      "year": 2026,
+      "date": "2026-08-12",
+      "venue": "arXiv preprint",
+      "arxiv": "2608.11601",
+      "version_read": "v1",
+      "source_urls": [
+        "https://arxiv.org/abs/2608.11601",
+        "https://arxiv.org/html/2608.11601v1"
+      ],
+      "reading_depth": "Targeted full text: §§3–6 and selected Appendix A.",
+      "recommended_zotero_import": false,
+      "priority": 11,
+      "evidence": [
+        "§§3–6/Appendix A: online versus hindsight inputs; CARLA actual replays.",
+        "Benchmark: 186 cases, 72 placements, fifteen shared and ten predicted frames; scripted surrounding-agent assumption."
+      ],
+      "project_implication": "Call the proposed online task action-conditioned interventional prediction with simulator ground truth. Do not accidentally supply factual future information or claim general counterfactual identification in interactive environments.",
+      "annotation": "This driving paper distinguishes online action-conditioned prediction from hindsight counterfactual prediction that uses evidence about the factual future. Its CARLA benchmark includes executed factual and alternative replays, so imagined predictions can be checked against simulator outcomes. The construction also relies on short-horizon assumptions about surrounding agents, which limit the counterfactual interpretation. This distinction is directly useful for our deployment interface: a pending-action scorer must not receive information from the future execution it is meant to predict. Saved-state branching supplies controlled interventional evaluation in the simulator; it does not automatically answer hindsight counterfactual questions or transfer to arbitrarily interactive settings.",
+      "url": "https://arxiv.org/abs/2608.11601",
+      "pdf_url": "https://arxiv.org/pdf/2608.11601",
+      "doi": null
+    },
+    {
+      "id": "voelcker2023lambdamodels",
+      "title": "λ-models: Effective Decision-Aware Reinforcement Learning with Latent Models",
+      "authors": [
+        "Claas A. Voelcker",
+        "Arash Ahmadian",
+        "Romina Abachi",
+        "Igor Gilitschenski",
+        "Amir-massoud Farahmand"
+      ],
+      "year": 2023,
+      "venue": "arXiv preprint; no conference metadata verified in this stream",
+      "arxiv": "2306.17366",
+      "version_read": "v3 (2024-02-29)",
+      "source_urls": [
+        "https://arxiv.org/abs/2306.17366",
+        "https://arxiv.org/html/2306.17366"
+      ],
+      "reading_depth": "Targeted full text: §§4–5 and Appendix A.4.",
+      "recommended_zotero_import": false,
+      "priority": 12,
+      "evidence": [
+        "§§4–5: value-aware latent learning and stabilization; task/capacity-dependent benefits.",
+        "Appendix A.4: stochastic value-target bias and comparison with value-agnostic modeling."
+      ],
+      "project_implication": "Background on why a decision-focused loss is plausible but not automatically beneficial. Use a small controlled loss comparison rather than making a large latent-world-model training effort the project's starting point.",
+      "annotation": "The λ-models work examines decision-aware latent model learning and the stabilization needed to make value-aware objectives effective. It discusses stochastic value targets and compares decision-aware and value-agnostic alternatives, finding that benefits vary with task and model capacity. This makes it useful background for an optional training-loss comparison, rather than a reason to begin by training a large new world model. In the proposed study, a decision-focused objective should earn its complexity through controlled improvements in selected-action utility. Keep data and optimization comparable and permit the possibility that a simple binary outcome predictor is sufficient in the tested regime.",
+      "url": "https://arxiv.org/abs/2306.17366",
+      "pdf_url": "https://arxiv.org/pdf/2306.17366",
+      "doi": null
+    }
+  ],
+  "related_artifacts": [
+    {
+      "title": "Counterfactual Action Editing in Latent Action Space",
+      "url": "https://github.com/MERC13/failure-detection-WM",
+      "type": "Unreviewed repository; no associated paper verified",
+      "reading_depth": "README screened only; author identity and experiments not independently verified.",
+      "evidence": "Self-reports failure localization and critic ranking that do not translate into significant non-oracle action-editing improvements over equal-size random editing. Describes saved-state LIBERO/MuJoCo replay.",
+      "use": "Adjacent implementation lead, not reliable comparative evidence or a paper citation without further verification."
+    }
+  ],
+  "cross_paper_conclusions": [
+    "Under binary terminal success and a fixed continuation policy, the proposed success scorer is a finite-horizon Q^π over an initial action chunk; failure probability is 1−Q^π. Do not present it as a new mathematical object.",
+    "Generic prediction-versus-control mismatch, pairwise training, action-conditioned sensitivity, same-state branches, candidate regret, and a state-only ambiguity theorem all have close precedents.",
+    "A narrower empirical contribution could test whether natural-rollout validation AUROC selects failure detectors that actually improve same-state chunk selection, disentangling distribution shift from within-state ranking, and then study collection-cost allocation.",
+    "CureWM's matching controls training examples and steps, but not acquisition cost. A simulator-transition-budget study is a plausible extension; its novelty and usefulness remain contingent on results and further literature checks.",
+    "Unseen supervised source episodes and unseen sources throughout representation pretraining are separate estimands. Document both; source familiarity is not automatically outcome-label leakage."
+  ],
+  "recommended_protocol": {
+    "estimand": "Expected terminal success of choosing one candidate chunk at a specified history/state, then following a fixed continuation policy, averaged over a prespecified deployment-state distribution.",
+    "primary_metrics": [
+      "Selected-candidate terminal success",
+      "Paired improvement over nominal and random candidates",
+      "Selection regret, with an explicit empirical-hindsight versus expected-utility oracle definition"
+    ],
+    "secondary_metrics": [
+      "Natural-rollout AUROC",
+      "Marginal AUROC on the branch dataset",
+      "Within-state success/failure pair accuracy with ties receiving half credit",
+      "Top-k regret and calibration where appropriate"
+    ],
+    "distribution_controls": [
+      "Keep all-success and all-failure states in unconditional utility evaluation; report mixed-outcome states separately",
+      "Freeze state sampling, candidate bank, horizon, action normalization, and continuation",
+      "Hold out source episodes and perturbation families; separately document representation pretraining exposure",
+      "Compare history-only, action-only, perturbation-distance, nominal-action, and random-choice baselines",
+      "Compare equal-magnitude interventions with different directions to test magnitude shortcuts"
+    ],
+    "statistics": [
+      "Paired source-episode or source-demo cluster bootstrap; windows and candidate actions from one episode are not independent",
+      "Prespecify validation and checkpoint selection; do not select on test utility",
+      "Account for multiple model/configuration comparisons and do not use naive repeated significance checks",
+      "For stochastic rollouts, repeat continuations or confirm selected actions independently; the best of noisy one-shot labels is an optimistic oracle",
+      "Report uncertainty on metric-to-utility associations; many checkpoints/seeds from one architecture are not independent model families"
+    ],
+    "cost_study": [
+      "Compare many contexts with one branch against fewer contexts with several branches under the same simulator-transition budget",
+      "Also log successful resets, failed resets, unique source contexts, executed action steps, continuation steps, labels, policy inference, training examples/updates, and GPU-hours",
+      "Treat context diversity versus branch multiplicity as a budget-allocation tradeoff, not a perfectly isolated effect",
+      "Separate data-collection cost, fixed frozen-policy inference cost, and detector training cost"
+    ]
+  },
+  "paper_styles": [
+    {
+      "style": "Diagnostic empirical paper",
+      "standard": "Define a concrete failure of a common selection practice, test competing explanations, include matched controls, and demonstrate an effect on an operational decision endpoint."
+    },
+    {
+      "style": "Benchmark or evaluation paper",
+      "standard": "Formalize the estimand, sampling unit, support, data splits, metric definitions, and uncertainty; release candidate banks and labels with a reproducible protocol."
+    },
+    {
+      "style": "Method paper",
+      "standard": "Isolate a specific mechanism under matched data and compute; compare against simple baselines and show actual downstream improvement, not only a favored surrogate metric."
+    },
+    {
+      "style": "Theory-supported paper",
+      "standard": "State observation, support, reset, stochasticity, and continuation assumptions. A small impossibility example motivates design; it does not prove neural models learned a causal mechanism."
+    }
+  ],
+  "feasible_scope": {
+    "class_project": "One simulator task, one frozen policy, compact outcome scorers, prespecified variants and held-out source episodes. Demonstrate the complete collection→training→validation selection→realized utility loop and report null results honestly.",
+    "paper_ambition": "Extend to at least two tasks and a second policy or checkpoint, include acquisition-cost curves and candidate-budget sensitivity, release evaluation banks, and establish a reproducible selection effect or a useful boundary condition.",
+    "compute_strategy": "Keep simulator collection and frozen representation extraction separate from short resumable detector-training jobs. Avoid foundation-world-model training. Calibrate wall-clock and GPU budgets with an initial pilot before committing to sample counts.",
+    "tentative_framing": "When Does Failure Prediction Help Action Selection? A Controlled Study of Validation Metrics and Branching Data"
+  }
+}

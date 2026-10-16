@@ -1,0 +1,203 @@
+{
+  "title": "Robot Failure Detection and Action Selection",
+  "subtitle": "Literature review and contribution assessment for the DML project",
+  "date": "October 16, 2026",
+  "sections": [
+    {
+      "heading": "What the literature changes",
+      "paragraphs": [
+        "The proposed project remains worthwhile as a controlled empirical study, but its originality must be narrower than action-conditioned failure prediction, counterfactual supervision, or the general observation that predictive accuracy can disagree with decision utility. All three already have direct precedents. The strongest question to retain is operational: which validation criterion selects a useful failure scorer for choosing one action chunk, and how should a limited simulator budget be divided between more source states and more alternatives at each state?",
+        "CureWM is the closest recent overlap. It constructs execution-verified alternatives, studies counterfactual versus fresh policy failures, and tests perturbation-family transfer. Its matched comparison controls failure counts, task counts, successful replay data and training steps, but does not equate simulator collection cost. Most held-out counterfactual sources are familiar through nominal demonstrations in shared training data. That is source familiarity, not demonstrated branch-label leakage. A source-disjoint fitting/evaluation protocol, with pretraining exposure documented separately, and collection-cost curves would test different questions. Its limitations also separate predictive repair from established control gains. [CureWM, Sections 6 and D.1/D.5](https://arxiv.org/html/2610.09134v1)",
+        "The right starting standard is a quality empirical paper: a precise deployment interface, appropriate baselines, clean splits, reproducible measurements and bounded conclusions. A new large architecture is unnecessary. A convincing negative result can satisfy a class project and may support a focused paper when it reveals a reliable failure mode or yields a reusable benchmark. Publication remains contingent on results and the additional literature found during the project."
+      ]
+    },
+    {
+      "heading": "Scope and evidence",
+      "paragraphs": [
+        "The search covers robot failure monitoring; action-conditioned critics, rewards and verification; world-model action discrimination; and decision-aware evaluation. It follows the proposal's references outward through related-work sections, official proceedings, author project pages and repositories, with a literature cutoff of October 16, 2026. This is a broad targeted review, not a systematic-review completeness claim.",
+        "The annotated reading list distinguishes close methods whose main methods and experiments were inspected from background papers screened through abstracts or selected sections. Conference publications and arXiv preprints are labeled separately. A working repository link establishes code availability, not reproducibility: none of the external training pipelines was executed. Source-specific caveats are retained where they affect the proposed experiments."
+      ]
+    },
+    {
+      "heading": "The research strands and their standards",
+      "table": {
+        "headers": [
+          "Strand",
+          "Typical evidence",
+          "What our project must distinguish"
+        ],
+        "rows": [
+          [
+            "Runtime monitoring",
+            "Detect eventual failures from partial execution; measure AUROC, false alarms and detection delay.",
+            "Recognizing a risky trajectory does not by itself validate choosing among pending actions."
+          ],
+          [
+            "Prospective action verification",
+            "Condition on a proposed action, select or veto it, then measure robot outcomes.",
+            "A score changing when an action changes is weaker evidence than correctly predicting the changed outcome."
+          ],
+          [
+            "Robot reward and progress learning",
+            "Learn from demonstrations or trajectory comparisons; evaluate progress ordering and downstream learning.",
+            "Observation-only rewards cannot distinguish unexecuted candidates with identical observed history without a predictive mechanism."
+          ],
+          [
+            "World-model diagnosis and repair",
+            "Compare imagined consequences against executed alternatives; study failure data and transfer.",
+            "Better prediction, discrimination and control are separate endpoints; learned simulators are not ground-truth outcomes."
+          ],
+          [
+            "Decision-aware evaluation",
+            "Evaluate ranking, regret, top-choice quality and uncertainty rather than prediction error alone.",
+            "The main deployment criterion should be selected-action utility; global pairwise accuracy is diagnostic."
+          ],
+          [
+            "Controlled empirical benchmarking",
+            "Hold interfaces fixed, vary limited factors, repeat seeds and release analysis.",
+            "Use fair information access and explicitly separate adaptations from faithful method reproductions."
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Strong method papers usually motivate a concrete operational failure, present a mechanism aimed at it, compare against well-matched alternatives, and test the claimed mechanism with ablations. Strong diagnostic papers make the evaluation construct itself explicit and demonstrate that an apparently good score can miss a deployment-relevant behavior. Strong data papers isolate which data property matters while accounting for coverage, labels and acquisition cost. This project fits the diagnostic and data-study styles most naturally.",
+        "Rollout monitors also have legitimate objectives that differ from action selection. A successful alarm may prevent a bad episode even if it cannot identify a better action. Our study should evaluate the transfer of a metric to a new use case, rather than characterize a detector as defective merely because it was not designed as an action selector."
+      ]
+    },
+    {
+      "heading": "Claims that are already established",
+      "table": {
+        "headers": [
+          "Candidate claim",
+          "Assessment and closest precedents"
+        ],
+        "rows": [
+          [
+            "First action-conditioned robot failure detector",
+            "Not defensible. Foresight, ContactGuard, FIERCE, ReAP and PPGuide cover closely related interfaces."
+          ],
+          [
+            "First failure scorer used to choose robot actions",
+            "Not defensible. PPGuide, Hide-and-Seek, V-GPS and RoboMonkey already connect scoring to control."
+          ],
+          [
+            "First same-state or matched-context branch supervision",
+            "Not defensible. FIERCE explicitly trains from simulator branches; CureWM uses verified alternatives from matched source demonstrations; Robot Critics uses matched initial conditions."
+          ],
+          [
+            "First prediction-versus-control metric mismatch",
+            "Not defensible. Objective Mismatch, decision-focused learning, DOPE, ReWiND, AD-WM and CriticHack supply precedents at different interfaces."
+          ],
+          [
+            "First synthetic robot failure taxonomy",
+            "Not defensible. AHA/FailGen and later counterfactual-replay work already use geometric and timing interventions."
+          ],
+          [
+            "First held-out perturbation-family test",
+            "Not defensible. CureWM already includes this experiment."
+          ],
+          [
+            "First single-action-support explanation for action-insensitive prediction",
+            "Not defensible. CureWM shows that a state-only predictor can match observed labels under its single-action-support assumptions; it does not prove that a trained network ignores actions. Use this as motivation."
+          ],
+          [
+            "Controlled selection of lightweight failure detectors and branch-budget allocation",
+            "Plausible focused contribution. The reviewed work does not establish this exact combined protocol; absence in this search is not proof of priority."
+          ]
+        ]
+      },
+      "paragraphs": [
+        "FIERCE is particularly close to the proposed target: same-state branches share a continuation policy and remaining time, and branch outcome estimates supervise risk-logit ranking. The paper explicitly limits what its rollout AUROC establishes about alternative actions. A new study can test that relationship independently, but should credit the branch-supervision formulation. [FIERCE, Sections III-C and IV-B](https://arxiv.org/html/2609.18651v1)",
+        "AD-WM shows why replacing AUROC with any ranking metric is not enough: whole-bank action ranking can disagree with closed-loop success, whereas selection-aligned elite regret is more informative in its MPC setting. Our action-choice utility should therefore be the primary endpoint, with pairwise concordance used to explain behavior. [AD-WM](https://arxiv.org/html/2609.30264v2)",
+        "ReAP's fixed-observation action-perturbation diagnostic measures changes in predicted risk without grounding those alternatives in executed outcomes. Its alarm evaluation records predictions without modifying actions. This makes it useful evidence for the distinction between action dependence and verified action discrimination. [ReAP, Appendix D.2 and Section 5.3](https://arxiv.org/html/2610.16309v1)"
+      ]
+    },
+    {
+      "heading": "Three contribution options",
+      "subsections": [
+        {
+          "heading": "A controlled detector selection study",
+          "paragraphs": [
+            "Question: if a practitioner selects a detector using natural-rollout validation AUROC, how much candidate-selection success is lost relative to alternative validation criteria? Keep the manipulation policy frozen. At each source state, score a common candidate set, execute each candidate chunk from a validated snapshot, and resume the same policy to the same deadline. Compare validation-selected models on independent test episodes.",
+            "The original part would be the controlled selection study and its empirical findings, not a new definition of action-conditioned risk. With binary terminal reward, the target is a finite-horizon Q-value for a candidate chunk followed by a fixed policy; failure risk is one minus success probability. Naming this relationship makes the paper clearer and avoids overstating conceptual novelty.",
+            "A class-project result could cover two tasks, several lightweight detector families, three training seeds and a reproducible action-choice benchmark. A stronger paper would establish consistent selection regret across tasks or candidate distributions, explain when the gap occurs, and show whether an affordable validation alternative reduces it. If no gap is resolved beyond uncertainty, report the tested regime and confidence intervals instead of forcing the hypothesis."
+          ]
+        },
+        {
+          "heading": "A simulator budget allocation study",
+          "paragraphs": [
+            "Question: with a fixed collection budget, is it better to visit more independent states or execute more alternatives from each state? Compare branch counts such as K=1, 2, 4 and 8 over several cost levels, adjusting source-state coverage to equalize measured simulator transitions. Keep candidate families, severity distributions, model capacity and optimization comparable.",
+            "Separate simulator transitions, policy inference time, wall-clock time, label count and unique source episodes. Count unsuccessful candidate searches, rejected snapshots and replay-to-state overhead when they are part of collection. Do not retroactively select only mixed-outcome states without accounting for the cost of finding them. Report informative-pair yield alongside selection utility.",
+            "This is a more specific extension than saying paired failures are better than independent failures. It asks for a practical allocation rule and possible saturation point. Use ordinary binary outcome loss first so the data allocation is isolated; pairwise loss can be a later ablation with matched exposure and optimization."
+          ]
+        },
+        {
+          "heading": "A candidate distribution and generalization study",
+          "paragraphs": [
+            "Question: do apparent gains survive when candidates come from the policy rather than an artificial corruption generator, and when test source episodes are entirely unseen? Separate natural policy samples, controlled geometric or timing alternatives, and a held-out family. Include comparable-magnitude alternatives with different outcomes and large changes that remain harmless.",
+            "Use two axes of generalization: unseen source episodes and unseen intervention families. A model can pass one and fail the other. Do not equate familiarity with a nominal demonstration to seeing its counterfactual outcome. If synthetic candidates are much easier to rank than policy samples, that limitation is itself a useful result.",
+            "This option is best used to strengthen A or B. On its own it risks becoming a narrow perturbation benchmark. The evidence becomes more compelling when it changes which detector is chosen or how much collection budget is required."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Separate validation distribution from metric",
+      "table": {
+        "headers": [
+          "Validation data",
+          "Marginal discrimination",
+          "Within-state decisions"
+        ],
+        "rows": [
+          [
+            "Natural policy rollouts",
+            "Natural-rollout AUROC at fixed observation windows.",
+            "Unavailable from one observed action per context; alternative outcomes require additional support or executed branches."
+          ],
+          [
+            "Executed candidate branches",
+            "Marginal AUROC on the same branch bank.",
+            "Within-state pair accuracy and realized selection utility on that bank."
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Compare natural and branch AUROC to diagnose distribution shift; compare branch AUROC with within-state ranking and utility to diagnose aggregation across states. Both effects can coexist. The natural/within-state cell cannot be filled by reusing logged labels or imagined model outcomes. Use policy-sampled alternatives as an additional candidate distribution if collecting the missing outcomes.",
+        "Keep source-state sampling and observation windows aligned where possible. Give states comparable weight in branch-set metrics so differences in candidate counts do not silently change the target population. These validation rules must ultimately be compared by the utility of the detectors they select on independent test sources. Report the acquisition cost of each validation rule: adding alternative outcomes changes the information budget as well as the metric."
+      ]
+    },
+    {
+      "heading": "The minimum credible experimental package",
+      "paragraphs": [
+        "Define the deployment interface first: one pre-execution decision at a sampled state, followed by the original frozen policy. Repeated intervention at every decision changes the state distribution and estimates a different controller. It can be a later experiment, but should not be silently conflated with the one-intervention benchmark.",
+        "Build observation/history-only, action-only and perturbation-distance predictors as negative controls, simple action-conditioned MLP and temporal predictors as the main inexpensive models, and at least one literature-grounded action-conditioned baseline when practical. PPGuide is especially relevant because it learns a lightweight performance predictor from policy rollouts and uses it with Diffusion Policy. If its architecture or supervision is simplified, call the result an adaptation. FAIL-Detect is a strong implementation starting point for rollout monitoring on the proposed tasks, but some monitoring scores do not accept a particular candidate action and cannot fairly be treated as action rankers.",
+        "Include candidate-capable frozen-policy baselines: joint observation/action random network distillation (RND) from FAIL-Detect and expected diffusion loss adapted from Diff-DAgger Equation 2. The latter averages over diffusion noise and time steps; its original Monte Carlo batch of 512 should be profiled, with any cheaper approximation chosen on validation data and reported. These scores complement the learned PPGuide adaptation and help test whether supervised branching adds value beyond policy familiarity. Report information access, inference cost and any departures from the published methods.",
+        "Include the nominal policy chunk in each bank. Every model must score the same candidate bank with only information available before execution. Log the originally proposed action chunk, not a concatenation of future actions recomputed after observing the future. Ground-truth branches may use privileged simulator state; the detector's features and task-phase analysis should have clearly separated information access.",
+        "Validate identical-action replay, branch-order invariance under matched random seeds, common remaining horizon, action scaling and controller state. A visually plausible replay is insufficient. Restoring physics state alone may omit observation buffers, recurrent memory, controller targets or random-generator state.",
+        "Split by source episode before window extraction or branching. Use distinct training, model-selection, calibration and final test groups where required. Fit normalization only on training data. Reserve the pilot for candidate design and obtain fresh final test states after freezing the protocol. Successful and failed outcomes from the same source must never straddle splits.",
+        "Report episode-level natural metrics at preregistered observation windows, marginal branch-set AUROC, within-state pairwise accuracy on informative pairs, the informative-state fraction, and selection utility across every state. Keep all-success and all-failure candidate banks in the deployment aggregate. Give score ties half credit for pairwise accuracy and use a prespecified deployment tie-break. Compare nominal selection, random selection and the hindsight-best bank member.",
+        "Estimate candidate success probabilities with repeated continuation seeds on a smaller stochastic subset. The maximum of noisy empirical outcomes is an optimistic oracle estimate, so label it accordingly and, where feasible, evaluate the chosen action using independent repeats. Cluster uncertainty by source episode; count episodes and states, not all pair combinations, as independent evidence. Report training-seed variability separately.",
+        "Choose models using validation metrics and evaluate those choices once on the test set. A test-set best detector is a retrospective reference, not a deployable selection rule. With a small detector family, rank correlations are unstable; report their intervals and the actual utility differences. Avoid stopping as soon as one comparison becomes significant."
+      ]
+    },
+    {
+      "heading": "Scope under the cluster budget",
+      "paragraphs": [
+        "Treat the H200 as a resource for frozen-policy inference and batches of lightweight predictor training. The major cost may be simulator collection and queue delay rather than model fitting. Profile end-to-end trajectories per hour and accepted branch outcomes per hour before choosing dataset sizes. Make collection restartable by source episode and make training resumable inside the 16 GPU-hour allocation.",
+        "Use the first two weeks to verify the closest baselines, obtain one compatible checkpoint and complete the 50-state branching pilot. Use the next two for a frozen data protocol and the first selection audit. Spend the following two on uncertainty, a second task and the most informative budget comparison. Reserve the final two for generalization, analysis and writing. This remains a flexible planning envelope rather than a promised compute estimate.",
+        "A large world-model reproduction should not be on the critical path. The full published systems differ greatly in backbone and training scale, and a small study would not fairly establish that a lightweight state model beats them. Instead, state the controlled low-dimensional setting and compare methods that can access the same information within it.",
+        "For a class project, aim for one complete experiment with strong controls and a clear conclusion. For publication, add breadth only when it tests the central claim: another task or policy, a faithful competitive baseline, cost curves and a reusable dataset are more valuable than many unrelated ablations. Venue fit should be decided after the result is clear, rather than choosing a venue tier now."
+      ]
+    },
+    {
+      "heading": "How to read and write the eventual paper",
+      "paragraphs": [
+        "Read the nearest overlap before the broad background: CureWM, FIERCE and AD-WM establish what cannot be claimed as new. Next read PPGuide and Hide-and-Seek for practical control interfaces, then Sentinel and FAIL-Detect for monitoring conventions. ReAP and ContactGuard sharpen the distinction between action sensitivity, veto decisions and executed alternative outcomes. CriticHack provides a useful example of an empirical failure analysis.",
+        "Structure the eventual paper around a question, a protocol and a result. The opening should specify who selects what: a practitioner chooses a detector using a validation metric; that detector then chooses an action. A single illustrative state can explain the difference between state difficulty and action consequence. Use the main figure to connect model-selection criteria to held-out action utility.",
+        "The main results should include a detector comparison table, a selection-utility plot, cost curves if pursuing B, and a small set of controlled case studies. Ablations should test a mechanism or rule out a confound: history shortcuts, perturbation magnitude, source familiarity, candidate distribution, action support and stochastic outcome noise. Give negative results the same treatment as positive results.",
+        "A suitable provisional contribution statement is: We evaluate how natural-rollout validation criteria transfer to selecting action-conditioned failure scorers, using execution-verified candidate banks under a fixed continuation policy, and study how collection budget allocation affects held-out decision utility. This is a proposed scope, not a priority claim or a statement of achieved results."
+      ]
+    }
+  ]
+}

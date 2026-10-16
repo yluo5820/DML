@@ -1,0 +1,10 @@
+{
+  "name": "Can PH BC-RNN, official robomimic v0.1 model zoo",
+  "url": "https://downloads.cs.stanford.edu/downloads/rt_benchmark/model_zoo/can/bc_rnn/can_ph_low_dim_epoch_1150_succ_100.pth",
+  "local_path": "artifacts/checkpoints/can_ph_low_dim_epoch_1150_succ_100.pth",
+  "bytes": 7984622,
+  "sha256": "7a0c9b63d38bc5f792dbd3f26f56a04147d11d65e4d9c468c30261f7d79f5e81",
+  "documentation": "https://robomimic.github.io/docs/model_zoo/robomimic_v0.1.html",
+  "compatibility": "Originally published for robomimic v0.1 / robosuite offline_study. This project's pinned native-MuJoCo adapter requires empirical rollout validation.",
+  "distribution": "Download from the official source; weights are not committed to this repository. No separate weights license was verified."
+}

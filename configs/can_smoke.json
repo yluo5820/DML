@@ -1,0 +1,14 @@
+{
+  "backend": "robomimic",
+  "checkpoint": "artifacts/checkpoints/can_ph_low_dim_epoch_1150_succ_100.pth",
+  "device": "cpu",
+  "seed": 100,
+  "horizon": 400,
+  "source_steps": [40, 80, 120],
+  "target_states": 3,
+  "max_episodes": 3,
+  "perturbation_magnitude": 0.3,
+  "order_check_states": 3,
+  "replay_tolerance": 1e-8,
+  "bootstrap_repetitions": 200
+}

@@ -1,0 +1,804 @@
+{
+  "verified_date": "2026-10-16",
+  "collection_name": "DML — Action Sensitivity Literature",
+  "collection_key": "3BKG7GF2",
+  "collection_items": 29,
+  "matched_records": 29,
+  "attachment_type": "linked_url; no claim of local PDF download",
+  "items": [
+    {
+      "citation_key": "foresight2026",
+      "title": "Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents",
+      "zotero_item_key": "F5IKB37W",
+      "note_keys": [
+        "GP3Y3BGX"
+      ],
+      "pdf_link_keys": [
+        "5YXDPFZE"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2606.23085",
+      "tags": [
+        {
+          "tag": "core",
+          "type": 1
+        },
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "methods-and-results-read",
+          "type": 1
+        },
+        {
+          "tag": "monitoring",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "contactguard2026",
+      "title": "ContactGuard: Pre-Contact Execution Monitoring with Action-Conditioned Latent World Models",
+      "zotero_item_key": "2ZRKBGGM",
+      "note_keys": [
+        "9ZUDKKA9"
+      ],
+      "pdf_link_keys": [
+        "N7JLSBG2"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2608.13438",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "diffusionpolicy2023",
+      "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "zotero_item_key": "XTTEH5EQ",
+      "note_keys": [
+        "CVM4FZCH"
+      ],
+      "pdf_link_keys": [
+        "E8AQHU86"
+      ],
+      "pdf_link_url": "https://www.roboticsproceedings.org/rss19/p026.pdf",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/infrastructure",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "robomimic2022",
+      "title": "What Matters in Learning from Offline Human Demonstrations for Robot Manipulation",
+      "zotero_item_key": "2AJB9RRG",
+      "note_keys": [
+        "2KWUNTPT"
+      ],
+      "pdf_link_keys": [
+        "HEVSYI3S"
+      ],
+      "pdf_link_url": "https://proceedings.mlr.press/v164/mandlekar22a/mandlekar22a.pdf",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/infrastructure",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "agia2025sentinel",
+      "title": "Unpacking Failure Modes of Generative Policies: Runtime Monitoring of Consistency and Progress",
+      "zotero_item_key": "99D2Q7S2",
+      "note_keys": [
+        "AAYGQIMM"
+      ],
+      "pdf_link_keys": [
+        "N747PB3A"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2410.04640",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "xu2025faildetect",
+      "title": "Can We Detect Failures Without Failure Data? Uncertainty-Aware Runtime Failure Detection for Imitation Learning Policies",
+      "zotero_item_key": "EE98BKNY",
+      "note_keys": [
+        "MSIPGNPK"
+      ],
+      "pdf_link_keys": [
+        "L8VYTPH3"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2503.08558",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        },
+        {
+          "tag": "DML/read-first",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "gu2025safe",
+      "title": "SAFE: Multitask Failure Detection for Vision-Language-Action Models",
+      "zotero_item_key": "IDUBN8AU",
+      "note_keys": [
+        "SN3RZ62H"
+      ],
+      "pdf_link_keys": [
+        "Z6WYKCEL"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2506.09937",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "romer2025fiper",
+      "title": "Failure Prediction at Runtime for Generative Robot Policies",
+      "zotero_item_key": "QB9L8HIP",
+      "note_keys": [
+        "J2CWEZ24"
+      ],
+      "pdf_link_keys": [
+        "6ZTSZRVN"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2510.09459",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "liu2026reap",
+      "title": "ReAP: From Visual Failure Recognition to Action-Conditioned Risk Prediction for Runtime Failure Monitoring",
+      "zotero_item_key": "ZPF2XX7A",
+      "note_keys": [
+        "SVZ9SDAW"
+      ],
+      "pdf_link_keys": [
+        "WB9Q8CMX"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2610.16309",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "park2026hideandseek",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "zotero_item_key": "7SIZ2V7H",
+      "note_keys": [
+        "79EG2KMP"
+      ],
+      "pdf_link_keys": [
+        "9G4DDUWN"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2605.30834",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        },
+        {
+          "tag": "DML/read-first",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "lee2025diffdagger",
+      "title": "Diff-DAgger: Uncertainty Estimation with Diffusion Policy for Robotic Manipulation",
+      "zotero_item_key": "P6KIVUK3",
+      "note_keys": [
+        "W58JADS9"
+      ],
+      "pdf_link_keys": [
+        "XTZG8YT6"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2410.14868",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "liu2024siriusruntime",
+      "title": "Model-Based Runtime Monitoring with Interactive Imitation Learning",
+      "zotero_item_key": "4PJKJDG5",
+      "note_keys": [
+        "9SECIQP2"
+      ],
+      "pdf_link_keys": [
+        "YYW6D44S"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2310.17552",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/monitoring",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "sudhakar2026robotcritics",
+      "title": "Robot Critics that Sweat the Small Stuff",
+      "zotero_item_key": "8SCSXCDX",
+      "note_keys": [
+        "KX2KCEI4"
+      ],
+      "pdf_link_keys": [
+        "Y5R25U62"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2606.21572",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "tan2026fierce",
+      "title": "FIERCE: From Generalist Robot Policies to Fast Specialists via Progress-Failure Feedback",
+      "zotero_item_key": "8KQZ6WKN",
+      "note_keys": [
+        "S6SJP2V3"
+      ],
+      "pdf_link_keys": [
+        "R4X969UX"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2609.18651",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        },
+        {
+          "tag": "DML/read-first",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "luo2026critichack",
+      "title": "CriticHack: Evaluating Visual Rewards Under Robot Policy Optimization",
+      "zotero_item_key": "VMIAHSBG",
+      "note_keys": [
+        "KCR68X9T"
+      ],
+      "pdf_link_keys": [
+        "BD9U2IZR"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2610.02527",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        },
+        {
+          "tag": "DML/read-first",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "wang2026ppguide",
+      "title": "PPGuide: Steering Diffusion Policies with Performance Predictive Guidance",
+      "zotero_item_key": "A7XLK8PN",
+      "note_keys": [
+        "J3HHPZ2P"
+      ],
+      "pdf_link_keys": [
+        "M8S6PXXN"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2603.10980",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        },
+        {
+          "tag": "DML/read-first",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "kwok2025robomonkey",
+      "title": "RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models",
+      "zotero_item_key": "Y9RCTSA8",
+      "note_keys": [
+        "XKSRNHWV"
+      ],
+      "pdf_link_keys": [
+        "VVC526RY"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2506.17811",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "nakamoto2025vgps",
+      "title": "Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance",
+      "zotero_item_key": "GFARERRJ",
+      "note_keys": [
+        "2IAXKCF5"
+      ],
+      "pdf_link_keys": [
+        "YEP47WQC"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2410.13816",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "liang2026robometer",
+      "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+      "zotero_item_key": "RYTFQPKP",
+      "note_keys": [
+        "3VTMHUBK"
+      ],
+      "pdf_link_keys": [
+        "VJAVYCZH"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2603.02115",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "zhang2025rewind",
+      "title": "ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations",
+      "zotero_item_key": "9JGIC7QA",
+      "note_keys": [
+        "AYW7PG79"
+      ],
+      "pdf_link_keys": [
+        "YR2K6CJP"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2505.10911",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "duan2025aha",
+      "title": "AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation",
+      "zotero_item_key": "LVA77HXE",
+      "note_keys": [
+        "XMMFAWM5"
+      ],
+      "pdf_link_keys": [
+        "BXPDNQDK"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2410.00371",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "yang2025taco",
+      "title": "Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach",
+      "zotero_item_key": "PRYPR872",
+      "note_keys": [
+        "V6C934SX"
+      ],
+      "pdf_link_keys": [
+        "GGKPGPXH"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2512.02834",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/critics",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "xu2026curewm",
+      "title": "World Models Dream of Success: Diagnosing and Repairing Failure Insensitivity in Robot World Models",
+      "zotero_item_key": "X83P8QCE",
+      "note_keys": [
+        "625W4Q7K"
+      ],
+      "pdf_link_keys": [
+        "DP47AEEN"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2610.09134",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/evaluation",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        },
+        {
+          "tag": "DML/read-first",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "qiu2026adwm",
+      "title": "AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control",
+      "zotero_item_key": "YKRKI9W6",
+      "note_keys": [
+        "L759WLSL"
+      ],
+      "pdf_link_keys": [
+        "XF3KEF2Q"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2609.30264",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/evaluation",
+          "type": 1
+        },
+        {
+          "tag": "DML/preprint",
+          "type": 1
+        },
+        {
+          "tag": "DML/read-first",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "fu2021dope",
+      "title": "Benchmarks for Deep Off-Policy Evaluation",
+      "zotero_item_key": "ZHJERM94",
+      "note_keys": [
+        "AZX2DTHF"
+      ],
+      "pdf_link_keys": [
+        "QRK778QQ"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2103.16596",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/evaluation",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "mandi2022rank",
+      "title": "Decision-Focused Learning: Through the Lens of Learning to Rank",
+      "zotero_item_key": "I8AMN4PN",
+      "note_keys": [
+        "JMFM8FP8"
+      ],
+      "pdf_link_keys": [
+        "6IT4CXZ5"
+      ],
+      "pdf_link_url": "https://proceedings.mlr.press/v162/mandi22a/mandi22a.pdf",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/evaluation",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "irpan2019opc",
+      "title": "Off-Policy Evaluation via Off-Policy Classification",
+      "zotero_item_key": "2E3BSTF4",
+      "note_keys": [
+        "TQ95D36E"
+      ],
+      "pdf_link_keys": [
+        "9NIU8FHD"
+      ],
+      "pdf_link_url": "https://papers.nips.cc/paper/8783-off-policy-evaluation-via-off-policy-classification.pdf",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/evaluation",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "chen2023galileo",
+      "title": "Adversarial Counterfactual Environment Model Learning",
+      "zotero_item_key": "UI9JTPVF",
+      "note_keys": [
+        "8I7GS2CT"
+      ],
+      "pdf_link_keys": [
+        "F7YZT7Z7"
+      ],
+      "pdf_link_url": "https://arxiv.org/pdf/2206.04890",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/evaluation",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "citation_key": "lambert2020mismatch",
+      "title": "Objective Mismatch in Model-based Reinforcement Learning",
+      "zotero_item_key": "NVX9IKXK",
+      "note_keys": [
+        "YB5D3INI"
+      ],
+      "pdf_link_keys": [
+        "ZFFU6LRC"
+      ],
+      "pdf_link_url": "https://proceedings.mlr.press/v120/lambert20a/lambert20a.pdf",
+      "tags": [
+        {
+          "tag": "DML",
+          "type": 1
+        },
+        {
+          "tag": "DML/context",
+          "type": 1
+        },
+        {
+          "tag": "DML/evaluation",
+          "type": 1
+        }
+      ]
+    }
+  ]
+}

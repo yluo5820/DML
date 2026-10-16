@@ -1,0 +1,21 @@
+# Native MuJoCo / Can pilot stack. Python 3.10 or 3.11.
+# Install robomimic==0.3.0 separately with --no-deps for the local no-render path;
+# its declared egl_probe dependency is unused here and does not build on this Mac.
+numpy==1.26.4
+mujoco==2.3.7
+robosuite==1.4.1
+torch==2.5.1
+torchvision==0.20.1
+h5py==3.11.0
+gym==0.26.2
+numba==0.59.1
+scipy==1.12.0
+opencv-python==4.11.0.86
+tensorboard==2.21.0
+tensorboardX==2.6.5
+termcolor==3.3.0
+imageio==2.36.1
+imageio-ffmpeg==0.6.0
+tqdm==4.70.1
+psutil==5.9.0
+matplotlib==3.10.0

@@ -1,0 +1,11 @@
+.venv*/
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+artifacts/
+runs/
+tmp/
+# The proposal already lives in its own Git repository.
+/paper/

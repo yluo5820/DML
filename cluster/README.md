@@ -1,0 +1,73 @@
+# ICE pilot setup
+
+Develop and validate the pipeline locally first. These scripts are preparation for a later ICE run; no remote checkout has been created and no job has been submitted. The last connection attempt timed out on October 16, 2026. There is no need to reconnect until the local pipeline is ready.
+
+The scheduler settings come from the existing VLM project's verified ICE profile: account `coc`, partition `ice-gpu`, QoS `coc-ice`, one H200, two CPU cores, 16 GiB, and 20 minutes. Both batch files contain these settings. `ice_profile.json` records their provenance and the proposed DML paths; it is documentation rather than a launcher configuration. If resources change, update both batch headers and the profile.
+
+The low-dimensional pilot initially runs on CPU. The GPU request reuses a known working allocation profile; it does not imply that the pilot needs an H200. Choose a CPU partition later only after checking the account's available CPU partitions. The 20-minute profile is a smoke-run limit, not a claim that the full pilot finishes within it.
+
+## 1. Synchronize a committed revision when moving to ICE
+
+When ready for cluster work, commit and push the tested DML revision to its Git remote. Reconnect using the existing `ice-login` SSH alias and the school's usual authentication. This setup neither changes the SSH configuration nor uses the VLM project's environment, cache, or checkout.
+
+On ICE, clone the DML repository into the proposed directory. Replace `YOUR_DML_REPOSITORY_URL` with the actual configured remote URL; no URL has been assumed here.
+
+```bash
+git clone YOUR_DML_REPOSITORY_URL /storage/ice1/9/8/yluo432/dml-pilot
+cd /storage/ice1/9/8/yluo432/dml-pilot
+git rev-parse HEAD
+```
+
+For later updates, push the new local commit, then run `git pull --ff-only` in the remote checkout and record `git rev-parse HEAD`. Update source only between jobs, so a running experiment sees a stable revision. Checkpoints, environments, and run outputs belong outside Git tracking.
+
+The bootstrap job downloads the official 8 MB Can BC-RNN checkpoint and verifies its SHA256. It does not upload local checkpoints. Its expected checksum is `7a0c9b63d38bc5f792dbd3f26f56a04147d11d65e4d9c468c30261f7d79f5e81`.
+
+## 2. Bootstrap inside an allocation
+
+On ICE, select an available Python **3.11 or 3.10** interpreter. The bootstrap searches `python3.11` and `python3.10` on PATH. If a module or another interpreter location is required, load the available module before submitting, or set `DML_PYTHON` to its absolute interpreter path. No particular module name has been verified for DML, so the scripts do not guess one. Python 3.12 is not accepted by this bootstrap.
+
+```bash
+cd /storage/ice1/9/8/yluo432/dml-pilot
+mkdir -p runs/slurm
+sbatch cluster/bootstrap.sbatch
+```
+
+Do not run the batch file directly on a login node. Its guard requires an allocated GPU compute node. The script creates `.venv-robot` inside DML, installs PyTorch 2.5.1 and torchvision 0.20.1, then `requirements/robot.txt` and the editable DML package. It pins CMake below version 4 because the legacy `egl-probe` dependency does not build with the newer CMake defaults.
+
+The default PyTorch wheels are CPU-only. If later measurements justify GPU inference, submit bootstrap with `DML_TORCH_FLAVOR=cu124` exported, then verify the receipt reports CUDA availability. The pilot's device choice must also be configured accordingly. Changing the wheel flavor is an environment change, so retain the new bootstrap receipt.
+
+Success requires a completed bootstrap job with exit code zero. Inspect `runs/slurm/bootstrap-JOBID.out`, `.err`, `.json`, and `.freeze.txt`. The JSON receipt verifies dependency imports and the checkpoint checksum; it does not claim successful policy rollouts.
+
+## 3. Run and resume collection
+
+After bootstrap succeeds:
+
+```bash
+sbatch cluster/pilot.sbatch
+```
+
+The job runs:
+
+```bash
+python -m dml_pilot collect --config configs/can_pilot.json --output runs/can-pilot --resume
+```
+
+To choose another configuration and output directory, pass both paths after the batch filename. Use a different output directory for a changed experiment configuration. To continue an interrupted run, submit the same configuration and output path again after the previous job has stopped. Do not run two writers against the same output directory.
+
+```bash
+squeue -u yluo432
+sacct -j JOBID --format=JobID,State,ExitCode,Elapsed,MaxRSS
+```
+
+`JOBID` is the numeric ID returned by `sbatch`. The job requests a termination signal one minute before its wall-time limit; completed records remain available to the collector's resume mechanism. An incomplete current record may need to be recomputed.
+
+## 4. Retrieve results
+
+From the local DML checkout:
+
+```bash
+mkdir -p runs/ice
+rsync -av ice-login:/storage/ice1/9/8/yluo432/dml-pilot/runs/ ./runs/ice/
+```
+
+Keep the Slurm logs and bootstrap receipt with the pilot results. Remote execution remains unvalidated until these steps complete successfully on ICE.

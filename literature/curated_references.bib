@@ -1,0 +1,586 @@
+@article{foresight2026,
+  title = {{Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents}},
+  author = {Haoran Zhang and Yifu Lu and Boyang Wang and Xuhui Kang and Yen-Ling Kuo and Zezhou Cheng and Mengdi Wang and Odest Chadwicke Jenkins},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2606.23085},
+  url = {https://arxiv.org/abs/2606.23085},
+  keywords = {DML, DML/monitoring, DML/context, DML/preprint},
+  annote = {Review date: 2026-10-16. Action-conditioned V-JEPA-style predicted latents feed a causal failure detector trained on final rollout outcomes. Evaluation emphasizes maximum-over-time rollout AUROC and calibrated balanced accuracy across long-horizon simulation and real robots. The inspected experiments do not establish executed same-state candidate ranking or selection utility. Relevant as the clearest example of the observational evaluation interface the project audits. Its large visual backbone and predictor training are beyond the minimal baseline; any low-dimensional adaptation must be labeled as such.
+
+Reading depth: Main methods and experiments plus appendices on implementation, splits, ablations and runtime
+
+Evidence anchors: Sections 3-4: proposed chunks available before execution; causal sequence detector; Section 5.3, Eq. 11 and Table 2: maximum-over-time AUROC; Appendix 8: rollout-level splits; Appendix 12.2, Table 13: current versus predicted latent ablation; Appendix 14: runtime cost
+
+Publication status: arXiv preprint},
+  eprint = {2606.23085},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2606.23085},
+  pdf = {https://arxiv.org/pdf/2606.23085}
+}
+
+@article{contactguard2026,
+  title = {{ContactGuard: Pre-Contact Execution Monitoring with Action-Conditioned Latent World Models}},
+  author = {Gehan Zheng and Matthew Johnson-Roberson and Weiming Zhi},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2608.13438},
+  url = {https://arxiv.org/abs/2608.13438},
+  keywords = {DML, DML/monitoring, DML/context, DML/preprint},
+  annote = {Review date: 2026-10-16. An independently trained latent world model forecasts a proposed chunk and a small probe vetoes likely failed contact. Evaluates four real-robot grasp settings, current-latent/direct predictors, corrupted-action inputs and live abort decisions. It explicitly avoids candidate search. Live evaluation pauses then resumes flagged attempts to estimate the would-be outcome of that chunk; this is different from executing several alternative chunks from a restored state. Useful design precedent for contact-centered analysis and controlled information ablations, but not evidence that score sensitivity to corrupted actions equals correct action ranking.
+
+Reading depth: Main methods and experiments plus implementation and probe appendices
+
+Evidence anchors: Sections 2 and 3.5: single-chunk veto, no candidate search; Section 4.1: pause-and-resume counterfactual proxy, 50 live trials per setting; Table 2: matched current-state baseline; Section 4.3, Table 3: action corruption ablation; Appendices A-C: implementation and operating points
+
+Publication status: arXiv preprint},
+  eprint = {2608.13438},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2608.13438},
+  pdf = {https://arxiv.org/pdf/2608.13438}
+}
+
+@inproceedings{diffusionpolicy2023,
+  title = {{Diffusion Policy: Visuomotor Policy Learning via Action Diffusion}},
+  author = {Cheng Chi and Siyuan Feng and Yilun Du and Zhenjia Xu and Eric Cousineau and Benjamin CM Burchfiel and Shuran Song},
+  year = {2023},
+  booktitle = {Robotics: Science and Systems XIX},
+  url = {https://www.roboticsproceedings.org/rss19/p026.html},
+  keywords = {DML, DML/infrastructure, DML/context},
+  annote = {Review date: 2026-10-16. Provides the frozen stochastic action-chunk proposer and released simulation infrastructure. The relevant implementation issue is preserving the checkpoint's action conversion, observation window and executed chunk length across all branches. Use published checkpoints to keep the research effort on evaluation. The RSS 2023 citation is used here; later arXiv/journal revisions have a different author list, so those records should not be silently merged as identical editions.
+
+Reading depth: Official proceedings abstract, repository documentation and released Can checkpoint configuration inspected
+
+Evidence anchors: RSS XIX proceedings metadata and abstract; Official repository README and low\_dim/can\_ph/diffusion\_policy\_cnn/config.yaml
+
+Publication status: Robotics: Science and Systems XIX},
+  eprint = {2303.04137},
+  archivePrefix = {arXiv},
+  doi = {10.15607/RSS.2023.XIX.026},
+  pdf = {https://www.roboticsproceedings.org/rss19/p026.pdf}
+}
+
+@inproceedings{robomimic2022,
+  title = {{What Matters in Learning from Offline Human Demonstrations for Robot Manipulation}},
+  author = {Ajay Mandlekar and Danfei Xu and Josiah Wong and Soroush Nasiriany and Chen Wang and Rohun Kulkarni and Li Fei-Fei and Silvio Savarese and Yuke Zhu and Roberto Martín-Martín},
+  year = {2022},
+  booktitle = {Proceedings of the 5th Conference on Robot Learning, PMLR 164},
+  url = {https://proceedings.mlr.press/v164/mandlekar22a.html},
+  keywords = {DML, DML/infrastructure, DML/context},
+  annote = {Review date: 2026-10-16. Provides datasets, task conventions and reproducible imitation-learning baselines for Can and Square. Its comparative empirical style is appropriate for this project: vary controlled factors and draw bounded lessons. The proceedings abstract already discusses stopping-criterion sensitivity from differing training and evaluation objectives. Use the official PMLR publication year 2022 while noting the conference was CoRL 2021. Demonstrations support the policy; new policy rollouts and branches supply failure labels.
+
+Reading depth: Official proceedings abstract, dataset and model-zoo documentation, and environment restoration interface inspected
+
+Evidence anchors: Official PMLR abstract and BibTeX; robomimic pretrained-model documentation and EnvRobosuite get\_state/reset\_to source
+
+Publication status: Proceedings of the 5th Conference on Robot Learning, PMLR 164},
+  eprint = {2108.03298},
+  archivePrefix = {arXiv},
+  pdf = {https://proceedings.mlr.press/v164/mandlekar22a/mandlekar22a.pdf}
+}
+
+@inproceedings{agia2025sentinel,
+  title = {{Unpacking Failure Modes of Generative Policies: Runtime Monitoring of Consistency and Progress}},
+  author = {Christopher Agia and Rohan Sinha and Jingyun Yang and Ziang Cao and Rika Antonova and Marco Pavone and Jeannette Bohg},
+  year = {2025},
+  booktitle = {Conference on Robot Learning 2024; Proceedings of Machine Learning Research 270, 689–723, published 2025},
+  url = {https://proceedings.mlr.press/v270/agia25a.html},
+  keywords = {DML, DML/monitoring, DML/context},
+  annote = {Review date: 2026-10-16. Sentinel combines statistical temporal action consistency (STAC) with a vision-language assessment of task progress. STAC compares distributions of overlapping action predictions across replanning steps, then accumulates divergence; it does not assign a distinct risk to an arbitrary candidate chunk at one fixed state. Successful calibration rollouts determine thresholds. Experiments emphasize true/false detection rates, balanced accuracy and detection time on simulated manipulation and a real chair-pushing task. The paper explicitly targets detecting failures as they occur, rather than necessarily anticipating them. Its useful role here is a strong rollout-monitoring reference and a control for the distinction between policy-distribution uncertainty and candidate utility. A candidate-ranking adaptation must be named and justified separately from the original STAC algorithm.
+
+Reading depth: Full main text methods, experiments, and limitations; selected appendix implementation details
+
+Evidence anchors: Section 3: failure-detection problem and metrics; Section 4.1, Eq. 1: STAC distribution discrepancy and cumulative statistic; Section 4.2: VLM task-progress assessment; Section 5, Tables 1–2: empirical monitoring evaluation; Section 6: limitations and detection-versus-prediction scope
+
+Publication status: Conference on Robot Learning 2024; Proceedings of Machine Learning Research 270, 689–723, published 2025
+
+Metadata: PMLR publication year is 2025, conference event is CoRL 2024. PMLR spells the fourth author's given name Ziang; arXiv displays Zi-ang. Do not label this CoRL 2025.},
+  eprint = {2410.04640},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2410.04640}
+}
+
+@inproceedings{xu2025faildetect,
+  title = {{Can We Detect Failures Without Failure Data? Uncertainty-Aware Runtime Failure Detection for Imitation Learning Policies}},
+  author = {Chen Xu and Tony Khuong Nguyen and Emma Dixon and Christopher Rodriguez and Patrick Miller and Robert Lee and Paarth Shah and Rares Andrei Ambrus and Haruki Nishimura and Masha Itkina},
+  year = {2025},
+  booktitle = {Robotics: Science and Systems XXI, 2025},
+  url = {https://www.roboticsproceedings.org/rss21/p073.html},
+  keywords = {DML, DML/monitoring, DML/read-first},
+  annote = {Review date: 2026-10-16. FAIL-Detect separates success-only scalar signals from functional conformal thresholding. Crucially, its candidate signals have different information interfaces: logpZO uses observations, while RND and DER use observation–action pairs. Thus RND can support candidate-specific scoring, but its novelty estimate is not automatically an estimate of intervention success. Evaluation uses diffusion and flow policies, robomimic manipulation, real tasks, distribution shifts, balanced/weighted accuracy and detection time. The released Can, Square, Transport and ToolHang infrastructure is especially relevant to a modest simulation study. Learned signals are often competitive, but the strongest observational result should not be presented as a native action selector. Keep the signal family, supervision regime and calibration method separate when designing comparisons or explaining an adaptation.
+
+Reading depth: Full main text Sections III–VII, scalar-signal table, experimental tables and computational analysis
+
+Evidence anchors: Section IV and Table I: signal definitions and inputs; Section IV-B: functional conformal prediction; Section V: data and evaluation metrics; Section VI: results and runtime costs; Section VII: limitations
+
+Publication status: Robotics: Science and Systems XXI, 2025
+
+Metadata: RSS proceedings give the full author name Rares Andrei Ambrus and the verified conference DOI.},
+  eprint = {2503.08558},
+  archivePrefix = {arXiv},
+  doi = {10.15607/RSS.2025.XXI.073},
+  pdf = {https://arxiv.org/pdf/2503.08558}
+}
+
+@inproceedings{gu2025safe,
+  title = {{SAFE: Multitask Failure Detection for Vision-Language-Action Models}},
+  author = {Qiao Gu and Yuanliang Ju and Shengxiang Sun and Igor Gilitschenski and Haruki Nishimura and Masha Itkina and Florian Shkurti},
+  year = {2025},
+  booktitle = {NeurIPS 2025, as identified by the official project page},
+  url = {https://arxiv.org/abs/2506.09937},
+  keywords = {DML, DML/monitoring, DML/context},
+  annote = {Review date: 2026-10-16. SAFE learns lightweight failure detectors from internal action-generation features of VLA policies using episode outcomes. The MLP version accumulates sigmoid increments and uses an L1 training loss; the sequence version uses an LSTM and binary cross-entropy. These policy features may vary across policy samples, but they are not a general interface for scoring an externally supplied perturbed chunk. Evaluation spans multiple policies, seen/unseen tasks and real robots. Rollout ROC-AUC uses the maximum score over time, while thresholded evaluation includes balanced accuracy and warning time. A small policy-feature detector is a useful project baseline, but an observation/action head is only SAFE-inspired. The original work's recovery discussion is prospective; do not treat its detection metrics as demonstrated candidate-selection utility.
+
+Reading depth: Full main methods, experimental metrics and results; Appendices E and F
+
+Evidence anchors: Section 4.2: MLP and LSTM detector definitions; Section 5.3: adapted baseline training; Section 5.4: maximum-over-time ROC-AUC and detection-time convention; Appendix F.3: recovery and steering discussion
+
+Publication status: NeurIPS 2025, as identified by the official project page
+
+Metadata: SAFE is verified. No separate paper literally called SAFE(R) or SAFE-R was verified in this search; do not substitute an invented citation.},
+  eprint = {2506.09937},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2506.09937}
+}
+
+@inproceedings{romer2025fiper,
+  title = {{Failure Prediction at Runtime for Generative Robot Policies}},
+  author = {Ralf Römer and Adrian Kobras and Luca Worbis and Angela P. Schoellig},
+  year = {2025},
+  booktitle = {NeurIPS 2025, as identified by the paper/project},
+  url = {https://arxiv.org/abs/2510.09459},
+  keywords = {DML, DML/monitoring, DML/context},
+  annote = {Review date: 2026-10-16. FIPER combines random-network-distillation scores on observation embeddings with entropy of a batch of predicted action chunks. A sliding window and an AND rule suppress isolated alarms. Both inputs describe the current policy situation or its action distribution, so the original score does not distinguish individual candidate actions at a fixed state. Evaluation emphasizes balanced accuracy, detection time and time-weighted accuracy across simulated and real manipulation. The analysis of cumulative scores highlights a useful confound: longer failed episodes can make an accumulating statistic look predictive. FIPER therefore informs both monitoring controls and temporal evaluation design. Its calibration discussion also acknowledges empirical reuse of training/calibration examples despite a formal argument requiring disjoint data; use disjoint splits in the proposed project.
+
+Reading depth: Full main methods, metrics, experiments, and limitations; selected appendix
+
+Evidence anchors: Section 4: RND-OE, action-chunk entropy and windowing; Section 4.3 Remark 1: calibration-data reuse; Section 5: balanced accuracy, conditional detection time and TWA; Section 6 and Figures 5–6: aggregation/window analysis; Section 7: limitations
+
+Publication status: NeurIPS 2025, as identified by the paper/project},
+  eprint = {2510.09459},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2510.09459}
+}
+
+@article{liu2026reap,
+  title = {{ReAP: From Visual Failure Recognition to Action-Conditioned Risk Prediction for Runtime Failure Monitoring}},
+  author = {Jingyuan Liu and Yunpeng Qing and Changxu Wei and Zhi Hou},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2610.16309},
+  url = {https://arxiv.org/abs/2610.16309},
+  keywords = {DML, DML/monitoring, DML/context, DML/preprint},
+  annote = {Review date: 2026-10-16. ReAP is direct prior art for action-conditioned failure prediction. A visual detector learns failure-relevant representations; an action-conditioned predictor forecasts a future representation and its risk. Experiments report accuracy and timeliness across several policy/environment combinations, while alarms are logged without changing execution. Appendix D.2 fixes an observation and perturbs an action chunk to visualize predicted-risk sensitivity. That experiment does not attach executed branch outcomes to each perturbed alternative, so sensitivity alone does not validate conditional action ranking. This distinction is central to the proposed audit. The paper rules out claiming a first action-conditioned runtime monitor. A compact state-based analogue could be a feasible baseline, but reproducing its large visual architecture should not be a prerequisite for the class project.
+
+Reading depth: Full main methods and evaluation; Appendices C and D, especially action sensitivity and evaluation protocol
+
+Evidence anchors: Sections 3–4: weak temporal labels, visual detector and future predictor; Section 5.1: balanced time-weighted accuracy, BA and detection time; Section 5.3 and Appendix C.4: alarms do not alter execution; Appendix D.2, Figure 6: fixed-observation action perturbations
+
+Publication status: arXiv preprint; no conference venue verified
+
+Metadata: New preprint available four days before the review cutoff; distinguish it from peer-reviewed evidence.},
+  eprint = {2610.16309},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2610.16309},
+  pdf = {https://arxiv.org/pdf/2610.16309}
+}
+
+@article{park2026hideandseek,
+  title = {{Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring}},
+  author = {Seongheon Park and Wendi Li and Changdae Oh and Samuel Yeh and Zsolt Kira and Michael Hagenow and Sharon Li},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2605.30834},
+  url = {https://arxiv.org/abs/2605.30834},
+  keywords = {DML, DML/monitoring, DML/read-first, DML/preprint},
+  annote = {Review date: 2026-10-16. Hide-and-Seek trains an LSTM on policy action features with between-trajectory and within-trajectory ranking objectives using episode outcomes. It addresses the temporal ambiguity of assigning a failed episode's label to every frame. Its most consequential overlap is Appendix C.4: a frozen pi0 policy generates candidate chunks, the detector selects a lower-risk candidate, and LIBERO-10 success rises from 83.4\% to 87.4\%. This is actual monitor-based action selection, so a proposal cannot claim that failure monitors have never been evaluated as selectors. The inspected experiment does not systematically compare multiple detector families' natural-rollout metrics against grounded branch-ranking utility. Use this paper as a required precedent and compare the narrower model-selection question, not merely the presence of action conditioning or steering.
+
+Reading depth: Main model, learning objectives and experiments; Appendices C.4 and I
+
+Evidence anchors: Section 4: inter- and intra-trajectory objectives; Section 5.1: policy feature extraction; Appendix C.4, Table 12: action steering, 83.4\% to 87.4\%; Appendix I: limitations
+
+Publication status: arXiv preprint; author comments state NeurIPS 2026, proceedings not independently verified},
+  eprint = {2605.30834},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2605.30834},
+  pdf = {https://arxiv.org/pdf/2605.30834}
+}
+
+@inproceedings{lee2025diffdagger,
+  title = {{Diff-DAgger: Uncertainty Estimation with Diffusion Policy for Robotic Manipulation}},
+  author = {Sung-Wook Lee and Xuhui Kang and Yen-Ling Kuo},
+  year = {2025},
+  booktitle = {IEEE International Conference on Robotics and Automation 2025, as identified by the official project},
+  url = {https://arxiv.org/abs/2410.14868},
+  keywords = {DML, DML/monitoring, DML/context},
+  annote = {Review date: 2026-10-16. Diff-DAgger evaluates uncertainty through expected diffusion training loss for a given observation and action chunk, averaging sampled noise and diffusion timesteps. This is genuinely candidate-conditioned and can reuse a frozen diffusion policy without training a separate critic. The score gates expert intervention and subsequent DAgger updates. Evaluation separately measures natural episode failure prediction and final policy success under matched expert-demonstration budgets; multimodal pushing motivates why action disagreement need not mean danger. This is an especially useful low-cost scoring baseline for the proposed project, although Monte Carlo scoring still needs a measured compute budget. Its downstream gains include expert data collection and policy updating, so they do not establish that frozen-policy best-of-N ranking by this score improves success.
+
+Reading depth: Full main text including model equations, experiments, hyperparameters and limitations
+
+Evidence anchors: Section III-C.1, Eq. 2: candidate-dependent diffusion loss; Section IV-B and Table II: query decisions versus outcomes in 100 rollouts; Section IV-C and Table III: final policy success; Table IV: scoring batch size 512; Section V: limitations
+
+Publication status: IEEE International Conference on Robotics and Automation 2025, as identified by the official project
+
+Metadata: Use final v4 author list including Xuhui Kang. Earlier abstract records can omit this author and report different headline numbers.},
+  eprint = {2410.14868},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2410.14868}
+}
+
+@inproceedings{liu2024siriusruntime,
+  title = {{Model-Based Runtime Monitoring with Interactive Imitation Learning}},
+  author = {Huihan Liu and Shivin Dass and Roberto Martín-Martín and Yuke Zhu},
+  year = {2024},
+  booktitle = {IEEE International Conference on Robotics and Automation 2024, verified by the official project},
+  url = {https://arxiv.org/abs/2310.17552},
+  keywords = {DML, DML/monitoring, DML/context},
+  annote = {Review date: 2026-10-16. This SIRIUS runtime-monitoring work learns predictive latent dynamics and a failure classifier from human intervention data. It imagines future rollouts, combines out-of-distribution and failure assessments, and requests assistance before executing risky behavior. The evaluation includes both detector agreement with interventions and actual human–robot system success under controlled intervention budgets. Consequently, downstream utility is already an established evaluation style in monitoring research. The proposal's distinction must concern its specific conditional ranking and model-selection test. Human intervention labels are also a useful reminder that failure labels encode a data-collection protocol, not necessarily the outcome of every alternative action. Reproducing the complete interactive loop would expand the class project substantially; retain its evaluation logic and attribution discipline rather than its entire system.
+
+Reading depth: Main methods and experiments in the complete eight-page PDF
+
+Evidence anchors: Section III: future prediction and runtime monitoring; Section IV, Table II: human–robot success and ROHE; Section IV, Table III: detector agreement with intervention windows
+
+Publication status: IEEE International Conference on Robotics and Automation 2024, verified by the official project
+
+Metadata: The project identifies ICRA 2024. Some later reference lists label this 2023, which is the preprint year.},
+  eprint = {2310.17552},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2310.17552}
+}
+
+@article{sudhakar2026robotcritics,
+  title = {{Robot Critics that Sweat the Small Stuff}},
+  author = {Sruthi Sudhakar and Junbang Liang and Sreehari Rammohan and Pavel Tokmakov and Richard Zemel and Carl Vondrick},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2606.21572},
+  url = {https://arxiv.org/abs/2606.21572},
+  keywords = {DML, DML/critics, DML/context, DML/preprint},
+  annote = {Review date: 2026-10-16. Learns fine-grained visual preferences from matched-initial-condition success/failure rollouts and temporal pairs (§3.1). At deployment, it ranks same-state candidate chunks using simulated or video-model future images (§3.2); Tables 1–3 report preference accuracy and closed-loop success. This already establishes matched outcome data and candidate selection. The proposed project can instead test whether rollout discrimination selects a useful prospective action scorer, while controlling future-information access. Full main text read; implementation inspected.
+
+Reading depth: Full main text; selected implementation appendix; official project and repository inspected
+
+Evidence anchors: §3.1 Fig 2 matched-initial-condition pairs; §3.2 Eq 1 action ranking; §4 Tables 1–2 critic accuracy; §5 Table 3 policy success; §5.3 latency limitations
+
+Publication status: arXiv preprint; venue not verified},
+  eprint = {2606.21572},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2606.21572},
+  pdf = {https://arxiv.org/pdf/2606.21572}
+}
+
+@article{tan2026fierce,
+  title = {{FIERCE: From Generalist Robot Policies to Fast Specialists via Progress-Failure Feedback}},
+  author = {Runjia Tan and Yuang Tu and Yujie Yan and Lan Yu and Xuesong Tian and Chen Lv},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2609.18651},
+  url = {https://arxiv.org/abs/2609.18651},
+  keywords = {DML, DML/critics, DML/read-first, DML/preprint},
+  annote = {Review date: 2026-10-16. The closest conceptual precedent. §III-A defines action-conditioned terminal risk under a fixed continuation policy. §III-C, Eq. 5 explicitly supervises failure-logit ranking with same-state simulator branches, matched continuation and remaining time. However, §IV-B and §V say rollout discrimination and RL results do not establish alternative-action ranking. The project should treat branch supervision as prior art and independently evaluate its action-selection utility. Full main text read; linked repository currently contains a preparation README.
+
+Reading depth: Full main text, tables, and repository availability checked
+
+Evidence anchors: §III-A Eq 1 risk definition; §III-C Eq 5 same-state branch ranking; §IV-B distinction between AUROC and alternative-action ranking; §IV-A single-seed protocol; §V limitations
+
+Publication status: arXiv preprint
+
+Cautions: Abstract says released; conclusion says will release; repository currently prepared only.; Table III N80 values and text disagree (e.g. 185/147 versus 180/150); do not rely on fine-grained threshold costs.},
+  eprint = {2609.18651},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2609.18651},
+  pdf = {https://arxiv.org/pdf/2609.18651}
+}
+
+@article{luo2026critichack,
+  title = {{CriticHack: Evaluating Visual Rewards Under Robot Policy Optimization}},
+  author = {Jiaxuan Luo and Xingguo Xu and Shanshan Wang and Yuhan Zhou and Zhen Zhang},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2610.02527},
+  url = {https://arxiv.org/abs/2610.02527},
+  keywords = {DML, DML/critics, DML/read-first, DML/preprint},
+  annote = {Review date: 2026-10-16. Tests robot visual rewards during policy optimization. §5.3/Fig. 3 contrasts pooled AUROC .813 with .372 for success versus wrong-object failures; Table 1 shows reward optimization can increase both true success and semantic failure. This rules out broad novelty claims that high reward-model discrimination guarantees control utility. A narrower audit of model selection by rollout AUROC versus within-state candidate utility remains distinguishable. Full main text read; only two task families constrain generality.
+
+Reading depth: Full main text §§1–10 and reproducibility statement; not all appendices
+
+Evidence anchors: §4.2 constrained selectors; §4.3 uncertainty; §5.3 Fig 3 and Eq 3 AUROC decomposition; §6 Eq 4 tilt model; §7 verifier-only control; §9 scope
+
+Publication status: arXiv preprint},
+  eprint = {2610.02527},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2610.02527},
+  pdf = {https://arxiv.org/pdf/2610.02527}
+}
+
+@inproceedings{wang2026ppguide,
+  title = {{PPGuide: Steering Diffusion Policies with Performance Predictive Guidance}},
+  author = {Zixing Wang and Devesh K. Jha and Ahmed H. Qureshi and Diego Romeres},
+  year = {2026},
+  booktitle = {ICRA 2026 (verified by MERL publication page)},
+  url = {https://arxiv.org/abs/2603.10980},
+  keywords = {DML, DML/critics, DML/read-first},
+  annote = {Review date: 2026-10-16. A practical action-conditioned classifier guides a frozen diffusion policy. §§III-A–C use terminal success/failure rollout bags, attention-based multiple-instance learning, and success/failure/irrelevant region labels to train a performance predictor; its action gradients guide denoising. Tables II–III evaluate closed-loop success, including some regressions. This supports a small classifier baseline but does not supply matched-branch supervision or establish causal error onset. Full main text read; ICRA 2026 venue verified by MERL.
+
+Reading depth: Full main text including methods, results, and limitations
+
+Evidence anchors: §III-A MIL; §III-B pseudo-labeling; §III-C guidance; §IV-A checkpoint splits; Tables II–III; §V spurious correlation limits
+
+Publication status: ICRA 2026 (verified by MERL publication page)},
+  eprint = {2603.10980},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2603.10980}
+}
+
+@inproceedings{kwok2025robomonkey,
+  title = {{RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models}},
+  author = {Jacky Kwok and Christopher Agia and Rohan Sinha and Matt Foutter and Shulu Li and Ion Stoica and Azalia Mirhoseini and Marco Pavone},
+  year = {2025},
+  booktitle = {CoRL 2025; PMLR 305:3200–3217},
+  url = {https://proceedings.mlr.press/v305/kwok25a.html},
+  keywords = {DML, DML/critics, DML/context},
+  annote = {Review date: 2026-10-16. Scales candidate sampling and verification for frozen VLAs. §4.2 trains a state/instruction/action scorer with same-state candidate pairs labeled by distance to expert actions, then ranks expanded action candidates (§4.3). §5.5 studies sampling/verifier scaling and reports significant inference/training expense. Candidate verification itself is established; actual continuation outcomes instead of imitation-distance labels are the useful distinction. Full methods/results read; CoRL 2025 proceedings and code verified.
+
+Reading depth: Full main methods/results/discussion; implementation details; official proceedings and repository
+
+Evidence anchors: §3 scaling analysis; §4.2 synthetic preferences; §4.3 Bradley-Terry loss; §5.1 compute; §5.5 dataset scaling; §6 limitations
+
+Publication status: CoRL 2025; PMLR 305:3200–3217
+
+Cautions: ArXiv/project text reports 9 percentage-point ID gain; proceedings abstract says 8. Avoid mixing versions.},
+  eprint = {2506.17811},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2506.17811}
+}
+
+@inproceedings{nakamoto2025vgps,
+  title = {{Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance}},
+  author = {Mitsuhiko Nakamoto and Oier Mees and Aviral Kumar and Sergey Levine},
+  year = {2025},
+  booktitle = {CoRL 2024 event; PMLR 270:4996–5013 published 2025},
+  url = {https://proceedings.mlr.press/v270/nakamoto25a.html},
+  keywords = {DML, DML/critics, DML/context},
+  annote = {Review date: 2026-10-16. Learns an offline task-conditioned Q-function and uses it to rank samples from frozen robotic generalists (§§5.1–5.2, Algorithm 1). Its training relies on sparse demonstration-derived rewards and offline RL, and evaluation measures downstream robot success. This is necessary value-guidance prior: action-conditioned failure risk under a fixed continuation is closely related to a finite-horizon value function. Main methods and results summary read; CoRL 2024 paper published in PMLR in 2025.
+
+Reading depth: Full-text introduction, related work, methods §§3–5, primary result summary; not full appendices
+
+Evidence anchors: §5.1 reward labels and Cal-QL; §5.2 Eq 2 and Algorithm 1 reranking; §6 evaluation
+
+Publication status: CoRL 2024 event; PMLR 270:4996–5013 published 2025},
+  eprint = {2410.13816},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2410.13816}
+}
+
+@inproceedings{liang2026robometer,
+  title = {{Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons}},
+  author = {Anthony Liang and Yigit Korkmaz and Jiahui Zhang and Minyoung Hwang and Abrar Anwar and Sidhant Kaushik and Aditya Shah and Alex S. Huang and Luke Zettlemoyer and Dieter Fox and Yu Xiang and Anqi Li and Andreea Bobu and Abhishek Gupta and Stephen Tu and Erdem Biyik and Jesse Zhang},
+  year = {2026},
+  booktitle = {RSS 2026 (official project page)},
+  url = {https://arxiv.org/abs/2603.02115},
+  keywords = {DML, DML/critics, DML/context},
+  annote = {Review date: 2026-10-16. Scales observed-trajectory reward learning with progress, success, and comparison supervision (§III). Table III and Fig. 5 ablate reward ingredients and evaluate policy learning. The model consumes observed video, so a prospective candidate-selection comparison requires a separate dynamics/lookahead mechanism. Appendix B-3 reports four H200 GPUs for roughly two days; reproducing full pretraining is unnecessary for this class project. Methods, main experiments, and compute appendix read; RSS 2026 project and code verified.
+
+Reading depth: Full-text methods, main reward and learning experiments, computational appendix B-3
+
+Evidence anchors: §III-B/C input and losses; §III-D pair construction; Table III/Fig 5 ablations; §IV-Q3 applications; Appendix B-3 compute
+
+Publication status: RSS 2026 (official project page)},
+  eprint = {2603.02115},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2603.02115}
+}
+
+@inproceedings{zhang2025rewind,
+  title = {{ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations}},
+  author = {Jiahui Zhang and Yusen Luo and Abrar Anwar and Sumedh Anand Sontakke and Joseph J Lim and Jesse Thomason and Erdem Biyik and Jesse Zhang},
+  year = {2025},
+  booktitle = {CoRL 2025; PMLR305:460–488; oral},
+  url = {https://proceedings.mlr.press/v305/zhang25a.html},
+  keywords = {DML, DML/critics, DML/context},
+  annote = {Review date: 2026-10-16. Learns a compact language-conditioned reward from demonstration progress, rewinds and task negatives. §4.3, Tables 2–3 provide a useful prior counterexample: full positional embeddings improve unseen-demonstration alignment but degrade rollout ranking and policy success. Therefore the generic reward-metric/control mismatch is already known. Its observed-prefix scorer is not inherently action-conditioned. Main methods/results read; CoRL 2025 Oral verified. Table and prose differ on the exact percentage drop, so avoid that percentage.
+
+Reading depth: Full main methods/results through §4.4; selected appendix details
+
+Evidence anchors: §3.1.1 rewinding; §3.1.2 positional shortcut; §3.2 success bonus; §4.1 Table1; §4.3 Tables2–3
+
+Publication status: CoRL 2025; PMLR305:460–488; oral
+
+Cautions: Table3 full-PE policy success ratio is .69; prose says 21\% inferior. Use qualitative trend or table ratio without deriving an unsupported reconciled number.},
+  eprint = {2505.10911},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2505.10911}
+}
+
+@inproceedings{duan2025aha,
+  title = {{AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation}},
+  author = {Jiafei Duan and Wilbert Pumacay and Nishanth Kumar and Yi Ru Wang and Shulin Tian and Wentao Yuan and Ranjay Krishna and Dieter Fox and Ajay Mandlekar and Yijie Guo},
+  year = {2025},
+  booktitle = {ICLR 2025},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/70a06501001e1820fd1eb9ee821302d2-Abstract-Conference.html},
+  keywords = {DML, DML/critics, DML/context},
+  annote = {Review date: 2026-10-16. Builds a robot failure VLM using FailGen's deliberate perturbations of expert rollouts. §3 lists grasp, slip, translation, rotation, ordering, and object errors; §3.2 describes automatically generated failure QA. The model reasons over observed keyframes and task text, rather than prospectively ranking arbitrary action chunks. This is strong prior for synthetic failure taxonomies and automatic failure labels. Taxonomy/data/model sections read; ICLR 2025 venue verified.
+
+Reading depth: Full-text taxonomy, data generation and model sections; official abstract/results summary
+
+Evidence anchors: §3.1 taxonomy; §3.2 FailGen; §4 input/instruction tuning; §5.3 downstream applications
+
+Publication status: ICLR 2025},
+  eprint = {2410.00371},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2410.00371}
+}
+
+@article{yang2025taco,
+  title = {{Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach}},
+  author = {Siyuan Yang and Yang Zhang and Haoran He and Ling Pan and Xiu Li and Chenjia Bai and Xuelong Li},
+  year = {2025},
+  journal = {arXiv preprint arXiv:2512.02834},
+  url = {https://arxiv.org/abs/2512.02834},
+  keywords = {DML, DML/critics, DML/context, DML/preprint},
+  annote = {Review date: 2026-10-16. Ranks same-observation VLA action samples with a lightweight pseudo-count verifier derived from successful demonstrations (§4). Fig. 3 relates scores to expert-action distance; §5.3/Table 5 and Appendix F/Table 7 compare regression, feature choices, and RND. This is close test-time selection prior, but density is a success proxy rather than measured branch outcome. Its §6 limitation concerns arbitrary actions lacking VLA internal features. Methods and key ablations/compute appendices read.
+
+Reading depth: Full-text introduction/related work, §§4.1–4.3, §5.1/5.3, algorithms and compute/CFN-vs-RND appendices
+
+Evidence anchors: §4.1 Eq 5 density-to-success assumption; §4.2 high-fidelity feature search; Fig 3 pseudo-count versus candidate action error; §5.3 Table 5 verifier ablations; Appendix F Table 7 CFN versus RND; §6 limitations; Appendix D training details
+
+Publication status: arXiv preprint; final venue not verified
+
+Cautions: Eq 5 assumes successful-demonstration density tracks success; this is a modeling assumption, not a generally established fact.},
+  eprint = {2512.02834},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2512.02834},
+  pdf = {https://arxiv.org/pdf/2512.02834}
+}
+
+@article{xu2026curewm,
+  title = {{World Models Dream of Success: Diagnosing and Repairing Failure Insensitivity in Robot World Models}},
+  author = {Jiuyi Xu and Xiao Hu and Meida Chen and Peng Gao and Yang Ye and Yangming Shi},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2610.09134},
+  url = {https://arxiv.org/abs/2610.09134},
+  keywords = {DML, DML/evaluation, DML/read-first, DML/preprint},
+  annote = {Review date: 2026-10-16. The closest overlap with the proposed project, CureWM repairs released robot world models using executed perturbations of successful demonstrations while retaining the architecture and training objective. It compares counterfactual and fresh policy failures, studies perturbation transfer, and distinguishes predictive improvement from established control improvement. Evaluation branches are held out from counterfactual construction, although many nominal source demonstrations occur in shared training data; that is source familiarity, not proven branch-label leakage. Its matched failure comparison controls training quantities rather than simulator acquisition cost. These limits motivate testing actual detector-selection utility and branch-budget allocation rather than claiming branch supervision itself as new.
+
+Reading depth: Targeted full text: §§3–6; Appendices B, D.1–D.6, E.1–E.3, F.1–F.2.
+
+Evidence anchors: §3.3: verified replay construction. §3.2/G.2: video diagnostics need reference outcomes; native values are deployable.; D.1: branch-train demos 1–3; evaluation 4–9. D.5: 140 distinct failures/source; 242 records; 580 common successes; 2,000 official records; 7,500 steps. Policy collection: 8,000 episodes→238 failures.; Appendix B: state-only ambiguity. D.3: family×severity control. D.4: family holdout. F.2: source-cluster bootstrap. §6.4/E.3: control limitations.
+
+Publication status: arXiv preprint},
+  eprint = {2610.09134},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2610.09134}
+}
+
+@article{qiu2026adwm,
+  title = {{AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control}},
+  author = {Jiabin Qiu and Zixuan Chen and Hongye Cao and Jieqi Shi and Jing Huo and Yang Gao},
+  year = {2026},
+  journal = {arXiv preprint arXiv:2609.30264},
+  url = {https://arxiv.org/abs/2609.30264},
+  keywords = {DML, DML/evaluation, DML/read-first, DML/preprint},
+  annote = {Review date: 2026-10-16. AD-WM connects action-discriminative latent dynamics to model predictive control through inverse action recovery and a normalized recovery objective. Its diagnostic bank executes alternative candidates from identical simulator states, providing realized outcomes rather than merely imagined alternatives. The paper compares factual prediction error, global action ranking, and elite selection regret against control performance. Global ranking is not consistently aligned with control, making selected-action utility essential in our study. Its costs depend on each model's encoder, and fixed-bank diagnostics are narrower than adaptive planning. Our proposed distinction is terminal success under a frozen continuation policy and validation-based selection of lightweight detectors.
+
+Reading depth: Full main methods/results: §§III–V, Tables I–III, diagnostic protocol.
+
+Evidence anchors: §III: residual dynamics and action-recovery objectives; auxiliary heads discarded at deployment.; §III-E/IV-D/Table III: 64 shared cases×300 executed candidates; five variants×three seeds; elite k=30.; Costs use model-specific encoders. Fixed-bank diagnostics and correlations over related model-seed points have limited generality.
+
+Publication status: arXiv preprint
+
+Metadata: v2 dated 2026-09-25 exists; detailed reading used v1 and the v2 abstract was checked.},
+  eprint = {2609.30264},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2609.30264},
+  pdf = {https://arxiv.org/pdf/2609.30264}
+}
+
+@inproceedings{fu2021dope,
+  title = {{Benchmarks for Deep Off-Policy Evaluation}},
+  author = {Justin Fu and Mohammad Norouzi and Ofir Nachum and George Tucker and Ziyu Wang and Alexander Novikov and Mengjiao Yang and Michael R. Zhang and Yutian Chen and Aviral Kumar and Cosmin Paduraru and Sergey Levine and Tom Le Paine},
+  year = {2021},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  url = {https://arxiv.org/abs/2103.16596},
+  keywords = {DML, DML/evaluation, DML/context},
+  annote = {Review date: 2026-10-16. DOPE provides a benchmark for evaluating entire policies from previously collected data. It explicitly separates numerical value error, policy ranking, and selection regret, establishing that these are different uses of an evaluator. The benchmark varies data coverage and distributional difficulty and compares estimates against extensive environment rollouts. Its evaluation objects are whole policies rather than local action chunks from an identical state. For this project, it supplies a metric-design precedent and a warning that support and dataset choice affect apparent evaluator quality. Report selected-candidate utility and uncertainty alongside ranking; do not present ranking or regret as newly invented metrics.
+
+Reading depth: Targeted full text: §§3.1–3.2, 4, results and Figure 7.
+
+Evidence anchors: §3.2: absolute error, Spearman ranking, Regret@k; reference returns from at least 1,000 episodes.; §§4–6/Figure 7: coverage differences; collapsed estimates and overestimation of weak policies.
+
+Publication status: International Conference on Learning Representations (ICLR)},
+  eprint = {2103.16596},
+  archivePrefix = {arXiv},
+  pdf = {https://arxiv.org/pdf/2103.16596}
+}
+
+@inproceedings{mandi2022rank,
+  title = {{Decision-Focused Learning: Through the Lens of Learning to Rank}},
+  author = {Jayanta Mandi and Víctor Bucarey and Maxime Mulamba Ke Tchomba and Tias Guns},
+  year = {2022},
+  booktitle = {Proceedings of the 39th International Conference on Machine Learning},
+  url = {https://proceedings.mlr.press/v162/mandi22a.html},
+  keywords = {DML, DML/evaluation, DML/context},
+  annote = {Review date: 2026-10-16. This paper interprets decision-focused learning as ranking feasible solutions and develops pointwise, pairwise, pairwise-difference, and listwise losses using a cache of solver-generated solutions. The important distinction is between estimating objective coefficients accurately and preserving which feasible decision is best. Experiments cover optimization problems such as shortest paths, scheduling, and matching, rather than executed robot interventions. This makes it a foundation for the objective but not a direct robot benchmark. A pairwise loss should therefore be a controlled optional ablation in our study, with fixed architecture, data, candidates, and optimization, rather than its principal novelty claim.
+
+Reading depth: Targeted full text: §§4.2–4.4, 5; Figure 2 and Tables 1–2.
+
+Evidence anchors: §§4.2–4.4: pointwise/pairwise/listwise objectives and solver-solution cache.; §5/Figure 2/Tables 1–2: regret versus prediction error; ten-trial optimization experiments.
+
+Publication status: Proceedings of the 39th International Conference on Machine Learning},
+  eprint = {2112.03609},
+  archivePrefix = {arXiv},
+  pdf = {https://proceedings.mlr.press/v162/mandi22a/mandi22a.pdf}
+}
+
+@inproceedings{irpan2019opc,
+  title = {{Off-Policy Evaluation via Off-Policy Classification}},
+  author = {Alexander Irpan and Kanishka Rao and Konstantinos Bousmalis and Chris Harris and Julian Ibarz and Sergey Levine},
+  year = {2019},
+  booktitle = {Advances in Neural Information Processing Systems 32 (NeurIPS)},
+  url = {https://papers.nips.cc/paper_files/paper/2019/hash/b5b03f06271f8917685d14cea7c6c50a-Abstract.html},
+  keywords = {DML, DML/evaluation, DML/context},
+  annote = {Review date: 2026-10-16. Off-Policy Classification assesses learned policies using classification-inspired metrics and binary terminal outcomes. It is an early robotic precedent for testing whether offline scores predict useful policies. A central labeling distinction is that successful trajectories establish feasible actions under a suitable continuation, whereas failure does not make every earlier action catastrophic. The method's connection between logged data and target-policy performance depends on distributional assumptions. Our candidate label should accordingly mean eventual success or failure after the specified chunk and continuation, not irreversible failure or causal blame. The paper also motivates evaluating the policy or detector selected by a score, rather than the score alone.
+
+Reading depth: Targeted full text: §§2–6; Theorem 1 and §§3.1, 3.3.
+
+Evidence anchors: §§2–3/Theorem 1: binary reward and positive-unlabeled feasible-action interpretation.; §3.1: distributional proxy assumption. §3.3: offline metrics versus deployed policy returns.
+
+Publication status: Advances in Neural Information Processing Systems 32 (NeurIPS)},
+  eprint = {1906.01624},
+  archivePrefix = {arXiv},
+  pdf = {https://papers.nips.cc/paper/8783-off-policy-evaluation-via-off-policy-classification.pdf}
+}
+
+@inproceedings{chen2023galileo,
+  title = {{Adversarial Counterfactual Environment Model Learning}},
+  author = {Xiong-Hui Chen and Yang Yu and Zheng-Mao Zhu and Zhihua Yu and Zhenjun Chen and Chenghe Wang and Yinan Wu and Hongqiu Wu and Rong-Jun Qin and Ruijin Ding and Fangsheng Huang},
+  year = {2023},
+  booktitle = {Advances in Neural Information Processing Systems 36 (NeurIPS)},
+  url = {https://proceedings.neurips.cc/paper_files/paper/2023/hash/df927a06a0d9f5f06d9cd4a91ce58e56-Abstract.html},
+  keywords = {DML, DML/evaluation, DML/context},
+  annote = {Review date: 2026-10-16. GALILEO studies how behavior-selection bias can leave environment models accurate on observed data but wrong about alternative actions. It proposes adversarially weighted learning and a practical offline approximation, with experiments spanning synthetic problems, continuous control, and food delivery. Its oracle variant and practical offline method have different access to counterfactual data, and the appendices discuss support and approximation limitations. For our project, this clarifies the distinction between observational generalization and executing an intervention in a trusted simulator. Verified branches directly label a specified candidate distribution; they do not establish unrestricted causal identification or reliable predictions for arbitrary unseen actions.
+
+Reading depth: Targeted full text: introduction/Figure 1, §§2–5, Appendices B and E.1.
+
+Evidence anchors: Figure 1/§§2–5: selection bias, adversarial weighting, oracle versus practical offline GALILEO.; Appendices B/E.1: approximation limitations, support-assumption violations, behavior-policy variance floor.
+
+Publication status: Advances in Neural Information Processing Systems 36 (NeurIPS)
+
+Metadata: Author order/spelling follows the paper; the proceedings landing page has inconsistent name normalization.},
+  eprint = {2206.04890},
+  archivePrefix = {arXiv},
+  doi = {10.52202/075280-3097},
+  pdf = {https://arxiv.org/pdf/2206.04890}
+}
+
+@inproceedings{lambert2020mismatch,
+  title = {{Objective Mismatch in Model-based Reinforcement Learning}},
+  author = {Nathan Lambert and Brandon Amos and Omry Yadan and Roberto Calandra},
+  year = {2020},
+  booktitle = {Proceedings of the 2nd Conference on Learning for Dynamics and Control},
+  url = {https://proceedings.mlr.press/v120/lambert20a.html},
+  keywords = {DML, DML/evaluation, DML/context},
+  annote = {Review date: 2026-10-16. This foundational empirical paper documents the mismatch between fitting transition predictions and obtaining good downstream control. It compares many dynamics models, studies validation loss and reward across training checkpoints, and constructs model changes that preserve likelihood while degrading control. A task-proximity weighting experiment explores a partial remedy, with limited-task and expert-information caveats. The proposal should therefore avoid claiming that prediction/control mismatch or checkpoint mismatch is new. A narrower contribution must establish how this issue manifests when selecting failure detectors for a particular action-selection interface, distinguish alternative explanations, and measure the realized cost of the validation choice.
+
+Reading depth: Full main text §§1–7, especially §§4.1–4.3 and 5.
+
+Evidence anchors: §4.1: 1,000 cartpole and 2,400 half-cheetah models. §4.2: validation checkpoint mismatch.; §4.3: likelihood-preserving control degradation. §5: task-proximity weighting with expert-trajectory caveats.
+
+Publication status: Proceedings of the 2nd Conference on Learning for Dynamics and Control},
+  eprint = {2002.04523},
+  archivePrefix = {arXiv},
+  pdf = {https://proceedings.mlr.press/v120/lambert20a/lambert20a.pdf}
+}

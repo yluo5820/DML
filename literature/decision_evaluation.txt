@@ -1,0 +1,57 @@
+Decision-aware evaluation review — 16 October 2026
+
+The original direction remains suitable for a class project, but its broad novelty claim needs narrowing. The strongest attainable study asks whether the validation procedure used to choose a failure detector actually chooses a useful action selector, and whether a limited collection budget is better spent on more contexts or more alternatives per context. This is an empirical question with a meaningful null result. Neither a new pairwise loss nor a generic prediction-versus-control mismatch is sufficient originality.
+
+Scope and reading record
+
+The accompanying decision_evaluation.json contains twelve primary paper cards with exact titles/authors, stable URLs, publication status, section evidence, reading depth, and seven suggested Zotero priorities. These are targeted full-text readings rather than abstract-only endorsements. No experiments were reproduced; proofs and code were not independently audited. The search is substantial but not exhaustive and cannot establish that a claim is globally novel. Parent review covers Foresight and ContactGuard separately.
+
+Start with CureWM and AD-WM, then DOPE, the learning-to-rank decision-focused paper, Off-Policy Classification, GALILEO, and Objective Mismatch. The first two are the closest overlaps. CureWM's detailed source-exposure and cost-matching qualifications are in its card; do not describe its evaluation as proven label leakage. The position paper, WorldGym, AnyRank, driving counterfactual paper, and λ-models provide terminology, evaluation, and statistical context.
+
+Precise target
+
+Write the primary outcome before designing the model. For a state/history h, candidate action chunk u, continuation policy π, terminal horizon T, and terminal success Y, define
+
+    qπ(h,u) = Pr(Y=1 | execute u from h, then follow π until T).
+
+The proposed failure score is 1−qπ. If h does not reveal the full simulator state, the deployable predictor averages over hidden state conditional on its available observations. The experimenter can nevertheless reset the complete simulator state to obtain controlled evaluation labels. Fix the distinction between what the experimenter knows and what the scorer receives.
+
+Four objects must remain separate:
+
+1. Naturally logged policy rollouts provide observed outcomes for actions selected by that policy.
+2. A learned world model produces imagined action-conditioned trajectories; these are predictions, not ground truth.
+3. Reset-matched simulator execution produces outcomes for several actions from the same saved state, under explicit reset and continuation assumptions.
+4. A hindsight counterfactual may condition on factual future evidence that an online selector cannot access.
+
+The project should primarily use object 3 to evaluate a deployable scorer receiving only online information. Describe results as interventional performance within the tested simulator, policy, and candidate distribution. Do not claim arbitrary causal identification from logged trajectories.
+
+Recommended main experiment
+
+Prespecify a modest family of compact detectors, training checkpoints, and losses. Select a model using each validation rule, then evaluate the selected model once on held-out source episodes. Compare natural-rollout AUROC, marginal branch-set AUROC, within-state pair accuracy, and selected-action utility. This distinguishes two possible problems: the validation distribution changed, or the metric aggregates across states and misses the ranking needed inside a particular state. A single scatterplot between AUROC and utility does not make that distinction.
+
+The primary endpoint is terminal success after choosing a candidate, with paired improvements over taking the nominal candidate and choosing randomly. Use all sampled states, including those where every candidate succeeds or every candidate fails. Mixed-outcome states are a useful conditional diagnostic, but filtering to them changes the estimand and overstates how often a selector has an opportunity to help.
+
+Keep candidate generation, candidate count, perturbation normalization, continuation policy, and time horizon fixed across detectors. Include history-only, action-only, and perturbation-distance baselines. Equal-magnitude interventions with differing directions test whether distance alone explains apparent action sensitivity. Ensure action parameters are appropriately normalized; otherwise one dimension or a gripper change can dominate a distance score.
+
+A second experiment can allocate a fixed simulator-transition budget between new contexts and additional branches at existing contexts. Report the tradeoff honestly: it changes context diversity and branch multiplicity together. Match the training protocol where possible and publish all acquisition costs, including rejected resets and continuation steps. Label-count matching alone is not an acquisition-budget comparison. This extension is potentially more distinctive than simply adding paired examples, but useful originality still depends on the results.
+
+Statistical and labeling pitfalls
+
+The independent unit is normally a source episode or source demonstration, not a frame, window, candidate action, or pair. Use paired group resampling, preserving every candidate from the same context. Keep validation and test sources separate, document shared frozen representation pretraining independently, and make source generalization an explicit evaluation axis. Repeated seeds/checkpoints do not create new independent architecture families.
+
+Terminal failure under π does not mean that the first action caused failure or made success impossible. State the continuation and horizon with every label definition. In stochastic environments, one rollout per candidate yields a noisy outcome; taking the maximum of those labels produces an optimistic hindsight oracle. Either repeat continuations, independently confirm selected actions, or clearly call the result empirical hindsight regret rather than regret against true expected utility.
+
+Predefine checkpoint selection and a fixed evaluation budget. If many variants are tried, account for that exploration and avoid declaring a winner from uncorrected repeated tests. Wide intervals and partial rankings can be the correct conclusion for a small project.
+
+What a strong paper in this area looks like
+
+A diagnostic paper connects a specific practice to an observable decision failure, controls plausible alternative explanations, and measures a real operational endpoint. A benchmark paper specifies its estimand, data-generation assumptions, independent sampling unit, and reproducible artifact. A method paper isolates the proposed mechanism with matched data and compute and strong simple baselines. A theorem should clarify a limitation under explicit assumptions; it cannot certify that the fitted network learned a causal mechanism.
+
+For this project, prioritize the diagnostic/data-budget form. A minimal complete result can use one task, one frozen policy, and compact scorers. A stronger paper would add a second task and policy/checkpoint, budget and candidate-count sensitivity, source-held-out uncertainty, and reusable evaluation banks. Avoid making generative-world-model retraining a prerequisite. A pilot should measure collection throughput, policy-inference time, and reset reliability before sample counts or GPU requests are finalized.
+
+Possible working title: “When Does Failure Prediction Help Action Selection? A Controlled Study of Validation Metrics and Branching Data.” This is a framing proposal, not a novelty or publication claim.
+
+Files and source access
+
+Structured evidence: /Users/yluo/Downloads/Projects/DML/literature/decision_evaluation.json
+Every paper card contains its primary-source URLs and source-specific reading depth. The optional MERC13 repository is separated from papers because its results and authorship were not independently verified. Official CureWM code availability was checked, but availability should not be confused with a tested reproduction.

@@ -1,0 +1,125 @@
+ACTION CRITICS, REWARD MODELS, AND BRANCH SUPERVISION
+Evidence memo, 16 October 2026
+Scope: this is one stream of the overall literature review, not a claim of exhaustive coverage of robot failure detection.
+
+Main conclusion
+
+The proposal's best class-project direction is an evaluation question, not a new branch-supervision mechanism. FIERCE already defines action-conditioned, policy-dependent terminal risk and trains on same-state simulator branches. Robot Critics already learns matched success/failure preferences and uses them for candidate selection. RoboMonkey, V-GPS, TACO, and PPGuide establish several ways of evaluating or steering action alternatives. CriticHack and ReWiND already demonstrate that reward-model prediction metrics need not track downstream policy quality.
+
+A defensible next question is: under a frozen policy and a controlled set of action alternatives, which validation criterion reliably selects a scorer that improves eventual success? A second question is whether grouping interventions into matched-state comparisons gives better data efficiency than independently collected intervention examples at equal simulator cost. These are promising scoped questions inferred from the reviewed evidence, not verified claims of being the first work to study them.
+
+Evidence and attribution
+
+1. FIERCE: From Generalist Robot Policies to Fast Specialists via Progress-Failure Feedback
+Runjia Tan, Yuang Tu, Yujie Yan, Lan Yu, Xuesong Tian, Chen Lv.
+arXiv:2609.18651, 16 September 2026.
+https://arxiv.org/abs/2609.18651
+
+The citation is real and its title matches the proposal. §III-A, Eq. 1 defines risk using observed history, a proposed action prefix, task, remaining time, and a named continuation policy. §III-C, Eq. 5 gives the decisive overlap: simulator branches share a source state, continuation policy and time budget, repeated outcomes estimate branch success, and their differences supervise a ranking loss on failure logits. Consequently, neither action-conditioned failure prediction nor paired branch supervision should be presented as the project's invention.
+
+The useful opening is explicit in §IV-B and §V. Rollout discrimination and policy-learning improvements do not establish ranking of alternative actions from the same state. Table I's maximum-score rollout AUROC (.822) is not such a ranking test. This is especially relevant because the proposed project seems to assume that a good rollout detector should be a good selector. §IV-A uses one training seed; uncertainty across training runs is not established. Table III contains a text/table numerical discrepancy, so avoid fine-grained cost conclusions from that table.
+
+Code status matters. The linked https://github.com/ar-mine/FIERCE currently contains a README saying implementation and usage instructions are being prepared. The paper's abstract and conclusion are inconsistent about release status. Treat FIERCE as conceptual prior, not a ready baseline. Reported RTX5090/i9 inference timing does not establish the cost of training the large evaluator. Read depth: full main text and tables, linked repository.
+
+2. Robot Critics that Sweat the Small Stuff
+Sruthi Sudhakar, Junbang Liang, Sreehari Rammohan, Pavel Tokmakov, Richard Zemel, Carl Vondrick.
+arXiv:2606.21572, 19 June 2026.
+https://arxiv.org/abs/2606.21572
+https://robocritic.cs.columbia.edu/
+
+This citation and project page are real. §3.1/Fig. 2 builds fine-grained preferences from successful and failed rollouts sharing episode initial conditions, supplemented by temporal order within successful demonstrations. This differs from merely collecting unrelated failures. §3.2 applies the learned visual critic to candidate action chunks from one current state, using simulator-rendered futures in simulation and an action-conditioned video model in real experiments. The critic itself consumes images and language rather than an arbitrary raw action.
+
+Tables 1–2 assess pairwise preferences; Table 3 assesses closed-loop task success. The paper already connects critic discrimination with control, though it does not systematically ask whether choosing the best detector by pooled AUROC chooses the best candidate selector. Table 3's averages improve while individual tasks can regress. §5.3 reports expensive predicted-video inference. Its official repository https://github.com/SruthiSudhakar/robocritic is available. Replicating its video model would be disproportionate to the class-project budget. Read depth: full main text and selected implementation details.
+
+3. CriticHack: Evaluating Visual Rewards Under Robot Policy Optimization
+Jiaxuan Luo, Xingguo Xu, Shanshan Wang, Yuhan Zhou, Zhen Zhang.
+arXiv:2610.02527, 1 October 2026.
+https://arxiv.org/abs/2610.02527
+
+This recent preprint is essential for originality. It evaluates a frozen Robometer visual success reward and LIV-style image/text reward during policy optimization, separating target success, wrong-object failures and other failures with independent simulator outcomes. §5.3/Fig. 3 reports pooled AUROC .813 but success-versus-wrong-object AUROC .372. Eq. 3 explains how easy comparison groups can dominate an aggregate metric. Table 1 shows optimization can increase both true success and semantic failures. Thus “high AUROC does not guarantee useful robotic reward” is already demonstrated.
+
+There are both full-denoiser optimization and a constrained selector over a fixed bank of diffusion-noise sequences. Grouped rollouts share initial conditions. The narrow distinction for our project is validation-based selection among prospective action scorers using intermediate-state action branches, not merely finding reward exploitation. §9's two-task scope limits generality. Five training runs and independent outcome checks provide an example of stronger evidence than a single visual success score. Read depth: full main text; not every appendix.
+
+4. PPGuide: Steering Diffusion Policies with Performance Predictive Guidance
+Zixing Wang, Devesh K. Jha, Ahmed H. Qureshi, Diego Romeres.
+ICRA 2026; arXiv:2603.10980, 11 March 2026.
+https://arxiv.org/abs/2603.10980
+https://www.merl.com/publications/TR2026-066
+
+PPGuide is the most practical architectural inspiration in this stream. §§III-A–C train a lightweight observation/action performance predictor from naturally sampled successful and failed rollouts. Attention-based multiple-instance learning generates success-related, failure-related and irrelevant region labels. Gradients of the predictor steer diffusion denoising while the base policy stays frozen. It needs no expensive language model or video generator.
+
+Tables II–III report closed-loop success over multiple policy checkpoints, including some regressions, so “consistent improvement” should not be repeated without qualification. MIL-derived attention labels are weak supervision, not verified causal error-onset labels. Training on terminal outcomes is distinct from paired, intervention-based branch labels. ICRA venue verified with MERL. No public implementation or precise training-hardware budget was located in the inspected sources. Read depth: full main text.
+
+5. RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models
+Jacky Kwok, Christopher Agia, Rohan Sinha, Matt Foutter, Shulu Li, Ion Stoica, Azalia Mirhoseini, Marco Pavone.
+CoRL 2025, PMLR 305:3200–3217.
+https://proceedings.mlr.press/v305/kwok25a.html
+https://robomonkey-vla.github.io/
+
+§4.2 trains a task/state/action critic using same-state candidate pairs labeled by their distance to expert actions. §4.3 combines candidate expansion with ranking, and §5.5 evaluates sampling and verification scaling. This is direct precedent for improving a frozen VLA by candidate selection. The distinction to preserve is branch-measured eventual success versus imitation-distance proxies.
+
+Its 7B verifier, 20 million comparison examples and eight-H100 training are not appropriate to reproduce wholesale. Inference itself uses a substantial GPU and latency budget. Public code/model links are available at https://github.com/robomonkey-vla/RoboMonkey. Proceedings and arXiv summaries differ slightly on an aggregate improvement figure, so use the protocol and ablations rather than a single headline. Read depth: full main methods/results/discussion and implementation excerpts.
+
+6. Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance
+Mitsuhiko Nakamoto, Oier Mees, Aviral Kumar, Sergey Levine.
+CoRL 2024; PMLR 270:4996–5013 published 2025; arXiv:2410.13816.
+https://proceedings.mlr.press/v270/nakamoto25a.html
+https://nakamotoo.github.io/V-GPS/
+
+§§5.1–5.2 and Algorithm 1 learn a task-conditioned Q-function from offline data, then score samples from frozen robot generalists. This provides the conceptual bridge the proposal needs: terminal failure probability after an action prefix under a fixed continuation is closely related to finite-horizon value estimation. It should be positioned against value-guided policy improvement, not solely against anomaly detection.
+
+V-GPS uses sparse demonstration-derived rewards and offline RL (CalQL in the main method), rather than direct same-state Monte Carlo branch labels. The paper evaluates downstream success across policies and tasks. Read depth: full-text main methods and primary result summary, not all appendices.
+
+7. Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons
+Anthony Liang et al. (all 17 authors recorded in JSON).
+RSS 2026; arXiv:2603.02115.
+https://arxiv.org/abs/2603.02115
+https://robometer.github.io/
+https://github.com/robometer/robometer
+
+§III combines observed-trajectory progress, terminal success and comparison supervision in a Qwen3-VL-4B reward model. Table III and Fig. 5 ablate training ingredients and assess policy learning. This is an important reward-model baseline/reference, but observed-video scoring does not by itself rank actions before execution.
+
+Appendix B-3 reports four H200 GPUs for roughly two days. Full pretraining exceeds the user's ordinary job allocation; using a released model or a small frozen-feature head is a different, much cheaper experiment. Code and models are linked, while the RBM1M dataset link remained “Coming Soon” on the inspected project page. Read depth: methods, main reward/learning results, compute appendix.
+
+8. ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations
+Jiahui Zhang, Yusen Luo, Abrar Anwar, Sumedh Anand Sontakke, Joseph J Lim, Jesse Thomason, Erdem Biyik, Jesse Zhang.
+CoRL 2025 Oral; PMLR 305:460–488; arXiv:2505.10911.
+https://proceedings.mlr.press/v305/zhang25a.html
+https://rewind-reward.github.io/
+
+ReWiND learns observed-prefix rewards with frozen visual/language encoders and a small causal aggregator. Supervision includes progress, rewinds and instruction negatives. §4.3, Tables 2–3 are particularly relevant: full positional embeddings improve unseen-demonstration alignment (.79 to .85) but worsen rollout ranking (.82 to .71) and downstream policy success. Table 3 and prose disagree on the exact relative drop, so the qualitative mismatch is the reliable citation.
+
+This is earlier evidence that selecting reward models by a plausible offline metric can mislead. Its interpretation should directly constrain our novelty claim. Read depth: main methods/results and selected appendices.
+
+Other screened work
+
+AHA (ICLR 2025, arXiv:2410.00371) already generates synthetic failure taxonomies by perturbing expert execution: grasp/slip, translation/rotation, ordering and wrong objects (§3 and §3.2). It learns observed-keyframe failure QA rather than prospective action values. Use it to justify failure families; do not claim that generating perturbed failures is novel. https://aha-vlm.github.io/
+
+GRAPE: Generalizing Robot Policy via Preference Alignment (arXiv:2411.19309) explicitly uses same-initial-state preferred/rejected trajectories and policy optimization (§2.2, Eqs. 4–6). Safety, efficiency and success evaluation appears in §3.6. This is not the same as a single intervention followed by a frozen continuation, but it further weakens broad matched-preference originality. Title collisions exist with a different GRAPE robotics paper; use exact title/authors. https://grape-vla.github.io/
+
+TACO: Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach (arXiv:2512.02834) uses a lightweight Coin Flipping Network over VLA internal features to select same-state action candidates. §4.1's relationship between successful-demo density and success is an assumption. Fig. 3 validates against action error; §5.3/Table 5 and Appendix F/Table 7 compare regression/features/RND. §6 says arbitrary externally perturbed actions are difficult to score without their corresponding VLA features. This is a useful test-time baseline if implementation access permits. https://vla-anti-exploration.github.io/
+
+ReDiffuser (ICML 2024, PMLR 235:17921–17933) establishes RND-confidence-guided diffusion planning. Only official abstract, metadata and code README were inspected; PDF retrieval failed, and specific ablations are not claimed here. https://proceedings.mlr.press/v235/he24e.html ; https://github.com/he-nantian/ReDiffuser
+
+Reinforcement Learning with Action Chunking (NeurIPS 2025, arXiv:2507.07969) is additional value-function background: §4.1 explicitly defines a Q-function over chunks using chunked temporal-difference learning. RoboCLIP (NeurIPS 2023, arXiv:2310.07899) is additional observed-video reward background. Their records are retained separately in JSON.
+
+Implications for a project with modest H200 access
+
+Define the estimand before choosing models: for each saved state/history and remaining horizon, evaluate success after executing a candidate chunk and then resuming the same frozen policy. Use simulator state restoration and explicitly controlled stochastic seeds. Do not call all terminal failure probabilities causal failure detection, and do not call a generic observation anomaly score an action critic.
+
+Use a small number of tasks with useful success/failure variation. Freeze the base policy and expensive representation. Train modest action-conditioned heads, an observation-only head, and simple action-distance/density controls. A visual reward without prospective action input is a retrospective oracle-style comparator unless a separate future generator is provided. Simulator-rendered lookahead should be marked as privileged information and budgeted separately.
+
+Primary outcome: whether selecting a scorer by held-out pooled rollout AUROC also selects one with high candidate utility on independent test episodes. Report within-state pairwise ranking, eventual success of the selected candidate, model-selection regret, and uncertainty clustered by source episode/state. Include random selection, the unmodified base candidate, and an oracle best-candidate ceiling. Plot different model/hyperparameter/data variants rather than searching for a single anecdotal reversal. Predefine validation/test rules to avoid selecting a “bad AUROC” story on the test set.
+
+Secondary outcome: compare matched branch collections with independent interventions under equal total simulator transitions and comparable perturbation magnitude/outcome labeling. Number of distinct source states and number of candidates per state are separate resources. A pairwise loss versus binary loss on exactly the same collected branches helps distinguish information from objective. Adding independent-state data at equal branch count alone is not a fair cost comparison if horizon lengths differ.
+
+Avoid conditioning the whole dataset on states where alternatives have different outcomes. Such informative states are useful for ranking analysis, but results should separately report the deployment distribution and informative subset; otherwise selection utility and sample efficiency may be overstated. Split by parent episodes/source states, never by branch rows. Include policy-sampled actions as well as controlled perturbations, since severe synthetic errors may make detectors look good without improving realistic choices.
+
+A successful class project could deliver a reproducible dataset-generation/evaluation protocol, one clear metric mismatch or a well-supported negative result, and a modest data-budget analysis. A publication-oriented extension needs multiple tasks, policies and independent training seeds, a robust practical model-selection recommendation, and a literature refresh. It should not promise a new foundation evaluator or publishability before the pilot.
+
+Recommended Zotero core set
+
+FIERCE; Robot Critics; CriticHack; PPGuide; RoboMonkey; V-GPS; Robometer; ReWiND.
+TACO and AHA are useful related records. GRAPE and ReDiffuser are background/secondary references.
+
+The JSON includes all author names, bibliographic URLs, honest read depths, input/score semantics, labels, matched-alternative details, metrics, exact section/table anchors, compute/code status, and annotations under 150 words. No Zotero records or proposal text were edited in this delegated stream.

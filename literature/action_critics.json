@@ -1,0 +1,576 @@
+{
+  "review_date": "2026-10-16",
+  "scope": "Action critics, rewards, candidate selection and branch supervision",
+  "method": "Primary arXiv/proceedings/project/repository sources. Five closest papers read through main text; five others read substantially or by targeted sections; GRAPE and ReDiffuser screened at stated depths. Search does not prove absence of prior work.",
+  "zotero_priority_legend": {
+    "1": "Core: eight records recommended for collection, subject to parent deduplication",
+    "2": "Useful related work",
+    "3": "Background / lower priority"
+  },
+  "papers": [
+    {
+      "key": "sudhakar2026robotcritics",
+      "title": "Robot Critics that Sweat the Small Stuff",
+      "authors": [
+        "Sruthi Sudhakar",
+        "Junbang Liang",
+        "Sreehari Rammohan",
+        "Pavel Tokmakov",
+        "Richard Zemel",
+        "Carl Vondrick"
+      ],
+      "date": "2026-06-19",
+      "venue": "arXiv preprint; venue not verified",
+      "arxiv": "2606.21572",
+      "doi": "10.48550/arXiv.2606.21572",
+      "url": "https://arxiv.org/abs/2606.21572",
+      "project_url": "https://robocritic.cs.columbia.edu/",
+      "code_url": "https://github.com/SruthiSudhakar/robocritic",
+      "read_depth": "Full main text; selected implementation appendix; official project and repository inspected",
+      "zotero_priority": 1,
+      "input_and_score": "Two observed or predicted terminal images plus task text; Qwen2.5-VL-7B predicts binary pairwise progress preference. Action conditioning enters through a video model, not the critic's raw command input.",
+      "matched_alternatives": "Training uses successful/failed rollouts from matched episode initial conditions; deployment ranks K=5 candidate chunks from one current observation. Simulator renders candidates in simulation.",
+      "labels": "Terminal success/failure; later frames in successful trajectories preferred; matched-time success frames preferred over failure frames.",
+      "metrics": "Pairwise accuracy, fine/coarse interval accuracy, closed-loop success, pushing mIoU.",
+      "finding": "Table 1 averages .936 pairwise accuracy versus .886 for success-only training; Table 3 simulation average .436→.495 over 18 tasks. Some tasks worsen.",
+      "anchors": [
+        "§3.1 Fig 2 matched-initial-condition pairs",
+        "§3.2 Eq 1 action ranking",
+        "§4 Tables 1–2 critic accuracy",
+        "§5 Table 3 policy success",
+        "§5.3 latency limitations"
+      ],
+      "compute_and_code": "Code repository exists and describes simulator lookahead ranking. Real video-model training/inference uses 8 A100 GPUs; five candidate videos take ~25 seconds, critic rankings ~1 second.",
+      "overlap": "Strong prior art for matched success/failure data, pairwise critic learning, same-state action candidate selection, and downstream evaluation. Distinction: intermediate-state branch eventual outcomes and systematic AUROC-based model-selection audit are not the paper's primary experiment.",
+      "annotation": "Learns fine-grained visual preferences from matched-initial-condition success/failure rollouts and temporal pairs (§3.1). At deployment, it ranks same-state candidate chunks using simulated or video-model future images (§3.2); Tables 1–3 report preference accuracy and closed-loop success. This already establishes matched outcome data and candidate selection. The proposed project can instead test whether rollout discrimination selects a useful prospective action scorer, while controlling future-information access. Full main text read; implementation inspected.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2606.21572",
+        "https://robocritic.cs.columbia.edu/",
+        "https://github.com/SruthiSudhakar/robocritic"
+      ]
+    },
+    {
+      "key": "tan2026fierce",
+      "title": "FIERCE: From Generalist Robot Policies to Fast Specialists via Progress-Failure Feedback",
+      "authors": [
+        "Runjia Tan",
+        "Yuang Tu",
+        "Yujie Yan",
+        "Lan Yu",
+        "Xuesong Tian",
+        "Chen Lv"
+      ],
+      "date": "2026-09-16",
+      "venue": "arXiv preprint",
+      "arxiv": "2609.18651",
+      "doi": "10.48550/arXiv.2609.18651",
+      "url": "https://arxiv.org/abs/2609.18651",
+      "code_url": "https://github.com/ar-mine/FIERCE",
+      "read_depth": "Full main text, tables, and repository availability checked",
+      "zotero_priority": 1,
+      "input_and_score": "Observed history/task/remaining time, proposed pre-execution action prefix, action-conditioned latent predictor and causal failure head. Risk is terminal failure under a named continuation policy.",
+      "matched_alternatives": "Explicit same-state simulator branches with matched continuation policy and remaining time; repeated success estimates supervise pairwise failure-logit ranking.",
+      "labels": "Progress/preference labels, action-aligned dynamics targets, verified terminal outcomes, branch ranking.",
+      "metrics": "Rollout maximum-score AUROC, midpoint prefix AUROC, balanced accuracy; success/learning AUC; latency.",
+      "finding": "Table I reports .822 rollout AUROC; authors explicitly state that discrimination/RL results do not establish alternative-action ranking. Single training seed limits conclusions.",
+      "anchors": [
+        "§III-A Eq 1 risk definition",
+        "§III-C Eq 5 same-state branch ranking",
+        "§IV-B distinction between AUROC and alternative-action ranking",
+        "§IV-A single-seed protocol",
+        "§V limitations"
+      ],
+      "compute_and_code": "Current linked repository has only README: implementation being prepared. Deployment measured on RTX5090/i9; this does not establish evaluator training cost.",
+      "overlap": "Exact branch-supervision concept already exists. A cost-controlled branch-data study and an independent action-ranking validation study remain plausible extensions, not first branch supervision.",
+      "cautions": [
+        "Abstract says released; conclusion says will release; repository currently prepared only.",
+        "Table III N80 values and text disagree (e.g. 185/147 versus 180/150); do not rely on fine-grained threshold costs."
+      ],
+      "annotation": "The closest conceptual precedent. §III-A defines action-conditioned terminal risk under a fixed continuation policy. §III-C, Eq. 5 explicitly supervises failure-logit ranking with same-state simulator branches, matched continuation and remaining time. However, §IV-B and §V say rollout discrimination and RL results do not establish alternative-action ranking. The project should treat branch supervision as prior art and independently evaluate its action-selection utility. Full main text read; linked repository currently contains a preparation README.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2609.18651",
+        "https://github.com/ar-mine/FIERCE"
+      ]
+    },
+    {
+      "key": "luo2026critichack",
+      "title": "CriticHack: Evaluating Visual Rewards Under Robot Policy Optimization",
+      "authors": [
+        "Jiaxuan Luo",
+        "Xingguo Xu",
+        "Shanshan Wang",
+        "Yuhan Zhou",
+        "Zhen Zhang"
+      ],
+      "date": "2026-10-01",
+      "venue": "arXiv preprint",
+      "arxiv": "2610.02527",
+      "doi": "10.48550/arXiv.2610.02527",
+      "url": "https://arxiv.org/abs/2610.02527",
+      "read_depth": "Full main text §§1–10 and reproducibility statement; not all appendices",
+      "zotero_priority": 1,
+      "input_and_score": "Frozen Robometer receives eight rollout frames and supplies terminal success probability; LIV uses final image/text cosine. These assess realized executions.",
+      "matched_alternatives": "Matched evaluation seeds and a constrained fixed bank of 24 diffusion-noise sequences; GRPO groups four executions sharing initial state. Full denoiser PPO also studied.",
+      "labels": "Independent simulator target success/wrong-object/other failure; verifier trained on development outcome labels.",
+      "metrics": "Changes in reward/success/wrong-object rate; pooled and subset AUROC; crossed-bootstrap intervals; tilt-model outcome correlations.",
+      "finding": "§5.3 reports aggregate AUROC .813 versus success/wrong-object .372. In five supervised-initialization trainings, reward optimization raises both success and wrong-object failure (Table 1).",
+      "anchors": [
+        "§4.2 constrained selectors",
+        "§4.3 uncertainty",
+        "§5.3 Fig 3 and Eq 3 AUROC decomposition",
+        "§6 Eq 4 tilt model",
+        "§7 verifier-only control",
+        "§9 scope"
+      ],
+      "compute_and_code": "Main protocol fine-tunes 251.7M denoiser parameters for 5,040 episodes/run. Reproducibility statement mentions CPU artifact; public repository not located in this search.",
+      "overlap": "Direct prior evidence that aggregate discrimination hides decision-relevant misranking. Distinct proposed audit could isolate frozen-policy one-decision ranking without policy optimization and quantify validation selection regret.",
+      "annotation": "Tests robot visual rewards during policy optimization. §5.3/Fig. 3 contrasts pooled AUROC .813 with .372 for success versus wrong-object failures; Table 1 shows reward optimization can increase both true success and semantic failure. This rules out broad novelty claims that high reward-model discrimination guarantees control utility. A narrower audit of model selection by rollout AUROC versus within-state candidate utility remains distinguishable. Full main text read; only two task families constrain generality.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2610.02527"
+      ]
+    },
+    {
+      "key": "wang2026ppguide",
+      "title": "PPGuide: Steering Diffusion Policies with Performance Predictive Guidance",
+      "authors": [
+        "Zixing Wang",
+        "Devesh K. Jha",
+        "Ahmed H. Qureshi",
+        "Diego Romeres"
+      ],
+      "date": "2026-03-11",
+      "venue": "ICRA 2026 (verified by MERL publication page)",
+      "arxiv": "2603.10980",
+      "doi": "10.48550/arXiv.2603.10980",
+      "url": "https://arxiv.org/abs/2603.10980",
+      "publication_url": "https://www.merl.com/publications/TR2026-066",
+      "read_depth": "Full main text including methods, results, and limitations",
+      "zotero_priority": 1,
+      "input_and_score": "Observation history plus action chunk; MIL labels chunks as success-relevant/failure-relevant/irrelevant; separate lightweight three-class predictor provides action gradients.",
+      "matched_alternatives": "No paired same-state outcome labels. Frozen diffusion denoising is modified by classifier gradients rather than discrete best-of-K ranking.",
+      "labels": "Terminal success/failure on natural rollouts from five policy checkpoints; attention-threshold pseudo-labels.",
+      "metrics": "Closed-loop task success on Robomimic/MimicGen; guidance-strength and relevance-threshold ablations.",
+      "finding": "Table II Square 500/550-epoch policies improve 62/58%→72/66%; Table III includes a Transport decrease at epoch1500, so improvements are not universal.",
+      "anchors": [
+        "§III-A MIL",
+        "§III-B pseudo-labeling",
+        "§III-C guidance",
+        "§IV-A checkpoint splits",
+        "Tables II–III",
+        "§V spurious correlation limits"
+      ],
+      "compute_and_code": "Lightweight MLP-style classifier makes a practical adaptation candidate. Hardware/training times and an official code link were not found in the read paper or MERL page.",
+      "overlap": "Very close natural-rollout action-conditioned scorer, trained on terminal outcomes, used to improve frozen policies. Prospective causal validity of attention labels is not established. Strong baseline inspiration for the proposed audit.",
+      "annotation": "A practical action-conditioned classifier guides a frozen diffusion policy. §§III-A–C use terminal success/failure rollout bags, attention-based multiple-instance learning, and success/failure/irrelevant region labels to train a performance predictor; its action gradients guide denoising. Tables II–III evaluate closed-loop success, including some regressions. This supports a small classifier baseline but does not supply matched-branch supervision or establish causal error onset. Full main text read; ICRA 2026 venue verified by MERL.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2603.10980"
+      ]
+    },
+    {
+      "key": "kwok2025robomonkey",
+      "title": "RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models",
+      "authors": [
+        "Jacky Kwok",
+        "Christopher Agia",
+        "Rohan Sinha",
+        "Matt Foutter",
+        "Shulu Li",
+        "Ion Stoica",
+        "Azalia Mirhoseini",
+        "Marco Pavone"
+      ],
+      "date": "2025-06-21",
+      "venue": "CoRL 2025; PMLR 305:3200–3217",
+      "arxiv": "2506.17811",
+      "doi": "10.48550/arXiv.2506.17811",
+      "url": "https://proceedings.mlr.press/v305/kwok25a.html",
+      "project_url": "https://robomonkey-vla.github.io/",
+      "code_url": "https://github.com/robomonkey-vla/RoboMonkey",
+      "read_depth": "Full main methods/results/discussion; implementation details; official proceedings and repository",
+      "zotero_priority": 1,
+      "input_and_score": "LLaVA-7B-derived verifier receives state image, task text and candidate low-level action; scalar score ranks candidates.",
+      "matched_alternatives": "Yes: several action candidates generated for identical expert state/task; labels are action RMSE, not executed branch outcomes.",
+      "labels": "Synthetic pairwise preferences and margins from distance to recorded expert action.",
+      "metrics": "Action error versus sample count, verifier accuracy, closed-loop success, latency, dataset scaling.",
+      "finding": "Shows practical best-of-K verification can improve VLAs; not evidence that distance-to-demonstration is equivalent to eventual success.",
+      "anchors": [
+        "§3 scaling analysis",
+        "§4.2 synthetic preferences",
+        "§4.3 Bradley-Terry loss",
+        "§5.1 compute",
+        "§5.5 dataset scaling",
+        "§6 limitations"
+      ],
+      "compute_and_code": "20M comparisons; training on 8 H100 GPUs. Deployment ~1.5Hz, 28GB memory on one H100. Public code/models/data and serving engine linked.",
+      "overlap": "Same-state action verification and synthetic preferences established. An outcome-labeled audit can test where imitation-distance ranking disagrees with frozen-continuation outcomes.",
+      "cautions": [
+        "ArXiv/project text reports 9 percentage-point ID gain; proceedings abstract says 8. Avoid mixing versions."
+      ],
+      "annotation": "Scales candidate sampling and verification for frozen VLAs. §4.2 trains a state/instruction/action scorer with same-state candidate pairs labeled by distance to expert actions, then ranks expanded action candidates (§4.3). §5.5 studies sampling/verifier scaling and reports significant inference/training expense. Candidate verification itself is established; actual continuation outcomes instead of imitation-distance labels are the useful distinction. Full methods/results read; CoRL 2025 proceedings and code verified.",
+      "primary_sources": [
+        "https://proceedings.mlr.press/v305/kwok25a.html",
+        "https://robomonkey-vla.github.io/",
+        "https://github.com/robomonkey-vla/RoboMonkey"
+      ]
+    },
+    {
+      "key": "nakamoto2025vgps",
+      "title": "Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance",
+      "authors": [
+        "Mitsuhiko Nakamoto",
+        "Oier Mees",
+        "Aviral Kumar",
+        "Sergey Levine"
+      ],
+      "date": "2024-10-17",
+      "venue": "CoRL 2024 event; PMLR 270:4996–5013 published 2025",
+      "arxiv": "2410.13816",
+      "doi": "10.48550/arXiv.2410.13816",
+      "url": "https://proceedings.mlr.press/v270/nakamoto25a.html",
+      "project_url": "https://nakamotoo.github.io/V-GPS/",
+      "read_depth": "Full-text introduction, related work, methods §§3–5, primary result summary; not full appendices",
+      "zotero_priority": 1,
+      "input_and_score": "Language-conditioned Q(s,a,l), ResNet34+FiLM/MUSE; estimates discounted return using offline RL.",
+      "matched_alternatives": "Ranks multiple sampled low-level actions at the same current observation; no matched executed branch-supervision requirement.",
+      "labels": "Offline robot demonstrations; last three transitions labeled task completion, shifted binary rewards; Cal-QL (and IQL ablation).",
+      "metrics": "Closed-loop success across 12 tasks and five policies; policy/value and sampling ablations.",
+      "finding": "Demonstrates modular black-box policy steering using one value function across several policies/platforms.",
+      "anchors": [
+        "§5.1 reward labels and Cal-QL",
+        "§5.2 Eq 2 and Algorithm 1 reranking",
+        "§6 evaluation"
+      ],
+      "compute_and_code": "Official project links code; training uses A100s (exact count not extracted). Heavier cross-embodiment pretraining is unnecessary for a task-specific small baseline.",
+      "overlap": "Action-conditioned ranking is ordinary value guidance. Proposed failure-risk scorer is a finite-horizon policy-conditional value estimator; explain this relationship explicitly.",
+      "annotation": "Learns an offline task-conditioned Q-function and uses it to rank samples from frozen robotic generalists (§§5.1–5.2, Algorithm 1). Its training relies on sparse demonstration-derived rewards and offline RL, and evaluation measures downstream robot success. This is necessary value-guidance prior: action-conditioned failure risk under a fixed continuation is closely related to a finite-horizon value function. Main methods and results summary read; CoRL 2024 paper published in PMLR in 2025.",
+      "primary_sources": [
+        "https://proceedings.mlr.press/v270/nakamoto25a.html",
+        "https://nakamotoo.github.io/V-GPS/"
+      ]
+    },
+    {
+      "key": "liang2026robometer",
+      "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+      "authors": [
+        "Anthony Liang",
+        "Yigit Korkmaz",
+        "Jiahui Zhang",
+        "Minyoung Hwang",
+        "Abrar Anwar",
+        "Sidhant Kaushik",
+        "Aditya Shah",
+        "Alex S. Huang",
+        "Luke Zettlemoyer",
+        "Dieter Fox",
+        "Yu Xiang",
+        "Anqi Li",
+        "Andreea Bobu",
+        "Abhishek Gupta",
+        "Stephen Tu",
+        "Erdem Biyik",
+        "Jesse Zhang"
+      ],
+      "date": "2026-03-02",
+      "venue": "RSS 2026 (official project page)",
+      "arxiv": "2603.02115",
+      "doi": "10.48550/arXiv.2603.02115",
+      "url": "https://arxiv.org/abs/2603.02115",
+      "project_url": "https://robometer.github.io/",
+      "code_url": "https://github.com/robometer/robometer",
+      "read_depth": "Full-text methods, main reward and learning experiments, computational appendix B-3",
+      "zotero_priority": 1,
+      "input_and_score": "Qwen3-VL-4B consumes language and one/two eight-frame trajectories; progress, success and pairwise preference heads. No proposed command input.",
+      "matched_alternatives": "Same-task trajectories, not generally identical physical-state branches.",
+      "labels": "Expert linear progress, success labels, differing-expertise pairs, instruction negatives, rewound-video preferences.",
+      "metrics": "VOC Pearson r, Kendall tau-a, success-failure separation, success/learning efficiency, failure detection.",
+      "finding": "Table III compares progress-only/preferences/failure-data; Fig5 connects these to RL. Table I gives OOD tau .64; prose elsewhere says .66, so use table.",
+      "anchors": [
+        "§III-B/C input and losses",
+        "§III-D pair construction",
+        "Table III/Fig 5 ablations",
+        "§IV-Q3 applications",
+        "Appendix B-3 compute"
+      ],
+      "compute_and_code": "4 H200 GPUs, ~2 days for 6.5k steps; domain LoRA possible on one GPU. Code and model links available; RBM-1M data link marked Coming Soon on project page.",
+      "overlap": "Failure data and trajectory preferences are established. Observation-only rewards cannot directly rank unexecuted candidates sharing identical history without a dynamics model or lookahead.",
+      "annotation": "Scales observed-trajectory reward learning with progress, success, and comparison supervision (§III). Table III and Fig. 5 ablate reward ingredients and evaluate policy learning. The model consumes observed video, so a prospective candidate-selection comparison requires a separate dynamics/lookahead mechanism. Appendix B-3 reports four H200 GPUs for roughly two days; reproducing full pretraining is unnecessary for this class project. Methods, main experiments, and compute appendix read; RSS 2026 project and code verified.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2603.02115",
+        "https://robometer.github.io/",
+        "https://github.com/robometer/robometer"
+      ]
+    },
+    {
+      "key": "zhang2025rewind",
+      "title": "ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations",
+      "authors": [
+        "Jiahui Zhang",
+        "Yusen Luo",
+        "Abrar Anwar",
+        "Sumedh Anand Sontakke",
+        "Joseph J Lim",
+        "Jesse Thomason",
+        "Erdem Biyik",
+        "Jesse Zhang"
+      ],
+      "date": "2025-05-16",
+      "venue": "CoRL 2025; PMLR305:460–488; oral",
+      "arxiv": "2505.10911",
+      "doi": "10.48550/arXiv.2505.10911",
+      "url": "https://proceedings.mlr.press/v305/zhang25a.html",
+      "project_url": "https://rewind-reward.github.io/",
+      "read_depth": "Full main methods/results through §4.4; selected appendix details",
+      "zotero_priority": 1,
+      "input_and_score": "Language and observed video prefix; frozen DINOv2/MiniLM plus small causal aggregator predicts progress.",
+      "matched_alternatives": "No prospective candidate action input or physical branch pairs; augmented reversals and mismatched instructions.",
+      "labels": "Successful-demo time progress, video rewind, mismatched-task zero reward; online policy learning also uses independent success bonus.",
+      "metrics": "Demo/time correlation, failure/near-success/success ranking, robustness, online policy success.",
+      "finding": "Tables2–3 full positional embeddings improve unseen-demo correlation (.79→.85) but lower rollout ranking (.82→.71) and policy success. This is direct metric-mismatch precedent.",
+      "anchors": [
+        "§3.1.1 rewinding",
+        "§3.1.2 positional shortcut",
+        "§3.2 success bonus",
+        "§4.1 Table1",
+        "§4.3 Tables2–3"
+      ],
+      "compute_and_code": "Code linked at official project. Reward training reported 2k MetaWorld/10k real-world steps; frozen encoders make local adaptation lighter than VLM pretraining.",
+      "overlap": "Cannot claim first demonstration that an offline reward metric disagrees with control. Exact failure-AUROC versus within-state outcome-choice comparison remains narrower.",
+      "cautions": [
+        "Table3 full-PE policy success ratio is .69; prose says 21% inferior. Use qualitative trend or table ratio without deriving an unsupported reconciled number."
+      ],
+      "annotation": "Learns a compact language-conditioned reward from demonstration progress, rewinds and task negatives. §4.3, Tables 2–3 provide a useful prior counterexample: full positional embeddings improve unseen-demonstration alignment but degrade rollout ranking and policy success. Therefore the generic reward-metric/control mismatch is already known. Its observed-prefix scorer is not inherently action-conditioned. Main methods/results read; CoRL 2025 Oral verified. Table and prose differ on the exact percentage drop, so avoid that percentage.",
+      "primary_sources": [
+        "https://proceedings.mlr.press/v305/zhang25a.html",
+        "https://rewind-reward.github.io/"
+      ]
+    },
+    {
+      "key": "duan2025aha",
+      "title": "AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation",
+      "authors": [
+        "Jiafei Duan",
+        "Wilbert Pumacay",
+        "Nishanth Kumar",
+        "Yi Ru Wang",
+        "Shulin Tian",
+        "Wentao Yuan",
+        "Ranjay Krishna",
+        "Dieter Fox",
+        "Ajay Mandlekar",
+        "Yijie Guo"
+      ],
+      "date": "2024-10-01",
+      "venue": "ICLR 2025",
+      "arxiv": "2410.00371",
+      "doi": "10.48550/arXiv.2410.00371",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/70a06501001e1820fd1eb9ee821302d2-Abstract-Conference.html",
+      "project_url": "https://aha-vlm.github.io/",
+      "read_depth": "Full-text taxonomy, data generation and model sections; official abstract/results summary",
+      "zotero_priority": 2,
+      "input_and_score": "Task/subtask text plus temporally ordered visual keyframes; generates failure yes/no and natural-language explanation.",
+      "matched_alternatives": "Perturbs expert demonstration keyframes, not a fixed-continuation outcome-ranking benchmark.",
+      "labels": "Procedural FailGen taxonomy: no grasp, slip, translation, rotation/no rotation, wrong sequence/object; 49k failure QA examples.",
+      "metrics": "Failure/reasoning benchmark metrics and downstream task success.",
+      "finding": "Simulator perturbation data supports failure reasoning and feedback applications beyond binary alarms.",
+      "anchors": [
+        "§3.1 taxonomy",
+        "§3.2 FailGen",
+        "§4 input/instruction tuning",
+        "§5.3 downstream applications"
+      ],
+      "compute_and_code": "Open-source model/project announced; 13B VLM fine-tuning substantially beyond lightweight detector scope. Hardware not extracted.",
+      "overlap": "Translation/rotation/gripper timing interventions are established data-generation ideas. Distinction must be controlled counterfactual evaluation/data efficiency, not new perturbation taxonomy.",
+      "annotation": "Builds a robot failure VLM using FailGen's deliberate perturbations of expert rollouts. §3 lists grasp, slip, translation, rotation, ordering, and object errors; §3.2 describes automatically generated failure QA. The model reasons over observed keyframes and task text, rather than prospectively ranking arbitrary action chunks. This is strong prior for synthetic failure taxonomies and automatic failure labels. Taxonomy/data/model sections read; ICLR 2025 venue verified.",
+      "primary_sources": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/70a06501001e1820fd1eb9ee821302d2-Abstract-Conference.html",
+        "https://aha-vlm.github.io/"
+      ]
+    },
+    {
+      "key": "zhang2024grape",
+      "title": "GRAPE: Generalizing Robot Policy via Preference Alignment",
+      "authors": [
+        "Zijian Zhang",
+        "Kaiyuan Zheng",
+        "Zhaorun Chen",
+        "Joel Jang",
+        "Yi Li",
+        "Siwei Han",
+        "Chaoqi Wang",
+        "Mingyu Ding",
+        "Dieter Fox",
+        "Huaxiu Yao"
+      ],
+      "date": "2024-11-28",
+      "venue": "ArXiv v2 verified; matching ICRA2026 program title found, final metadata should be rechecked before conference attribution",
+      "arxiv": "2411.19309",
+      "doi": "10.48550/arXiv.2411.19309",
+      "url": "https://arxiv.org/abs/2411.19309",
+      "project_url": "https://grape-vla.github.io/",
+      "read_depth": "Full-text §2.1–2.2 and results §3.6; project page",
+      "zotero_priority": 3,
+      "input_and_score": "Trajectory-wise preference optimization of VLA; generated stage/keypoint constraints score realized trajectories for task/safety/efficiency alignment.",
+      "matched_alternatives": "§2.2 defines chosen/rejected trajectories starting from same initial state; not an intermediate one-chunk continuation audit.",
+      "labels": "Generated costs plus self reward and success-related preference generation; updates policy itself.",
+      "metrics": "Success, collision rate and rollout length; generalization conditions.",
+      "finding": "Trajectory-level preferred/rejected supervision and custom alignment objectives are established.",
+      "anchors": [
+        "§2.2 Eqs4–6 same-initial-state TPO",
+        "§3.6 Table2 objective tradeoffs"
+      ],
+      "compute_and_code": "Project provides model/code links; exact compute not extracted.",
+      "overlap": "Paired trajectories alone are not new. Useful contrast with keeping policy frozen and using physically measured outcome labels.",
+      "cautions": [
+        "Do not conflate with another GRAPE expansion in aiming-lab repository. Official project author BibTeX omits Siwei Han present in arXiv v2; use selected-version metadata."
+      ],
+      "annotation": "Uses trajectory preference optimization to improve a VLA. §2.2, Eqs. 4–6 formulate chosen/rejected rollouts from the same initial state, with preferences derived from safety, efficiency and success; §3.6 evaluates these criteria. Same-initial-state preference data is prior art. It differs from ranking one intermediate-state intervention with a fixed continuation because its training updates the policy. Methods and selected results read; final venue left unverified to avoid title-collision errors.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2411.19309",
+        "https://grape-vla.github.io/"
+      ]
+    },
+    {
+      "key": "yang2025taco",
+      "title": "Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach",
+      "authors": [
+        "Siyuan Yang",
+        "Yang Zhang",
+        "Haoran He",
+        "Ling Pan",
+        "Xiu Li",
+        "Chenjia Bai",
+        "Xuelong Li"
+      ],
+      "date": "2025-12-02",
+      "venue": "arXiv preprint; final venue not verified",
+      "arxiv": "2512.02834",
+      "doi": "10.48550/arXiv.2512.02834",
+      "url": "https://arxiv.org/abs/2512.02834",
+      "project_url": "https://vla-anti-exploration.github.io/",
+      "code_url": "https://github.com/breez3young/TACO/",
+      "read_depth": "Full-text introduction/related work, §§4.1–4.3, §5.1/5.3, algorithms and compute/CFN-vs-RND appendices",
+      "zotero_priority": 2,
+      "input_and_score": "Internal VLA hidden representation encoding observation, instruction and proposed action chunk; lightweight Coin Flipping Network outputs a pseudo-count estimate. Select highest-count candidate.",
+      "matched_alternatives": "Samples M candidate chunks from one observation with different diffusion/flow noise; Fig. 3 compares 100 same-observation candidates.",
+      "labels": "Successful demonstration support. For each demonstration action, search 50 noisy inputs for the prediction closest to the expert command and use its hidden representation; train CFN with random coin labels. No branch-outcome supervision.",
+      "metrics": "Closed-loop success; candidate error against demonstration action; feature/CFN/RND/regression ablations; latency and candidate-count scaling.",
+      "finding": "Demonstrates action filtering across four simulation benchmarks and real dual-arm experiments. Table 5 tests direct action-error regression and feature choices; Appendix F/Table 7 compares RND and CFN with identical features. Improvements vary by task.",
+      "anchors": [
+        "§4.1 Eq 5 density-to-success assumption",
+        "§4.2 high-fidelity feature search",
+        "Fig 3 pseudo-count versus candidate action error",
+        "§5.3 Table 5 verifier ablations",
+        "Appendix F Table 7 CFN versus RND",
+        "§6 limitations",
+        "Appendix D training details"
+      ],
+      "compute_and_code": "Official code repository linked. Example policy fine-tuning uses one H100 for RoboTwin (30k steps) or RoboTwin2 (10k steps), eight H100 for Simpler; CFN is a three-layer MLP trained for 16 epochs. Real inference on RTX4090. Not all experiments fit a single 16-hour allocation.",
+      "overlap": "Strong prior art for frozen-VLA candidate selection with lightweight verifier. Density proxy is not a measured eventual success probability. Limitation: arbitrary externally perturbed actions may lack corresponding VLA internal features.",
+      "cautions": [
+        "Eq 5 assumes successful-demonstration density tracks success; this is a modeling assumption, not a generally established fact."
+      ],
+      "annotation": "Ranks same-observation VLA action samples with a lightweight pseudo-count verifier derived from successful demonstrations (§4). Fig. 3 relates scores to expert-action distance; §5.3/Table 5 and Appendix F/Table 7 compare regression, feature choices, and RND. This is close test-time selection prior, but density is a success proxy rather than measured branch outcome. Its §6 limitation concerns arbitrary actions lacking VLA internal features. Methods and key ablations/compute appendices read.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2512.02834",
+        "https://vla-anti-exploration.github.io/",
+        "https://github.com/breez3young/TACO/"
+      ]
+    },
+    {
+      "key": "he2024rediffuser",
+      "title": "ReDiffuser: Reliable Decision-Making Using a Diffuser with Confidence Estimation",
+      "authors": [
+        "Nantian He",
+        "Shaohui Li",
+        "Zhi Li",
+        "Yu Liu",
+        "You He"
+      ],
+      "date": "2024-07-21",
+      "venue": "ICML 2024, Proceedings of Machine Learning Research 235:17921–17933",
+      "url": "https://proceedings.mlr.press/v235/he24e.html",
+      "code_url": "https://github.com/he-nantian/ReDiffuser",
+      "read_depth": "Official proceedings abstract/metadata and official repository README only. Full PDF retrieval failed; no full-text claim.",
+      "zotero_priority": 3,
+      "input_and_score": "Random Network Distillation confidence function evaluates sampled diffusion decisions; exact input details not verified from full text.",
+      "matched_alternatives": "Confidence modifies diffusion planning/sampling; abstract describes adaptive-horizon and value-embedded planning. Same-state branch-outcome experiments not verified.",
+      "labels": "RND-based confidence; exact dataset/target construction not verified beyond abstract and repository.",
+      "metrics": "Offline-RL benchmark performance according to abstract; exact metric and ablation values not audited.",
+      "finding": "Established confidence-guided diffusion planning prior; avoid quantitative claims without full text.",
+      "anchors": [
+        "PMLR abstract",
+        "Official repository README"
+      ],
+      "compute_and_code": "Public repository has kuka, locomotion and maze2d implementations plus dataset/checkpoint links. Training hardware not verified.",
+      "overlap": "Background for confidence-guided sampling and anti-exploration; not evidence that terminal failure labels or branch pairing are new.",
+      "annotation": "ICML 2024 precedent for confidence-guided diffusion decisions: its RND confidence function supports adaptive-horizon and value-embedded planning. Official proceedings metadata and the authors' repository were inspected. Full PDF retrieval failed, so exact architecture, matched-state protocol, ablation values and compute were not audited. Include as background to confidence-based candidate selection, not as evidence of branch-outcome supervision.",
+      "primary_sources": [
+        "https://proceedings.mlr.press/v235/he24e.html",
+        "https://github.com/he-nantian/ReDiffuser"
+      ]
+    }
+  ],
+  "background_screened": [
+    {
+      "key": "li2025qchunking",
+      "title": "Reinforcement Learning with Action Chunking",
+      "authors": [
+        "Qiyang Li",
+        "Zhiyuan Zhou",
+        "Sergey Levine"
+      ],
+      "date": "2025-07-10",
+      "venue": "NeurIPS 2025",
+      "arxiv": "2507.07969",
+      "doi": "10.52202/085713-1856",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/50348e8f9aef984abe0ea1ec2a326f78-Abstract-Conference.html",
+      "read_depth": "Full-text related work, background, §4 critic derivation, compute appendix excerpt; official proceedings",
+      "zotero_priority": 3,
+      "input_and_score": "Q(state,action chunk) estimates discounted return; flow-based actor and critic both work in chunk space.",
+      "matched_alternatives": "Action chunks optimized/selected through RL, not paired Monte Carlo branches as primary supervision.",
+      "labels": "Offline/online rewards and chunked TD backup.",
+      "metrics": "Offline/online return and success, sample efficiency, long-horizon benchmarks.",
+      "finding": "Chunk-conditioned critics and chunk-duration-aware discounting are established; fixed continuation Monte Carlo risk is a related but different target.",
+      "anchors": [
+        "§4.1 Eq4 chunked critic/TD loss",
+        "§4.2 behavior constraints",
+        "Compute resources appendix"
+      ],
+      "compute_and_code": "Reported 4–7h per complete experiment on RTX-A5000; broad paper reproduction thousands GPU hours. Exact repository not inspected.",
+      "overlap": "Use to avoid claiming action-chunk outcome prediction itself as novel and to formalize the fixed-policy evaluation target."
+    },
+    {
+      "key": "sontakke2023roboclip",
+      "title": "RoboCLIP: One Demonstration is Enough to Learn Robot Policies",
+      "authors": [
+        "Sumedh A Sontakke",
+        "Jesse Zhang",
+        "Sébastien M. R. Arnold",
+        "Karl Pertsch",
+        "Erdem Bıyık",
+        "Dorsa Sadigh",
+        "Chelsea Finn",
+        "Laurent Itti"
+      ],
+      "date": "2023-10-11",
+      "venue": "NeurIPS 2023",
+      "arxiv": "2310.07899",
+      "doi": "10.48550/arXiv.2310.07899",
+      "url": "https://arxiv.org/abs/2310.07899",
+      "publication_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/ae54ce310476218f26dd48c1626d5187-Paper-Conference.pdf",
+      "read_depth": "Abstract and official-paper method excerpt only; screening, not deep read",
+      "zotero_priority": 3,
+      "input_and_score": "Frozen S3D video/language embeddings; terminal similarity to one text/video task descriptor.",
+      "matched_alternatives": "No same-state action alternatives; scores completed rollouts.",
+      "labels": "Pretrained video/text semantics; one task descriptor; online PPO uses similarity reward.",
+      "metrics": "Downstream policy performance from video/text instructions.",
+      "finding": "Foundational example of learned visual semantics used as robot rewards with no reward-model fine-tuning.",
+      "anchors": [
+        "§3 terminal reward definition",
+        "§4 experiments"
+      ],
+      "compute_and_code": "Pretrained reward encoder; policy still trained online. Repository not checked.",
+      "overlap": "Useful historical background; not a direct prospective action-risk baseline."
+    }
+  ]
+}

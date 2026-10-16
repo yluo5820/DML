@@ -1,0 +1,29 @@
+{
+  "profile_status": "scheduler settings inherited; DML remote checkout not yet validated",
+  "verification_notes": "Scheduler settings were verified by the VLM project on 2026-09-24 (audit job 5920012). Reused here at the user's request on 2026-10-16. The latest connection attempt timed out; this DML directory and environment have not been created or checked remotely.",
+  "source_profile": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice-profile.json",
+  "ssh_alias": "ice-login",
+  "login_hostname": "login-ice.pace.gatech.edu",
+  "login_username": "yluo432",
+  "account": "coc",
+  "partition": "ice-gpu",
+  "qos": "coc-ice",
+  "gpu_request": {"flag": "--gres", "value": "gpu:h200:1"},
+  "gpu_count": 1,
+  "cpus": 2,
+  "memory_gib": 16,
+  "time": "00:20:00",
+  "project_path": "/storage/ice1/9/8/yluo432/dml-pilot",
+  "environment_path": "/storage/ice1/9/8/yluo432/dml-pilot/.venv-robot",
+  "cache_path": "/storage/ice1/9/8/yluo432/dml-pilot/.cache",
+  "python_versions": ["3.11", "3.10"],
+  "torch_version": "2.5.1",
+  "torchvision_version": "0.20.1",
+  "default_torch_flavor": "cpu",
+  "modules": [],
+  "scheduler_limits": {
+    "max_wall_seconds": 57600,
+    "max_gpu_minutes": 960,
+    "max_cpu_minutes": 30720
+  }
+}

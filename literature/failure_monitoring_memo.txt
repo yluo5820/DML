@@ -1,0 +1,78 @@
+ROBOT FAILURE MONITORING: EVIDENCE MEMO
+Review cutoff: 16 October 2026
+Companion: failure_monitoring.json, with verified metadata, links, reading depth, annotations and precise section/table anchors.
+
+Scope and coverage
+
+This stream searched primary papers and official sources, traced citations and inspected 12 relevant works. Ten unique records are in the companion JSON; Foresight and ContactGuard are deliberately left in the root reviewer's monitoring_context.json to avoid duplicate imports. Main methods/evaluation/limitations were read for ten papers including those two. Farid et al. and the original RND paper were screened at abstract/metadata depth. The search is substantial but not exhaustive; absence in this set cannot establish originality.
+
+Main conclusion for the proposal
+
+The project's strongest possible contribution is an evaluation and model-selection question: do natural-rollout failure metrics reliably identify scores that choose useful actions at the same state? It cannot be positioned as the first action-conditioned monitor, the first use of a monitor for action selection, or the first evaluation of monitoring's downstream utility. ReAP, Foresight and ContactGuard already condition on proposed actions. Hide-and-Seek explicitly evaluates candidate selection in Appendix C.4/Table 12. SIRIUS runtime monitoring and Diff-DAgger evaluate assistance or learning outcomes. Those are substantive precedents, not peripheral related work.
+
+The narrow distinction remains worth testing: a fixed-state intervention bank gives grounded outcomes for multiple candidate chunks and can compare a collection of detector designs against both observational and conditional criteria. None of the monitoring experiments inspected here provides that entire multi-detector audit. That is a scoped observation about reviewed evidence, not a novelty guarantee. The root's action-critic stream is essential because critics and world-model evaluations may overlap even more directly.
+
+Distinguish three questions
+
+1. Does a score predict that a naturally sampled episode will eventually fail?
+2. Does the score react when the proposed action changes at a fixed state?
+3. Does the change correctly rank actions by their eventual outcomes from that state?
+
+These statements are progressively stronger. A score can identify difficult states while providing no useful within-state ordering. An action-sensitive score can simply penalize distance from the nominal chunk, even when an equally distant alternative succeeds. A score can rank useful alternatives yet be poorly calibrated across different states. Reporting each question separately avoids conflating discrimination, sensitivity, calibration and control.
+
+Information interfaces must govern fair comparisons
+
+Use four explicit categories: observation/history-only scores; policy-distribution scores; policy-internal action-feature scores; and scores accepting an arbitrary observation/action pair. STAC and FIPER's entropy statistic belong to the second category. SAFE and Hide-and-Seek use policy-internal features. Joint state-action RND in FAIL-Detect and diffusion loss in Diff-DAgger provide straightforward candidate interfaces. ReAP and latent world-model approaches explicitly accept candidate chunks.
+
+Observation-only and distribution-level monitors are useful negative controls, but making them tie on every candidate is not a meaningful competitive defeat. The main hypothesis should compare genuinely candidate-sensitive methods, with access differences documented. If a monitor's feature extraction cannot represent a perturbed chunk, it cannot be evaluated on that chunk without an adaptation. Label adaptations honestly: for example, a small history/action MLP is a SAFE-inspired baseline, not a faithful SAFE reproduction.
+
+Grounding the counterfactual test
+
+The crucial evidence contrast is ReAP Appendix D.2/Figure 6 and ContactGuard Section 4.3/Table 3: their fixed-observation action changes measure score sensitivity. The proposed benchmark should execute each candidate from a restored simulator state and record its outcome under a fixed continuation policy. Define the estimand explicitly: success probability after the candidate chunk followed by that continuation policy, within a fixed remaining horizon. It is neither intrinsic action quality nor a universal safety guarantee.
+
+Validate snapshot restoration before collecting the bank: hidden simulator state, actuator/controller state, policy history, task counters, RNG and observation history can matter. Run paired continuations with common random numbers where useful, and retain repeated rollouts when dynamics or the continuation policy are stochastic. A single deterministic branch is an outcome sample, not an estimated probability. Avoid privileging whichever candidate was originally executed in the source episode.
+
+Candidate generation should include nominal samples, plausible policy samples and controlled perturbations. Equal-magnitude perturbations, direction changes and gripper-timing changes help reveal a shortcut that simply detects perturbation size. Ensure that at least some states contain meaningful success/failure variation; report how often all candidates share an outcome. Separate candidate ranking among mixed-outcome states from success over the full sampled state distribution. Do not select test states using the detector being evaluated.
+
+Metrics and model selection
+
+Measure natural-rollout AUROC with its aggregation rule stated, plus a timeliness metric and false-alarm behavior. Do not compare maximum-over-time AUROC as though it were an early warning measure. A cumulative statistic can exploit episode duration; evaluate fixed observation prefixes and remaining horizons, and use common episode time limits. Missed detections and conditional-on-detection warning times must be distinguished because excluding misses can reward an overly conservative detector.
+
+For the branch bank, report pairwise correctness on unequal-outcome pairs, tie frequency and tie policy, within-state rank association where defined, selected-action success, regret relative to the best candidate, and improvement over nominal/random selection. Bootstrap states or source episodes, not individual highly correlated candidate pairs. Use common candidate banks and decision budgets across scorers. Candidate-count sensitivity matters because best-of-many selection can amplify score errors.
+
+Make the model-selection claim falsifiable. Select a model or hyperparameter using only a natural-rollout validation metric; independently evaluate its branch-selection utility. Compare with a branch-validation selector under an explicitly counted annotation budget. Include enough model variation that a correlation across methods is meaningful, but do not inflate sample size by treating many checkpoints of one model as independent methods. Confidence intervals should reflect both state sampling and training-seed variation.
+
+Paired supervision versus independent labels
+
+Fix architecture, features, optimizer and transition/label budget before comparing training regimes. Pairing, state coverage and pairwise loss are separate factors. A useful factorial comparison separates: independently sampled state/action examples with pointwise loss; clustered same-state examples with pointwise loss; and the same clustered examples with pairwise or mixed loss. Otherwise a claimed pairing benefit might actually be better coverage of difficult states, more useful negative examples, or extra simulator transitions. Keep evaluation branches disjoint at the episode/state-family level. Report collection costs as well as label counts, because matched branches can share reset costs but consume different continuation budgets.
+
+Feasible baseline set for a two-month class project
+
+Start with one frozen diffusion policy family and two simulation tasks already supported by an existing codebase, such as robomimic Can and Square if the available pretrained policy and failure rate are suitable. Use a small action-conditioned outcome predictor, joint observation/action RND, and expected diffusion loss as the main candidate-capable scores. Include nominal-distance and random/nominal selection controls, plus an observation-only predictor as a diagnostic control. Add a compact learned forward model only after the branching evaluation is trustworthy. Large VLA/JEPA replications, human intervention loops and many policy families can remain optional extensions.
+
+The H200 allocation is compatible with batched feature extraction and small predictor training, but simulation/branch collection and repeated action scoring may dominate wall time. Cache features and candidate banks. Measure scorer latency and memory on the actual hardware. Diffusion-loss Monte Carlo batch size is a tunable cost/variance choice, not free computation; compare scorers at transparent budgets. Do a small pilot before committing to a task whose policy almost always succeeds or almost always fails.
+
+Research styles and experimental conventions
+
+The field contains several related paper styles. Uncertainty papers organize around a scalar signal and a calibration procedure, stressing success-only training, distribution shifts and detector timing. Representation-probing papers emphasize cheap heads on frozen policy features, transfer across tasks/policies and temporal supervision. Predictive-monitor papers add imagined future consequences and ablate current versus predicted representations. Interactive-learning papers evaluate a whole human–robot system under intervention budgets. A diagnostic paper should borrow clear problem definitions and controls from these styles while making its own model-selection question the organizing structure.
+
+A quality-paper presentation would define information available at each decision, label provenance, exact split units and evaluation distributions before introducing results. Distinguish successful ID/OOD episodes from failed ID/OOD episodes so novelty is not silently equated with failure. Explain supervision differences instead of placing success-only novelty methods and failure-trained predictors in one unqualified leaderboard. Use confidence intervals, computational cost and qualitative counterexamples. Include negative findings and task-specific effects. Real hardware is common in stronger robotics papers, but a careful reproducible simulation audit can still be a strong class project; publication prospects should be judged after effect sizes and robustness are known.
+
+Import and metadata guidance
+
+Eight papers are marked for Zotero in this stream: Sentinel, FAIL-Detect, SAFE, FIPER, ReAP, Hide-and-Seek, Diff-DAgger and SIRIUS Runtime. Foresight and ContactGuard are owned by the root reviewer. Sentinel's event is CoRL 2024 while PMLR publication is 2025. Diff-DAgger's final author list includes Xuhui Kang. FAIL-Detect's RSS record verifies its DOI and the full name Rares Andrei Ambrus. ReAP is a recent preprint; Hide-and-Seek's arXiv comments claim NeurIPS 2026, but proceedings status was not independently verified. No distinct SAFE(R) citation was verified.
+
+Primary-source entry points
+
+Sentinel: https://proceedings.mlr.press/v270/agia25a.html
+FAIL-Detect: https://www.roboticsproceedings.org/rss21/p073.html
+SAFE: https://arxiv.org/html/2506.09937v2
+FIPER: https://arxiv.org/html/2510.09459v2
+ReAP: https://arxiv.org/html/2610.16309v1
+Hide-and-Seek: https://arxiv.org/html/2605.30834v2
+Diff-DAgger: https://arxiv.org/html/2410.14868v4
+SIRIUS Runtime: https://ut-austin-rpl.github.io/sirius-runtime-monitor/
+Farid et al.: https://roboticsproceedings.org/rss18/p042.html
+RND foundation: https://arxiv.org/abs/1810.12894
+Foresight: https://arxiv.org/html/2606.23085v1
+ContactGuard: https://arxiv.org/html/2608.13438v1

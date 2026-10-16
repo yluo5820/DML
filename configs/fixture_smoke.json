@@ -1,0 +1,12 @@
+{
+  "backend": "fixture",
+  "seed": 100,
+  "horizon": 30,
+  "source_steps": [5, 10, 15],
+  "target_states": 9,
+  "max_episodes": 3,
+  "perturbation_magnitude": 0.5,
+  "order_check_states": 9,
+  "replay_tolerance": 1e-10,
+  "bootstrap_repetitions": 200
+}
