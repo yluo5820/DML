@@ -1,0 +1,17 @@
+{
+  "requested_episodes": 100,
+  "completed_episodes": 100,
+  "complete": true,
+  "successes": 99,
+  "failures": 1,
+  "transitions": 10793,
+  "seconds": 554.1689377511502,
+  "split": "pilot_development_natural",
+  "seed_range": [
+    1000,
+    1099
+  ],
+  "limitations": [
+    "Development failure-prevalence check, not a held-out detector test."
+  ]
+}

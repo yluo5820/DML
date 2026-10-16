@@ -1,0 +1,87 @@
+{
+  "n_states": 50,
+  "n_source_episodes": 24,
+  "n_candidates_per_state": 4,
+  "n_branch_outcomes": 200,
+  "n_informative_states": 24,
+  "n_informative_pairs": 73,
+  "informative_state_fraction": 0.48,
+  "baselines": {
+    "nominal": 1.0,
+    "random": 0.875,
+    "hindsight_best": 1.0
+  },
+  "cost": {
+    "elapsed_steps": 16190,
+    "collection_transition_cost": 16190
+  },
+  "bootstrap": {
+    "repetitions": 1000,
+    "seed": 2026,
+    "cluster": "source_episode_id",
+    "method": "paired percentile; equal state weight",
+    "interval_unavailable_reason": null
+  },
+  "scorers": {
+    "constant": {
+      "selection_success": 1.0,
+      "empirical_selection_regret": 0.0,
+      "informative_pair_accuracy": 0.5,
+      "pooled_informative_pair_accuracy": 0.5,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.125,
+      "difference_vs_random_ci95": [
+        0.09433962264150944,
+        0.15625
+      ]
+    },
+    "negative_action_distance": {
+      "selection_success": 1.0,
+      "empirical_selection_regret": 0.0,
+      "informative_pair_accuracy": 0.8645833333333334,
+      "pooled_informative_pair_accuracy": 0.863013698630137,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.125,
+      "difference_vs_random_ci95": [
+        0.09433962264150944,
+        0.15625
+      ]
+    },
+    "negative_diffusion_loss": {
+      "selection_success": 1.0,
+      "empirical_selection_regret": 0.0,
+      "informative_pair_accuracy": 0.888888888888889,
+      "pooled_informative_pair_accuracy": 0.8904109589041096,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.125,
+      "difference_vs_random_ci95": [
+        0.09433962264150944,
+        0.15625
+      ]
+    }
+  },
+  "evidence_kind": "development_pilot_only",
+  "source_run": "runs/can-diffusion-pilot",
+  "collection_complete": true,
+  "raw_score": "negative expected diffusion loss; larger = preferred action",
+  "score_seconds": 12.518744127184618,
+  "samples_per_candidate": 100,
+  "limitations": [
+    "No calibrated alarms or natural-rollout AUROC comparison yet.",
+    "Same-state raw scores tested on development branches only; not an independent research test.",
+    "Score uses full 10-slot prediction; controlled alternatives preserve the two unexecuted slots.",
+    "Policy-sampled alternatives may also differ in the two unexecuted slots."
+  ]
+}

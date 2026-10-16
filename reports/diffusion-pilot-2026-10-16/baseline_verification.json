@@ -1,0 +1,55 @@
+{
+  "status": "raw_score_numerical_verification_only",
+  "source_run": "runs/can-diffusion-pilot",
+  "state_id": "episode-00000-step-0040",
+  "source_sha256": "a36901d4a4b62e3358873a9f57647f1311b83368388b1d4f7f9cbce63f4f1af0",
+  "upstream_revisions": {
+    "diffusion_policy": "5ba07ac6661db573af695b419a7947ecb704690f",
+    "DiffDAgger": "c66bc66acc1067988cdde9c9e945a1393116468e",
+    "sentinel": "6dc89ca4cb30f75ce834811c2d1b31f7ffadf7b5",
+    "FAIL-Detect": "b758e55f7c0c988188f2e4876ffc03ae8a3c30ed"
+  },
+  "diffusion_loss": {
+    "reference": "artifacts/upstream/DiffDAgger/diffdagger/agents/diffusion_policy.py",
+    "function_sha256": "2eea9da84c24076db7adc3d84d92cdc0abbfa264c5ee617cd8045801fa4b1580",
+    "samples": 100,
+    "timestep_sampling": "one draw for each of 100 training timesteps",
+    "max_absolute_error": 7.450580596923828e-09,
+    "candidate_order_invariant": true,
+    "rng_unchanged": true,
+    "policy_weights_unchanged": true,
+    "seconds_for_four_candidates": 0.3238579159951769,
+    "candidate_ids": [
+      "nominal",
+      "policy_sample",
+      "translation_x_positive",
+      "gripper_flip"
+    ],
+    "raw_risk_scores": [
+      0.01770656369626522,
+      0.004501801915466785,
+      0.019094839692115784,
+      0.06605220586061478
+    ],
+    "interpretation": "Higher loss = higher novelty risk; not a calibrated probability.",
+    "scope": "Diff-DAgger Eq.2 score port using Can EMA transformer; not DAgger reproduction."
+  },
+  "stac_mmd": {
+    "reference": "artifacts/upstream/sentinel/sentinel/bc/ood_detection/error_utils.py",
+    "function_sha256": "874fa90747ef555d0f6e6c97f5350e25aa46ea29e1fe4371bab8f439ac9bbe04",
+    "temporal_function_sha256": "37b8aae13fb7b43b61b7ae3aaf3ed4d78ac2876371701000e73a09f18e6d8d8d",
+    "samples_per_context": 8,
+    "overlap_future_steps": 1,
+    "score": 0.2130120221414178,
+    "upstream_score": 0.21301202214138626,
+    "absolute_error": 3.1530333899354446e-14,
+    "score_only_seconds": 0.000364125007763505,
+    "sampling_seconds_for_two_contexts": 3.2128688750090078,
+    "scope": "Single temporal MMD increment on normalized absolute xyz; no alarm calibration or cumulative detector evaluation."
+  },
+  "limitations": [
+    "Development inputs only; no AUROC or detector effectiveness claim.",
+    "STAC has only one future overlap slot with this checkpoint/execution horizon.",
+    "RND and logpZO need separate training and calibration; see their interface smoke report."
+  ]
+}

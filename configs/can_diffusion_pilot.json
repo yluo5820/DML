@@ -1,0 +1,22 @@
+{
+  "backend": "diffusion",
+  "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+  "upstream": "artifacts/upstream/diffusion_policy",
+  "env_metadata": "configs/can_diffusion_env.json",
+  "device": "cpu",
+  "seed": 600,
+  "horizon": 400,
+  "source_steps": [
+    40,
+    80,
+    120,
+    160,
+    200
+  ],
+  "target_states": 50,
+  "max_episodes": 50,
+  "translation_meters": 0.03,
+  "order_check_states": 3,
+  "replay_tolerance": 1e-08,
+  "bootstrap_repetitions": 1000
+}

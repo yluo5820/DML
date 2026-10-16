@@ -1,0 +1,28 @@
+{
+  "policy_source": {
+    "url": "https://github.com/real-stanford/diffusion_policy.git",
+    "path": "artifacts/upstream/diffusion_policy",
+    "revision": "5ba07ac6661db573af695b419a7947ecb704690f"
+  },
+  "checkpoint": {
+    "url": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/can_ph/diffusion_policy_transformer/train_0/checkpoints/epoch=0800-test_mean_score=1.000.ckpt",
+    "path": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "sha256": "23301e7774109a0017eee1df8b292b0f2efbff386e2a447536665d7c72d78044",
+    "bytes": 143767953,
+    "weights": "ema_model"
+  },
+  "dataset": {
+    "archive_url": "https://diffusion-policy.cs.columbia.edu/data/training/robomimic_lowdim.zip",
+    "member": "robomimic/datasets/can/ph/low_dim_abs.hdf5",
+    "path": "artifacts/datasets/can_ph_low_dim_abs.hdf5",
+    "sha256": "a936ae793b824bc5a2b252ca3f60b56c5e45a6e912c81b8b88f58390f85dcda8",
+    "bytes": 45491992,
+    "metadata_export": "configs/can_diffusion_env.json"
+  },
+  "baseline_sources": [
+    {"url": "https://github.com/sean1295/DiffDAgger.git", "path": "artifacts/upstream/DiffDAgger", "revision": "c66bc66acc1067988cdde9c9e945a1393116468e"},
+    {"url": "https://github.com/agiachris/sentinel.git", "path": "artifacts/upstream/sentinel", "revision": "6dc89ca4cb30f75ce834811c2d1b31f7ffadf7b5"},
+    {"url": "https://github.com/CXU-TRI/FAIL-Detect.git", "path": "artifacts/upstream/FAIL-Detect", "revision": "b758e55f7c0c988188f2e4876ffc03ae8a3c30ed"}
+  ],
+  "distribution": "Download weights/data from authors; they are not included in this repository."
+}

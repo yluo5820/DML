@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "config": {
+    "backend": "diffusion",
+    "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "upstream": "artifacts/upstream/diffusion_policy",
+    "env_metadata": "configs/can_diffusion_env.json",
+    "device": "cpu",
+    "seed": 600,
+    "horizon": 400,
+    "source_steps": [
+      40,
+      80,
+      120,
+      160,
+      200
+    ],
+    "target_states": 50,
+    "max_episodes": 50,
+    "translation_meters": 0.03,
+    "order_check_states": 3,
+    "replay_tolerance": 1e-08,
+    "bootstrap_repetitions": 1000
+  },
+  "provenance": {
+    "backend": "robomimic_can_diffusion_transformer",
+    "evidence_kind": "robot_simulation",
+    "versions": {
+      "robomimic": "0.3.0",
+      "robosuite": "1.4.1",
+      "mujoco": "2.3.7",
+      "numpy": "1.26.4",
+      "torch": "2.5.1",
+      "diffusers": "0.11.1",
+      "hydra-core": "1.3.2",
+      "scipy": "1.12.0",
+      "einops": "0.8.0"
+    },
+    "python": "3.10.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu",
+    "checkpoint_sha256": "23301e7774109a0017eee1df8b292b0f2efbff386e2a447536665d7c72d78044",
+    "checkpoint_origin": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/can_ph/diffusion_policy_transformer/train_0/checkpoints/epoch=0800-test_mean_score=1.000.ckpt",
+    "weight_selection": "ema_model",
+    "upstream_revision": "5ba07ac6661db573af695b419a7947ecb704690f",
+    "env_metadata": {
+      "env_name": "PickPlaceCan",
+      "type": 1,
+      "env_kwargs": {
+        "has_renderer": false,
+        "has_offscreen_renderer": false,
+        "ignore_done": true,
+        "use_object_obs": true,
+        "use_camera_obs": false,
+        "control_freq": 20,
+        "controller_configs": {
+          "type": "OSC_POSE",
+          "input_max": 1,
+          "input_min": -1,
+          "output_max": [
+            0.05,
+            0.05,
+            0.05,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "output_min": [
+            -0.05,
+            -0.05,
+            -0.05,
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "kp": 150,
+          "damping": 1,
+          "impedance_mode": "fixed",
+          "kp_limits": [
+            0,
+            300
+          ],
+          "damping_limits": [
+            0,
+            10
+          ],
+          "position_limits": null,
+          "orientation_limits": null,
+          "uncouple_pos_ori": true,
+          "control_delta": true,
+          "interpolation": null,
+          "ramp_ratio": 0.2
+        },
+        "robots": [
+          "Panda"
+        ],
+        "camera_depths": false,
+        "camera_heights": 84,
+        "camera_widths": 84,
+        "reward_shaping": false
+      }
+    },
+    "env_override": "control_delta=false; rendering disabled",
+    "action_dim": 7,
+    "policy_action_dim": 10,
+    "action_horizon": 8,
+    "prediction_horizon": 10,
+    "executed_slice": [
+      1,
+      9
+    ],
+    "observation_history_steps": 2,
+    "observation_history_stride": "one simulator control step; reset repeats first observation",
+    "action_semantics": "Absolute world xyz (meters), axis-angle (radians), gripper; 8 steps at 20Hz",
+    "diffusion_sampler": "DDPM",
+    "diffusion_inference_steps": 100,
+    "torch_threads": 1,
+    "episode_deadline": 400,
+    "snapshot_schema": "diffusion-can-snapshot-v1"
+  },
+  "source_hash": "70a7009a3a74a92b2bf1f077ce13dcc42b87a6f525f035912acc80c0cd672053",
+  "fingerprint": "ceda39d8a6b45d932ab9cfa8298a67c3937dbcf7de14bbdaa74d4c77b787388b",
+  "created_unix": 1792182849.401431,
+  "snapshot_warning": "Pickle snapshots are trusted local artifacts; never load untrusted files."
+}

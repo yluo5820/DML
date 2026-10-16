@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "trajectory_files": 13,
+  "max_error": 0,
+  "reference_run": "runs/can-smoke",
+  "new_run": "runs/can-bcrnn-regression"
+}

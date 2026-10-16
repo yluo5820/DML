@@ -2,8 +2,9 @@
 
 This repository implements the **development pilot** for the proposal. The first
 milestone is a trustworthy path from a frozen robot policy to restored states,
-executed alternatives, and measured outcomes. It does not yet train failure
-detectors or test the three research hypotheses.
+executed alternatives, and measured outcomes. It includes a frozen Diffusion
+Policy adapter and initial raw-score verification; it does not yet test the
+three research hypotheses or provide calibrated, trained failure detectors.
 
 Development happens locally. Commit tested changes here, then check out the same
 commit on ICE when cluster experiments become useful. Do not develop directly in
@@ -13,6 +14,11 @@ the cluster checkout or mix results from different revisions.
 22 source episodes; all nominal replay checks passed exactly. All four candidates
 had the same outcome at every state, so this one-step candidate rule needs
 revision before detector training. See [the measured pilot report](reports/pilot-2026-10-16/README.md).
+
+**Diffusion follow-up:** the official Can transformer checkpoint now executes
+eight-step absolute-pose chunks locally. See the
+[diffusion pilot and baseline verification report](reports/diffusion-pilot-2026-10-16/README.md)
+for the measured result and remaining experimental limitations.
 
 ## Architecture
 
@@ -30,6 +36,8 @@ flowchart LR
 | Component | Responsibility |
 | --- | --- |
 | `robomimic_backend.py` | Can physics, checkpoint inference, observation/action conventions, full restoration |
+| `diffusion_backend.py` | Frozen Can Diffusion Policy, two-frame history, absolute pose conversion, eight-step candidates |
+| `baseline_scores.py` | Expected diffusion loss and temporal MMD signals; no alarm calibration |
 | `engine.py` | Fixed candidate banks, uninterrupted nominal reference, branching, persistence and provenance |
 | `metrics.py` | State-weighted utility, informative-pair accuracy and episode-clustered uncertainty |
 | `fixture_backend.py` | Deterministic software tests; never robot evidence |
@@ -37,8 +45,8 @@ flowchart LR
 | `cluster/` | Future ICE setup and execution from a committed checkout |
 
 The backend boundary is intentionally small: reset, propose, step, snapshot,
-restore, state vector, and provenance. A later Diffusion Policy adapter can use a
-native multi-step proposal without changing the data and evaluation layers.
+restore, state vector, and provenance. Optional candidate-bank and source-context
+hooks preserve policy-specific action semantics and complete prediction tensors.
 
 ## First robot setting
 
@@ -139,14 +147,74 @@ replay integrity and expose whether this candidate distribution contains useful
 outcome variation. It does not establish AUROC/utility mismatch. Pilot sources
 remain development data and must not become the final research test set.
 
+## Run Diffusion Policy locally
+
+After the local robot environment above is installed, add the pinned inference
+and verification dependencies and download the public assets:
+
+```bash
+.venv/bin/python -m pip install -r requirements/baselines.txt
+.venv/bin/python scripts/fetch_diffusion_assets.py --baselines
+.venv/bin/python -m unittest discover -s tests -v
+OMP_NUM_THREADS=1 .venv/bin/python -m dml_pilot collect --config configs/can_diffusion_smoke.json --output runs/can-diffusion-smoke
+OMP_NUM_THREADS=1 .venv/bin/python -m dml_pilot collect --config configs/can_diffusion_pilot.json --output runs/can-diffusion-pilot
+OMP_NUM_THREADS=1 .venv/bin/python scripts/collect_diffusion_natural.py --episodes 100 --seed 1000
+```
+
+Existing output directories require `--resume` with an identical fingerprint, or
+a fresh output path. Asset checksums and source revisions are recorded in
+`configs/diffusion_assets.json`; the large files remain under ignored `artifacts/`.
+The dataset downloader fetches only the Can member of the official archive.
+
+This checkpoint uses a **10-slot prediction with an 8-step execution slice
+`[1:9]`**, and 100 DDPM denoising steps. Inputs are the two most recent control-step
+observations. The policy predicts absolute xyz, 6D rotation and gripper values;
+the adapter converts rotations to axis-angle and sets `control_delta=false`.
+It preserves the checkpoint's observation and action normalizers and EMA weights.
+It does not clip absolute poses to the old BC-RNN delta-input range.
+This adapter currently accepts CPU execution only. CUDA validation and updating
+the older cluster launch scripts for this policy remain a later handoff step.
+
+The four candidates are nominal, an independent policy sample, a positive 3 cm
+x translation, and a gripper sign flip. Controlled changes apply to the executed
+eight steps only; the two unexecuted slots remain fixed. Candidate sampling leaves
+the continuation RNG unchanged. Distances use the checkpoint-normalized 10D
+representation and cannot be compared numerically with the BC-RNN distance score.
+
+In addition to branch outcomes, diffusion episodes save `proposals.npz` with
+every natural proposal's step, observation history and complete prediction. These
+allow monitoring checks without recollecting simulator rollouts.
+The separate natural cohort uses seeds 1000–1099 and saves its data under
+`runs/can-diffusion-natural`; it is development data and is disjoint from the
+branch pilot's source seeds.
+
+```bash
+OMP_NUM_THREADS=1 .venv/bin/python scripts/validate_diffusion_backend.py
+OMP_NUM_THREADS=1 .venv/bin/python scripts/verify_baselines.py
+OMP_NUM_THREADS=1 .venv/bin/python scripts/verify_fail_detect.py
+OMP_NUM_THREADS=1 .venv/bin/python scripts/score_diffusion_pilot.py
+```
+
+The scripts default to `runs/can-diffusion-pilot`; baseline verification and scoring
+also accept `--run`. Raw-score checks compare with pinned, inspected upstream
+functions on identical inputs. FAIL-Detect checks run the released networks with
+explicit low-dimensional feature adaptations and only two optimization steps.
+Those checks **do not produce trained detectors or reproduce published accuracy**.
+Baseline score caches live separately from the original collection artifacts.
+
 ## Next research stages
 
-1. Validate restoration, outcomes and throughput on Can; revise candidate design
-   if almost every bank has the same outcome.
-2. Freeze a source-disjoint collection protocol and add compact action-conditioned
-   scorers. Compare natural-rollout validation, branch marginal discrimination,
-   within-state ranking and selected-action utility.
-3. Study collection-budget allocation and held-out candidate families only after
+The [baseline verification and experiment plan](reports/baseline-experiment-plan.md)
+starts with released methods before designing a new detector:
+
+1. Add and validate a frozen chunk policy; revise the uninformative one-step
+   candidate design found in the first pilot.
+2. Verify FAIL-Detect RND/logpZO, Diff-DAgger's diffusion-loss score and Sentinel
+   STAC, recording adaptations and training/calibration requirements.
+3. Compare natural-rollout monitoring on common episodes, then compare
+   candidate-capable scores on executed alternatives from the same states.
+   Freeze episode-disjoint splits and report supervision and runtime differences.
+4. Study collection-budget allocation and held-out candidate families only after
    the primary evaluation works.
 
 The literature synthesis is in `output/pdf/robot_failure_literature_review.pdf`,

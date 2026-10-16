@@ -1,0 +1,13 @@
+{
+  "command": ".venv/bin/python -m unittest discover -s tests -v",
+  "tests": 26,
+  "result": "passed",
+  "additional_real_simulator_checks": [
+    "backend_validation.json",
+    "bcrnn_regression.json"
+  ],
+  "numerical_reference_checks": [
+    "baseline_verification.json",
+    "fail_detect_interface_verification.json"
+  ]
+}

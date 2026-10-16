@@ -141,7 +141,7 @@ def analyze(output, config=None):
                    "limitations": ["Development pilot; never reuse these sources as the final research test set.",
                        "Scores are negative controls only; no learned detector comparison has been performed.",
                        "Hindsight best is based on single realized outcomes, not expected success probabilities.",
-                       "The BC-RNN adapter uses native one-step interventions, not Diffusion Policy action chunks."]})
+                       "Outcomes depend on the recorded policy, action semantics, execution horizon and continuation."]})
     atomic_json(output / "summary.json", result)
     return result
 
@@ -203,17 +203,25 @@ def collect(backend, config, output, resume=False):
                         "status": "incomplete", "cost_is_lower_bound": True})
         persist_attempt()
         rows, checks, natural_obs, natural_actions, natural_steps = [], [], [], [], []
+        proposal_steps, proposal_history, proposal_full = [], [], []
         natural_success = False
         t = 0
         while t < config["horizon"]:
             nominal = backend.propose()
             if nominal.shape != (backend.action_horizon, backend.action_dim) or not np.all(np.isfinite(nominal)):
                 raise ValueError("Policy returned invalid action chunk")
+            if hasattr(backend, "source_context"):
+                context = backend.source_context()
+                proposal_steps.append(t)
+                proposal_history.append(context["observation_history"])
+                proposal_full.append(context["nominal_full_prediction"])
             if t in config["source_steps"] and accepted < config["target_states"]:
                 sid = f"{eid}-step-{t:04d}"
                 snapshot = backend.snapshot()
                 source_observation = observation.copy()
-                bank = candidates(nominal, backend.action_low, backend.action_high, config["perturbation_magnitude"])
+                bank = (backend.candidate_bank(nominal, config) if hasattr(backend, "candidate_bank") else
+                        candidates(nominal, backend.action_low, backend.action_high, config["perturbation_magnitude"]))
+                source_context = backend.source_context() if hasattr(backend, "source_context") else {}
                 state_dir = stage / sid
                 state_dir.mkdir()
                 # The original, uninterrupted branch is the reference. Restore is tested against it.
@@ -250,7 +258,8 @@ def collect(backend, config, output, resume=False):
                 atomic_json(state_dir / "source.json", {"state_id": sid, "source_episode_id": eid, "source_seed": episode_seed,
                     "source_step": t, "remaining_horizon": config["horizon"] - t, "split": "pilot_development",
                     "snapshot_sha256": hashlib.sha256(snapshot_bytes).hexdigest(), "observation": source_observation.tolist(),
-                    "nominal_action": nominal.tolist(), "snapshot_phase": "after_nominal_policy_query_before_execution"})
+                    "nominal_action": nominal.tolist(), "snapshot_phase": "after_nominal_policy_query_before_execution",
+                    **source_context})
                 for candidate in bank:
                     cid = candidate["candidate_id"]
                     outcome = outcomes[cid]
@@ -260,7 +269,9 @@ def collect(backend, config, output, resume=False):
                         "clipped": candidate["clipped"], "action_distance": candidate["action_distance"],
                         "success": outcome["success"], "elapsed_steps": outcome["elapsed_steps"],
                         "collection_transition_cost": outcome["elapsed_steps"], "termination_reason": outcome["termination_reason"],
-                        "seconds": outcome["seconds"], "scores": {"constant": 0.0, "negative_action_distance": -candidate["action_distance"]}})
+                        "seconds": outcome["seconds"],
+                        **{k: candidate[k] for k in ("full_prediction", "action_distance_units") if k in candidate},
+                        "scores": {"constant": 0.0, "negative_action_distance": -candidate["action_distance"]}})
                 accepted += 1
                 print(json.dumps({"state": sid, "accepted": accepted, "outcomes": {k: v["success"] for k,v in outcomes.items()},
                                   "replay_max_error": replay["maximum_error"]}), flush=True)
@@ -279,6 +290,10 @@ def collect(backend, config, output, resume=False):
                 break
         np.savez_compressed(stage / "natural.npz", observations=np.asarray(natural_obs), actions=np.asarray(natural_actions),
                             steps=np.asarray(natural_steps), success=natural_success)
+        if proposal_steps:
+            np.savez_compressed(stage / "proposals.npz", steps=np.asarray(proposal_steps),
+                                observation_history=np.asarray(proposal_history),
+                                full_prediction=np.asarray(proposal_full))
         ledger["seconds"] = time.perf_counter() - started
         atomic_json(stage / "episode.json", {"episode_id": eid, "seed": episode_seed, "natural_success": bool(natural_success),
                     "natural_steps": t, "ledger": ledger, "checks": checks, "records": rows})

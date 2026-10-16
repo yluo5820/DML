@@ -1,0 +1,69 @@
+"""Representation and history contracts; simulator evidence lives in reports."""
+import unittest
+import importlib.util
+from collections import deque
+
+import numpy as np
+
+from dml_pilot.diffusion_backend import DiffusionBackend, rotation_6d_to_matrix, to_sim_actions
+
+
+@unittest.skipUnless(importlib.util.find_spec('torch') and importlib.util.find_spec('scipy'),
+                     'Optional diffusion/robot dependencies are not installed')
+class DiffusionContractsTest(unittest.TestCase):
+    def test_rotation_rows_and_pose_units(self):
+        from scipy.spatial.transform import Rotation
+        matrices = Rotation.from_euler('xyz', [[0, 0, 0], [.1, 2.2, -3], [np.pi, 0, 0]]).as_matrix()
+        rot = matrices[:, :2, :].reshape(-1, 6)
+        np.testing.assert_allclose(rotation_6d_to_matrix(rot), matrices, atol=1e-14)
+        action = np.concatenate((np.tile([.2, -.3, 1.1], (3, 1)), rot, np.ones((3, 1))), axis=1)
+        sim = to_sim_actions(action)
+        np.testing.assert_array_equal(sim[:, :3], action[:, :3])
+        np.testing.assert_allclose(Rotation.from_rotvec(sim[:, 3:6]).as_matrix(), matrices, atol=1e-14)
+        self.assertGreater(sim[0, 2], 1.)  # absolute pose must not be clipped to delta bounds
+
+    def test_invalid_rotation_rejected(self):
+        for rot in (np.zeros((1, 6)), np.array([[1., 0, 0, 2, 0, 0]])):
+            with self.assertRaises(ValueError):
+                rotation_6d_to_matrix(rot)
+
+    def test_history_and_prediction_snapshot_are_independent(self):
+        backend = DiffusionBackend.__new__(DiffusionBackend)
+        backend._history = deque([np.zeros(23), np.ones(23)], maxlen=2)
+        backend._full_prediction = np.ones((10, 10))
+        backend._query_history = np.asarray(backend._history)
+        state = backend._policy_state()
+        backend._history.append(np.full(23, 2.))
+        backend._full_prediction[:] = 2
+        backend._restore_policy_state(state)
+        np.testing.assert_array_equal(backend._history[0], np.zeros(23))
+        np.testing.assert_array_equal(backend._full_prediction, np.ones((10, 10)))
+        backend._full_prediction[:] = 3
+        np.testing.assert_array_equal(state['full_prediction'], np.ones((10, 10)))
+
+    def test_candidate_generation_preserves_rng_and_unexecuted_tail(self):
+        import torch
+        from types import SimpleNamespace
+        backend = DiffusionBackend.__new__(DiffusionBackend)
+        backend._torch = torch
+        backend._seed, backend._episode_steps, backend._proposal_pending = 123, 40, True
+        full = np.tile([.1, .2, 1.1, 1, 0, 0, 0, 1, 0, 1.], (10, 1)).astype(np.float32)
+        backend._full_prediction = full
+        backend._query_history = np.ones((2, 23))
+        backend.policy = SimpleNamespace(normalizer={'action': SimpleNamespace(params_dict={'scale': torch.ones(10)})})
+        def predict(history):
+            result = full.copy()
+            result[:, 0] += torch.rand(()).item() / 10
+            return result
+        backend._predict = predict
+        rng = torch.get_rng_state().clone()
+        bank = backend.candidate_bank(to_sim_actions(full[1:9]), {'translation_meters': .03})
+        self.assertTrue(torch.equal(rng, torch.get_rng_state()))
+        for row in bank[2:]:
+            np.testing.assert_array_equal(np.asarray(row['full_prediction'])[[0, 9]], full[[0, 9]])
+        np.testing.assert_allclose(bank[2]['action'][:, 0] - bank[0]['action'][:, 0], .03, atol=1e-7)
+        np.testing.assert_array_equal(bank[3]['action'][:, -1], -np.ones(8))
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -23,6 +23,7 @@ class RobomimicBackend:
     evidence_kind = "robot_simulation"
     action_horizon = 1
     action_dim = 7
+    snapshot_schema = "robomimic-can-snapshot-v1"
     OBS_KEYS = ("object", "robot0_eef_pos", "robot0_eef_quat", "robot0_gripper_qpos")
     REQUIRED_VERSIONS = {
         "robomimic": "0.3.0", "robosuite": "1.4.1", "mujoco": "2.3.7", "numpy": "1.26.4"
@@ -210,9 +211,8 @@ class RobomimicBackend:
                     if key.startswith("recent_")
                 },
             })
-        algo = self.policy.policy
         return {
-            "schema": "robomimic-can-snapshot-v1",
+            "schema": self.snapshot_schema,
             "checkpoint_sha256": self._checkpoint_sha256,
             "runtime_versions": self._versions.copy(),
             "device": str(self.device),
@@ -231,17 +231,13 @@ class RobomimicBackend:
                 key: self._observable_state(value) for key, value in self._raw._observables.items()
             },
             "robots": robots,
-            "policy": {
-                key: copy.deepcopy(getattr(algo, key))
-                for key in ("_rnn_hidden_state", "_rnn_counter", "_open_loop_obs")
-                if hasattr(algo, key)
-            },
+            "policy": self._policy_state(),
             "rng": self._rng_state(),
         }
 
     def restore(self, snapshot: dict[str, Any]) -> np.ndarray:
         if (
-            snapshot.get("schema") != "robomimic-can-snapshot-v1"
+            snapshot.get("schema") != self.snapshot_schema
             or snapshot["checkpoint_sha256"] != self._checkpoint_sha256
             or snapshot["runtime_versions"] != self._versions
             or snapshot["device"] != str(self.device)
@@ -270,8 +266,7 @@ class RobomimicBackend:
             robot.gripper.current_action = values["gripper_action"].copy()
             for name, value in values["buffers"].items():
                 setattr(robot, name, copy.deepcopy(value))
-        for key, value in snapshot["policy"].items():
-            setattr(self.policy.policy, key, copy.deepcopy(value))
+        self._restore_policy_state(snapshot["policy"])
         self.obs = copy.deepcopy(snapshot["obs"])
         self._episode_steps = snapshot["episode_steps"]
         self._proposal_pending = snapshot["proposal_pending"]
@@ -281,6 +276,16 @@ class RobomimicBackend:
         if snapshot["rng"]["cuda"] is not None:
             self._torch.cuda.set_rng_state_all(snapshot["rng"]["cuda"])
         return self._flat_obs()
+
+    def _policy_state(self):
+        algo = self.policy.policy
+        return {key: copy.deepcopy(getattr(algo, key))
+                for key in ("_rnn_hidden_state", "_rnn_counter", "_open_loop_obs")
+                if hasattr(algo, key)}
+
+    def _restore_policy_state(self, state):
+        for key, value in state.items():
+            setattr(self.policy.policy, key, copy.deepcopy(value))
 
     def state_vector(self) -> np.ndarray:
         return np.concatenate([self._integration_state(), self._flat_obs()])

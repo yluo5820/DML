@@ -1,0 +1,50 @@
+{
+  "evidence_kind": "interface_smoke_only_not_detector_effectiveness",
+  "RND": {
+    "status": "released_network_forward_backward_smoke_with_46d_feature_adaptation",
+    "training_steps": 2,
+    "training_loss_trace_for_debugging_only": [
+      1.8697326183319092,
+      1.1827850341796875
+    ],
+    "target_unchanged": true,
+    "score_wrapper_max_error": 0.0,
+    "16_step_input_passed": true,
+    "8_step_input_passed": true,
+    "10_step_input": {
+      "supported": false,
+      "error": "Sizes of tensors must match except in dimension 1. Expected size 6 but got size 5 for tensor number 1 in the list."
+    },
+    "seconds": 1.240551958035212
+  },
+  "logpZO": {
+    "status": "released_network_forward_backward_smoke_with_46d_feature_adaptation",
+    "training_steps": 2,
+    "training_loss_trace_for_debugging_only": [
+      1.326324701309204,
+      1.1313419342041016
+    ],
+    "padded_observation_shape": [
+      2,
+      8,
+      10
+    ],
+    "score_wrapper_max_error": 0.0,
+    "seconds": 0.6648162080091424,
+    "score_semantics": "Released logpZO_UQ returns squared norm of one-step transformed observations; higher is novelty risk. Not an exact log density."
+  },
+  "source_sha256": {
+    "UQ_baselines/RND/net.py": "e2a719e46bb2ed36ba2b3026a42e9c8de5f4774f33165bcecbfc4900757825b4",
+    "UQ_baselines/CFM/net_CFM.py": "6d8f282731822b72860aa7c23727c3a7c38443de3b0f82f0af3a5c1619b82d07",
+    "UQ_test/eval_load_baseline.py": "eceaea5e6496d4d379cf1a60a639b966b003df3dcf8190f6e07592eecb3ecf02"
+  },
+  "adaptations": [
+    "Two-step low-dimensional observations (46D) replace visual-policy features.",
+    "The full transformer prediction is length 10; released temporal U-Net requires a compatible length.",
+    "RND can use the 8 executed steps as an explicitly labeled adaptation; no padding-based reproduction claim."
+  ],
+  "limitations": [
+    "Two demonstration windows and two updates only; weights intentionally not saved as trained detectors.",
+    "Need proper training split, normalization, successful calibration episodes and evaluation before reporting effectiveness."
+  ]
+}

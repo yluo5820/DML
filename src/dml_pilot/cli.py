@@ -25,6 +25,10 @@ def main():
         elif config["backend"] == "robomimic":
             from .robomimic_backend import RobomimicBackend
             backend = RobomimicBackend(config["checkpoint"], device=config.get("device", "cpu"))
+        elif config["backend"] == "diffusion":
+            from .diffusion_backend import DiffusionBackend
+            backend = DiffusionBackend(config["checkpoint"], config["upstream"], config["env_metadata"],
+                                       device=config.get("device", "cpu"))
         else:
             raise ValueError("Unknown backend")
         try:

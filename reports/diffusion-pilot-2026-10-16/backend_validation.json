@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "evidence_kind": "robot_simulation",
+  "episode_seed": 600,
+  "natural_steps": 119,
+  "natural_success": true,
+  "uninterrupted_vs_branched_factual_trace_max_error": 0.0,
+  "history_matches_two_latest_control_step_observations": true,
+  "executed_chunk_matches_upstream_slice": true,
+  "serialized_snapshot_after_fresh_reset_trace_max_error": 0.0,
+  "different_episode_snapshot_rejected": true,
+  "rotation_matrix_error_vs_released_torch_reference": 1.1102230246251565e-16,
+  "controller_uses_absolute_pose": true,
+  "limitations": [
+    "Validation on this pinned native MuJoCo stack, not reproduction of the original benchmark success rate."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "n_states": 3,
+  "n_source_episodes": 2,
+  "n_candidates_per_state": 4,
+  "n_branch_outcomes": 12,
+  "n_informative_states": 3,
+  "n_informative_pairs": 9,
+  "informative_state_fraction": 1.0,
+  "baselines": {
+    "nominal": 1.0,
+    "random": 0.75,
+    "hindsight_best": 1.0
+  },
+  "cost": {
+    "elapsed_steps": 1563,
+    "collection_transition_cost": 1563
+  },
+  "bootstrap": {
+    "repetitions": 100,
+    "seed": 500,
+    "cluster": "source_episode_id",
+    "method": "paired percentile; equal state weight",
+    "interval_unavailable_reason": null
+  },
+  "scorers": {
+    "constant": {
+      "selection_success": 1.0,
+      "empirical_selection_regret": 0.0,
+      "informative_pair_accuracy": 0.5,
+      "pooled_informative_pair_accuracy": 0.5,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.25,
+      "difference_vs_random_ci95": [
+        0.25,
+        0.25
+      ]
+    },
+    "negative_action_distance": {
+      "selection_success": 1.0,
+      "empirical_selection_regret": 0.0,
+      "informative_pair_accuracy": 0.5555555555555555,
+      "pooled_informative_pair_accuracy": 0.5555555555555556,
+      "difference_vs_nominal": 0.0,
+      "difference_vs_nominal_ci95": [
+        0.0,
+        0.0
+      ],
+      "difference_vs_random": 0.25,
+      "difference_vs_random_ci95": [
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "evidence_kind": "robot_simulation",
+  "complete": true,
+  "accepted_states": 3,
+  "requested_states": 3,
+  "source_episodes": 2,
+  "incomplete_collection_attempts": 0,
+  "collection_cost_is_lower_bound": false,
+  "collection_ledger": {
+    "natural_transitions": 225,
+    "branch_transitions": 1563,
+    "validation_transitions": 765,
+    "rejected_states": 0,
+    "seconds": 104.3441323749721
+  },
+  "pilot_gates": {
+    "snapshot_integrity": true,
+    "mixed_outcome_states": 3,
+    "nominal_failure_with_successful_alternative": 0,
+    "exploratory_target_mixed_states": 10,
+    "exploratory_target_headroom_states": 5,
+    "research_hypotheses_tested": false
+  },
+  "limitations": [
+    "Development pilot; never reuse these sources as the final research test set.",
+    "Scores are negative controls only; no learned detector comparison has been performed.",
+    "Hindsight best is based on single realized outcomes, not expected success probabilities.",
+    "Outcomes depend on the recorded policy, action semantics, execution horizon and continuation."
+  ]
+}

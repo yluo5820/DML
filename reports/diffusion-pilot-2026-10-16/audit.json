@@ -1,0 +1,34 @@
+{
+  "states": 50,
+  "source_episodes": 24,
+  "branch_outcomes": 200,
+  "nominal_replay_max_error": 0.0,
+  "reverse_order_states": 3,
+  "source_episode_successes": 24,
+  "natural_cohort_seed_disjoint": true,
+  "by_candidate": {
+    "gripper_flip": {
+      "successes": 31,
+      "trials": 50
+    },
+    "nominal": {
+      "successes": 50,
+      "trials": 50
+    },
+    "policy_sample": {
+      "successes": 50,
+      "trials": 50
+    },
+    "translation_x_positive": {
+      "successes": 44,
+      "trials": 50
+    }
+  },
+  "source_step_counts": {
+    "40": 24,
+    "80": 24,
+    "120": 2
+  },
+  "tests_passed": 26,
+  "gpu_hours": 0
+}
