@@ -47,3 +47,16 @@ locks both configuration choices, and only then collects the final test.
 The final artifact is `comparison/result.json` with a readable summary and
 per-budget reports. Failed or incomplete training prevents this phase from
 running. A failed dependency cancels the CPU job instead of leaving an orphan.
+
+## Submitted workflow
+
+CPU job **6390541**, at revision `d3171d84ae85f1749fac52f58adf8dc20fabc279`,
+was accepted with `afterok:6390332`, no requeue, and cancellation on invalid
+dependency. The latest observed states are training pending for priority and
+comparison pending for dependency. The full local suite passes **39 tests**,
+including selection-before-test and score-integrity checks. See
+[submission receipt](submission.json) and [workflow test log](workflow-tests.txt).
+
+No new cluster results exist yet. The final remote artifact will be
+`/home/hice1/yluo432/dml-runs/can-training-2026-10-19/comparison/README.md`,
+with `result.json` alongside it. GPU checks remain mandatory inside the job.

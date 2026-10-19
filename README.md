@@ -232,10 +232,12 @@ repository; the proposal has not been moved or rewritten.
 
 ## First cluster experiment
 
-The [first ICE experiment plan](reports/first-cluster-experiment-2026-10-19.md)
-proposes longer detector training on one H200, CPU simulation, and fresh episodes
-for detector selection and final evaluation. The shared SSH connection and live
-scheduler inspection succeeded on October 19. Account `coc`, QoS `coc-ice`, H200s
-in `ice-gpu`, and the `ice-cpu` partition were confirmed. No DML jobs have been
-submitted. CUDA/resume training support and updated launch scripts are still
-required. See [connection and handoff instructions](cluster/README.md).
+The [first ICE experiment](reports/first-cluster-experiment-2026-10-19.md) is
+submitted: H200 training job **6390332** has a four-hour cap, and CPU comparison
+job **6390541** has a six-hour cap with a success dependency on training. Both
+disable automatic requeue. CUDA training, complete resume checkpoints and the
+validation-before-test workflow are implemented; 39 local tests pass. Actual
+GPU correctness and throughput checks gate training inside the queued job.
+Code is synced through a private ICE Git remote into separate fixed checkouts.
+See [submission receipts and validation](reports/ice-first-experiment-2026-10-19/README.md)
+and [connection instructions](cluster/README.md).

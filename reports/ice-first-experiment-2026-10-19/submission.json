@@ -13,5 +13,16 @@
   "storage_layout": "Temporary compute-node environment; persistent home-directory results",
   "transferred_files_verified": 203,
   "pinned_sources_verified": 2,
-  "cuda_validation": "Mandatory job preflight; not yet run"
+  "cuda_validation": "Mandatory job preflight; not yet run",
+  "comparison_job_id": 6390541,
+  "comparison_revision": "d3171d84ae85f1749fac52f58adf8dc20fabc279",
+  "comparison_checkout": "/storage/ice1/9/8/yluo432/dml-evaluation",
+  "comparison_cpus": 4,
+  "comparison_gpus": 0,
+  "comparison_wall_limit": "06:00:00",
+  "comparison_dependency": "afterok:6390332",
+  "comparison_kill_on_invalid_dependency": true,
+  "training_observed_state": "PENDING (Priority)",
+  "comparison_observed_state": "PENDING (Dependency)",
+  "local_tests_passed": 39
 }
