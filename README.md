@@ -230,9 +230,12 @@ with metadata and citations in `literature/`. The original `paper/` directory is
 an existing independent Git repository and is excluded from this implementation
 repository; the proposal has not been moved or rewritten.
 
-## Cluster handoff later
+## First cluster experiment
 
-See [the ICE handoff instructions](cluster/README.md). The inherited profile is
-account `coc`, partition `ice-gpu`, QoS `coc-ice`, one H200, two CPUs and 16 GiB.
-These are prepared settings, not a running allocation. Small BC-RNN collection
-can run locally on CPU. No cluster job is needed to develop this repository.
+The [first ICE experiment plan](reports/first-cluster-experiment-2026-10-19.md)
+proposes longer detector training on one H200, CPU simulation, and fresh episodes
+for detector selection and final evaluation. The shared SSH connection and live
+scheduler inspection succeeded on October 19. Account `coc`, QoS `coc-ice`, H200s
+in `ice-gpu`, and the `ice-cpu` partition were confirmed. No DML jobs have been
+submitted. CUDA/resume training support and updated launch scripts are still
+required. See [connection and handoff instructions](cluster/README.md).

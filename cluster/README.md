@@ -1,6 +1,22 @@
 # ICE pilot setup
 
-Develop and validate the pipeline locally first. These scripts are preparation for a later ICE run; no remote checkout has been created and no job has been submitted. The last connection attempt timed out on October 16, 2026. There is no need to reconnect until the local pipeline is ready.
+Develop and validate the pipeline locally first. On October 19, 2026, DML's shared SSH connection and read-only ICE inspection succeeded. No remote DML checkout has been created and no DML job has been submitted.
+
+## Current experiment and connection
+
+The [first cluster experiment plan](../reports/first-cluster-experiment-2026-10-19.md) proposes longer RND/logpZO training on one H200, CPU simulation, and fresh calibration, detector-selection and final-test episodes. It lists the required CUDA/resume and evaluation changes. The older bootstrap and pilot instructions below describe the original **BC-RNN smoke setup**, not a ready-to-submit diffusion-baseline experiment.
+
+Authenticate from your own terminal, entering passwords and Duo responses there:
+
+```bash
+bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh
+```
+
+The helper uses the existing `ice-login` SSH alias and an ignored, owner-only `.local/ice.sock` control socket. It keeps an idle authenticated connection for up to one hour. Repeat the command after it expires. Agent tools may need sandbox approval to access the socket; an inaccessible socket does not necessarily mean authentication failed.
+
+From the DML checkout, `bash cluster/ssh.sh hostname` reuses that connection, and `bash cluster/inspect.sh` saves read-only discovery under `.local/`. The inspection confirmed the account/QoS, H200 availability, CPU partition, Python 3.11.7 and a writable project parent. It did not validate an installed DML environment or execute a compute job.
+
+## Legacy BC-RNN smoke setup
 
 The scheduler settings come from the existing VLM project's verified ICE profile: account `coc`, partition `ice-gpu`, QoS `coc-ice`, one H200, two CPU cores, 16 GiB, and 20 minutes. Both batch files contain these settings. `ice_profile.json` records their provenance and the proposed DML paths; it is documentation rather than a launcher configuration. If resources change, update both batch headers and the profile.
 

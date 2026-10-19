@@ -1,6 +1,9 @@
 {
-  "profile_status": "scheduler settings inherited; DML remote checkout not yet validated",
-  "verification_notes": "Scheduler settings were verified by the VLM project on 2026-09-24 (audit job 5920012). Reused here at the user's request on 2026-10-16. The latest connection attempt timed out; this DML directory and environment have not been created or checked remotely.",
+  "profile_status": "live scheduler inspection complete; DML environment and jobs not yet validated",
+  "verification_notes": "Initial profile inherited from VLM. DML SSH inspection succeeded on 2026-10-19: coc/coc-ice association, H200 in ice-gpu, 16-hour GPU partition maximum, QoS GPU limit 960 minutes per job, ice-cpu available (18-hour maximum), Python 3.11.7 available. Project parent is writable; DML checkout absent. No DML job submitted. Top-level resource defaults below still describe the legacy BC-RNN smoke scripts.",
+  "inspection_date": "2026-10-19",
+  "cpu_partition": "ice-cpu",
+  "verified_python": "/home/hice1/yluo432/anaconda3/bin/python3.11",
   "source_profile": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice-profile.json",
   "ssh_alias": "ice-login",
   "login_hostname": "login-ice.pace.gatech.edu",
