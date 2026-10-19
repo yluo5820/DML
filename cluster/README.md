@@ -1,10 +1,10 @@
 # ICE pilot setup
 
-Develop and validate the pipeline locally first. On October 19, 2026, DML's shared SSH connection and read-only ICE inspection succeeded. No remote DML checkout has been created and no DML job has been submitted.
+Develop and validate the pipeline locally first. On October 19, 2026, DML's shared SSH connection and live ICE inspection succeeded. The private Git remote and a fixed compute checkout are in place; H200 training job 6390332 has been submitted with a four-hour limit.
 
 ## Current experiment and connection
 
-The [first cluster experiment plan](../reports/first-cluster-experiment-2026-10-19.md) proposes longer RND/logpZO training on one H200, CPU simulation, and fresh calibration, detector-selection and final-test episodes. It lists the required CUDA/resume and evaluation changes. The older bootstrap and pilot instructions below describe the original **BC-RNN smoke setup**, not a ready-to-submit diffusion-baseline experiment.
+The [first cluster experiment plan](../reports/first-cluster-experiment-2026-10-19.md) specifies longer RND/logpZO training on one H200, CPU simulation, and fresh calibration, detector-selection and final-test episodes. Its CUDA/resume port and evaluation workflow are implemented, with actual GPU validation gated inside the queued job. The older bootstrap and pilot instructions below describe the original **BC-RNN smoke setup**.
 
 Authenticate from your own terminal, entering passwords and Duo responses there:
 
@@ -42,8 +42,12 @@ GPU budget, even when resuming an incomplete fit.
 Use `sbatch --export=ALL,DML_REVISION=COMMIT cluster/train_baselines.sbatch` from
 the fixed remote checkout after synchronizing code and the hash-verified input
 bundle. Do not update that checkout while a job is queued or running. This job
-is the training phase; fresh CPU collection and detector-selection evaluation
-are separate from its GPU allocation.
+is the training phase. `compare_baselines.sbatch` runs fresh CPU collection and
+detector-selection evaluation with an `afterok` dependency on training. Use a
+separate fixed checkout for that job, four CPU cores, and a six-hour cap. It
+collects final-test episodes only after saving `selection.json`; completed
+scores and choices cannot be silently replaced on resume. If the training
+dependency fails, the dependent job is cancelled without requesting a GPU.
 
 ## Legacy BC-RNN smoke setup
 

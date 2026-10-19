@@ -9,6 +9,7 @@
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=16G
 #SBATCH --time=04:00:00
+#SBATCH --no-requeue
 #SBATCH --signal=B:USR1@180
 #SBATCH --output=runs/slurm/train-%j.out
 #SBATCH --error=runs/slurm/train-%j.err

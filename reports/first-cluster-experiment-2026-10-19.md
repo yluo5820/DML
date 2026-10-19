@@ -1,6 +1,6 @@
 # First ICE experiment: training adequacy and detector selection
 
-Status: proposed protocol, grounded in the completed local pilot and a live ICE inspection on October 19, 2026. No DML jobs have been submitted. Freeze the executable configuration and code revision before collecting new research outcomes.
+Status: implementation prepared and H200 training job **6390332** submitted on October 19, 2026, capped at four hours. The executable evaluation protocol is in `configs/ice_experiment.json`; configuration choices are saved before final-test collection. See [execution receipts](ice-first-experiment-2026-10-19/README.md) for revisions, validation and submission status.
 
 ## Question and motivation
 
@@ -18,7 +18,7 @@ See the [completed pilot report](can-friction-baselines-2026-10-16/README.md) an
 - Run simulation and policy inference on CPU. Run RND and logpZO training on one H200. Existing CPU scoring can consume GPU-trained weights after a checked CPU export.
 - Cache natural trajectories and branch outcomes once, then score the same data with every detector. Preserve source-episode grouping and common continuation randomness.
 
-The CPU adapter and its exact replay checks are already implemented. CUDA training, resumable optimizer checkpoints and the expanded evaluation protocol are **not yet implemented**. Existing `cluster/bootstrap.sbatch` and `cluster/pilot.sbatch` are legacy BC-RNN smoke scripts; they are not launchers for this experiment.
+The CPU adapter, CUDA training port, resumable optimizer checkpoints and expanded evaluation protocol are implemented. CPU checks pass; actual CUDA checks run as a mandatory gate in the queued training job. Existing `cluster/bootstrap.sbatch` and `cluster/pilot.sbatch` remain legacy BC-RNN smoke scripts. Current launchers are `cluster/train_baselines.sbatch` and the dependent CPU-only `cluster/compare_baselines.sbatch`.
 
 ## Data and separation
 
@@ -78,4 +78,4 @@ Keep local development as the source of truth. The local repository currently ha
 
 Git excludes datasets, weights, upstream checkouts and run outputs. Transfer the approximately 3.8 MiB existing natural-rollout training dataset separately with a file-hash manifest; verify pinned public assets using `configs/diffusion_assets.json` and the existing fetcher. Preserve the original manifest and data hashes. Do not transfer the Mac virtual environment or reuse VLM's environment. Retain logs, resolved dependencies, code revision, Slurm accounting, all checkpoint-selection traces and result hashes with each run. Reserve space for model/optimizer states and budget checkpoints; check personal quota before setup.
 
-The next concrete implementation is the CUDA/resume training port and the new launch scripts. The first scientific deliverable is a training-budget comparison plus the two frozen detector-selection choices, followed by their fresh test evaluation.
+The first scientific deliverable is a training-budget comparison plus the two frozen detector-selection choices, followed by their fresh test evaluation. Results use the home directory and disposable compute-node environments because the main storage quota is nearly full; the user approved this layout. A private Git remote now exists on ICE. Each queued phase uses its own fixed checkout, so evaluation changes cannot alter the training job's source.

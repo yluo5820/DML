@@ -1,5 +1,12 @@
 #!/usr/bin/env bash
 # Source before dependency installation or simulation on ICE.
+require_compute_allocation() {
+  test -n "${SLURM_JOB_ID:-}" || { printf 'A Slurm allocation is required.\n' >&2; return 1; }
+  case "$(hostname -s)" in
+    *login*|*Login*) printf 'Run on an allocated compute node.\n' >&2; return 1 ;;
+  esac
+}
+
 require_gpu_allocation() {
   if [ -z "${SLURM_JOB_ID:-}" ]; then
     printf 'Run this script through sbatch or inside a Slurm allocation.\n' >&2

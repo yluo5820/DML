@@ -76,6 +76,7 @@ def main():
     p.add_argument('--test',default='runs/can-friction-test')
     p.add_argument('--output',default='reports/can-friction-baselines-2026-10-16')
     p.add_argument('--step',type=int,default=40)
+    p.add_argument('--expected-split', choices=['heldout_test','model_selection_validation'],default='heldout_test')
     args=p.parse_args()
     torch.set_num_threads(1)
     out=Path(args.output); out.mkdir(parents=True,exist_ok=True)
@@ -86,7 +87,7 @@ def main():
         raise ValueError('All preregistered detector fits must finish before evaluation')
     cm=json.loads((Path(args.calibration)/'manifest.json').read_text())
     bm=json.loads((Path(args.test)/'manifest.json').read_text())
-    if cm['split']!='calibration' or bm['config']['split']!='heldout_test':
+    if cm['split']!='calibration' or bm['config']['split']!=args.expected_split:
         raise ValueError('Explicit frozen calibration and held-out test splits required')
     if cm['provenance']['difficulty']!=bm['provenance']['difficulty']:
         raise ValueError('Calibration and evaluation physics must match')
@@ -199,7 +200,7 @@ def main():
             recovery.append({'state_id':sid,'source_episode_id':nominal['source_episode_id'],
                              'successful_alternatives':[r['candidate_id'] for r in bank if r['success']],
                              'selected_candidate':selected})
-    report={'evidence_kind':'preliminary_frozen_protocol_heldout_episodes','query_step':args.step,
+    report={'evidence_kind':'frozen_protocol_'+args.expected_split,'evaluation_split':args.expected_split,'query_step':args.step,
             'training':tm,'training_results':trained_summary,'calibration_episode_seeds':sorted(cseeds),'test_episode_seeds':sorted(tseeds),
             'omitted_calibration_episodes':omitted_cal,'omitted_test_episodes':omitted_test,
             'difficulty':bm['provenance']['difficulty'],'monitoring':monitors,'decisions':decisions,
@@ -215,7 +216,7 @@ def main():
                            'Diffusion loss uses the full ten-slot prediction; policy samples can also differ in the two unexecuted slots.',
                            'CPU batch timings are workload measurements, not real-time end-to-end controller latency.']}
     atomic_json(out/'comparison.json',report)
-    atomic_json(out/'raw_scores.json',{'natural':[{'seed':r['seed'],'failure':r['failure'],'split':'calibration' if i<len(cal) else 'heldout_test',
+    atomic_json(out/'raw_scores.json',{'natural':[{'seed':r['seed'],'failure':r['failure'],'split':'calibration' if i<len(cal) else args.expected_split,
                        'risks':{name:float(v[i]) for name,v in risks.items()}} for i,r in enumerate(natural)],'branch_records':scored})
     print(json.dumps({'monitoring':monitors,'decisions':decisions,'recoveries':len(recovery)},indent=2))
 

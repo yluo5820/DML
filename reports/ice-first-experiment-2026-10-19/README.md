@@ -35,7 +35,15 @@ training plus validation/checkpoint writes cannot fit the remaining time with
 20% headroom. Signals and the internal deadline preserve incomplete training
 state. There is no automatic second GPU allocation.
 
-Submission status and the exact synchronized revision are recorded separately
-in the submission receipt once Slurm accepts the job. Fresh CPU cohorts and
-the detector-selection comparison follow the experiment plan; this allocation
-does not yet establish detector effectiveness.
+H200 job **6390332** was accepted and queued at revision
+`64387342951464d3c70dd145dc593f4c7417cdf0`. Automatic Slurm requeue was explicitly
+disabled after submission (the scheduler initially defaulted it on); future
+launchers include `--no-requeue`. No GPU results are available yet.
+
+The CPU follow-through has a separate frozen checkout and a success dependency
+on training. It requests four CPU cores, 16 GiB, six hours and **zero GPUs**.
+It collects fresh calibration/validation episodes, evaluates all budgets,
+locks both configuration choices, and only then collects the final test.
+The final artifact is `comparison/result.json` with a readable summary and
+per-budget reports. Failed or incomplete training prevents this phase from
+running. A failed dependency cancels the CPU job instead of leaving an orphan.

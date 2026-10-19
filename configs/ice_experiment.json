@@ -1,0 +1,21 @@
+{
+  "status": "frozen_before_new_research_outcomes",
+  "date": "2026-10-19",
+  "training_seeds": [11, 22, 33],
+  "budgets": [600, 3000, 10000],
+  "splits": {
+    "calibration": {"seed": 6000, "episodes": 64, "split": "calibration"},
+    "validation": {"seed": 7000, "episodes": 64, "split": "model_selection_validation"},
+    "test": {"seed": 8000, "episodes": 128, "split": "heldout_test"}
+  },
+  "collection": {
+    "device": "cpu", "horizon": 400, "source_steps": [40],
+    "difficulty": {"grip_friction_scale": 0.07}, "candidate_bank": "recovery_v1",
+    "translation_meters": 0.03, "order_check_states": 1, "replay_tolerance": 0.0,
+    "episode_id_from_seed": true, "bootstrap_repetitions": 2000
+  },
+  "candidate_ids": ["nominal", "policy_sample", "translation_x_positive", "gripper_flip", "policy_sample_2", "translation_x_negative"],
+  "selection": "Maximize mean validation failure AUROC or mean selected-action success over all three RND seeds; diffusion loss is a fixed candidate. Ties: diffusion loss, then smaller RND budget.",
+  "test_unlock": "Save configuration choices before collecting any final-test episode",
+  "primary_contrast": "Final selected-action success: utility-selected configuration minus monitoring-selected configuration, paired episode bootstrap"
+}

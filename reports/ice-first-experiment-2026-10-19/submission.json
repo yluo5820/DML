@@ -1,0 +1,17 @@
+{
+  "training_job_id": 6390332,
+  "training_revision": "64387342951464d3c70dd145dc593f4c7417cdf0",
+  "submitted_date": "2026-10-19",
+  "gpu_type": "H200",
+  "gpus": 1,
+  "wall_limit": "04:00:00",
+  "maximum_gpu_hours": 4,
+  "automatic_requeue": false,
+  "status_at_submission": "PENDING",
+  "training_checkout": "/storage/ice1/9/8/yluo432/dml-pilot",
+  "results": "/home/hice1/yluo432/dml-runs/can-training-2026-10-19",
+  "storage_layout": "Temporary compute-node environment; persistent home-directory results",
+  "transferred_files_verified": 203,
+  "pinned_sources_verified": 2,
+  "cuda_validation": "Mandatory job preflight; not yet run"
+}
