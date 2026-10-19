@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "development_seed": 2002,
+  "continuation_steps": 24,
+  "nominal_replay": {
+    "passed": true,
+    "maximum_error": 0.0,
+    "reason": "matched"
+  },
+  "reverse_order": [
+    {
+      "passed": true,
+      "maximum_error": 0.0,
+      "reason": "matched"
+    },
+    {
+      "passed": true,
+      "maximum_error": 0.0,
+      "reason": "matched"
+    },
+    {
+      "passed": true,
+      "maximum_error": 0.0,
+      "reason": "matched"
+    },
+    {
+      "passed": true,
+      "maximum_error": 0.0,
+      "reason": "matched"
+    },
+    {
+      "passed": true,
+      "maximum_error": 0.0,
+      "reason": "matched"
+    },
+    {
+      "passed": true,
+      "maximum_error": 0.0,
+      "reason": "matched"
+    }
+  ],
+  "fresh_reset_restore": {
+    "passed": true,
+    "maximum_error": 0.0,
+    "reason": "matched"
+  },
+  "provenance": {
+    "backend": "robomimic_can_diffusion_transformer",
+    "evidence_kind": "robot_simulation",
+    "difficulty": {
+      "grip_friction_scale": 0.07
+    },
+    "difficulty_semantics": "Fixed episode-wide Can and gripper-contact sliding-friction multiplier; other physics unchanged",
+    "versions": {
+      "robomimic": "0.3.0",
+      "robosuite": "1.4.1",
+      "mujoco": "2.3.7",
+      "numpy": "1.26.4",
+      "torch": "2.5.1",
+      "diffusers": "0.11.1",
+      "hydra-core": "1.3.2",
+      "scipy": "1.12.0",
+      "einops": "0.8.0"
+    },
+    "python": "3.10.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu",
+    "checkpoint_sha256": "23301e7774109a0017eee1df8b292b0f2efbff386e2a447536665d7c72d78044",
+    "checkpoint_origin": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/can_ph/diffusion_policy_transformer/train_0/checkpoints/epoch=0800-test_mean_score=1.000.ckpt",
+    "weight_selection": "ema_model",
+    "upstream_revision": "5ba07ac6661db573af695b419a7947ecb704690f",
+    "env_metadata": {
+      "env_name": "PickPlaceCan",
+      "type": 1,
+      "env_kwargs": {
+        "has_renderer": false,
+        "has_offscreen_renderer": false,
+        "ignore_done": true,
+        "use_object_obs": true,
+        "use_camera_obs": false,
+        "control_freq": 20,
+        "controller_configs": {
+          "type": "OSC_POSE",
+          "input_max": 1,
+          "input_min": -1,
+          "output_max": [
+            0.05,
+            0.05,
+            0.05,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "output_min": [
+            -0.05,
+            -0.05,
+            -0.05,
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "kp": 150,
+          "damping": 1,
+          "impedance_mode": "fixed",
+          "kp_limits": [
+            0,
+            300
+          ],
+          "damping_limits": [
+            0,
+            10
+          ],
+          "position_limits": null,
+          "orientation_limits": null,
+          "uncouple_pos_ori": true,
+          "control_delta": true,
+          "interpolation": null,
+          "ramp_ratio": 0.2
+        },
+        "robots": [
+          "Panda"
+        ],
+        "camera_depths": false,
+        "camera_heights": 84,
+        "camera_widths": 84,
+        "reward_shaping": false
+      }
+    },
+    "env_override": "control_delta=false; rendering disabled",
+    "action_dim": 7,
+    "policy_action_dim": 10,
+    "action_horizon": 8,
+    "prediction_horizon": 10,
+    "executed_slice": [
+      1,
+      9
+    ],
+    "observation_history_steps": 2,
+    "observation_history_stride": "one simulator control step; reset repeats first observation",
+    "action_semantics": "Absolute world xyz (meters), axis-angle (radians), gripper; 8 steps at 20Hz",
+    "diffusion_sampler": "DDPM",
+    "diffusion_inference_steps": 100,
+    "torch_threads": 1,
+    "episode_deadline": 400,
+    "snapshot_schema": "diffusion-can-snapshot-v1"
+  },
+  "scope": "Engineering replay only, not full-deadline research outcomes"
+}

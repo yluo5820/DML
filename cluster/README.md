@@ -16,6 +16,35 @@ The helper uses the existing `ice-login` SSH alias and an ignored, owner-only `.
 
 From the DML checkout, `bash cluster/ssh.sh hostname` reuses that connection, and `bash cluster/inspect.sh` saves read-only discovery under `.local/`. The inspection confirmed the account/QoS, H200 availability, CPU partition, Python 3.11.7 and a writable project parent. It did not validate an installed DML environment or execute a compute job.
 
+## Detector training allocation (October 19)
+
+`train_baselines.sbatch` is the current four-hour, one-H200 training launcher.
+It requires `DML_REVISION` to match a clean checkout. It installs a temporary
+CUDA environment on the allocated node, verifies the input bundle, runs tests
+and simulator replay checks, then checks real-network CPU/CUDA loss, score and
+gradient agreement and exact same-device resume. A measured runtime gate must
+leave 20% headroom before training six fits to 10,000 updates.
+
+Results default to `~/dml-runs/can-training-2026-10-19` because the shared ICE
+storage quota was nearly full. The job requires at least 12 GiB of home quota
+headroom before setup. Models remain FP32, with TF32 disabled. The job does not
+change the simulator's CPU execution requirement.
+
+Every fit saves complete optimizer/RNG state at 250-update intervals, at budget
+boundaries, and when a termination signal or deadline is received. Completed
+fits keep the best validation checkpoint at 600, 3,000 and 10,000 updates, then
+replace their no-longer-needed optimizer state with a checked completion
+receipt. `--resume` requires identical source, inputs, runtime and schedule;
+one process holds the output-directory lock. No automatic resubmission is
+performed. A separate allocation would need to stay within the user's agreed
+GPU budget, even when resuming an incomplete fit.
+
+Use `sbatch --export=ALL,DML_REVISION=COMMIT cluster/train_baselines.sbatch` from
+the fixed remote checkout after synchronizing code and the hash-verified input
+bundle. Do not update that checkout while a job is queued or running. This job
+is the training phase; fresh CPU collection and detector-selection evaluation
+are separate from its GPU allocation.
+
 ## Legacy BC-RNN smoke setup
 
 The scheduler settings come from the existing VLM project's verified ICE profile: account `coc`, partition `ice-gpu`, QoS `coc-ice`, one H200, two CPU cores, 16 GiB, and 20 minutes. Both batch files contain these settings. `ice_profile.json` records their provenance and the proposed DML paths; it is documentation rather than a launcher configuration. If resources change, update both batch headers and the profile.

@@ -6,6 +6,11 @@ Episode splits precede success filtering. No hard-condition test labels are used
 """
 import argparse
 import gc
+import fcntl
+import os
+import platform
+import signal
+import sys
 import hashlib
 import importlib.util
 import json
@@ -18,6 +23,7 @@ import torch
 
 from dml_pilot.diffusion_backend import load_policy
 from dml_pilot.engine import atomic_json
+from dml_pilot.training import configure_device, train_fit, sha256_file, atomic_torch_save
 
 FAIL_REV = 'b758e55f7c0c988188f2e4876ffc03ae8a3c30ed'
 
@@ -66,14 +72,36 @@ def make_model(method, rnd_module, flow_module):
     return rnd_module.RNDPolicy(input_dim=10, global_cond_dim=46) if method == 'RND' else flow_module.get_unet(10)
 
 
-def objective(model, method, x, a, score_module, generator=None):
+def objective(model, method, x, a, score_module, generator=None, noise=None, times=None):
     if method == 'RND':
         return model(a, x).mean()
     padded = score_module.adjust_xshape(x, 10)
-    noise = torch.randn(padded.shape, generator=generator)
-    t = torch.rand(len(x), generator=generator)
+    noise = torch.randn(padded.shape, generator=generator, device=x.device, dtype=x.dtype) if noise is None else noise
+    t = torch.rand(len(x), generator=generator, device=x.device, dtype=x.dtype) if times is None else times
     target = noise-padded
     return (model(padded+t[:, None, None]*target, (t*100).long())-target).square().mean()
+
+
+def prepare_data(run, config):
+    policy, _ = load_policy(config['checkpoint'], config['upstream'])
+    norm = {f'{key}_{field}': policy.normalizer[key].params_dict[field].detach().cpu().numpy().copy()
+            for key in ['obs','action'] for field in ['scale','offset']}
+    del policy
+    gc.collect()
+    tx, ta, groups, train_eps, train_excluded = load_success_windows(run, 1000, 1059, norm)
+    vx, va, val_groups, val_eps, val_excluded = load_success_windows(run, 1060, 1079, norm)
+    if (len(train_eps)+len(train_excluded) != 60 or len(val_eps)+len(val_excluded) != 20
+            or set(train_eps+train_excluded) != set(range(1000,1060))
+            or set(val_eps+val_excluded) != set(range(1060,1080))):
+        raise ValueError('Incomplete training or validation episode cohort')
+    indices = np.concatenate([g[np.linspace(0,len(g)-1,4).astype(int)] for g in val_groups])
+    files = {str(p.relative_to(run)): sha256_file(p) for p in sorted(Path(run).rglob('*')) if p.is_file()}
+    details = {'source_manifest_sha256': sha256_file(Path(run)/'manifest.json'),
+               'source_files_sha256': hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest(),
+               'train_episode_seeds': train_eps, 'validation_episode_seeds': val_eps,
+               'excluded_failed_train_seeds': train_excluded, 'excluded_failed_validation_seeds': val_excluded,
+               'train_windows': len(tx), 'validation_windows': len(indices)}
+    return (tx, ta, groups, vx[indices], va[indices]), norm, details
 
 
 def main():
@@ -82,94 +110,104 @@ def main():
     p.add_argument('--config', default='configs/can_diffusion_pilot.json')
     p.add_argument('--output', default='runs/can-baselines-b8')
     p.add_argument('--steps', type=int, default=600)
+    p.add_argument('--budgets', type=int, nargs='+')
     p.add_argument('--batch-size', type=int, default=8)
     p.add_argument('--seeds', nargs='+', type=int, default=[11,22,33])
+    p.add_argument('--device', default='cpu')
+    p.add_argument('--resume', action='store_true')
+    p.add_argument('--checkpoint-every', type=int, default=250)
+    p.add_argument('--validation-every', type=int, default=50)
+    p.add_argument('--deadline-unix', type=float, default=float('inf'))
     args = p.parse_args()
-    if args.steps < 1 or args.batch_size < 1:
-        raise ValueError('Positive training budget required')
-    torch.set_num_threads(1)
+    budgets = sorted(set(args.budgets or [args.steps]))
+    if (args.steps < 1 or args.batch_size < 1 or budgets[0] < 1 or budgets[-1] != args.steps
+            or len(set(args.seeds)) != len(args.seeds) or not args.seeds):
+        raise ValueError('Invalid training budget or duplicate seeds')
+    device = configure_device(args.device)
     out = Path(args.output)
     out.mkdir(parents=True, exist_ok=True)
-    if (out/'manifest.json').exists():
-        raise ValueError('Choose a new training directory; do not overwrite fitted models')
+    lock = (out/'.writer.lock').open('a')
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    stopped = []
+    for sig in (signal.SIGTERM, signal.SIGUSR1, signal.SIGINT):
+        signal.signal(sig, lambda signum, frame: stopped.append(signum))
     config = json.loads(Path(args.config).read_text())
-    policy, _ = load_policy(config['checkpoint'], config['upstream'])
-    norm = {f'{key}_{field}': policy.normalizer[key].params_dict[field].detach().numpy().copy()
-            for key in ['obs','action'] for field in ['scale','offset']}
-    np.savez(out/'normalizer.npz', **norm)
-    del policy
-    gc.collect()
-    rnd_module, flow_module, score_module = released_modules()
-    train_x, train_a, groups, train_eps, train_excluded = load_success_windows(args.run, 1000, 1059, norm)
-    val_x, val_a, _, val_eps, val_excluded = load_success_windows(args.run, 1060, 1079, norm)
-    # Fixed stratified validation windows give every successful validation episode equal weight.
-    _, _, val_groups, _, _ = load_success_windows(args.run, 1060, 1079, norm)
-    val_indices = np.concatenate([g[np.linspace(0,len(g)-1,4).astype(int)] for g in val_groups])
-    val_x, val_a = val_x[val_indices], val_a[val_indices]
-    manifest = {'source_run': args.run, 'source_manifest_sha256': hashlib.sha256((Path(args.run)/'manifest.json').read_bytes()).hexdigest(),
-                'driver_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-                'upstream_revision': FAIL_REV, 'steps': args.steps, 'batch_size': args.batch_size, 'seeds': args.seeds,
-                'train_episode_seeds': train_eps, 'validation_episode_seeds': val_eps,
-                'excluded_failed_train_seeds': train_excluded, 'excluded_failed_validation_seeds': val_excluded,
-                'reserved_standard_calibration_seed_range': [1080,1099],
-                'train_windows': len(train_x), 'validation_windows': len(val_x),
-                'optimizer': 'Adam lr=1e-4; no weight decay',
-                'sampling': 'Uniform episode, then uniform query within episode, with replacement',
-                'selection': 'Minimum fixed successful validation objective at steps 0,50,... and final; no failure labels',
-                'normalization': 'Frozen official policy checkpoint affine normalizers; no test fit or clipping',
-                'adaptations': ['46D low-dimensional condition replaces visual feature condition',
-                                'RND uses eight executed action slots; released temporal U-Net cannot accept length ten',
-                                f'{args.steps}-update CPU budget, not the paper training schedule'],
-                'training_environment': 'Original nominal-friction Can; only successful policy rollouts',
-                'supervision': 'Success-only novelty detection; no candidate outcome or hard-condition failure labels'}
-    atomic_json(out/'manifest.json', manifest)
-    results = []
-    for method in ['RND','logpZO']:
+    data, norm, details = prepare_data(args.run, config)
+    rnd, flow, score = released_modules()
+    manifest = {**details, 'schema': 2, 'source_run': args.run,
+        'driver_sha256': sha256_file(__file__),
+        'training_module_sha256': sha256_file(Path('src/dml_pilot/training.py')),
+        'upstream_revision': FAIL_REV, 'steps': args.steps, 'budgets': budgets,
+        'batch_size': args.batch_size, 'seeds': args.seeds, 'device': str(device),
+        'validation_every': args.validation_every, 'checkpoint_every': args.checkpoint_every,
+        'policy_config': config, 'torch_version': torch.__version__, 'python': platform.python_version(),
+        'platform': platform.platform(), 'numpy_version': np.__version__,
+        'cuda_build': torch.version.cuda, 'cudnn': torch.backends.cudnn.version(),
+        'gpu': torch.cuda.get_device_name(device) if device.type == 'cuda' else None,
+        'gpu_driver': subprocess.check_output(['nvidia-smi','--query-gpu=driver_version','--format=csv,noheader'],
+                      text=True).splitlines()[0] if device.type == 'cuda' else None,
+        'cublas_workspace_config': os.environ['CUBLAS_WORKSPACE_CONFIG'],
+        'deterministic_algorithms': True, 'tf32': False, 'mixed_precision': False,
+        'optimizer': 'Adam lr=1e-4, foreach=False; no weight decay',
+        'sampling': 'Uniform episode, then uniform query within episode, with replacement',
+        'selection': 'Minimum fixed successful validation objective within each update budget; no failure labels',
+        'normalization': 'Frozen official policy checkpoint affine normalizers; no test fit or clipping',
+        'adaptations': ['46D low-dimensional condition', 'RND uses eight executed action slots',
+                        'Explicit update-budget study, not the paper training schedule'],
+        'training_environment': 'Original nominal-friction Can; only successful policy rollouts',
+        'supervision': 'Success-only novelty detection; no candidate outcome or hard-condition failure labels'}
+    manifest_path = out/'manifest.json'
+    if manifest_path.exists():
+        if not args.resume or json.loads(manifest_path.read_text()) != manifest:
+            raise ValueError('Existing run requires --resume with identical code, data, runtime and settings')
+        with np.load(out/'normalizer.npz') as saved:
+            if set(saved.files) != set(norm) or any(not np.array_equal(saved[k], v) for k,v in norm.items()):
+                raise ValueError('Normalizer changed')
+    else:
+        if any(path.name != '.writer.lock' for path in out.iterdir()):
+            raise ValueError('Orphan training directory without manifest')
+        np.savez(out/'normalizer.npz', **norm)
+        atomic_json(manifest_path, manifest)
+    identity = hashlib.sha256(json.dumps(manifest, sort_keys=True).encode()).hexdigest()
+    all_results = {budget: [] for budget in budgets}
+    for method in ['RND', 'logpZO']:
         for seed in args.seeds:
-            torch.manual_seed(seed)
-            rng = np.random.default_rng(seed)
-            model = make_model(method, rnd_module, flow_module)
-            optimizer = torch.optim.Adam(model.predictor.parameters() if method == 'RND' else model.parameters(), lr=1e-4)
-            target_hash = None
-            if method == 'RND':
-                target_hash = hashlib.sha256(b''.join(v.numpy().tobytes() for v in model.target.state_dict().values())).hexdigest()
-            trace, best, best_step = [], float('inf'), 0
-            start = time.perf_counter()
-            loss_sum = 0.
-            for step in range(args.steps+1):
-                if step % 50 == 0 or step == args.steps:
-                    model.eval()
-                    with torch.no_grad():
-                        vg = torch.Generator().manual_seed(991)
-                        losses = [float(objective(model,method,val_x[j:j+8],val_a[j:j+8],score_module,vg))
-                                  for j in range(0,len(val_x),8)]
-                        value = float(np.average(losses, weights=[len(val_x[j:j+8]) for j in range(0,len(val_x),8)]))
-                    row = {'step': step, 'validation_loss': value, 'train_loss': loss_sum/min(50,step) if step else None}
-                    trace.append(row); loss_sum=0.
-                    if value < best:
-                        best,best_step = value,step
-                        torch.save({'model':model.state_dict(),'method':method,'seed':seed,'step':step}, out/f'{method}-{seed}.pt')
-                    atomic_json(out/f'{method}-{seed}-trace.json', trace)
-                    print(json.dumps({'method':method,'seed':seed,**row}),flush=True)
-                if step == args.steps:
-                    break
-                ids = [int(rng.choice(groups[int(rng.integers(len(groups)))])) for _ in range(args.batch_size)]
-                model.train(); optimizer.zero_grad(set_to_none=True)
-                loss=objective(model,method,train_x[ids],train_a[ids],score_module)
-                if not torch.isfinite(loss):
-                    raise RuntimeError('Nonfinite training objective')
-                loss.backward(); optimizer.step()
-                loss_sum += float(loss.detach())
-            if method == 'RND':
-                assert target_hash == hashlib.sha256(b''.join(v.numpy().tobytes() for v in model.target.state_dict().values())).hexdigest()
-            result={'method':method,'seed':seed,'updates':args.steps,'best_step':best_step,'validation_loss':best,
-                    'initial_validation_loss':trace[0]['validation_loss'],'seconds':time.perf_counter()-start,
-                    'checkpoint_sha256':hashlib.sha256((out/f'{method}-{seed}.pt').read_bytes()).hexdigest(),
-                    'random_target_unchanged':method=='RND'}
-            results.append(result); atomic_json(out/'summary.json',results)
-            del model,optimizer,loss
+            result = train_fit(lambda m: make_model(m, rnd, flow),
+                lambda m, name, x, a, g: objective(m, name, x, a, score, g),
+                method, seed, data, out/'fits'/f'{method}-{seed}', identity,
+                device=device, steps=args.steps, batch_size=args.batch_size, budgets=budgets,
+                validation_every=args.validation_every, checkpoint_every=args.checkpoint_every,
+                resume=args.resume, compact_completed=True,
+                should_stop=lambda: bool(stopped) or time.time() >= args.deadline_unix)
+            for budget in budgets:
+                row = result['budget_results'].get(str(budget))
+                if row is None:
+                    continue
+                dest = out/f'budget-{budget}'
+                dest.mkdir(exist_ok=True)
+                atomic_json(dest/'manifest.json', {**manifest, 'steps': budget, 'parent_manifest_sha256': identity})
+                if not (dest/'normalizer.npz').exists():
+                    os.link(out/'normalizer.npz', dest/'normalizer.npz')
+                source = out/'fits'/f'{method}-{seed}'/f'budget-{budget}.pt'
+                target = dest/f'{method}-{seed}.pt'
+                if target.exists():
+                    if sha256_file(target) != row['checkpoint_sha256']:
+                        raise ValueError('Budget export changed')
+                else:
+                    os.link(source, target)
+                all_results[budget].append(row)
+                atomic_json(dest/'summary.json', all_results[budget])
+            if not result['complete']:
+                atomic_json(out/'status.json', {'status': 'paused', 'method': method, 'seed': seed,
+                                              'step': result['step'], 'reason': 'signal or deadline'})
+                return 75
             gc.collect()
+            if device.type == 'cuda':
+                torch.cuda.empty_cache()
+    atomic_json(out/'summary.json', all_results[budgets[-1]])
+    atomic_json(out/'status.json', {'status': 'complete', 'fits': 2*len(args.seeds), 'budgets': budgets})
+    return 0
 
 
-if __name__=='__main__':
-    main()
+if __name__ == '__main__':
+    sys.exit(main())
