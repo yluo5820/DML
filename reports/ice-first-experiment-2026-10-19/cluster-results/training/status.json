@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "fits": 6,
+  "budgets": [
+    600,
+    3000,
+    10000
+  ]
+}

@@ -1,6 +1,6 @@
 # First ICE experiment: training adequacy and detector selection
 
-Status: implementation prepared and H200 training job **6390332** submitted on October 19, 2026, capped at four hours. The executable evaluation protocol is in `configs/ice_experiment.json`; configuration choices are saved before final-test collection. See [execution receipts](ice-first-experiment-2026-10-19/README.md) for revisions, validation and submission status.
+Status checked October 19, 2026: H200 training job **6390332** completed all six fits in 01:06:29 (1.1081 GPU-hours). All rollouts and validation selection are complete. CPU job **6390541** hit its time limit during final scoring; CPU continuation **6411190** is running with a one-hour cap and zero GPUs. The executable evaluation protocol is in `configs/ice_experiment.json`; configuration choices were saved before final-test collection. See [execution receipts](ice-first-experiment-2026-10-19/README.md) for revisions, validation and progress.
 
 ## Question and motivation
 
@@ -18,7 +18,7 @@ See the [completed pilot report](can-friction-baselines-2026-10-16/README.md) an
 - Run simulation and policy inference on CPU. Run RND and logpZO training on one H200. Existing CPU scoring can consume GPU-trained weights after a checked CPU export.
 - Cache natural trajectories and branch outcomes once, then score the same data with every detector. Preserve source-episode grouping and common continuation randomness.
 
-The CPU adapter, CUDA training port, resumable optimizer checkpoints and expanded evaluation protocol are implemented. CPU checks pass; actual CUDA checks run as a mandatory gate in the queued training job. Existing `cluster/bootstrap.sbatch` and `cluster/pilot.sbatch` remain legacy BC-RNN smoke scripts. Current launchers are `cluster/train_baselines.sbatch` and the dependent CPU-only `cluster/compare_baselines.sbatch`.
+The CPU adapter, CUDA training port, resumable optimizer checkpoints and expanded evaluation protocol are implemented. CPU and actual CUDA checks passed, including exact same-device resume. Existing `cluster/bootstrap.sbatch` and `cluster/pilot.sbatch` remain legacy BC-RNN smoke scripts. Current launchers are `cluster/train_baselines.sbatch` and the CPU-only `cluster/compare_baselines.sbatch`.
 
 ## Data and separation
 

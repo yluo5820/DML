@@ -1,0 +1,7 @@
+{
+  "episodes": 128,
+  "branches": 768,
+  "exact_replays": 128,
+  "reversed_banks": 4,
+  "status": "passed"
+}

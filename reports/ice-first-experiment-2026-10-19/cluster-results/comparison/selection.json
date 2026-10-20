@@ -1,0 +1,51 @@
+{
+  "status": "locked",
+  "protocol_sha256": "bde1420123323a8c16318e148d6926a04a81c4244f19c8358e650c079f6a9b90",
+  "validation_report_sha256": {
+    "600": "1b3916b2e8d11476fb0b8e4383f14c37cfcb7971de880bf5b42c0b198594b814",
+    "3000": "57b4557ce51af6df492bb354b1a1b5a24898a8f0645ad5ee266b258042fba4f2",
+    "10000": "27b65c3f4c36d92db557ee123e2724932aafecb5e514cb492696b23f28fedc06"
+  },
+  "choices": {
+    "candidates": [
+      {
+        "method": "diffusion_loss",
+        "budget": null,
+        "failure_AUROC": 0.5049603174603174,
+        "selection_success": 0.609375
+      },
+      {
+        "method": "RND",
+        "budget": 600,
+        "failure_AUROC": 0.4348544973544974,
+        "selection_success": 0.3645833333333333
+      },
+      {
+        "method": "RND",
+        "budget": 3000,
+        "failure_AUROC": 0.43716931216931226,
+        "selection_success": 0.3489583333333333
+      },
+      {
+        "method": "RND",
+        "budget": 10000,
+        "failure_AUROC": 0.46626984126984133,
+        "selection_success": 0.421875
+      }
+    ],
+    "by_monitoring": {
+      "method": "diffusion_loss",
+      "budget": null,
+      "failure_AUROC": 0.5049603174603174,
+      "selection_success": 0.609375
+    },
+    "by_utility": {
+      "method": "diffusion_loss",
+      "budget": null,
+      "failure_AUROC": 0.5049603174603174,
+      "selection_success": 0.609375
+    },
+    "training_seed_handling": "Average validation metrics across all three seeds; never choose a seed"
+  },
+  "validation_branch_label_budget": 384
+}

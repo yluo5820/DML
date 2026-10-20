@@ -233,11 +233,14 @@ repository; the proposal has not been moved or rewritten.
 ## First cluster experiment
 
 The [first ICE experiment](reports/first-cluster-experiment-2026-10-19.md) is
-submitted: H200 training job **6390332** has a four-hour cap, and CPU comparison
-job **6390541** has a six-hour cap with a success dependency on training. Both
-disable automatic requeue. CUDA training, complete resume checkpoints and the
-validation-before-test workflow are implemented; 39 local tests pass. Actual
-GPU correctness and throughput checks gate training inside the queued job.
+underway: H200 training job **6390332** completed all six fits in **01:06:29**
+(1.1081 GPU-hours), with CUDA correctness and exact-resume checks passed.
+CPU comparison job **6390541** completed all calibration, validation and test
+rollouts but reached its time limit during final scoring. CPU continuation
+**6411190** is running with a one-hour cap and zero GPUs, reusing the saved data
+and frozen selections. Both validation selection rules chose diffusion loss;
+the full test comparison is pending. Automatic requeue is disabled; 39 local
+tests pass.
 Code is synced through a private ICE Git remote into separate fixed checkouts.
 See [submission receipts and validation](reports/ice-first-experiment-2026-10-19/README.md)
 and [connection instructions](cluster/README.md).
