@@ -1,6 +1,6 @@
 # First ICE experiment: training adequacy and detector selection
 
-Status checked October 19, 2026: H200 training job **6390332** completed all six fits in 01:06:29 (1.1081 GPU-hours). All rollouts and validation selection are complete. CPU job **6390541** hit its time limit during final scoring; CPU continuation **6411190** is running with a one-hour cap and zero GPUs. The executable evaluation protocol is in `configs/ice_experiment.json`; configuration choices were saved before final-test collection. See [execution receipts](ice-first-experiment-2026-10-19/README.md) for revisions, validation and progress.
+Status checked October 21, 2026: the experiment is complete. H200 training job **6390332** completed all six fits in 01:06:29 (1.1081 GPU-hours). After CPU job **6390541** hit its time limit during final scoring, CPU continuation **6411190** completed in 00:22:11 with zero GPUs. Both validation selection rules chose diffusion loss, which achieved 57.8% test success versus the original policy's 53.9%; the gain's paired 95% interval spans zero. The executable evaluation protocol is in `configs/ice_experiment.json`; configuration choices were saved before final-test collection. See [results and execution receipts](ice-first-experiment-2026-10-19/README.md) for the full comparison and interpretation.
 
 ## Question and motivation
 

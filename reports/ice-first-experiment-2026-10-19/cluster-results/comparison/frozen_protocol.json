@@ -1,0 +1,72 @@
+{
+  "protocol": {
+    "status": "frozen_before_new_research_outcomes",
+    "date": "2026-10-19",
+    "training_seeds": [
+      11,
+      22,
+      33
+    ],
+    "budgets": [
+      600,
+      3000,
+      10000
+    ],
+    "splits": {
+      "calibration": {
+        "seed": 6000,
+        "episodes": 64,
+        "split": "calibration"
+      },
+      "validation": {
+        "seed": 7000,
+        "episodes": 64,
+        "split": "model_selection_validation"
+      },
+      "test": {
+        "seed": 8000,
+        "episodes": 128,
+        "split": "heldout_test"
+      }
+    },
+    "collection": {
+      "device": "cpu",
+      "horizon": 400,
+      "source_steps": [
+        40
+      ],
+      "difficulty": {
+        "grip_friction_scale": 0.07
+      },
+      "candidate_bank": "recovery_v1",
+      "translation_meters": 0.03,
+      "order_check_states": 1,
+      "replay_tolerance": 0.0,
+      "episode_id_from_seed": true,
+      "bootstrap_repetitions": 2000
+    },
+    "candidate_ids": [
+      "nominal",
+      "policy_sample",
+      "translation_x_positive",
+      "gripper_flip",
+      "policy_sample_2",
+      "translation_x_negative"
+    ],
+    "selection": "Maximize mean validation failure AUROC or mean selected-action success over all three RND seeds; diffusion loss is a fixed candidate. Ties: diffusion loss, then smaller RND budget.",
+    "test_unlock": "Save configuration choices before collecting any final-test episode",
+    "primary_contrast": "Final selected-action success: utility-selected configuration minus monitoring-selected configuration, paired episode bootstrap"
+  },
+  "protocol_sha256": "bde1420123323a8c16318e148d6926a04a81c4244f19c8358e650c079f6a9b90",
+  "evaluation_revision": "d3171d84ae85f1749fac52f58adf8dc20fabc279",
+  "training_manifest_sha256": "1ae1d5ade023ab2f2a173de26e99218e9ca111bd69db7d70499e8e717d252140",
+  "training_status": {
+    "status": "complete",
+    "fits": 6,
+    "budgets": [
+      600,
+      3000,
+      10000
+    ]
+  }
+}

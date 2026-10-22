@@ -1,0 +1,14 @@
+{
+  "identity": {
+    "training_manifest": "f4f81924f151e3265a70cfe91aeae08d7fe0a3857187653586cbe955d9ab17d9",
+    "training_summary": "5aa86db386a1b2bde77cc65f442c47792cff5baf6bb8775607d88cd04a969de5",
+    "calibration_manifest": "85d64b0e523a35307d6a423bb73588fa1ee96a12d9f93ef351a93cb54f601c44",
+    "cohort_manifest": "8241f2d52bad0447e3aaecc5a2ebb3cdc557234edf3485ce9ed31fa38950a839",
+    "evaluator": "815bc255a86fd4d5907b81d1cef920611105e29c7c790014bcf213e1ab20e67c",
+    "source_hash": "ef4250fbf08fe9db72614f197a23610de2b46a2eacf2ee60ce28add0c9a7938b"
+  },
+  "outputs": {
+    "comparison.json": "81db68ae92580d6b25455d71c06bc82ffc98da12c37d8741b746d59aec5b80cd",
+    "raw_scores.json": "86c37fadce8fc264d4284cd447fde264738294b93ff05843a463e32273cb44b5"
+  }
+}

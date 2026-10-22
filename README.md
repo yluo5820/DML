@@ -233,14 +233,16 @@ repository; the proposal has not been moved or rewritten.
 ## First cluster experiment
 
 The [first ICE experiment](reports/first-cluster-experiment-2026-10-19.md) is
-underway: H200 training job **6390332** completed all six fits in **01:06:29**
+complete: H200 training job **6390332** completed all six fits in **01:06:29**
 (1.1081 GPU-hours), with CUDA correctness and exact-resume checks passed.
 CPU comparison job **6390541** completed all calibration, validation and test
 rollouts but reached its time limit during final scoring. CPU continuation
-**6411190** is running with a one-hour cap and zero GPUs, reusing the saved data
-and frozen selections. Both validation selection rules chose diffusion loss;
-the full test comparison is pending. Automatic requeue is disabled; 39 local
-tests pass.
+**6411190** completed in **00:22:11**, using zero GPUs and the saved data and
+frozen selections. Both validation selection rules chose diffusion loss. On 128
+test episodes it achieved **57.8%** success versus **53.9%** for the original
+action; the paired gain's 95% interval spans −3.9 to +11.7 percentage points.
+The larger study did not reproduce the pilot's seed-averaged ranking reversal.
+All 768 test branches and exact replay checks passed; 39 local tests pass.
 Code is synced through a private ICE Git remote into separate fixed checkouts.
 See [submission receipts and validation](reports/ice-first-experiment-2026-10-19/README.md)
 and [connection instructions](cluster/README.md).
