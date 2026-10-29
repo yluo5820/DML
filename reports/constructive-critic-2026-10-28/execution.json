@@ -1,0 +1,18 @@
+{
+  "job_id": "6662350",
+  "submitted_utc": "2026-10-29T02:30:49.966825+00:00",
+  "revision": "890478af3dd6a47a8941694a366aba112329e9a3",
+  "project": "/storage/ice1/9/8/yluo432/dml-critic-2026-10-28",
+  "results": "/home/hice1/yluo432/dml-runs/constructive-critic-2026-10-28",
+  "cpus": 16,
+  "memory_gib": 32,
+  "gpus": 0,
+  "wall_budget_seconds": 28800,
+  "queue_patience_seconds": 900,
+  "local_validation": "69 tests passed",
+  "started_eastern": "2026-10-28T22:31:18-04:00",
+  "hard_deadline_eastern": "2026-10-29T06:31:18-04:00",
+  "node": "atl1-1-01-002-36-0",
+  "queue_wait_seconds": 29,
+  "protocol_sha256": "b5bfc85fee74809b89ce4bd42c4467f3b32a22b032fb24b945d468b30bf64c90"
+}

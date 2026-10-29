@@ -35,3 +35,9 @@ The cluster request is 16 CPU cores, 32 GiB memory, no GPU, and a maximum of eig
 If the submitted job stays queued for more than 15 minutes, cancel that job before falling back to four local workers under the same protocol and an eight-hour supervisor. Do not run both copies concurrently or alter other queued jobs.
 
 The execution receipt records the submitted revision, job ID and actual start/deadline. Final outputs are `evaluation/result.json`, `evaluation/README.md`, saved predictions, the fitted models and their provenance receipts.
+
+## Launch record
+
+Job **6662350** started on ICE at **22:31:18 Eastern on October 28**, after 29 seconds in the queue. Its Slurm limit ends at **06:31:18 Eastern on October 29**; the inner supervisor stops earlier. The running checkout is fixed at `890478af3dd6a47a8941694a366aba112329e9a3`.
+
+All 69 tests passed locally and on the cluster. The simulator preflight passed exact replay, reverse-order and reset/restore checks. The [initial health receipt](launch-health.json) records the first completed training episodes and workflow state; it is a launch snapshot, not a final result. The [execution receipt](execution.json) contains the cluster output location and resource allocation.
