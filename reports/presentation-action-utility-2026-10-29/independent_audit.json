@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "episodes": 256,
+  "all_method_paired_intervals_reproduced": true,
+  "frozen_hashes_verified": 2899,
+  "all_rescues_and_lost_successes_verified": true
+}

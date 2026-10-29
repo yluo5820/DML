@@ -1,0 +1,421 @@
+{
+  "complete": true,
+  "episodes": 256,
+  "eligible_states": 256,
+  "mixed_outcome_states": 116,
+  "early_success_seeds": [],
+  "nominal_successes": 146,
+  "controls": {
+    "nominal": {
+      "success_rate": 0.5703125,
+      "success_95pct": [
+        0.50771484375,
+        0.62890625
+      ],
+      "minus_nominal": 0.0,
+      "paired_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "uniform_random_expected": {
+      "success_rate": 0.5598958333333334,
+      "success_95pct": [
+        0.5078125,
+        0.6067708333333333
+      ],
+      "minus_nominal": -0.010416666666666682,
+      "paired_95pct": [
+        -0.046875000000000014,
+        0.02864583333333332
+      ]
+    },
+    "realized_hindsight": {
+      "success_rate": 0.78125,
+      "success_95pct": [
+        0.7265625,
+        0.83203125
+      ],
+      "minus_nominal": 0.2109375,
+      "paired_95pct": [
+        0.1640625,
+        0.26181640624999947
+      ]
+    }
+  },
+  "methods": {
+    "state_mlp_ungated": {
+      "success_rate": 0.5703125,
+      "success_95pct": [
+        0.50771484375,
+        0.62890625
+      ],
+      "minus_nominal": 0.0,
+      "paired_95pct": [
+        0.0,
+        0.0
+      ],
+      "rescues": 0,
+      "lost_successes": 0,
+      "changes": 0,
+      "choices": [
+        256,
+        0,
+        0
+      ],
+      "regret_to_realized_hindsight": 0.2109375,
+      "within_state_concordance": 0.5,
+      "concordance_95pct": [
+        0.5,
+        0.5
+      ],
+      "risk_spread_mean": 0.0
+    },
+    "state_mlp_gated": {
+      "success_rate": 0.5703125,
+      "success_95pct": [
+        0.50771484375,
+        0.62890625
+      ],
+      "minus_nominal": 0.0,
+      "paired_95pct": [
+        0.0,
+        0.0
+      ],
+      "rescues": 0,
+      "lost_successes": 0,
+      "changes": 0,
+      "choices": [
+        256,
+        0,
+        0
+      ],
+      "regret_to_realized_hindsight": 0.2109375
+    },
+    "action_mlp_ungated": {
+      "success_rate": 0.6171875,
+      "success_95pct": [
+        0.55078125,
+        0.67578125
+      ],
+      "minus_nominal": 0.046875,
+      "paired_95pct": [
+        -0.0078125,
+        0.10546875
+      ],
+      "rescues": 31,
+      "lost_successes": 19,
+      "changes": 168,
+      "choices": [
+        88,
+        84,
+        84
+      ],
+      "regret_to_realized_hindsight": 0.1640625,
+      "within_state_concordance": 0.6206896551724138,
+      "concordance_95pct": [
+        0.5528455284552846,
+        0.6891891891891891
+      ],
+      "risk_spread_mean": 0.5441044569015503
+    },
+    "action_mlp_gated": {
+      "success_rate": 0.5859375,
+      "success_95pct": [
+        0.5234375,
+        0.64453125
+      ],
+      "minus_nominal": 0.015625,
+      "paired_95pct": [
+        -0.01953125,
+        0.046875
+      ],
+      "rescues": 11,
+      "lost_successes": 7,
+      "changes": 51,
+      "choices": [
+        205,
+        24,
+        27
+      ],
+      "regret_to_realized_hindsight": 0.1953125
+    },
+    "action_gru_ungated": {
+      "success_rate": 0.625,
+      "success_95pct": [
+        0.5625,
+        0.68359375
+      ],
+      "minus_nominal": 0.0546875,
+      "paired_95pct": [
+        -0.00390625,
+        0.11328125
+      ],
+      "rescues": 34,
+      "lost_successes": 20,
+      "changes": 166,
+      "choices": [
+        90,
+        81,
+        85
+      ],
+      "regret_to_realized_hindsight": 0.15625,
+      "within_state_concordance": 0.625,
+      "concordance_95pct": [
+        0.5478157796101949,
+        0.7
+      ],
+      "risk_spread_mean": 0.4427121877670288
+    },
+    "action_gru_gated": {
+      "success_rate": 0.58984375,
+      "success_95pct": [
+        0.5234375,
+        0.6484375
+      ],
+      "minus_nominal": 0.01953125,
+      "paired_95pct": [
+        -0.01171875,
+        0.05078125
+      ],
+      "rescues": 10,
+      "lost_successes": 5,
+      "changes": 49,
+      "choices": [
+        207,
+        18,
+        31
+      ],
+      "regret_to_realized_hindsight": 0.19140625
+    },
+    "predictive_gru_ungated": {
+      "success_rate": 0.62890625,
+      "success_95pct": [
+        0.56630859375,
+        0.6875
+      ],
+      "minus_nominal": 0.05859375,
+      "paired_95pct": [
+        0.00390625,
+        0.11328125
+      ],
+      "rescues": 32,
+      "lost_successes": 17,
+      "changes": 160,
+      "choices": [
+        96,
+        79,
+        81
+      ],
+      "regret_to_realized_hindsight": 0.15234375,
+      "within_state_concordance": 0.6336206896551724,
+      "concordance_95pct": [
+        0.561392811296534,
+        0.7045454545454546
+      ],
+      "risk_spread_mean": 0.4228757619857788
+    },
+    "predictive_gru_gated": {
+      "success_rate": 0.59375,
+      "success_95pct": [
+        0.53125,
+        0.65234375
+      ],
+      "minus_nominal": 0.0234375,
+      "paired_95pct": [
+        -0.0078125,
+        0.05859375
+      ],
+      "rescues": 12,
+      "lost_successes": 6,
+      "changes": 45,
+      "choices": [
+        211,
+        21,
+        24
+      ],
+      "regret_to_realized_hindsight": 0.1875
+    },
+    "RND_ungated": {
+      "success_rate": 0.5859375,
+      "success_95pct": [
+        0.52333984375,
+        0.64453125
+      ],
+      "minus_nominal": 0.015625,
+      "paired_95pct": [
+        -0.039160156249999994,
+        0.07041015624999947
+      ],
+      "rescues": 28,
+      "lost_successes": 24,
+      "changes": 183,
+      "choices": [
+        73,
+        92,
+        91
+      ],
+      "regret_to_realized_hindsight": 0.1953125,
+      "within_state_concordance": 0.5603448275862069,
+      "concordance_95pct": [
+        0.48660412644787643,
+        0.6324852507374631
+      ],
+      "risk_spread_mean": 0.09226088563445956
+    },
+    "RND_gated": {
+      "success_rate": 0.56640625,
+      "success_95pct": [
+        0.5,
+        0.6250976562499995
+      ],
+      "minus_nominal": -0.00390625,
+      "paired_95pct": [
+        -0.01953125,
+        0.0078125
+      ],
+      "rescues": 1,
+      "lost_successes": 2,
+      "changes": 16,
+      "choices": [
+        240,
+        9,
+        7
+      ],
+      "regret_to_realized_hindsight": 0.21484375
+    },
+    "logpZO_ungated": {
+      "success_rate": 0.5703125,
+      "success_95pct": [
+        0.50771484375,
+        0.62890625
+      ],
+      "minus_nominal": 0.0,
+      "paired_95pct": [
+        0.0,
+        0.0
+      ],
+      "rescues": 0,
+      "lost_successes": 0,
+      "changes": 0,
+      "choices": [
+        256,
+        0,
+        0
+      ],
+      "regret_to_realized_hindsight": 0.2109375,
+      "within_state_concordance": 0.5,
+      "concordance_95pct": [
+        0.5,
+        0.5
+      ],
+      "risk_spread_mean": 0.0
+    },
+    "logpZO_gated": {
+      "success_rate": 0.5703125,
+      "success_95pct": [
+        0.50771484375,
+        0.62890625
+      ],
+      "minus_nominal": 0.0,
+      "paired_95pct": [
+        0.0,
+        0.0
+      ],
+      "rescues": 0,
+      "lost_successes": 0,
+      "changes": 0,
+      "choices": [
+        256,
+        0,
+        0
+      ],
+      "regret_to_realized_hindsight": 0.2109375
+    },
+    "diffusion_loss_ungated": {
+      "success_rate": 0.578125,
+      "success_95pct": [
+        0.51171875,
+        0.63671875
+      ],
+      "minus_nominal": 0.0078125,
+      "paired_95pct": [
+        -0.039160156249999994,
+        0.05859375
+      ],
+      "rescues": 21,
+      "lost_successes": 19,
+      "changes": 156,
+      "choices": [
+        100,
+        77,
+        79
+      ],
+      "regret_to_realized_hindsight": 0.203125,
+      "within_state_concordance": 0.5603448275862069,
+      "concordance_95pct": [
+        0.48359972677595625,
+        0.6363636363636364
+      ],
+      "risk_spread_mean": 0.013119651545821398
+    },
+    "diffusion_loss_gated": {
+      "success_rate": 0.57421875,
+      "success_95pct": [
+        0.5078125,
+        0.6328125
+      ],
+      "minus_nominal": 0.00390625,
+      "paired_95pct": [
+        -0.0078125,
+        0.01953125
+      ],
+      "rescues": 2,
+      "lost_successes": 1,
+      "changes": 24,
+      "choices": [
+        232,
+        11,
+        13
+      ],
+      "regret_to_realized_hindsight": 0.20703125
+    }
+  },
+  "primary": {
+    "success_rate": 0.62890625,
+    "success_95pct": [
+      0.56630859375,
+      0.6875
+    ],
+    "minus_nominal": 0.05859375,
+    "paired_95pct": [
+      0.00390625,
+      0.11328125
+    ],
+    "rescues": 32,
+    "lost_successes": 17,
+    "changes": 160,
+    "choices": [
+      96,
+      79,
+      81
+    ],
+    "regret_to_realized_hindsight": 0.15234375,
+    "within_state_concordance": 0.6336206896551724,
+    "concordance_95pct": [
+      0.561392811296534,
+      0.7045454545454546
+    ],
+    "risk_spread_mean": 0.4228757619857788
+  },
+  "predictive_minus_temporal": {
+    "difference": 0.00390625,
+    "paired_95pct": [
+      -0.015625,
+      0.0234375
+    ]
+  },
+  "exploratory": true,
+  "protocol_sha256": "9fa171897a23fa7c939dc7b24bd9c3ba321c2be80680f770a43fdbb834ad94a7",
+  "frozen_sha256": "2006d770ecbc1d84570a2902ce81498d5508133a054f0b535ec7ea30d5a1141a"
+}

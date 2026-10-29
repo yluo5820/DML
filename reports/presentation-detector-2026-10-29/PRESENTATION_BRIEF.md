@@ -33,3 +33,7 @@ H1 is an evaluation question: do rankings under natural failure prediction agree
 - `demo/can-branching-demo.png`: actual simulation image sequence, explicitly illustrative.
 
 Any follow-up results should be appended as exploratory evidence, preserving the original primary result above.
+
+## Completed exploratory action-utility follow-up
+
+All 256 fresh states and 768 candidate outcomes completed. Predictive GRU selected success was 62.89% versus 57.03% nominal, +5.86 percentage points (paired 95% interval +0.39 to +11.33), with 32 rescues and 17 lost successes. Temporal GRU achieved 62.50%; their difference remains inconclusive. Random expected success was 55.99% and realized hindsight 78.13%. See ../presentation-action-utility-2026-10-29/RESULTS.md for all seven gated/ungated methods and limitations. Use presentation/DML-presentation-results.pptx and speaker-notes-final.md for the completed talk. This supports initial action utility in one fixed task; paired-label supervision and generalization remain future work.
