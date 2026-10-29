@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "causal_future_mutation_check": true,
+  "neural_future_padding_independence": true,
+  "observation_only_ties": true,
+  "engineering_seed": 4004,
+  "spread": {
+    "state_mlp": 0.0,
+    "logpZO": 0.0
+  },
+  "all_seven_methods_finite": true,
+  "fresh_followup_test_outcomes_seen": false,
+  "completed_unix": 1793260609.39112
+}

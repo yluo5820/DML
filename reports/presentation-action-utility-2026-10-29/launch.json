@@ -1,0 +1,31 @@
+{
+  "started_unix": 1793260616.618401,
+  "supervisor_pid": 30800,
+  "source_revision": "337d868a9266228227e6c1aab2e89a75116370e9",
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/collector-source/scripts/local_job_supervisor.py",
+    "--seconds",
+    "8283",
+    "--cwd",
+    "/Users/yluo/Downloads/Projects/DML",
+    "--status",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/supervisor_status.json",
+    "--log",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/logs/workflow.log",
+    "--",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/collector-source/scripts/presentation_action_utility.py",
+    "run",
+    "--run",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29"
+  ],
+  "deadline": "2026-10-29T06:15:00-04:00",
+  "workers": 6,
+  "protocol_sha256": "9fa171897a23fa7c939dc7b24bd9c3ba321c2be80680f770a43fdbb834ad94a7",
+  "frozen_sha256": "2006d770ecbc1d84570a2902ce81498d5508133a054f0b535ec7ea30d5a1141a",
+  "resource": "local CPU; same six-worker limit as the completed initial run",
+  "engineering_seconds": 81.0836595419969,
+  "conservative_minutes": 120,
+  "expected_completion": "05:30\u201306:00 Eastern; hard cutoff 06:15"
+}

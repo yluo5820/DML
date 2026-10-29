@@ -1,6 +1,6 @@
 {
-  "updated_unix": 1793259935.944549,
-  "phase": "initial_packet_ready_preparing_action_utility",
+  "updated_unix": 1793261213.759037,
+  "phase": "initial_packet_ready_followup_collecting",
   "goal_created": true,
   "initial_run": "runs/presentation-detector-2026-10-29",
   "recovery_directory": "runs/presentation-detector-2026-10-29/evaluation-recovery-001",
@@ -18,8 +18,9 @@
     "Independent AUROC and paired-bootstrap reproduction passed"
   ],
   "next_actions": [
-    "Validate and launch the planned fresh same-state action-utility comparison if the runtime bound fits",
-    "Incorporate verified follow-up results without replacing the original detector result"
+    "Complete independent action-utility audit/report while the frozen six-worker run continues",
+    "Verify full 256-episode follow-up and incorporate all results into a new presentation version",
+    "Deliver final packet by 07:00 Eastern"
   ],
   "followup_decisions": [],
   "presentation_deadline": "2026-10-29T07:00:00-04:00",
@@ -40,5 +41,35 @@
     "speaker_notes": "reports/presentation-detector-2026-10-29/presentation/speaker-notes.md",
     "report": "reports/presentation-detector-2026-10-29/RESULTS.md",
     "figure": "reports/presentation-detector-2026-10-29/detector-comparison.png"
+  },
+  "followup": {
+    "run": "runs/presentation-action-utility-2026-10-29",
+    "report": "reports/presentation-action-utility-2026-10-29",
+    "protocol": "configs/presentation_action_utility_2026-10-29.json",
+    "seeds": [
+      25000,
+      25255
+    ],
+    "episodes": 256,
+    "workers": 6,
+    "source_revision": "337d868a9266228227e6c1aab2e89a75116370e9",
+    "supervisor_pid": 30946,
+    "started_eastern": "03:58:27",
+    "expected_end_eastern": "05:30\u201306:00",
+    "hard_end_eastern": "06:15",
+    "preflight": "passed; causal mutation and padding checks, exact observation-only ties",
+    "initial_launch_failure": "OpenMP shared-memory permissions; zero episodes; same frozen source relaunched with permission",
+    "next": [
+      "independently audit full cohort and paired action-utility statistics",
+      "append all follow-up results in a new deck version",
+      "deliver final packet before 07:00"
+    ]
+  },
+  "capacity_recovery": {
+    "resumed_unix": 1793261213.759038,
+    "user_requested_resume": true,
+    "experiment_survived": true,
+    "completed_source_episodes": 51,
+    "goal_tool_status": "blocked after capacity interruption; user has now requested resume"
   }
 }

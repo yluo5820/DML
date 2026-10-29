@@ -1,0 +1,27 @@
+{
+  "started_unix": 1793260707.2317371,
+  "supervisor_pid": 30946,
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/collector-source/scripts/local_job_supervisor.py",
+    "--seconds",
+    "8192",
+    "--cwd",
+    "/Users/yluo/Downloads/Projects/DML",
+    "--status",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/supervisor_status.json",
+    "--log",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/logs/workflow-retry-002.log",
+    "--",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/collector-source/scripts/presentation_action_utility.py",
+    "run",
+    "--run",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29"
+  ],
+  "reason": "Initial sandbox launch could not open OpenMP shared memory; retry the identical frozen source with local process permission. No data episodes were collected.",
+  "original_deadline": "2026-10-29T06:15:00-04:00",
+  "source_changed": false,
+  "models_changed": false,
+  "prior_outputs": "/Users/yluo/Downloads/Projects/DML/runs/presentation-action-utility-2026-10-29/launch-attempt-001"
+}

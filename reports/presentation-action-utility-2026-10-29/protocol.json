@@ -1,0 +1,59 @@
+{
+  "status": "frozen_before_followup_collection",
+  "purpose": "Exploratory H1 follow-up: do the seven frozen natural-rollout scores support same-state action choice?",
+  "rationale": "The initial complete cohort shows modest early discrimination and strong late state-based detection, but no established predictive-supervision benefit. Test action utility directly before modifying the model again.",
+  "parent_run": "runs/presentation-detector-2026-10-29",
+  "collection": {
+    "backend": "diffusion",
+    "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "upstream": "artifacts/upstream/diffusion_policy",
+    "env_metadata": "configs/can_diffusion_env.json",
+    "device": "cpu",
+    "horizon": 400,
+    "source_steps": [
+      40
+    ],
+    "difficulty": {
+      "grip_friction_scale": 0.07
+    },
+    "candidate_bank": "policy_only_v1",
+    "translation_meters": 0.03,
+    "order_check_states": 1,
+    "replay_tolerance": 0.0,
+    "episode_id_from_seed": true,
+    "bootstrap_repetitions": 2000,
+    "split": "presentation_action_utility_fresh_test"
+  },
+  "seed": 25000,
+  "episodes": 256,
+  "shard_size": 16,
+  "workers": 6,
+  "candidate_order": [
+    "nominal",
+    "policy_sample",
+    "policy_sample_2"
+  ],
+  "primary": "Ungated predictive_gru selected success minus nominal success; paired episode bootstrap",
+  "secondary": [
+    "all seven score methods ungated and gated",
+    "uniform random expected success",
+    "realized hindsight best",
+    "within-state concordance on mixed-outcome states",
+    "rescues and lost successes",
+    "descriptive comparison of natural AUROC ranks and selection-utility ranks"
+  ],
+  "method_selection": "No fitting or checkpoint selection. Reuse all twelve supervised checkpoints and the same six novelty checkpoints from the completed initial experiment.",
+  "gate": "Use each method\u2019s already frozen/calibrated step-40 nominal-risk threshold from the initial calibration cohort; choose nominal unless nominal risk exceeds that threshold.",
+  "observation_only_controls": [
+    "state_mlp",
+    "logpZO"
+  ],
+  "tie_rule": "Nominal first, then policy_sample, then policy_sample_2; observation-only methods are exact ties by construction.",
+  "diffusion_loss_draws": "100 paired noise/timestep draws shared across candidates at each state, with the existing episode_seed + query_index + 197 seed formula.",
+  "bootstrap_repetitions": 2000,
+  "bootstrap_seed": 20261030,
+  "early_success_rule": "Keep every source episode. Episodes successful before step 40 contribute identical success to all decisions and are excluded from action concordance. Reject or incomplete snapshots prevent a complete action-evaluation claim.",
+  "estimated_runtime": "Engineering replay: 1,808 transitions including reverse checks in 81.1 seconds (0.0448 seconds/transition). Using 0.0625 seconds/transition as a conservative six-worker rate, an all-failure 256-state collection plus 16 order checks takes about 85 minutes; reserve 20 minutes scoring and 15 minutes startup/verification, for a two-hour planning bound.",
+  "latest_finish": "2026-10-29T06:15:00-04:00",
+  "interpretation": "Post-initial-test exploratory follow-up; preserve original results. Single realized continuations are not estimates of each candidate\u2019s true success probability. No held-out action family or task generalization claim."
+}
