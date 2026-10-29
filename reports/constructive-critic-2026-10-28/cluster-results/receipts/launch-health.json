@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-10-29T02:39:45.169015+00:00",
+  "job_id": "6662350",
+  "status": "running",
+  "cluster_tests": {
+    "passed": 69,
+    "seconds": 8.781
+  },
+  "simulator_preflight": "passed",
+  "completed_new_training_episodes": 32,
+  "completed_episode_checks": "three policy candidates; exact nominal replay; exact reverse comparisons wherever allocated",
+  "workflow": {
+    "status": "running",
+    "phase": "collect_training",
+    "started_epoch": 1793241170.3096285,
+    "deadline_epoch": 1793269762.3096285,
+    "elapsed_seconds": 410.8187506198883,
+    "workers": 16,
+    "role": "train",
+    "queued_shards": 0,
+    "active_shards": 16,
+    "completed_shards": 0
+  }
+}

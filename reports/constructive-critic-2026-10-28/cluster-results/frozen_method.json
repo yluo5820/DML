@@ -1,0 +1,16 @@
+{
+  "protocol_sha256": "b5bfc85fee74809b89ce4bd42c4467f3b32a22b032fb24b945d468b30bf64c90",
+  "data_sha256": "24a0ae43f9b67d0b852e18efc508427e2f51b155ef8bb976a33ddb57d31a4f41",
+  "model_files_sha256": {
+    "fit_summary.json": "828881baf29876952a0ee966cdb9c5ed236e489bc42be7fde76839c406e95488",
+    "selection.json": "9f8af24f7ac0e79ff9aeff5475cdbf9511884ea147c753acf489e8b689f87e9f",
+    "run_identity.json": "9060209182007dcf2f4f011c50b4d8533d47ca0ed8e3666624af0a2ba82c8e3a",
+    "bce-seed11.pt": "e3d2ff5572f27ccc39d7a7a9301dc39569e24ee2da8bab6f0a49eb4105fe2e3b",
+    "bce-seed22.pt": "c78f95d01f039dd7e92c54db9937f497ffe8c1b64958e59ab467d7df8ff8221b",
+    "bce-seed33.pt": "e61fb0b04965bfb7c0054affdbba32bde651aba4c0ac160805698cec610d76e0",
+    "pairwise-seed11.pt": "72fdc20048c88b41d43866b7c5418b47d4206aa0fb4058e67aaf8433714efef7",
+    "pairwise-seed22.pt": "96d4e376b95f6034162556bfd686e2eb503116c2e610c14c9ea5a7e75a2d67c2",
+    "pairwise-seed33.pt": "6c2e16bea42c7413fd5e076545a9c0c0fdb2b72b9797a66583854c60486b1d19"
+  },
+  "selection_sha256": "9f8af24f7ac0e79ff9aeff5475cdbf9511884ea147c753acf489e8b689f87e9f"
+}

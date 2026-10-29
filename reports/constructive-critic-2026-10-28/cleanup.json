@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-10-29T03:40:51.432946+00:00",
+  "job_id": "6662350",
+  "node": "atl1-1-01-002-36-0",
+  "supervisor_pid": 1500561,
+  "workflow_pid": 1500564,
+  "process_status_command": "ps -p 1500561,1500564 -o pid,stat,comm",
+  "process_status_output": "PID STAT COMMAND header only; neither process present",
+  "temporary_environment": "/tmp/dml-critic-6662350.ZzUZIy",
+  "temporary_environment_exists": false,
+  "scheduler_status_at_last_check": "RUNNING; controller queries delayed or standby, accounting not yet confirmed final",
+  "scientific_workflow_status": "complete",
+  "supervisor_exit_code": 0
+}

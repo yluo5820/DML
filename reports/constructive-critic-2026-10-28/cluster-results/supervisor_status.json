@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "command": [
+    "/tmp/dml-critic-6662350.ZzUZIy/venv/bin/python",
+    "scripts/run_constructive_overnight.py",
+    "--protocol",
+    "configs/constructive_critic_2026-10-28.json",
+    "--output",
+    "/home/hice1/yluo432/dml-runs/constructive-critic-2026-10-28",
+    "--cached-scores",
+    "/storage/ice1/9/8/yluo432/dml-critic-2026-10-28/runs/ice-cached-scores",
+    "--cached-contexts",
+    "/storage/ice1/9/8/yluo432/dml-critic-2026-10-28/runs/ice-cached-contexts/source_contexts.json",
+    "--workers",
+    "16",
+    "--budget-seconds",
+    "28592"
+  ],
+  "cwd": "/storage/ice1/9/8/yluo432/dml-critic-2026-10-28",
+  "start_utc": "2026-10-29T02:32:50Z",
+  "deadline_utc": "2026-10-29T10:29:22Z",
+  "end_utc": "2026-10-29T03:24:46Z",
+  "budget_seconds": 28592.0,
+  "supervisor_pid": 1500561,
+  "child_pid": 1500564,
+  "child_pgid": 1500564,
+  "exit_code": 0,
+  "stop_reason": "child_exited",
+  "log": "/home/hice1/yluo432/dml-runs/constructive-critic-2026-10-28/workflow.log",
+  "caffeinate_pid": null,
+  "updated_utc": "2026-10-29T03:24:46Z",
+  "elapsed_seconds": 3116.683117866516,
+  "monotonic_elapsed_seconds": 3116.6831113700755,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 0
+}

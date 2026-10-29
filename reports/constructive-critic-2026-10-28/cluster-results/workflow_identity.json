@@ -1,0 +1,30 @@
+{
+  "protocol_sha256": "b5bfc85fee74809b89ce4bd42c4467f3b32a22b032fb24b945d468b30bf64c90",
+  "source_hash": "3679da8993f1cdfebf3343b31f8017e222e904758e3e3f88e307e05099779208",
+  "scripts_and_sources": {
+    "scripts/advantage_critic.py": "7a0543b0e8141eac7d65878c0bf75e5a70f22a577de48722e8b0c05c4d3afeb3",
+    "scripts/combine_can_shards.py": "a780ef2f677050497ae1756a42e761a8cb317f7db46374497d8913f4000a743c",
+    "scripts/evaluate_constructive_critic.py": "ab194d6b20f75c4fbc87e328d178de836d81ee09f3581fb60efac86182c3cf79",
+    "scripts/preflight_simulator.py": "ff8a65f684da317b888b55afecad44d4853693715f1a84b8b5b528b2a604d663",
+    "scripts/prepare_constructive_data.py": "55f2e17ca944c4a8f4d47b17f2bddb264bb4fe9980d5ddd73c33018d07fb7f7c",
+    "scripts/run_branch_supervision_pilot.py": "7395cae88bf0e3c4ce7f440846a23036d92a8f150a380b7fd3b7ff67e0133c8f",
+    "scripts/run_constructive_overnight.py": "1ef82713402f98616d78b9af5683f99747c1c4723db93b52d273c5e0162ad6f0",
+    "scripts/train_advantage_critic.py": "a516a296259fbe786e6011b68844104321101bc771745151fc04080257967656",
+    "src/dml_pilot/__init__.py": "f7357d463f3f723e059933a2d18518456c88afc6068be7aa47cc758dc29041ff",
+    "src/dml_pilot/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "src/dml_pilot/baseline_scores.py": "5abffb1fd2fe1bc3d879ab3a951a94f53d65463d7d7d6f5e87e873a294a1acb5",
+    "src/dml_pilot/cli.py": "3da363f978d1c237155c817c14758d5fdf5b43c42d6795b83eb3d5f13bb5e521",
+    "src/dml_pilot/diffusion_backend.py": "e9cde73b7996bdc2b3b825df8846a628ac0a160e168963957e37e2e6b0a0f974",
+    "src/dml_pilot/engine.py": "864cc47f5b196f8bf11ad3d312de9199c24ae4e4c7bc714b1f01704221342f8e",
+    "src/dml_pilot/experiment.py": "8fd15e73cc78f25b56bbfe6fac555d8be7e07a4759800bedbf7234e736b48366",
+    "src/dml_pilot/fixture_backend.py": "b5c3bff0edd7978950ffc5e64af7c6ea3fba6aeab1c3e486bb39942e640eca5c",
+    "src/dml_pilot/metrics.py": "8e2343f7fbeacfdf4cbe51cc565a00598a0a421fd0e74ec6610c9dad67f5ac27",
+    "src/dml_pilot/robomimic_backend.py": "f73358baeacb8d5c9523dc43252453539384344df16fb23f9f9be4289812e052",
+    "src/dml_pilot/training.py": "a10e56cd7056ff69b6993daaec141a2077a14c6431043436b7a7f9ca5ae5f249"
+  },
+  "cached_contexts_sha256": "2a90a9222b53050e1fac18ec1f8b942e48188cb2b0b37b3aad7a81d441ecdbb5",
+  "cached_scores_sha256": {
+    "validation": "8544cf9192e624bbb6f2939d0a5fd7e972d4a6679f169f931d2a11d29c792b3b",
+    "test": "1281de7b54ac83002a26c3ff9fe8b57910d0f5e59953a148fecd1aeee01d57f0"
+  }
+}

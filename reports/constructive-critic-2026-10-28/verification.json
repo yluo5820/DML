@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-10-29T03:36:09.608525+00:00",
+  "run": "/Users/yluo/Downloads/Projects/DML/runs/ice-constructive-critic-2026-10-28",
+  "protocol_sha256": "b5bfc85fee74809b89ce4bd42c4467f3b32a22b032fb24b945d468b30bf64c90",
+  "result_sha256": "bd5b0ffa67cd34cc19a4977cf19b2ae5ed67100b41a67344a56da2ff8ac51bc2",
+  "output_manifest_sha256": "a4aad6d02eca69d48d2924741aa6c46c04ee3e61a23b340ac30fa1f4db668384",
+  "frozen_model_and_gate_receipt": {
+    "protocol_sha256": "b5bfc85fee74809b89ce4bd42c4467f3b32a22b032fb24b945d468b30bf64c90",
+    "data_sha256": "24a0ae43f9b67d0b852e18efc508427e2f51b155ef8bb976a33ddb57d31a4f41",
+    "model_files_sha256": {
+      "fit_summary.json": "828881baf29876952a0ee966cdb9c5ed236e489bc42be7fde76839c406e95488",
+      "selection.json": "9f8af24f7ac0e79ff9aeff5475cdbf9511884ea147c753acf489e8b689f87e9f",
+      "run_identity.json": "9060209182007dcf2f4f011c50b4d8533d47ca0ed8e3666624af0a2ba82c8e3a",
+      "bce-seed11.pt": "e3d2ff5572f27ccc39d7a7a9301dc39569e24ee2da8bab6f0a49eb4105fe2e3b",
+      "bce-seed22.pt": "c78f95d01f039dd7e92c54db9937f497ffe8c1b64958e59ab467d7df8ff8221b",
+      "bce-seed33.pt": "e61fb0b04965bfb7c0054affdbba32bde651aba4c0ac160805698cec610d76e0",
+      "pairwise-seed11.pt": "72fdc20048c88b41d43866b7c5418b47d4206aa0fb4058e67aaf8433714efef7",
+      "pairwise-seed22.pt": "96d4e376b95f6034162556bfd686e2eb503116c2e610c14c9ea5a7e75a2d67c2",
+      "pairwise-seed33.pt": "6c2e16bea42c7413fd5e076545a9c0c0fdb2b72b9797a66583854c60486b1d19"
+    },
+    "selection_sha256": "9f8af24f7ac0e79ff9aeff5475cdbf9511884ea147c753acf489e8b689f87e9f"
+  },
+  "recorded_input_files_verified": 1145,
+  "declared_evaluation_files_verified": 7,
+  "fresh_cohort_audits": {
+    "train": {
+      "status": "passed",
+      "episodes": 96,
+      "branches": 288,
+      "exact_replays": 96,
+      "reversed_banks": 16
+    },
+    "validation": {
+      "status": "passed",
+      "episodes": 32,
+      "branches": 96,
+      "exact_replays": 32,
+      "reversed_banks": 16
+    },
+    "test": {
+      "status": "passed",
+      "episodes": 128,
+      "branches": 384,
+      "exact_replays": 128,
+      "reversed_banks": 16
+    }
+  },
+  "development_features_and_labels_match_audited_sources": true,
+  "test_features_and_labels_match_audited_sources": true,
+  "all_decisions_metrics_and_bootstrap_intervals_recomputed": true,
+  "checkpoint_prediction_max_absolute_errors": {
+    "bce": 8.58306884765625e-06,
+    "pairwise": 7.152557373046875e-06
+  },
+  "checkpoint_prediction_tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "checkpoint_decisions_match_exactly": true,
+  "new_fitting_or_test_tuning": false
+}

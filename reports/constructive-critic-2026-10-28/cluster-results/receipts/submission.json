@@ -1,0 +1,13 @@
+{
+  "job_id": "6662350",
+  "submitted_utc": "2026-10-29T02:30:49.966825+00:00",
+  "revision": "890478af3dd6a47a8941694a366aba112329e9a3",
+  "project": "/storage/ice1/9/8/yluo432/dml-critic-2026-10-28",
+  "results": "/home/hice1/yluo432/dml-runs/constructive-critic-2026-10-28",
+  "cpus": 16,
+  "memory_gib": 32,
+  "gpus": 0,
+  "wall_budget_seconds": 28800,
+  "queue_patience_seconds": 900,
+  "local_validation": "69 tests passed"
+}

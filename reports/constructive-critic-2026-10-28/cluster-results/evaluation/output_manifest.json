@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "files": {
+    "README.md": "4a6243d85abf2c3596ce3d07c896682c2dbcd93e3782c2515d668d0f014cef5b",
+    "cohort_audit.json": "43f0df76d4be1e3e360954c43314d27fd128ba28df2719be94797ee30b5eaa15",
+    "frozen_inputs.json": "3828a5ca6ffa1cfe9359a989fe2c2de27f9f97a1b135273dec961bf0b73ba070",
+    "input_manifest.json": "173bc48d4d7c028ee93efc5900edf6f67a7609331d2a5402d82922737607e16b",
+    "raw_predictions.json": "ab2ab2e6463e66658e12e163768f9c40d18a5857d7188ba95d54248f6ab348af",
+    "raw_predictions.npz": "cf1c95ba63a3209a777c09b7b1aa67162cee74c70d6b5f1cfca9bc7b04f4d147",
+    "result.json": "bd5b0ffa67cd34cc19a4977cf19b2ae5ed67100b41a67344a56da2ff8ac51bc2"
+  }
+}

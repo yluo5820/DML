@@ -1,5 +1,7 @@
 # Constructive action-critic experiment
 
+**Completed:** see the [verified final results](RESULTS.md). The primary method matched nominal success at 79/128; improvement was not demonstrated. The original plan and launch record follow.
+
 This study asks whether a score trained on alternative actions from the same situation can make useful, selective corrections to a frozen diffusion policy. It is the first larger constructive prototype following the exploratory branch-supervision pilot, not a claim of a new search algorithm or an established data-efficiency result.
 
 ## Method
