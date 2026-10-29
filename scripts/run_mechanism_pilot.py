@@ -156,6 +156,9 @@ def assert_same_tree(a, b, path='snapshot'):
         assert len(a) == len(b), path
         for i,(x,y) in enumerate(zip(a,b)):
             assert_same_tree(x,y,f'{path}[{i}]')
+    elif hasattr(a,'__dict__'):
+        assert type(a) is type(b), path
+        assert_same_tree(vars(a),vars(b),path)
     else:
         assert a == b, path
 
@@ -258,6 +261,10 @@ def verify_inputs(output):
     for path,digest in manifest['files'].items():
         assert sha(path) == digest, f'Frozen input changed: {path}'
     assert sha(output/'protocol.json') == manifest['protocol_sha256']
+    recovery = output/'recovery_inputs.json'
+    if recovery.exists():
+        for path,digest in read(recovery)['files'].items():
+            assert sha(path) == digest, f'Recovery input changed: {path}'
 
 
 def verify_completed(folder, config, phase):

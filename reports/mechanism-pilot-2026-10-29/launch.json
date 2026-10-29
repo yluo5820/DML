@@ -1,0 +1,30 @@
+{
+  "source_revision": "4f730985556ed90f4b29c97655272f08d8b8aea9",
+  "source_archive_sha256": "b683404eaad5012a19e2b1b7aaa03eecc511cca524ec58fde0c6d2294eb8e33b",
+  "supervisor_pid": 49824,
+  "started_utc": "2026-10-29T21:07:23.459308+00:00",
+  "run_path": "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29",
+  "source_path": "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/collector-source",
+  "workers": 4,
+  "hard_cutoff_seconds": 7200,
+  "execution": "local CPU after cluster probes forecast overnight queue",
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/collector-source/scripts/local_job_supervisor.py",
+    "--seconds",
+    "7200",
+    "--cwd",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/collector-source",
+    "--status",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/supervisor_status.json",
+    "--log",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/workflow.log",
+    "--",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/collector-source/scripts/run_mechanism_pilot.py",
+    "--output",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29",
+    "--workers",
+    "4"
+  ]
+}

@@ -99,6 +99,49 @@ class EnvironmentRandomnessTests(unittest.TestCase):
 
 
 class SnapshotIntegrityTests(unittest.TestCase):
+    def test_copied_controller_buffers_compare_contents_and_detect_mutations(self):
+        class DeltaBufferLike:
+            def __init__(self):
+                self.dim = 3
+                self.current = np.array([0.1, 0.2, 0.3])
+                self.last = np.array([0.0, 0.1, 0.2])
+
+        class RingBufferLike:
+            def __init__(self):
+                self.dim = 3
+                self.buffer = np.arange(12, dtype=np.float64).reshape(4, 3)
+                self.ptr = 2
+
+        class DifferentRingBuffer(RingBufferLike):
+            pass
+
+        snapshot = {"controller": {"delta": DeltaBufferLike(), "ring": RingBufferLike()}}
+        copied = deepcopy(snapshot)
+        self.assertIsNot(copied["controller"]["delta"], snapshot["controller"]["delta"])
+        self.assertIsNot(copied["controller"]["ring"], snapshot["controller"]["ring"])
+        assert_same_tree(snapshot, copied)
+
+        for component in ("dim", "current", "last", "buffer", "ptr", "type"):
+            changed = deepcopy(snapshot)
+            if component in ("current", "last"):
+                getattr(changed["controller"]["delta"], component)[0] += 0.5
+                path = rf"snapshot\.controller\.delta\.{component}"
+            elif component == "dim":
+                changed["controller"]["delta"].dim = 4
+                path = r"snapshot\.controller\.delta\.dim"
+            elif component == "buffer":
+                changed["controller"]["ring"].buffer[0, 1] += 1
+                path = r"snapshot\.controller\.ring\.buffer"
+            elif component == "ptr":
+                changed["controller"]["ring"].ptr += 1
+                path = r"snapshot\.controller\.ring\.ptr"
+            else:
+                # Identical field values still cannot substitute a different class.
+                changed["controller"]["ring"] = DifferentRingBuffer()
+                path = r"snapshot\.controller\.ring"
+            with self.subTest(component=component), self.assertRaisesRegex(AssertionError, path):
+                assert_same_tree(snapshot, changed)
+
     def test_detects_nested_controller_history_and_rng_mutations(self):
         snapshot = {
             "controller": {"goal_pos": np.array([0.1, 0.2, 0.3], dtype=np.float64)},
