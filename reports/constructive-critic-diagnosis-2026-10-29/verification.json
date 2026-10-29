@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "checked_utc": "2026-10-29T04:17:12.439408+00:00",
+  "checked_utc": "2026-10-29T04:17:57.928058+00:00",
   "complete_development_fits": 15,
   "learning_curve_observations": 135,
   "training_states": 256,
@@ -13,10 +13,10 @@
   "files_sha256": {
     "reports/constructive-critic-diagnosis-2026-10-29/diagnostic-plan.json": "3e4755e7ad29c604deeec88a6e62f23d99c0c0676c8aaf3ae40d08813d69106f",
     "reports/constructive-critic-diagnosis-2026-10-29/diagnostics.json": "59f7930c1ee9e2a2aaec4b661500a7db116f65fdf84c04e34fc0d0e1f763d4bc",
-    "reports/constructive-critic-diagnosis-2026-10-29/README.md": "8c48fb3a118b33ca8b1b533f1ecdbb4014f67a82fd6cd031ce7bb59e28685033",
+    "reports/constructive-critic-diagnosis-2026-10-29/README.md": "0babc2184c2a9424f8a9232e7b6338f3987c80cf65d474e9bc0a88b41a9270ed",
     "reports/constructive-critic-diagnosis-2026-10-29/learning-and-generalization.png": "5cb6fd39a7949a54985b46f180597ed1f717b302b38e6a155ea76e78e4a45c59",
-    "reports/constructive-critic-diagnosis-2026-10-29/learning-and-generalization.svg": "1b69f9f41ea5b360632d92caf4deb23d0074ad1417eb0c2e0030b65f2213467a",
+    "reports/constructive-critic-diagnosis-2026-10-29/learning-and-generalization.svg": "79d28ded0c3030c6ba7b96aeb532c47e74fcba92a147b84176714b3c12577a31",
     "scripts/diagnose_constructive_critic.py": "af43c559bc263a8f54dd1caa70eaf86723cb83fe7f46e17f0f77e8c18f32cc91",
-    "scripts/plot_critic_diagnosis.py": "d758e95c0b867792e452e14ee15935ce4895a2822ca0d27e4697088ba2fe7da0"
+    "scripts/plot_critic_diagnosis.py": "1b459586c1d34f02762240d705172409cf7a684ce169d841f649c104181526d4"
   }
 }

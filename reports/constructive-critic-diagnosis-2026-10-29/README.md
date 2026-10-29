@@ -148,4 +148,3 @@ After the larger Can result, add a stronger policy and then Square or a held-out
 - [Original run verification](../constructive-critic-2026-10-28/verification.json)
 
 The diagnostic script refuses to overwrite an output directory and verifies its recorded input hashes after fitting. The initial diagnostic output is preserved locally in the ignored runs directory; the dated report contains the final reproducible run. No new test outcomes were collected and no new scientific result is claimed from development tuning.
-

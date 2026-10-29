@@ -49,6 +49,8 @@ def main():
     fig.subplots_adjust(left=.065,right=.985,bottom=.23,top=.88,wspace=.28)
     for ext in ['png','svg']:
         fig.savefig(args.report_directory/f'learning-and-generalization.{ext}',dpi=180,facecolor='white')
+    svg=args.report_directory/'learning-and-generalization.svg'
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
 
 
 if __name__=='__main__': main()
