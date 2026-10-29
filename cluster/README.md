@@ -1,5 +1,13 @@
 # ICE pilot setup
 
+## Resource preference clarified October 28, 2026
+
+Prioritize finishing the complete experiment, including training, fresh evaluation and reporting, by the user's deadline. The user explicitly permits substantially larger CPU allocations when they reduce elapsed time; 16 CPU cores is not a user-imposed ceiling. Probe larger allocations and choose enough independent workers to use them. Do not reserve extra cores that a launcher cannot use. Keep GPU requests within the stated maximum of 16 GPU-hours per job and the experiment's authorized budget.
+
+For the constructive critic run, job 6662350 already had 16 active CPU workers. Live scheduler checks showed no explicit CPU ceiling in the queried association/QoS fields, but that does not guarantee immediate capacity. A 64-core, 128 GiB, two-hour single-node scheduling probe estimated October 29 at 17:24 Eastern, later than the delivery deadline. A 96-task distributed probe timed out and did not establish availability. The running launcher has 16 local collection shards per phase; distributed capacity requires a launcher designed for multiple nodes. Preserve the healthy current run rather than interrupting it for a later-starting allocation.
+
+The eight-hour limit on job 6662350 is a maximum, not a predicted runtime. Training, validation selection, fresh-test collection and all current baseline comparisons belong to that same automated job. See the [current protocol and launch record](../reports/constructive-critic-2026-10-28/README.md) and [baseline/paper mapping](../reports/constructive-critic-2026-10-28/baseline-sources.md).
+
 Develop and validate the pipeline locally first. On October 19, 2026, DML's shared SSH connection and live ICE inspection succeeded. The private Git remote and a fixed compute checkout are in place; H200 training job 6390332 has been submitted with a four-hour limit.
 
 ## Current experiment and connection
