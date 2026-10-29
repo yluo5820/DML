@@ -1,0 +1,230 @@
+{
+  "status": "passed",
+  "complete_test_cohort": true,
+  "test_seed_range": [
+    24000,
+    24255
+  ],
+  "cohort": {
+    "train": {
+      "episodes": 1024,
+      "successes": 591,
+      "failures": 433,
+      "minimum_seed": 20000,
+      "maximum_seed": 21023
+    },
+    "selection": {
+      "episodes": 128,
+      "successes": 70,
+      "failures": 58,
+      "minimum_seed": 22000,
+      "maximum_seed": 22127
+    },
+    "calibration": {
+      "episodes": 128,
+      "successes": 70,
+      "failures": 58,
+      "minimum_seed": 23000,
+      "maximum_seed": 23127
+    },
+    "test": {
+      "episodes": 256,
+      "successes": 159,
+      "failures": 97,
+      "minimum_seed": 24000,
+      "maximum_seed": 24255
+    }
+  },
+  "frozen_files_checked": 3149,
+  "archived_source_files_checked": 233,
+  "test_created_after_freeze": true,
+  "evaluation_recovery": {
+    "verified": true,
+    "receipt": "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/evaluation-recovery-001/receipt.json",
+    "receipt_sha256": "8d07a3c4e633c802238711b676e1173e7cc739079a16d87fb458eb9d53e86288",
+    "change": "Python int conversion of unchanged diffusion-loss seed only",
+    "original_source_models_data_and_failed_logs_preserved": true
+  },
+  "independent_rank_statistic_AUROC_and_paired_bootstrap": {
+    "40": {
+      "methods": {
+        "diffusion_loss": {
+          "AUROC": 0.5201971082150035,
+          "AUROC_95pct": [
+            0.44601956543675053,
+            0.5954148321747619
+          ]
+        },
+        "RND": {
+          "AUROC": 0.4999675808856902,
+          "AUROC_95pct": [
+            0.4270246010097134,
+            0.5742106273702225
+          ]
+        },
+        "logpZO": {
+          "AUROC": 0.5211696816442974,
+          "AUROC_95pct": [
+            0.4482788668192092,
+            0.5943469061453095
+          ]
+        },
+        "state_mlp": {
+          "AUROC": 0.623808597549115,
+          "AUROC_95pct": [
+            0.5514677268180885,
+            0.6978377100382849
+          ]
+        },
+        "action_mlp": {
+          "AUROC": 0.6166763924009596,
+          "AUROC_95pct": [
+            0.5418455252700368,
+            0.6897681228001593
+          ]
+        },
+        "action_gru": {
+          "AUROC": 0.6322375672696622,
+          "AUROC_95pct": [
+            0.5623664957271814,
+            0.7047448872120681
+          ]
+        },
+        "predictive_gru": {
+          "AUROC": 0.6378136549309473,
+          "AUROC_95pct": [
+            0.5667144350995439,
+            0.7115953369530501
+          ]
+        }
+      },
+      "predictive_minus_temporal": 0.005576087661285145,
+      "paired_interval": [
+        -0.014520806972374775,
+        0.024573948652658714
+      ]
+    },
+    "80": {
+      "methods": {
+        "diffusion_loss": {
+          "AUROC": 0.4770796861829735,
+          "AUROC_95pct": [
+            0.400249276727444,
+            0.5585819914847412
+          ]
+        },
+        "RND": {
+          "AUROC": 0.8980094663813785,
+          "AUROC_95pct": [
+            0.8503961993495536,
+            0.9382897389636264
+          ]
+        },
+        "logpZO": {
+          "AUROC": 0.8659145432146794,
+          "AUROC_95pct": [
+            0.809892578125,
+            0.9170193627252698
+          ]
+        },
+        "state_mlp": {
+          "AUROC": 0.9573364455683071,
+          "AUROC_95pct": [
+            0.9300482326319468,
+            0.9800763171596678
+          ]
+        },
+        "action_mlp": {
+          "AUROC": 0.9456007261881605,
+          "AUROC_95pct": [
+            0.9115817952013452,
+            0.9771424703961212
+          ]
+        },
+        "action_gru": {
+          "AUROC": 0.9363288594955586,
+          "AUROC_95pct": [
+            0.8954826011723032,
+            0.9718281090421261
+          ]
+        },
+        "predictive_gru": {
+          "AUROC": 0.927316345717435,
+          "AUROC_95pct": [
+            0.8817786364597846,
+            0.9672371280784122
+          ]
+        }
+      },
+      "predictive_minus_temporal": -0.00901251377812351,
+      "paired_interval": [
+        -0.018602856235531245,
+        -0.0005136874776219487
+      ]
+    },
+    "120": {
+      "methods": {
+        "diffusion_loss": {
+          "AUROC": 0.4865979381443299,
+          "AUROC_95pct": [
+            0.3149719747772996,
+            0.6503627749801218
+          ]
+        },
+        "RND": {
+          "AUROC": 0.9436426116838488,
+          "AUROC_95pct": [
+            0.8933222322232223,
+            0.9803940716911764
+          ]
+        },
+        "logpZO": {
+          "AUROC": 0.947766323024055,
+          "AUROC_95pct": [
+            0.9027634773786657,
+            0.9826686248048477
+          ]
+        },
+        "state_mlp": {
+          "AUROC": 0.9890034364261169,
+          "AUROC_95pct": [
+            0.9675957470158318,
+            1.0
+          ]
+        },
+        "action_mlp": {
+          "AUROC": 0.9876288659793815,
+          "AUROC_95pct": [
+            0.9681415215989685,
+            1.0
+          ]
+        },
+        "action_gru": {
+          "AUROC": 0.9876288659793815,
+          "AUROC_95pct": [
+            0.9683078664402943,
+            1.0
+          ]
+        },
+        "predictive_gru": {
+          "AUROC": 0.9855670103092784,
+          "AUROC_95pct": [
+            0.963996399639964,
+            0.9992242026680802
+          ]
+        }
+      },
+      "predictive_minus_temporal": -0.0020618556701030855,
+      "paired_interval": [
+        -0.009710160042475723,
+        0.0029154518950437218
+      ]
+    }
+  },
+  "evaluation_files_sha256": {
+    "baseline_raw.npz": "849da3e551d01116a5b2bf9307009bf119e89e75ba237917f05b174218d38b5d",
+    "raw_predictions.npz": "d8c76e5af2d2a14caf87f87da510a540932c68c4e4bc7faa5b58edbefe2464fd",
+    "results.json": "63eec3471a6441c136ff20537e98f759e1e491f257a3a168af528032e525f506",
+    "test_inputs.json": "56b6ccf8521715d0f795112e207d2949a3db3eb482538feb4f748fe3eadde03d"
+  }
+}

@@ -106,3 +106,9 @@ Evaluation restarted at **02:53:20 Eastern**, with a one-hour supervisor cutoff 
 The recovery evaluator is a separate copy whose only change is converting the existing diffusion-loss seed to a Python integer. Its value and random draws are unchanged. A full scoring smoke check passed on calibration seed 23000, including the NumPy query index that triggered the error; no test data were used for that check. All data, selected models, and the original frozen source are preserved, and the recovery verifies their hashes before scoring. No training or model selection is repeated.
 
 The audit helper also verifies the exact one-line source difference and recovery provenance. See [recovery receipt](evaluation-recovery.json), [smoke receipt](recovery-smoke.json), and [continuation status](continuation_status.json). The expected completion remains within the original 02:30–03:30 estimate, but evaluation must finish and pass the independent audit before claims are made.
+
+## Verified completion and initial presentation packet (03:50 Eastern)
+
+Recovered evaluation completed at 03:09:09. The independent audit passed for all 256 test episodes, all frozen references and the exact one-line recovery patch. See [RESULTS.md](RESULTS.md), [PRESENTATION_BRIEF.md](PRESENTATION_BRIEF.md), the editable [initial slides](presentation/DML-initial-results.pptx), and [speaker notes](presentation/speaker-notes.md). All ten exported slides were re-imported, rendered and visually inspected; native charts and tables pass the package checks. The initial packet is preserved before any optional follow-up.
+
+The active continuation goal now prepares a fresh same-state action-utility evaluation under the fixed protocol in `configs/presentation_action_utility_2026-10-29.json`. Launch and completion records will be separate from the initial experiment. Private Git synchronization is pending because the shared ICE SSH session expired; local commits and work continue.

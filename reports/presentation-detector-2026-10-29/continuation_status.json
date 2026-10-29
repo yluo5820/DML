@@ -1,7 +1,7 @@
 {
-  "updated_unix": 1793257165.346584,
-  "phase": "initial_evaluation_recovery",
-  "goal_created": false,
+  "updated_unix": 1793259935.944549,
+  "phase": "initial_packet_ready_preparing_action_utility",
+  "goal_created": true,
   "initial_run": "runs/presentation-detector-2026-10-29",
   "recovery_directory": "runs/presentation-detector-2026-10-29/evaluation-recovery-001",
   "initial_complete_episode_counts": {
@@ -13,13 +13,13 @@
   "completed_preparation": [
     "Actual-simulation outcome-selected Can illustration",
     "Independent rank-AUROC and paired-bootstrap audit/report helper",
-    "Calibration-only recovery smoke check"
+    "Calibration-only recovery smoke check",
+    "All 256 test seeds and frozen hashes verified",
+    "Independent AUROC and paired-bootstrap reproduction passed"
   ],
   "next_actions": [
-    "Wait for successful evaluation completion",
-    "Create the authorized presentation goal if none is active",
-    "Run independent audit and prepare the initial presentation packet",
-    "Consider justified follow-ups only after the initial packet is usable"
+    "Validate and launch the planned fresh same-state action-utility comparison if the runtime bound fits",
+    "Incorporate verified follow-up results without replacing the original detector result"
   ],
   "followup_decisions": [],
   "presentation_deadline": "2026-10-29T07:00:00-04:00",
@@ -32,5 +32,13 @@
     "local_run_blocked": false,
     "user_notified_once": true,
     "instruction": "Continue local work; do not repeatedly request reconnection while this condition is unchanged. Retry the private push after the user reconnects."
+  },
+  "initial_evaluation_finished": "2026-10-29T03:09:09-04:00",
+  "audit_status": "passed",
+  "initial_packet": {
+    "deck": "reports/presentation-detector-2026-10-29/presentation/DML-initial-results.pptx",
+    "speaker_notes": "reports/presentation-detector-2026-10-29/presentation/speaker-notes.md",
+    "report": "reports/presentation-detector-2026-10-29/RESULTS.md",
+    "figure": "reports/presentation-detector-2026-10-29/detector-comparison.png"
   }
 }
