@@ -1,0 +1,12 @@
+{
+  "original_freeze_receipt": "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/frozen_models.json",
+  "original_freeze_receipt_sha256": "318099cf3a30fcab4326cb1a7b47e47b0d727e5e04aed2682e0a3eb0b03e7aba",
+  "frozen_unix": 1793254476.663007,
+  "test_seen_at_freeze": false,
+  "models": {
+    "action_gru-11.pt": "eb89d7b0830d17e53a3aa36a2a04af81a7d855c393eaa4b137827ef0f6f6a9de",
+    "action_gru-22.pt": "6ab1ba268e2f30410024593fd0f790d6c075ee99cb34bab7ccad288e3e8791ed",
+    "action_gru-33.pt": "63acfafffaaa87695487a5b27abeb12ab2f5726e6fdc807d8995b895d2047c9e"
+  },
+  "use": "Diagnostic only; fixed before current pilot outcomes; no retraining or reselection."
+}
