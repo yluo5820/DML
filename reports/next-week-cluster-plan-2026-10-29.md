@@ -1,8 +1,45 @@
-# DML cluster experiment plan for next week
+# Earlier DML cluster scaling draft
 
-Status: proposed plan for discussion on October 29, 2026. No new experiment has been submitted. Use a seven-day schedule relative to approval; the exact presentation date next week has not been specified.
+Status: historical discussion draft from October 29, 2026, superseded by the mechanism-study direction in [RESEARCH_PROGRESS.md](../RESEARCH_PROGRESS.md). No new experiment has been submitted from this draft. Its earlier seven-day schedule and allocations are retained for reference only.
 
-Prioritize one substantial Can study, then a smaller Square replication if its engineering checks pass. The scientific target is whether intervention supervision improves action decisions, and whether ordinary failure metrics identify the models that make those decisions well. Larger networks and longer fitting are lower priorities than independent states, reliable outcome measurements, fair baselines, and transfer tests.
+**Latest direction:** the user has removed the urgency to demonstrate gains and requested a gradual mechanism study with small pilots and a multi-round review. See the living [research progress record](../RESEARCH_PROGRESS.md). The calendar and large allocations retained below are historical planning options, not an active schedule or launch instruction.
+
+**Design revision following the user's intervention-mechanism critique:** the fixed mixed candidate banks and their production allocations below are retained as the earlier discussion draft, not the current launch specification. Increasing their diversity would not answer the user's objection. First establish one explicit action-chunk optimization mechanism and test whether the score remains useful under that optimization. The proposed revision below must be converted into a locked protocol, with a fresh resource estimate, before any large run. No new jobs have been launched.
+
+## Revised priority: define the intervention mechanism before scaling
+
+The existing banks are useful diagnostic probes, but a menu of policy samples, translations and rotations does not by itself specify a coherent deployment algorithm. Stochastic search is nevertheless a legitimate algorithm when it has an explicit objective, feasible set, proposal/update rule and computation budget. The problem is not randomness alone.
+
+Use a frozen base policy as a black-box source of a nominal chunk and subsequent continuation. Define the target as Q(h,A) = probability of terminal success when executing chunk A at history h and then resuming that policy, within the fixed episode horizon. This is an action value for a specified continuation, not an arbitrary anomaly score. Its interface makes no assumption about how the policy was trained and does not require a stochastic policy or its likelihood. Empirical generalization across different policies still requires evaluation.
+
+The proposed first mechanism is constrained action-chunk optimization initialized at the nominal chunk. Keep that chunk as an available incumbent. Define valid actuator bounds, valid rotation coordinates and a development-fixed neighborhood of smooth chunk changes. Use an iCEM-style temporally correlated search distribution and iterative elite updates under a fixed query budget. All proposals then come from one specified search procedure, rather than a collection of unrelated action families. A lower-dimensional temporal basis is an optional, explicit search-space restriction; it cannot be presented as covering all useful corrections.
+
+This choice has a limited theoretical motivation. With the true fixed-continuation Q and the nominal action available, choosing a higher-Q chunk improves that conditional success probability. With a learned Q, the conclusion needs additional assumptions. If its absolute error is at most epsilon throughout the searched set, the true gain for a selected action is at least its predicted gain minus 2 epsilon. We do not currently have that uniform error bound. Natural-rollout AUROC, differentiability, an ensemble and a small geometric neighborhood do not establish it. Repeated interventions also change the continuation policy, so the one-intervention argument cannot simply be reused for them.
+
+### Focused mechanism study, then a conditional supervision study
+
+1. **Validate search separately from the learned score.** On new development states, run the defined constrained optimizer using expensive simulator continuation estimates as its evaluator. Assess its chosen chunk using separate future randomness. Record the entire rollout cost. This is a privileged diagnostic, not a deployable method or an exact oracle. A full-state simulator can also exploit information missing from the detector's observations; repeats do not remove that information difference. Failure to improve only limits this search space, solver and budget, not every possible intervention.
+2. **Test the same optimizer with frozen learned scores.** Compare nominal execution, nonadaptive random search from the same initial proposal family and iterative search, matching model-query budgets. Keep constraints and initialization fixed. Examine predicted and independently measured gains as the search budget grows. Improving the score while worsening execution would reveal score exploitation; successful search would establish useful local action sensitivity. Policy resampling remains a clearly labeled reference, not the assumed source of all alternatives.
+3. **Scale supervision only after identifying the relevant failure.** Compare natural-only supervision with outcome labels from the specified search region and from optimizer-generated proposals. Keep final evaluation states separate and freeze each collection/scoring iteration before evaluation. Preserve matched label and simulator-cost accounting, same-state pairing controls, early stopping and fixed model-selection rules from the earlier draft. Decide the primary supervision contrast and allocation before fresh test collection; do not automatically carry over the old four-candidate quantities.
+
+This organizes the research question as: which failure estimators remain useful when an action chunk is actively optimized, and what supervision makes that use reliable? Critic-guided optimization itself is established prior work, not a novelty claim. The existing fixed-bank result remains a pilot; it does not settle this stronger question. Square replication is conditional on completing a coherent Can mechanism study.
+
+### Literature anchors for the revision
+
+| Work | Relevant mechanism and boundary |
+|---|---|
+| [iCEM, Pinneri et al.](https://proceedings.mlr.press/v155/pinneri21a.html) | Temporally structured sampling and memory for action-sequence optimization. Supports an explicit chunk-search algorithm; does not guarantee our learned score is accurate. |
+| [CEM plus gradient optimization, Bharadhwaj et al.](https://proceedings.mlr.press/v120/bharadhwaj20a.html) | Studies sampling, gradients and their combination in trajectory optimization. A useful optimizer comparison after the objective and feasible set are fixed. |
+| [BCQ, Fujimoto et al.](https://proceedings.mlr.press/v97/fujimoto19a.html) | Motivates controlling value errors on unsupported actions. Its offline-RL setting differs from supervised terminal-risk fitting; it is a relevant failure-mode analogy, not a guarantee for our method. |
+| [Guided Action Flow, October 2026 revision](https://arxiv.org/html/2607.02092v4) | Learns an IQL action critic and uses its gradients inside a frozen flow policy's sampler. Directly relevant intervention prior; requires sampler access and differs from our fixed-continuation outcome predictor. A diffusion implementation would be an adaptation, not an exact reproduction. |
+| [Residual Policy Learning, Silver et al.](https://arxiv.org/abs/1812.06298) | Learns corrections around existing controllers through RL. An alternative route that need not assume a differentiable or stochastic base policy, but adds residual-policy training. |
+| [FIERCE](https://arxiv.org/html/2609.18651v1) | Uses progress/failure feedback with terminal rewards for policy refinement. It does not establish that directly maximizing an arbitrary failure detector over alternate chunks is valid. |
+
+The revised study remains a proposal for discussion. Cluster resources remain the preferred execution route. The CPU/GPU and calendar estimates below apply to the earlier fixed-bank plan and must be replaced after measuring the iterative-search workload.
+
+## Earlier fixed-bank draft retained for reference
+
+The earlier draft prioritized one substantial Can study, then a smaller Square replication if its engineering checks pass. Its scientific target was whether intervention supervision improves action decisions, and whether ordinary failure metrics identify the models that make those decisions well. Its data-accounting and statistical controls remain useful, but its candidate-bank specification is superseded by the design revision above.
 
 ## Evidence motivating the plan
 

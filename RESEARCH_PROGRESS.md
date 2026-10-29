@@ -1,0 +1,107 @@
+# Research progress and current direction
+
+Updated: October 29, 2026, execution checks and first pilot authorized. This is the living record of the project's scientific direction. The original proposal and completed experiment reports remain historical records. Proposed work below is not a report of completed experiments.
+
+## Current objective
+
+Understand when failure information can support a useful intervention in robot behavior, and how to construct and evaluate that intervention coherently. Progress means resolving a scientific or engineering uncertainty; an immediate performance improvement is not required. The presentation has moved to next week, and the user has explicitly removed the urgency to produce a strong result from the next experiment.
+
+The immediate work is a mechanism study, followed by small, bounded pilots. Large collections, larger networks and additional tasks should follow a justified question and a validated protocol. Use the cluster preferentially for substantial computation; local work remains appropriate for small checks. The user has now authorized execution checks and the first geometric pilot. See the [execution record](reports/mechanism-pilot-2026-10-29/README.md); no optimization comparison or new training is included in this round.
+
+## Clarifications supplied by the user
+
+1. **Candidate generation is part of the method.** The objection to the old bank is not simply insufficient diversity. A collection of policy samples and unrelated handcrafted changes lacks a single intervention principle. Define the objective, admissible actions, proposal/update mechanism and computation budget. Randomized optimization can satisfy this requirement.
+2. **Do not explain the problem by imitation learning alone.** Treat the base policy as a given behavioral interface. Its original training procedure is not an assumption needed to define intervention. Policy-specific behavior and available improvement still matter empirically; no method can promise to improve an already optimal action for the same objective and information.
+3. **Failure prediction and useful intervention are different capabilities.** Recognizing a risky situation, comparing alternative actions, finding an improved action, and deciding whether to intervene must be evaluated separately. An alarm can be useful without providing an action ranking.
+4. **Action chunks motivate structured optimization, not an arbitrary menu.** Explore a coherent search or optimization process with a literature-supported mechanism. Avoid repeated ad hoc modifications made solely because a previous result was disappointing.
+5. **Use theory to identify the assumptions that experiments must test.** Do not claim that a good failure detector automatically gives useful action gradients or safe optimized actions. Do not substitute a new optimizer for evidence that its objective is meaningful.
+6. **Develop gradually and consistently.** Preserve unsuccessful and inconclusive pilots. Each round should answer a named question and inform an explicit next decision. There is no requirement that the first pilot demonstrate a positive gain, produce significance or become a publishable result.
+
+## Relationship to the original proposal
+
+The proposal asks whether natural-rollout failure metrics select detectors that also make good same-state action decisions (H1), whether paired intervention supervision helps (H2), and whether any benefit transfers beyond the training intervention generator (H3). Those questions remain relevant. The clarification changes what counts as a convincing intervention generator and adds a prior mechanism-validation stage.
+
+The earlier mixed action bank remains a diagnostic instrument and an end-to-end branching demonstration. It is not the default deployment algorithm. The new direction is to evaluate failure scores under a specified action-chunk optimizer, then study supervision that supports that use. Critic-guided optimization is established prior work; its mere implementation is not a novelty claim. A contribution, if supported, could concern the relationship between prediction metrics, optimization behavior and intervention supervision. The outcome of H1 need not be a disagreement, and paired supervision need not win.
+
+| Item | What is retained or clarified |
+|---|---|
+| Same-state intervention, fixed continuation, terminal success and deadline | Already in the original proposal; these are retained, not newly invented contributions. |
+| Candidate generation | Strengthened from a mixed diagnostic bank to a specified search space and optimization algorithm. |
+| Prediction versus action utility | Retained and expanded to ask whether a score stays useful under adaptive optimization. |
+| Paired supervision | Still a hypothesis, but it can be investigated without first obtaining an H1 ranking disagreement. Its comparison must follow a useful data question. |
+| Generalization | Deferred until there is a coherent mechanism; task replication, new policies and new search regions are distinct claims. |
+| Pace and priorities | Replaces the rushed presentation schedule with bounded pilots and evidence-driven decisions. |
+
+Sources: [original proposal](paper/Proposal%20Template/project_proposal_final.tex), [superseded scaling draft and mechanism revision](reports/next-week-cluster-plan-2026-10-29.md).
+
+## What the existing work establishes
+
+The simulator pipeline supports saved-state branching and one changed action chunk followed by the frozen policy. The completed natural-detector experiment did not establish an advantage from auxiliary future prediction over the matched temporal model. The subsequent 256-episode action pilot found a positive selected-versus-nominal result for the predictive GRU within its three-policy-candidate setting, but did not establish an advantage over the temporal GRU or a general detector-ranking reversal. It does not validate continuous optimization of these scores.
+
+The earlier small paired critic overfit and did not improve fresh-test execution. That is evidence about that implementation and data regime, not a verdict on intervention supervision generally. Results, limitations and complete numerical tables are preserved in the linked reports rather than promoted into broader claims here.
+
+- [Natural prediction report](reports/presentation-detector-2026-10-29/RESULTS.md)
+- [Exploratory action-utility report](reports/presentation-action-utility-2026-10-29/RESULTS.md)
+- [Small-critic diagnosis](reports/constructive-critic-diagnosis-2026-10-29/README.md)
+
+## Working mechanism after the review
+
+Freeze a continuation policy pi and an episode deadline. At history h, let A0 be its nominal executable chunk. The target Q(h,A) is the probability of terminal success after executing A and then resuming pi. This defines a fixed-continuation action value. It is not interchangeable with an arbitrary novelty score, nor necessarily with the optimal value learned by an RL algorithm.
+
+Distinguish this from q(x,A), the success probability at a fully restored simulator/controller/policy snapshot x. Independent continuations from one x estimate q, not an average over hidden states compatible with the score-visible history h. A simulator-assisted diagnostic has privileged access; its advantage cannot all be attributed to a learnable scoring error.
+
+Use the existing frozen predictor initially as an **intervention score**, without asserting that it estimates causal Q. Useful action rankings do not require perfect probability calibration. Check its score direction, input encoding and execution correspondence explicitly.
+
+The starting engineering proposal is a three-dimensional continuous position correction applied with one fixed smooth temporal envelope to the eight absolute commands. Keep nominal rotations and gripper commands in this initial restriction. Zero correction must reproduce A0 exactly. This is a deliberately limited search space, not a claim that position corrections cover every useful intervention. Physical displacement limits and admissibility must come from controller inspection before outcomes, and nominal must remain admissible. A bound rejecting nominal is a contract problem to resolve, not permission to drop an inconvenient source state.
+
+Compare nominal, nonadaptive sampling and a minimal bounded CEM search in this same space. Their proposals follow one defined distribution and update rule; alternatives need not be samples from pi. The provisional comparison allows 16 score slots per search method, with deterministic score caching, explicit rejection limits, tie rules, a minimum spread and a nominal incumbent. Equal slot ceilings may yield different numbers of fresh calls, which must be reported. iCEM memory features, gradient methods, additional action coordinates and larger budgets are later options, not prerequisites. Exact proposed defaults and their qualifications are in the review files below.
+
+With exact Q, choosing a chunk with higher Q improves the one-intervention conditional success probability. For an approximate Q with absolute error at most epsilon throughout the searched region, true gain for a selected chunk is at least its predicted gain minus 2 epsilon. This is a sufficient condition, not a necessary condition for useful rankings. We have no such uniform error bound. Natural AUROC, network differentiability, model agreement and a small action-space neighborhood do not supply it. Keeping nominal as an option is not a safety guarantee. Repeated interventions change the continuation policy and require a separate analysis.
+
+## Open questions to resolve before scaling
+
+- What is the smallest action parameterization that permits consequential changes without concealing the same arbitrary candidate choices in a new form?
+- Can the search procedure find repeatable improvement within that space and a realistic budget when using simulator-based outcome estimates?
+- How much measurement noise, hidden-state information and fixed-deadline effects influence that diagnostic?
+- Do learned scores improve real outcomes under optimization, or does search exploit their errors?
+- Which observations and training interventions support reliable action comparisons in the region searched?
+- When is retaining the nominal action preferable, and how should intervention utility be distinguished from failure-alarm quality?
+- Which result would justify continuing the current mechanism, collecting different data, changing the search space, or concluding that evidence is insufficient?
+
+## Review and pilot decisions
+
+Completed two sequential rounds, each with separate motivation, method and evidence reviewers followed by a research-lead Chair. A separate final Chair synthesized the decisions. The review stopped after round two because the remaining questions require implementation checks or observations. The review does not constitute empirical validation, and consensus is not evidence that the mechanism works.
+
+- [Final review and proposed pilot plan](reports/mechanism-study-2026-10-29/FINAL_REVIEW.md)
+- [Complete polished discussion record](reports/mechanism-study-2026-10-29/WORKSHOP.md)
+- [Proposed method defaults](reports/mechanism-study-2026-10-29/06-r2-method.md), [budget and interpretation corrections](reports/mechanism-study-2026-10-29/07-r2-evidence.md), and [final round decisions](reports/mechanism-study-2026-10-29/08-r2-chair.md)
+
+| Stage | Question | Provisional scope | What permits progress |
+|---|---|---|---|
+| Execution checks | Are scoring, action execution, policy continuation and randomness consistent? | Two development snapshots; at most eight rollout executions, plus software/interface checks. | Verified equivalence and documented stream behavior; repair discrepancies first. |
+| Optional geometric probe | What does a prescribed slice of the correction space do at these snapshots? | Four source episodes, five corrections, eight discovery streams; nominal and selected choice reevaluated on eight fresh streams. At most 224 executions. | Interpretable effects, equality, harms or a documented measurement limit; improvement is not required. |
+| Minimum search comparison | How do nonadaptive and iterative search behave under one frozen score? | Eight new development snapshots, 16 score slots per search method, eight paired evaluation streams. At most 192 executions for nominal and distinct selected choices. | Explain what was observed under this contract; no automatic move to more data or tasks. |
+
+These are ceilings and engineering defaults, not a frozen launch protocol, a power calculation, or a promised runtime. If all stages run, the ceilings sum to 424 rollout executions; these are not 424 independent source episodes. Verified deterministic continuation makes repetitions uninformative, reducing the latter two stages to at most 20 and 24 distinct branches. Determinism must be established from the stochasticity contract, not inferred from several identical binary outcomes. Identical choices can share evaluation outcomes; stochastic discovery outcomes cannot be reused as independent reevaluation.
+
+The geometric probe is a diagnostic slice of the continuous action map. Choose its axis, envelope and bounds before seeing branch outcomes. It does not replace the optimizer or demonstrate continuous-space performance. A positive simulator-search result is not an entry requirement for the learned-score pilot.
+
+## Decisions and unresolved alternatives
+
+| Observation or issue | Next decision |
+|---|---|
+| Replay, causal history, score/execution conversion or stream handling fails | Repair that contract; do not interpret intervention success differences. |
+| Many rejected or duplicate proposals | Inspect the admissible region/proposal before attributing results to adaptive search. |
+| Stochastic comparisons remain too coarse | Record the uncertainty and choose at most one justified measurement or specification revision for the next development round. No automatic repeated extension. |
+| Effects are deterministic equality, harm or benefit for tested chunks | Preserve that local finding; it does not describe all actions or source episodes. |
+| Selected score improves but measured outcomes do not | Record a score/outcome mismatch. Noise, missing information and ordinary score error remain alternatives; compare against matched nonadaptive search before attributing it to adaptation. |
+| Either search improves execution | Limit the claim to the tested space, policy, observations and budget; use fresh episodes to check it before scaling. |
+| Supervision or generalization looks worthwhile | Write the question, data-cost comparison and fresh evaluation allocation before opening that next study. Neither follows automatically from finishing a pilot. |
+
+Immediate unresolved engineering items: physical bounds/frames and internal clipping; zero-correction equivalence; policy-memory observation cadence and cached-action disposal; exact scored/executed chunk correspondence; separation of optimizer, environment and continuation-policy randomness; fresh source-episode/stream allocations; and actual runtime measurements. The execution code has not been changed by this review.
+
+No significance threshold, positive-headroom screen or presentation deadline governs progression. Choose what to do next according to what uncertainty remains and what measurement would resolve it. Cluster-first execution remains the preference once the bounded protocol is concrete; the older large-study resource estimates do not apply automatically.
+
+## Maintenance rule
+
+For each subsequent round record: question; fixed protocol and source revision; source episodes and outcome budget; what changed and why; observed evidence; uncertainty; decision; and the next unresolved question. Keep development, tuning and final-evaluation data distinct. Preserve earlier reports and failed attempts. Revise this document when the direction changes instead of silently rewriting historical claims.
