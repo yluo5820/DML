@@ -1,0 +1,15 @@
+{
+  "checkpoint": {
+    "url": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/lift_ph/diffusion_policy_transformer/train_0/checkpoints/epoch%3D0800-test_mean_score%3D1.000.ckpt",
+    "path": "artifacts/checkpoints/lift_ph_diffusion_transformer.ckpt",
+    "sha256": "47cbd3a034ff198a535c1914b85c8fc78b0d49fed42f66a42692874b9de08bb1",
+    "bytes": 143751697
+  },
+  "dataset": {
+    "archive_url": "https://diffusion-policy.cs.columbia.edu/data/training/robomimic_lowdim.zip",
+    "path": "artifacts/datasets/lift_ph_low_dim_abs.hdf5",
+    "sha256": "0669aa1313c62f0a50d2e1a37bf7d64ba7da3987191086106942d64bc290095d",
+    "bytes": 18548952
+  },
+  "env_metadata": "configs/lift_diffusion_env.json"
+}

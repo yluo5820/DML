@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "causality_masking_matched_init_and_fit_tests": 5,
+  "released_RND_logpZO_and_diffusion_loss_inference": "passed",
+  "engineering_seed": 1000,
+  "research_outcomes_inspected": false
+}

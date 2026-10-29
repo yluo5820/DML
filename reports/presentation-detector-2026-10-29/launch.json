@@ -1,0 +1,29 @@
+{
+  "pid": 23368,
+  "started_utc": "2026-10-29T05:08:50.296149+00:00",
+  "workers": 6,
+  "execution": "local_cpu",
+  "budget_hours": 6,
+  "command": [
+    "/usr/bin/caffeinate",
+    "-is",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/collector-source/scripts/local_job_supervisor.py",
+    "--seconds",
+    "21600",
+    "--cwd",
+    "/Users/yluo/Downloads/Projects/DML",
+    "--status",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/supervisor_status.json",
+    "--log",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/workflow.log",
+    "--",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/collector-source/scripts/run_presentation_detector.py",
+    "--output",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29",
+    "--protocol",
+    "/Users/yluo/Downloads/Projects/DML/configs/presentation_detector_2026-10-29.json"
+  ],
+  "cluster_fallback_reason": "Repeated read-only scheduler queries timed out; shared SSH still responds."
+}

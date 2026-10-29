@@ -1,0 +1,80 @@
+# Thursday morning detector experiment — launched 29 October 2026
+
+The approved run started at 01:08:50 Eastern, on six local CPU workers. The ICE SSH connection responds but repeated scheduler queries timed out, so this uses the authorized local fallback. The Mac is on AC power and is kept awake only while the bounded supervisor is active.
+
+The first 28 completed episodes averaged 13.18 seconds. The initial estimate is approximately one hour of collection plus training, scoring, and validation: **main results around 02:30–03:30 Eastern**. This is an estimate from early throughput, not a completion guarantee. The supervisor's hard cutoff is **07:08:50 Eastern**.
+
+## What this experiment tests
+
+Can a detector trained to predict the consequences of a proposed action identify future task failures better than an otherwise matched temporal detector?
+
+This is **natural-rollout failure detection**. It does not measure a new policy's success, prove action-ranking capability, or reproduce the full FIERCE system. The earlier intervention experiment is retained as an illustrative framework demo.
+
+All new runs use the frozen official Can Diffusion Policy on Panda, with the already validated 0.07 grip-friction multiplier. The image/GIF work is secondary and will not change this numerical experiment.
+
+## Complete comparison
+
+| Method | Inputs and mechanism | Training information | Role |
+|---|---|---|---|
+| State-only MLP | Two recent observations and elapsed time | New success/failure episodes | Does the current situation already explain risk? |
+| Action-conditioned MLP | Same observations plus the proposed eight-action chunk | Same new episodes | Does the pending action add information? |
+| Action-conditioned GRU | Causal history of observations and proposed chunks | Same new episodes | Does temporal context help? |
+| **Predictive GRU** | Matched temporal model; also predicts the observation change after the executed chunk | Same new episodes plus observed transitions as auxiliary targets | Proposed prototype; primary comparison against the preceding GRU |
+| Expected diffusion loss | Denoising error of the frozen policy on its pending proposal | Existing policy training | Diff-DAgger score adaptation |
+| RND | Prediction error against a fixed random target network, conditioned on observation/action | Existing success-only rollout training | FAIL-Detect released network and score-wrapper adaptation |
+| logpZO | Flow-based observation novelty score | Existing success-only rollout training | FAIL-Detect released network and score-wrapper adaptation |
+
+MLP means a small feed-forward neural network. GRU means a recurrent network that remembers earlier inputs. Future observations are **training targets only**; model inference receives pre-action information only. Causality and matched GRU initialization are covered by executable tests.
+
+The two GRU variants use identical architectures, initializations, data, optimizer, and stopping rules; the predictive auxiliary loss is the deliberate difference. Each supervised variant has three training initializations, seeds 11/22/33. The three logits are averaged for its reported ensemble.
+
+The released RND/logpZO weights are the existing local **600-update** variants, trained on 59 successful nominal-friction rollouts and selected using 20 successful validation rollouts. They are not the larger 10,000-update cluster variants. Their input adaptation uses 46 low-dimensional observation features, and RND consumes the eight executed action slots. Their training budget and access to failure labels differ from our supervised models; the matched GRU comparison is the clean test of predictive supervision.
+
+STAC/Sentinel is not included in the frozen core comparison. It remains part of the earlier pilot. FIERCE and Foresight are conceptual references, not reproduced numerical baselines in this run.
+
+## Reading guide
+
+1. **Foresight — closest conceptual reference for the new predictive detector.** Read the method overview to understand why representations of action consequences can help a causal failure detector. Our small low-dimensional model replaces its world-model representation machinery; it is not an official implementation or checkpoint evaluation.
+   [Paper](https://arxiv.org/abs/2606.23085)
+
+2. **FAIL-Detect — source of RND and logpZO.** Read the two-stage picture: turn policy inputs/outputs into an uncertainty or novelty score, then calibrate alarms using successful executions. RND is the random-target prediction-error baseline; logpZO is the released flow-based score. The released logpZO wrapper used here returns a squared transformed-observation norm, not an exact log likelihood. We evaluate fixed decision times, not the paper's complete sequential monitoring system.
+   [Paper](https://arxiv.org/abs/2503.08558) · [Code](https://github.com/CXU-TRI/FAIL-Detect)
+
+3. **Diff-DAgger — source of expected diffusion loss.** Read how the diffusion objective supplies an uncertainty signal and how the full paper uses that signal to request expert help. This run uses the scoring component, not its interactive DAgger training loop. The score adapter was checked numerically against the released loss implementation.
+   [Paper](https://arxiv.org/abs/2410.14868) · [Code](https://github.com/sean1295/DiffDAgger)
+
+4. **FIERCE — reference for using a learned detector to improve a policy afterward.** Its progress and failure evaluator provides feedback during reinforcement learning, and the final deployed specialist no longer needs that evaluator. This is relevant to the next policy-improvement stage. The linked repository currently contains only a placeholder README; we cannot call tonight's experiment a full reproduction.
+   [Paper](https://arxiv.org/html/2609.18651v1) · [Repository status](https://github.com/ar-mine/FIERCE)
+
+5. **Diffusion Policy — policy background, optional if already familiar.** This is the frozen action generator and continuation controller.
+   [Paper](https://arxiv.org/abs/2303.04137)
+
+## Dataset and evaluation
+
+- Training: 1,024 independent episodes, seeds 20000–21023.
+- Model selection: 128 episodes, seeds 22000–22127.
+- Alarm calibration: 128 episodes, seeds 23000–23127.
+- Fresh test: 256 episodes, seeds 24000–24255.
+- Total: 1,536 episodes; no candidate branching is needed for this detection study.
+- Predeclared evaluation times: control steps 40, 80, and 120, corresponding to 2, 4, and 6 seconds.
+- Primary metric: failure AUROC at step 40.
+- Primary contrast: predictive GRU minus matched action-conditioned GRU, with a paired episode-bootstrap interval.
+- Secondary: average precision, observed failure recall and false alarms at a calibration-set 10% false-alarm target, and uncalibrated Brier scores for the supervised probability models.
+
+Only still-active episodes are eligible at each pre-action checkpoint. Episodes that already completed successfully are listed as exclusions with coverage counts, not silently dropped. Thus later-time results are conditional on still being active.
+
+Models use validation-based early stopping. The test cohort starts only after learned checkpoints and existing baseline hashes have been frozen. The inference program and development inputs are hash-checked at evaluation. The 2,000 bootstrap repetitions resample episodes; they quantify test-cohort uncertainty conditional on the trained ensembles.
+
+## Deliverables and execution record
+
+The presentation deliverable is a compact image or GIF of the branching setup, a detector comparison figure/table, and a brief statement of what the results establish. Additional Square/Lift images are optional illustrations, not evidence of detector generalization.
+
+- [Approved frozen protocol](../../configs/presentation_detector_2026-10-29.json)
+- [Workflow implementation](../../scripts/run_presentation_detector.py)
+- [Detector implementation](../../scripts/presentation_detector.py)
+- [Causality and fitting tests](../../tests/test_presentation_detector.py)
+- Local run directory: runs/presentation-detector-2026-10-29.
+- Collector source is archived from e86c1e9; the new workflow and detector files are copied into that immutable bundle and separately hashed.
+- Five focused tests passed; real RND, logpZO, and diffusion-loss inference passed using an old engineering episode before launch.
+
+No performance result is claimed until the allocated test cohort is complete and verified.

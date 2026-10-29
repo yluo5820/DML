@@ -1,0 +1,7 @@
+{
+  "base_revision": "e86c1e96c63ac95630dbee31ce1799e359e54bc1",
+  "added_scripts_sha256": {
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/collector-source/scripts/presentation_detector.py": "a2be0463492d2847cc15831ff3597c2edecff94fd05754a00af6f389b3d60528",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/collector-source/scripts/run_presentation_detector.py": "7e6c6182bb78e12c2b655ad6a381e749089e6957c607759e62dfecf4f5803027"
+  }
+}

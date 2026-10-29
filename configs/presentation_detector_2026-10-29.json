@@ -1,0 +1,48 @@
+{
+  "status": "frozen_before_collection",
+  "purpose": "Presentation initial result: natural-rollout failure detection, not demonstrated policy improvement or full FIERCE reproduction",
+  "task": "Can",
+  "collection_revision": "e86c1e9",
+  "collection": {
+    "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "upstream": "artifacts/upstream/diffusion_policy",
+    "env_metadata": "configs/can_diffusion_env.json",
+    "difficulty": {"grip_friction_scale": 0.07}
+  },
+  "splits": {
+    "train": {"seed": 20000, "episodes": 1024},
+    "selection": {"seed": 22000, "episodes": 128},
+    "calibration": {"seed": 23000, "episodes": 128},
+    "test": {"seed": 24000, "episodes": 256}
+  },
+  "evaluation_steps": [40, 80, 120],
+  "primary_step": 40,
+  "primary_metric": "Episode-level failure AUROC at pre-action step 40",
+  "primary_comparison": "predictive_gru minus action_gru AUROC, paired episode bootstrap",
+  "secondary_metrics": ["failure average precision", "observed false-alarm rate and recall at validation-calibrated 10% successful-episode false-alarm target", "Brier score for learned probability models", "step-80 and step-120 discrimination with all early-completion exclusions counted"],
+  "models": {
+    "methods": ["state_mlp", "action_mlp", "action_gru", "predictive_gru"],
+    "seeds": [11, 22, 33],
+    "hidden": 64,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch_episodes": 32,
+    "maximum_epochs": 100,
+    "patience": 12,
+    "auxiliary_prediction_weight": 0.1,
+    "feature_std_floor": 0.01,
+    "loss": "Mean milestone BCE per episode; predictive_gru additionally predicts the observation change after the eight executed actions, using SmoothL1 and only complete prefixes",
+    "selection": "Minimum selection-set mean milestone BCE, independently for each training seed; same rule for all methods",
+    "inference_inputs": "Only pre-action observation history, pending eight-slot action chunk, elapsed time, and causal histories of those quantities; future observations are training targets only"
+  },
+  "paper_baselines": ["Diff-DAgger expected diffusion loss", "FAIL-Detect released RND and logpZO networks with existing success-only natural-rollout low-dimensional adaptation"],
+  "baseline_directory": "runs/can-baselines-b8",
+  "baseline_checkpoint_policy": "Use the previously completed local b8 baseline models for all three existing seeds, without selection on new outcomes; label their existing training budget and input adaptation",
+  "threshold_calibration": "Separate calibration cohort; successful-episode upper order statistic with strict greater-than alarm at each declared milestone",
+  "bootstrap_repetitions": 2000,
+  "bootstrap_seed": 20261029,
+  "workers": 6,
+  "wall_budget_seconds": 21600,
+  "test_unlock": "Train, select, and freeze all learned weights and original baseline checkpoint hashes before starting the test cohort",
+  "interpretation": "Demo images or GIFs illustrate execution only. Additional task demos do not establish detector generalization. No method is promised to improve. Incomplete cohorts are engineering progress, not final evaluation."
+}
