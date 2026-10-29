@@ -78,3 +78,11 @@ The presentation deliverable is a compact image or GIF of the branching setup, a
 - Five focused tests passed; real RND, logpZO, and diffusion-loss inference passed using an old engineering episode before launch.
 
 No performance result is claimed until the allocated test cohort is complete and verified.
+
+## Prepared illustration and final audit
+
+The [three-panel Can illustration](demo/can-branching-demo.png) uses actual MuJoCo rendering of a saved state and the original pilot's recorded branch actions (seed 4004). Nominal continuation fails by 20 s; the alternative succeeds at 6.1 s. The example was selected after seeing those earlier outcomes and is explicitly labeled illustrative. It does not use the new detector test cohort or establish another performance result.
+
+Both rendered trajectories reproduce the saved observations within a maximum absolute difference of 2.39 × 10⁻⁷, below the fixed 10⁻⁵ rendering-replay tolerance, and preserve the original terminal outcomes. Rendering itself leaves simulator integration state unchanged. The [receipt](demo/receipt.json) records the source snapshot and branch-file hashes. Individual stills are available in the same folder.
+
+The [independent report helper](../../scripts/report_presentation_detector.py) is prepared to check all four complete cohorts, archived source and frozen artifact hashes, test collection after model freezing, every milestone's eligibility, rank-statistic AUROCs, and paired bootstrap intervals. It will generate the report and comparison figure only after the workflow is complete. These additions do not alter the frozen running bundle.

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "seed": 4004,
+  "source_step": 40,
+  "example_selection": "Outcome-selected illustration from the earlier local pilot; diffusion loss selected policy_sample_2 in that pilot.",
+  "original_episode_sha256": "d2e081c6a0c81616babbd0723921fc012fd09d56cb55949dbe4369ff738a296c",
+  "original_snapshot_sha256": "3866f33333f9cddaaf5fbee17082907dde07948e7245477aac6294f184d24407",
+  "original_branch_files_sha256": {
+    "nominal": "855f2912efc7807312d02b58629ae60cb46135db1542150bc6f598f7ba60c071",
+    "policy_sample_2": "3ad8396858da1eba955ae98bd6fe182580e385f8ff7a05b5f32bde3c439a0be0"
+  },
+  "original_saved_actions_replayed": true,
+  "rendered_replays": {
+    "nominal": {
+      "observation_replay_tolerance": 1e-05,
+      "maximum_observation_difference": 2.384185791015625e-07,
+      "success": false,
+      "final_step": 400,
+      "frames": [
+        40,
+        48,
+        80,
+        120,
+        400
+      ]
+    },
+    "policy_sample_2": {
+      "observation_replay_tolerance": 1e-05,
+      "maximum_observation_difference": 2.384185791015625e-07,
+      "success": true,
+      "final_step": 122,
+      "frames": [
+        40,
+        48,
+        80,
+        120,
+        122
+      ]
+    }
+  },
+  "renderer_does_not_change_integration_state": true,
+  "collision_geometries_hidden": true,
+  "new_detector_test_data_used": false
+}
