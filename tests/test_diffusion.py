@@ -70,6 +70,59 @@ class DiffusionContractsTest(unittest.TestCase):
         np.testing.assert_array_equal(np.asarray(recovery[-1]['full_prediction'])[[0, 9]], full[[0, 9]])
         np.testing.assert_allclose(recovery[-1]['action'][:, 0] - recovery[0]['action'][:, 0], -.03, atol=1e-7)
 
+    def test_policy_only_bank_matches_recovery_samples_and_preserves_context(self):
+        import torch
+        from types import SimpleNamespace
+        backend = DiffusionBackend.__new__(DiffusionBackend)
+        backend._torch = torch
+        backend._seed, backend._episode_steps, backend._proposal_pending = 123, 40, True
+        full = np.tile([.1, .2, 1.1, 1, 0, 0, 0, 1, 0, 1.], (10, 1)).astype(np.float32)
+        backend._full_prediction = full
+        backend._query_history = np.ones((2, 23))
+        backend._history = deque(backend._query_history.copy(), maxlen=2)
+        backend.policy = SimpleNamespace(normalizer={'action': SimpleNamespace(params_dict={'scale': torch.ones(10)})})
+        calls = []
+
+        def predict(history):
+            calls.append(history.copy())
+            result = full.copy()
+            result[:, 0] += torch.rand(()).item() / 10
+            return result
+
+        backend._predict = predict
+        nominal = to_sim_actions(full[1:9])
+        rng = torch.get_rng_state().clone()
+        context = backend.source_context()
+        original = backend.candidate_bank(nominal, {'translation_meters': .03})
+        recovery = backend.candidate_bank(nominal, {'translation_meters': .03, 'candidate_bank': 'recovery_v1'})
+        before = len(calls)
+        # Policy-only generation does not require or construct translation edits.
+        policy_only = backend.candidate_bank(nominal, {'candidate_bank': 'policy_only_v1'})
+        self.assertEqual(len(calls) - before, 2)
+        self.assertEqual([r['candidate_id'] for r in policy_only],
+                         ['nominal', 'policy_sample', 'policy_sample_2'])
+        self.assertEqual([r['candidate_id'] for r in recovery[:4]],
+                         [r['candidate_id'] for r in original])
+        for expected, actual in zip(original, recovery[:4]):
+            np.testing.assert_array_equal(expected['action'], actual['action'])
+            self.assertEqual(expected['full_prediction'], actual['full_prediction'])
+        by_id = {r['candidate_id']: r for r in recovery}
+        for row in policy_only:
+            expected = by_id[row['candidate_id']]
+            np.testing.assert_array_equal(row['action'], expected['action'])
+            self.assertEqual(row['full_prediction'], expected['full_prediction'])
+            self.assertEqual(row['action_distance'], expected['action_distance'])
+        self.assertTrue(torch.equal(rng, torch.get_rng_state()))
+        self.assertEqual(context, backend.source_context())
+        self.assertTrue(backend._proposal_pending)
+        np.testing.assert_array_equal(nominal, policy_only[0]['action'])
+        np.testing.assert_array_equal(backend._history, np.ones((2, 23)))
+        before = len(calls)
+        with self.assertRaisesRegex(ValueError, 'Unknown candidate bank'):
+            backend.candidate_bank(nominal, {'candidate_bank': 'unknown'})
+        self.assertEqual(len(calls), before)
+        self.assertTrue(torch.equal(rng, torch.get_rng_state()))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -210,26 +210,30 @@ class DiffusionBackend(RobomimicBackend):
     def candidate_bank(self, nominal, config):
         if not self._proposal_pending:
             raise RuntimeError("Candidate generation requires a pending chunk")
+        bank_kind = config.get("candidate_bank", "original_v1")
+        if bank_kind not in {"original_v1", "recovery_v1", "policy_only_v1"}:
+            raise ValueError("Unknown candidate bank")
         full = self._full_prediction.copy()
         # An auxiliary draw must not advance the factual/continuation RNG.
         with self._torch.random.fork_rng(devices=[]):
             self._torch.manual_seed(self._seed * 1000003 + self._episode_steps + 7919)
             alternate = self._predict(self._query_history)
-        translated, grip = full.copy(), full.copy()
-        translated[1:9, 0] += config["translation_meters"]
-        grip[1:9, -1] = np.where(grip[1:9, -1] >= 0, -1, 1)
-        bank = [("nominal", "nominal", full), ("policy_sample", "policy_sample", alternate),
-                ("translation_x_positive", "translation_x", translated), ("gripper_flip", "gripper_flip", grip)]
-        if config.get("candidate_bank", "original_v1") == "recovery_v1":
+        bank = [("nominal", "nominal", full), ("policy_sample", "policy_sample", alternate)]
+        if bank_kind != "policy_only_v1":
+            translated, grip = full.copy(), full.copy()
+            translated[1:9, 0] += config["translation_meters"]
+            grip[1:9, -1] = np.where(grip[1:9, -1] >= 0, -1, 1)
+            bank += [("translation_x_positive", "translation_x", translated),
+                     ("gripper_flip", "gripper_flip", grip)]
+        if bank_kind in {"recovery_v1", "policy_only_v1"}:
             with self._torch.random.fork_rng(devices=[]):
                 self._torch.manual_seed(self._seed * 1000003 + self._episode_steps + 15838)
                 alternate2 = self._predict(self._query_history)
+            bank.append(("policy_sample_2", "policy_sample", alternate2))
+        if bank_kind == "recovery_v1":
             negative = full.copy()
             negative[1:9, 0] -= config["translation_meters"]
-            bank += [("policy_sample_2", "policy_sample", alternate2),
-                     ("translation_x_negative", "translation_x", negative)]
-        elif config.get("candidate_bank", "original_v1") != "original_v1":
-            raise ValueError("Unknown candidate bank")
+            bank.append(("translation_x_negative", "translation_x", negative))
         scale = self.policy.normalizer['action'].params_dict['scale'].detach().cpu().numpy()
         rows = []
         for cid, family, pred in bank:

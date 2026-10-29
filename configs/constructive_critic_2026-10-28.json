@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-28",
+  "method": "Branch-trained relative-advantage critic with a conservative replacement gate",
+  "research_scope": "Constructive prototype motivated by paired-supervision H2; not a claim that H1, equal-cost data efficiency, or H3 are established",
+  "development_reclassification": "Previously inspected 7000-7063 and 8000-8127 cohorts are development data for this new study. The original study and its results remain unchanged. New evaluation is 9000-9127 only.",
+  "data": {
+    "train_ranges": [
+      [
+        7000,
+        7031
+      ],
+      [
+        8000,
+        8127
+      ],
+      [
+        10000,
+        10095
+      ]
+    ],
+    "validation_ranges": [
+      [
+        7032,
+        7063
+      ],
+      [
+        11000,
+        11031
+      ]
+    ],
+    "test_range": [
+      9000,
+      9127
+    ],
+    "training_candidate_ids": [
+      "nominal",
+      "policy_sample",
+      "policy_sample_2"
+    ],
+    "primary_candidate_ids": [
+      "nominal",
+      "policy_sample",
+      "policy_sample_2"
+    ],
+    "secondary_candidate_ids": [
+      "nominal",
+      "policy_sample",
+      "policy_sample_2"
+    ],
+    "features": "Pre-action two-frame 23D observations plus eight executed 10D action slots; no outcomes, IDs, future observations or unexecuted slots",
+    "cached_train_ranges": [
+      [
+        7000,
+        7031
+      ],
+      [
+        8000,
+        8127
+      ]
+    ],
+    "cached_validation_ranges": [
+      [
+        7032,
+        7063
+      ]
+    ],
+    "new_train_range": [
+      10000,
+      10095
+    ],
+    "new_validation_range": [
+      11000,
+      11031
+    ]
+  },
+  "model": {
+    "hidden": [
+      64,
+      64
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "updates": 2000,
+    "batch_states": 16,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "pair_weight": 1.0,
+    "gate_penalty": 1.0,
+    "gate_thresholds": [
+      0,
+      0.25,
+      0.5,
+      1,
+      2,
+      "never"
+    ],
+    "std_floor": 0.01
+  },
+  "selection": "Fixed final-update models. Choose each ensemble's gate only on development validation success; ties prefer fewer replacements and then the larger threshold. Freeze checkpoint hashes and gate before collecting fresh test episodes.",
+  "collection": {
+    "backend": "diffusion",
+    "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "upstream": "artifacts/upstream/diffusion_policy",
+    "env_metadata": "configs/can_diffusion_env.json",
+    "device": "cpu",
+    "horizon": 400,
+    "source_steps": [
+      40
+    ],
+    "difficulty": {
+      "grip_friction_scale": 0.07
+    },
+    "candidate_bank": "policy_only_v1",
+    "translation_meters": 0.03,
+    "order_check_states": 1,
+    "replay_tolerance": 0.0,
+    "episode_id_from_seed": true,
+    "bootstrap_repetitions": 2000,
+    "split": "constructive_critic_fresh_test"
+  },
+  "execution": {
+    "workers": 16,
+    "wall_budget_seconds": 28800,
+    "reserve_scoring_seconds": 3600,
+    "maximum_scoring_seconds": 3000,
+    "preflight_seed": 2002,
+    "diffusion_score_draws": 100,
+    "diffusion_score_seed": 20261028,
+    "bootstrap_seed": 20261028,
+    "shards": 16,
+    "local_workers": 4,
+    "queue_patience_seconds": 900,
+    "minimum_home_free_gib": 1,
+    "collection_deadline_seconds": 25200
+  },
+  "primary_contrast": "Fresh test success: gated pairwise critic versus unchanged nominal policy action, on the three natural policy samples",
+  "secondary_comparisons": [
+    "Gated pairwise critic versus uniform random choice and diffusion-loss ranking within the same three-candidate bank",
+    "Matched BCE-only critic with its validation-selected gate",
+    "Ungated pairwise and BCE ensembles"
+  ],
+  "reporting": "Report every allocated fresh episode, replacement rate, rescues, lost successes, paired episode-bootstrap intervals, within-state pair accuracy, natural failure AUROC and hindsight opportunity. No early stopping on outcomes; an interrupted/incomplete cohort is engineering progress only.",
+  "limitations": [
+    "Ensemble spread is a heuristic disagreement penalty, not calibrated confidence or a safety guarantee.",
+    "Pairwise ranking and conservative reranking are existing ideas; no algorithmic-priority claim.",
+    "This run tests a method prototype; it does not isolate every component or prove equal-cost sample efficiency.",
+    "One policy, task, friction condition, intervention point and realized continuation per candidate.",
+    "All fresh cohorts use one execution host. Replay checks must pass exactly; no claim of cross-platform trajectory equality."
+  ],
+  "status": "frozen_before_new_research_outcomes"
+}
