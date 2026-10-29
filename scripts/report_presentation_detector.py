@@ -47,13 +47,36 @@ def check_equal(actual,expected):
 def audit(run):
     cfg=read(run/'protocol.json');results=read(run/'evaluation/results.json')
     frozen=read(run/'frozen_models.json');source=read(run/'source-receipt.json')
-    assert results['complete'] and read(run/'workflow_status.json')['stage']=='complete'
+    workflow=read(run/'workflow_status.json')
+    assert results['complete'] and workflow['stage']=='complete'
     assert results['protocol_sha256']==sha(run/'protocol.json')
     assert results['frozen_models_sha256']==sha(run/'frozen_models.json')
     assert frozen['test_seen'] is False
     checked={**frozen['files_sha256'],**frozen['development_inputs_sha256'],
              **read(run/'evaluation/test_inputs.json'),**source['added_scripts_sha256']}
     for path,value in checked.items(): assert sha(path)==value,path
+    recovery_audit=None
+    if workflow.get('recovery_receipt'):
+        receipt_path=Path(workflow['recovery_receipt']);repair=read(receipt_path)
+        original=run/'collector-source/scripts/presentation_detector.py'
+        repaired=receipt_path.parent/'presentation_detector.py'
+        assert sha(original)==repair['original_evaluator_sha256']
+        assert sha(repaired)==repair['repaired_evaluator_sha256']
+        assert sha(receipt_path.parent/'recover.py')==repair['recovery_driver_sha256']
+        assert sha(receipt_path.parent/'smoke/receipt.json')==repair['smoke_receipt_sha256']
+        before=original.read_text()
+        assert before.count('manual_seed(seed+197)')==1
+        assert repaired.read_text()==before.replace('manual_seed(seed+197)','manual_seed(int(seed+197))')
+        assert sha(run/'frozen_models.json')==repair['frozen_models_sha256']
+        assert sha(run/'protocol.json')==repair['protocol_sha256']
+        for name,value in repair['archived_failed_files_sha256'].items():
+            assert sha(receipt_path.parent/name)==value
+        completed=read(receipt_path.parent/'completion.json');assert completed['complete']
+        assert completed['receipt_sha256']==sha(receipt_path)
+        assert completed['results_sha256']==sha(run/'evaluation/results.json')
+        recovery_audit={'verified':True,'receipt':str(receipt_path),'receipt_sha256':sha(receipt_path),
+                        'change':'Python int conversion of unchanged diffusion-loss seed only',
+                        'original_source_models_data_and_failed_logs_preserved':True}
     # Verify the archived collection source against its committed base as well.
     archive=subprocess.run(['git','archive',source['base_revision']],check=True,capture_output=True).stdout
     source_files=0
@@ -138,7 +161,8 @@ def audit(run):
                                      'paired_interval':interval.tolist()}
     return cfg,results,{'status':'passed','complete_test_cohort':True,'test_seed_range':[24000,24255],
                        'cohort':cohort,'frozen_files_checked':len(checked),'archived_source_files_checked':source_files,
-                       'test_created_after_freeze':True,'independent_rank_statistic_AUROC_and_paired_bootstrap':independent,
+                       'test_created_after_freeze':True,'evaluation_recovery':recovery_audit,
+                       'independent_rank_statistic_AUROC_and_paired_bootstrap':independent,
                        'evaluation_files_sha256':{p.name:sha(p) for p in sorted((run/'evaluation').glob('*')) if p.is_file()}}
 
 
@@ -205,6 +229,11 @@ def write_report(run,out,cfg,results,verification):
             '',f'Audit passed: {verification["frozen_files_checked"]} frozen input/output references, {verification["archived_source_files_checked"]} archived source files, exact seed inclusion and labels, and independently recomputed rank-based AUROCs and paired bootstrap intervals at all three milestones.',
             '', 'The earlier Can branching images are outcome-selected illustrations from an existing pilot. They explain the intervention framework but do not add a new performance result.',
             '', 'See [reading guide](README.md) for paper links and adaptation limits, [comparison figure](detector-comparison.png), and `verification.json` for the audit receipt.']
+    if verification['evaluation_recovery']:
+        lines+=['','## Evaluation recovery','',
+                'The initial scorer stopped because PyTorch rejected a NumPy integer as a random seed. Evaluation resumed using a separately saved copy with only a Python integer conversion; the seed value and generated noise were checked unchanged on a calibration example. All original source, models, data, and failure logs were preserved. No models were retrained or reselected. The audit verifies both source hashes, the exact one-line difference, and the recovery receipts.']
+        path=Path(verification['evaluation_recovery']['receipt'])
+        (out/'evaluation-recovery.json').write_bytes(path.read_bytes())
     (out/'RESULTS.md').write_text('\n'.join(lines)+'\n')
     for name,value in [('verification.json',verification),('results.json',results)]:
         (out/name).write_text(json.dumps(value,indent=2)+'\n')

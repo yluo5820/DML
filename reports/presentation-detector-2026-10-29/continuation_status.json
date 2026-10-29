@@ -1,0 +1,27 @@
+{
+  "updated_unix": 1793256984.9883552,
+  "phase": "initial_evaluation_recovery",
+  "goal_created": false,
+  "initial_run": "runs/presentation-detector-2026-10-29",
+  "recovery_directory": "runs/presentation-detector-2026-10-29/evaluation-recovery-001",
+  "initial_complete_episode_counts": {
+    "train": 1024,
+    "selection": 128,
+    "calibration": 128,
+    "test": 256
+  },
+  "completed_preparation": [
+    "Actual-simulation outcome-selected Can illustration",
+    "Independent rank-AUROC and paired-bootstrap audit/report helper",
+    "Calibration-only recovery smoke check"
+  ],
+  "next_actions": [
+    "Wait for successful evaluation completion",
+    "Create the authorized presentation goal if none is active",
+    "Run independent audit and prepare the initial presentation packet",
+    "Consider justified follow-ups only after the initial packet is usable"
+  ],
+  "followup_decisions": [],
+  "presentation_deadline": "2026-10-29T07:00:00-04:00",
+  "followup_experiment_cutoff": "2026-10-29T06:15:00-04:00"
+}

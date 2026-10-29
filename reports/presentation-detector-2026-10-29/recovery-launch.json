@@ -1,0 +1,26 @@
+{
+  "pid": 28613,
+  "started_unix": 1793256800.509231,
+  "budget_seconds": 3600,
+  "original_deadline_unix": 1793272130.3545249,
+  "command": [
+    "/usr/bin/caffeinate",
+    "-is",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/collector-source/scripts/local_job_supervisor.py",
+    "--seconds",
+    "3600",
+    "--cwd",
+    "/Users/yluo/Downloads/Projects/DML",
+    "--status",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/supervisor_status.json",
+    "--log",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/logs/evaluation-recovery-001.log",
+    "--",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29/evaluation-recovery-001/recover.py",
+    "--run",
+    "/Users/yluo/Downloads/Projects/DML/runs/presentation-detector-2026-10-29"
+  ],
+  "evaluation_only": true
+}

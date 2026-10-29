@@ -1,0 +1,21 @@
+{
+  "created_unix": 1793256676.0254002,
+  "cause": "NumPy int64 query index propagates to the diffusion-loss seed; torch.Generator.manual_seed requires a Python int.",
+  "repair": "Only convert the existing numerical seed to Python int; no change to its value or any statistical protocol.",
+  "original_evaluator_sha256": "a2be0463492d2847cc15831ff3597c2edecff94fd05754a00af6f389b3d60528",
+  "repaired_evaluator_sha256": "70b651a3a752c4320fb693d40742fa24514b5988882df479d9d7fb2e2b717606",
+  "frozen_models_sha256": "318099cf3a30fcab4326cb1a7b47e47b0d727e5e04aed2682e0a3eb0b03e7aba",
+  "protocol_sha256": "3842c97195799b02dac0232ea46089519ca354ca94301ec22110592b38ba687e",
+  "original_deadline_unix": 1793272130.3545249,
+  "models_retrained": false,
+  "models_reselected": false,
+  "data_recollected": false,
+  "test_metrics_available_before_repair": false,
+  "archived_failed_files_sha256": {
+    "original-evaluation.log": "90567af4373d9f15dbff4ed584b18a9c38e617afd72f318bda798c47e13094f0",
+    "original-workflow_status.json": "9fca54a92c6cdad5e1f1ff2399e10bfde880c9816fa520e3285e601e2af9316e",
+    "original-supervisor_status.json": "ad198d41b2135ec33de312d7ea7aa59df838ece213240ff61d1a1791aa6c991f"
+  },
+  "recovery_driver_sha256": "0839b13bfb82d2173d3a5a71106d280534a2dbc14bcb89f4461707bff6317152",
+  "smoke_receipt_sha256": "98f99165d6f4bd8a7b8aec4b4e48ac2dc6f21380656eaeb2e2e56fa33ea107a4"
+}

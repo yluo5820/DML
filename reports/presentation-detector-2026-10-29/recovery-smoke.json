@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "calibration_smoke_seed": 23000,
+  "numpy_query_index": 5,
+  "finite_scores": {
+    "RND": 0.7999590237935384,
+    "logpZO": 14.48222287495931,
+    "diffusion_loss": 0.010628542862832546
+  },
+  "random_seed_value_and_draws_unchanged": true,
+  "test_data_used": false
+}

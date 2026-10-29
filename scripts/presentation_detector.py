@@ -224,7 +224,7 @@ def baseline_scores(cal,test,config,output):
         print('scored',method,flush=True)
     vals=[]
     for i,(obs,actions,seed) in enumerate(zip(histories,full,seeds)):
-        generator=torch.Generator().manual_seed(seed+197)
+        generator=torch.Generator().manual_seed(int(seed+197))
         noise=torch.randn((100,10,10),generator=generator)
         vals.append(float(diffusion_loss_samples(policy,np.asarray(obs),np.asarray(actions)[None],noise,torch.arange(100)).mean()))
         if i%200==0: print('diffusion loss',i,len(full),flush=True)
