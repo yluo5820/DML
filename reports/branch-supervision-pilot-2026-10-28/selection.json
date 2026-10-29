@@ -1,0 +1,121 @@
+{
+  "protocol_sha256": "042ae8535510d7144aa163cbadadc92de706f240c249bae8ba70e52ac10ac8e3",
+  "by_monitoring": "one_per_state",
+  "by_utility": "one_per_state",
+  "validation_summaries": {
+    "natural_only": {
+      "validation": {
+        "failure_AUROC": 0.7454545454545455,
+        "selection_success": 0.5,
+        "informative_pair_accuracy": 0.4,
+        "rescued_nominal_failures": 1.3333333333333333,
+        "lost_nominal_successes": 4.333333333333333,
+        "success_by_fit": [
+          0.5625,
+          0.4375,
+          0.5,
+          0.5625,
+          0.4375,
+          0.5,
+          0.5625,
+          0.4375,
+          0.5
+        ],
+        "episode_success": [
+          0.0,
+          0.0,
+          0.3333333333333333,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ]
+      }
+    },
+    "one_per_state": {
+      "validation": {
+        "failure_AUROC": 0.802020202020202,
+        "selection_success": 0.6388888888888888,
+        "informative_pair_accuracy": 0.661111111111111,
+        "rescued_nominal_failures": 2.3333333333333335,
+        "lost_nominal_successes": 3.111111111111111,
+        "success_by_fit": [
+          0.6875,
+          0.6875,
+          0.6875,
+          0.6875,
+          0.6875,
+          0.6875,
+          0.5625,
+          0.5,
+          0.5625
+        ],
+        "episode_success": [
+          0.0,
+          0.6666666666666666,
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.6666666666666666,
+          0.0,
+          0.0,
+          0.5555555555555556,
+          0.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ]
+      }
+    },
+    "paired_branches": {
+      "validation": {
+        "failure_AUROC": 0.6565656565656566,
+        "selection_success": 0.5208333333333334,
+        "informative_pair_accuracy": 0.4555555555555556,
+        "rescued_nominal_failures": 1.3333333333333333,
+        "lost_nominal_successes": 4.0,
+        "success_by_fit": [
+          0.5,
+          0.5625,
+          0.5,
+          0.5,
+          0.5625,
+          0.5,
+          0.5625,
+          0.5,
+          0.5
+        ],
+        "episode_success": [
+          0.2222222222222222,
+          0.8888888888888888,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8888888888888888,
+          0.2222222222222222,
+          0.4444444444444444,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.6666666666666666,
+          1.0
+        ]
+      }
+    }
+  }
+}

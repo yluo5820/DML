@@ -246,3 +246,11 @@ All 768 test branches and exact replay checks passed; 39 local tests pass.
 Code is synced through a private ICE Git remote into separate fixed checkouts.
 See [submission receipts and validation](reports/ice-first-experiment-2026-10-19/README.md)
 and [connection instructions](cluster/README.md).
+
+The [October 28 exploratory supervision pilot](reports/branch-supervision-pilot-2026-10-28/README.md)
+compares 48 outcome labels allocated across 48 independent situations or 16
+three-action branches, using the same small network. It found no clear paired-data
+benefit. Restricting the existing comparison to unmodified policy samples also
+showed diffusion-loss selection at 57.8%, versus 58.3% expected from uniform
+random choice. These analyses reuse previously inspected test episodes and
+require fresh-data confirmation; they used no additional GPU allocation.

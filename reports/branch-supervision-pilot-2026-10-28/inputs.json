@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "042ae8535510d7144aa163cbadadc92de706f240c249bae8ba70e52ac10ac8e3",
+  "script_sha256": "7395cae88bf0e3c4ce7f440846a23036d92a8f150a380b7fd3b7ff67e0133c8f",
+  "files": {
+    "runs/ice-cached-scores/validation-scores-600/raw_scores.json": "8544cf9192e624bbb6f2939d0a5fd7e972d4a6679f169f931d2a11d29c792b3b",
+    "runs/ice-cached-scores/validation-scores-3000/raw_scores.json": "85854bee2254817c25f44d62c6d4a2646f9500968f9dc9b37c0b67462e2a4c8a",
+    "runs/ice-cached-scores/validation-scores-10000/raw_scores.json": "255abd3389951cf5ab50337b6b908405f3e2eb728c8e26113cfa368fe044e0d4",
+    "runs/ice-cached-scores/test-scores-600/raw_scores.json": "1281de7b54ac83002a26c3ff9fe8b57910d0f5e59953a148fecd1aeee01d57f0",
+    "runs/ice-cached-scores/test-scores-3000/raw_scores.json": "51b88411d1093cc883724e17eaf93234d53e7559fe7f08b671d33279e1b6e532",
+    "runs/ice-cached-scores/test-scores-10000/raw_scores.json": "86c37fadce8fc264d4284cd447fde264738294b93ff05843a463e32273cb44b5",
+    "runs/ice-cached-contexts/source_contexts.json": "2a90a9222b53050e1fac18ec1f8b942e48188cb2b0b37b3aad7a81d441ecdbb5"
+  }
+}

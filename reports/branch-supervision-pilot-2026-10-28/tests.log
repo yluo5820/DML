@@ -1,0 +1,10 @@
+test_allocation_reproducibility (test_branch_supervision_pilot.BranchPilotContracts) ... ok
+test_auc_direction (test_branch_supervision_pilot.BranchPilotContracts) ... ok
+test_equal_labels_and_matched_candidate_marginals (test_branch_supervision_pilot.BranchPilotContracts) ... ok
+test_features_exclude_outcomes_and_unexecuted_slots (test_branch_supervision_pilot.BranchPilotContracts) ... ok
+test_nominal_ties_and_rescue_accounting (test_branch_supervision_pilot.BranchPilotContracts) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.017s
+
+OK

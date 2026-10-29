@@ -1,0 +1,108 @@
+natural_only-allocation11-init101 complete
+natural_only-allocation11-init202 complete
+natural_only-allocation11-init303 complete
+natural_only-allocation22-init101 complete
+natural_only-allocation22-init202 complete
+natural_only-allocation22-init303 complete
+natural_only-allocation33-init101 complete
+natural_only-allocation33-init202 complete
+natural_only-allocation33-init303 complete
+one_per_state-allocation11-init101 complete
+one_per_state-allocation11-init202 complete
+one_per_state-allocation11-init303 complete
+one_per_state-allocation22-init101 complete
+one_per_state-allocation22-init202 complete
+one_per_state-allocation22-init303 complete
+one_per_state-allocation33-init101 complete
+one_per_state-allocation33-init202 complete
+one_per_state-allocation33-init303 complete
+paired_branches-allocation11-init101 complete
+paired_branches-allocation11-init202 complete
+paired_branches-allocation11-init303 complete
+paired_branches-allocation22-init101 complete
+paired_branches-allocation22-init202 complete
+paired_branches-allocation22-init303 complete
+paired_branches-allocation33-init101 complete
+paired_branches-allocation33-init202 complete
+paired_branches-allocation33-init303 complete
+{
+  "summaries": {
+    "natural_only": {
+      "validation": {
+        "failure_AUROC": 0.7454545454545455,
+        "selection_success": 0.5,
+        "informative_pair_accuracy": 0.4,
+        "rescued_nominal_failures": 1.3333333333333333,
+        "lost_nominal_successes": 4.333333333333333
+      },
+      "test": {
+        "failure_AUROC": 0.5267338082371245,
+        "selection_success": 0.5677083333333334,
+        "informative_pair_accuracy": 0.4895833333333333,
+        "rescued_nominal_failures": 18.333333333333332,
+        "lost_nominal_successes": 14.666666666666666
+      }
+    },
+    "one_per_state": {
+      "validation": {
+        "failure_AUROC": 0.802020202020202,
+        "selection_success": 0.6388888888888888,
+        "informative_pair_accuracy": 0.661111111111111,
+        "rescued_nominal_failures": 2.3333333333333335,
+        "lost_nominal_successes": 3.111111111111111
+      },
+      "test": {
+        "failure_AUROC": 0.5453205600589536,
+        "selection_success": 0.5868055555555556,
+        "informative_pair_accuracy": 0.5104166666666666,
+        "rescued_nominal_failures": 17.88888888888889,
+        "lost_nominal_successes": 11.777777777777779
+      }
+    },
+    "paired_branches": {
+      "validation": {
+        "failure_AUROC": 0.6565656565656566,
+        "selection_success": 0.5208333333333334,
+        "informative_pair_accuracy": 0.4555555555555556,
+        "rescued_nominal_failures": 1.3333333333333333,
+        "lost_nominal_successes": 4.0
+      },
+      "test": {
+        "failure_AUROC": 0.4953464887142116,
+        "selection_success": 0.5598958333333334,
+        "informative_pair_accuracy": 0.4696180555555556,
+        "rescued_nominal_failures": 17.333333333333332,
+        "lost_nominal_successes": 14.666666666666666
+      }
+    }
+  },
+  "comparisons": {
+    "paired_minus_one_per_state": {
+      "difference": -0.026909722222222217,
+      "episode_bootstrap_95pct": [
+        -0.06770833333333333,
+        0.010438368055555444
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    },
+    "paired_minus_natural": {
+      "difference": -0.007812500000000003,
+      "episode_bootstrap_95pct": [
+        -0.059027777777777776,
+        0.03995225694444432
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    },
+    "utility_minus_monitoring": {
+      "difference": 0.0,
+      "episode_bootstrap_95pct": [
+        0.0,
+        0.0
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    }
+  },
+  "selected_by_monitoring": "one_per_state",
+  "selected_by_utility": "one_per_state",
+  "elapsed_seconds": 3.5213706669965177
+}

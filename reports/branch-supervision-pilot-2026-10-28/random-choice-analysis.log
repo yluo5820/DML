@@ -1,0 +1,46 @@
+{
+  "analysis_kind": "Supplemental diagnostic, not the frozen primary contrast",
+  "definition": "Exact expected success of uniform choice over the three recorded policy candidates",
+  "comparisons": {
+    "diffusion_loss_minus_random": {
+      "difference": -0.005208333333333308,
+      "episode_bootstrap_95pct": [
+        -0.06510416666666666,
+        0.054752604166666344
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    },
+    "random_minus_nominal": {
+      "difference": 0.04427083333333331,
+      "episode_bootstrap_95pct": [
+        -0.015625000000000028,
+        0.11197916666666664
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    },
+    "natural_only_minus_random": {
+      "difference": -0.01562499999999998,
+      "episode_bootstrap_95pct": [
+        -0.07031249999999999,
+        0.033854166666666685
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    },
+    "one_per_state_minus_random": {
+      "difference": 0.0034722222222222307,
+      "episode_bootstrap_95pct": [
+        -0.03211805555555555,
+        0.038194444444444454
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    },
+    "paired_branches_minus_random": {
+      "difference": -0.023437499999999993,
+      "episode_bootstrap_95pct": [
+        -0.06249999999999999,
+        0.013020833333333343
+      ],
+      "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"
+    }
+  }
+}
