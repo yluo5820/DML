@@ -1,0 +1,81 @@
+{
+  "schema": "dml-score-selection-pilot-v1",
+  "purpose": "Prospective frozen-score action selection with nominal and uniform unscored controls; small development pilot, no population improvement claim",
+  "task": "Can",
+  "source_step": 40,
+  "deadline": 400,
+  "preflight_seeds": [
+    27100,
+    27101
+  ],
+  "pilot_seeds": [
+    27110,
+    27111,
+    27112,
+    27113,
+    27114,
+    27115,
+    27116,
+    27117
+  ],
+  "collection": {
+    "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "upstream": "artifacts/upstream/diffusion_policy",
+    "env_metadata": "configs/can_diffusion_env.json",
+    "difficulty": {
+      "grip_friction_scale": 0.07
+    }
+  },
+  "correction_limits_m": [
+    0.01,
+    0.01,
+    0.01
+  ],
+  "correction_rationale": "A prespecified 1 cm maximum residual study scale in absolute world xyz, not a controller safety limit. No controller position limits are configured. No scale tuning on pilot outcomes.",
+  "probe_axis": 0,
+  "probe_axis_rationale": "A fixed world-x slice tests lateral displacement sensitivity of this continuous map, preserving height, orientation and grasp command. No assertion that it is the most useful direction.",
+  "envelope": "sin(pi*j/9)^2, j=1..8; policy slice [1:9]",
+  "candidate_order": [
+    "nominal",
+    "minus_full",
+    "minus_half",
+    "plus_half",
+    "plus_full"
+  ],
+  "discovery_streams": [],
+  "evaluation_streams": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "preflight_future_streams": [
+    200,
+    201
+  ],
+  "rng_root": 2026102902,
+  "randomness": "SHA256-derived independent namespaces for environment Python, environment NumPy and future policy Torch draws, keyed by source episode, stream and absolute time. Current nominal chunk is fixed. No extra physical noise is added. Exact replay preserves original RNG.",
+  "selection": "Before outcomes, choose maximum frozen negative mean failure logit over the five fixed corrections; exact ties follow candidate_order, nominal first. No discovery simulation.",
+  "score_models": [
+    "runs/presentation-detector-2026-10-29/models/action_gru-11.pt",
+    "runs/presentation-detector-2026-10-29/models/action_gru-22.pt",
+    "runs/presentation-detector-2026-10-29/models/action_gru-33.pt"
+  ],
+  "score_role": "The same frozen temporal-GRU negative mean failure logit now selects the correction prospectively. No training, tuning, checkpoint selection or CEM.",
+  "early_completion": "Record all allocated source IDs. If already terminal before step40, mark ineligible without replacement. Report incomplete diagnostic scope explicitly.",
+  "max_terminal_executions": {
+    "preflight": 8,
+    "pilot": 192
+  },
+  "interpretation": "Eight development source episodes. Future streams are paired and nested within sources, not independent source episodes. This follow-up was motivated by earlier development results. Preserve harms and uncertainty; no population significance claim. No automatic training, CEM, scale/axis tuning or expanded study.",
+  "uniform_control": "For each source and evaluation stream, a separate selector-uniform SHA256 namespace seeds an isolated Python random.Random; randrange(5) draws uniformly from all five corrections including nominal. Entire schedule is frozen before outcomes. Identical action IDs share one execution per stream.",
+  "primary_comparison": "Frozen-score selection minus nominal success; descriptive paired differences and rescues/lost successes by source.",
+  "secondary_comparisons": [
+    "Frozen-score selection minus uniform unscored control",
+    "Uniform unscored control minus nominal"
+  ]
+}

@@ -124,4 +124,6 @@ The all-failure source does not prove absent headroom. Shared nominal equality i
 
 ## Maintenance rule
 
+The user subsequently authorized the proposed small prospective score-selection test. Its [separate protocol and execution record](reports/score-selection-pilot-2026-10-29/README.md) fixes new source episodes, the same action map and models, score selection before outcomes, and nominal plus uniform controls. This follows the observed mismatch; it does not rewrite or pool the first geometric pilot. Implementation and execution checks precede collection, and no CEM or new training is included.
+
 For each subsequent round record: question; fixed protocol and source revision; source episodes and outcome budget; what changed and why; observed evidence; uncertainty; decision; and the next unresolved question. Keep development, tuning and final-evaluation data distinct. Preserve earlier reports and failed attempts. Revise this document when the direction changes instead of silently rewriting historical claims.

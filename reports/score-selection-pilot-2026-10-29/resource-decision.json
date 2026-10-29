@@ -1,0 +1,39 @@
+{
+  "execution": "local CPU",
+  "workers": 4,
+  "gpu_count": 0,
+  "hard_budget_seconds": 3600,
+  "estimated_collection_minutes": [
+    10,
+    20
+  ],
+  "probes": [
+    {
+      "account": "gts-jzhang427",
+      "result": "rejected; no allocation",
+      "note": "incorrect initial account; not used again"
+    },
+    {
+      "account": "coc",
+      "partition": "ice-cpu",
+      "cpus": 8,
+      "memory_gib": 16,
+      "wall_minutes": 60,
+      "test_only_identifier": "6666559",
+      "predicted_start_eastern": "2026-10-30T05:04:18-04:00"
+    },
+    {
+      "account": "coc",
+      "qos": "coc-ice",
+      "partition": "ice-cpu",
+      "cpus": 4,
+      "memory_gib": 12,
+      "wall_minutes": 60,
+      "test_only_identifier": "6666565",
+      "predicted_start_eastern": "2026-10-30T05:05:56-04:00"
+    }
+  ],
+  "actual_cluster_jobs_submitted": [],
+  "machine_power": "AC attached at preparation",
+  "decision": "Short bounded pilot uses local simulation because even small CPU queue forecasts are overnight."
+}
