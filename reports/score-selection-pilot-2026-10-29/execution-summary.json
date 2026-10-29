@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "execution": "local, four CPU workers; no GPU; no actual cluster job",
+  "start_utc": "2026-10-29T21:56:01Z",
+  "end_utc": "2026-10-29T22:02:21Z",
+  "elapsed_seconds": 380.0422339439392,
+  "supervisor_exit_code": 0,
+  "source_revision": "e5da3c271f0d719b3eb25c6e87d2525b85868b4d",
+  "audit_passed": true,
+  "all_allocated_sources": 10,
+  "completed_eligible_preflight_sources": 2,
+  "completed_eligible_pilot_sources": 8,
+  "preflight_executions": 8,
+  "pilot_executions": 167,
+  "paired_streams_per_comparison": 64,
+  "focused_new_tests": {
+    "runner": 11,
+    "reporter": 10
+  },
+  "recovery_needed": false,
+  "next_experiment_launched": false
+}

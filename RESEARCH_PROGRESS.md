@@ -1,12 +1,12 @@
 # Research progress and current direction
 
-Updated: October 29, 2026, execution checks and first geometric pilot completed and independently audited. This is the living record of the project's scientific direction. The original proposal and completed experiment reports remain historical records. Proposed subsequent work below is not a report of completed experiments.
+Updated: October 29, 2026, geometric and prospective score-selection pilots completed and independently audited. This is the living record of the project's scientific direction. The original proposal and completed experiment reports remain historical records. Proposed subsequent work below is not a report of completed experiments.
 
 ## Current objective
 
 Understand when failure information can support a useful intervention in robot behavior, and how to construct and evaluate that intervention coherently. Progress means resolving a scientific or engineering uncertainty; an immediate performance improvement is not required. The presentation has moved to next week, and the user has explicitly removed the urgency to produce a strong result from the next experiment.
 
-The immediate work is a mechanism study, followed by small, bounded pilots. Large collections, larger networks and additional tasks should follow a justified question and a validated protocol. Use the cluster preferentially for substantial computation; local work remains appropriate for small checks. The authorized execution checks and first geometric pilot are now complete. See the [execution record and interpretation](reports/mechanism-pilot-2026-10-29/README.md); no learned optimization comparison or new training was included in this round.
+The immediate work is a mechanism study, followed by small, bounded pilots. Large collections, larger networks and additional tasks should follow a justified question and a validated protocol. Use the cluster preferentially for substantial computation; local work remains appropriate for small checks. The authorized execution checks, first geometric pilot and subsequent prospective score-selection pilot are complete. See the [geometric pilot](reports/mechanism-pilot-2026-10-29/README.md) and [prospective selection result](reports/score-selection-pilot-2026-10-29/README.md). No CEM or new training was included. The current question is why the frozen score favors a uniform correction direction despite heterogeneous physical effects.
 
 ## Clarifications supplied by the user
 
@@ -122,8 +122,18 @@ The frozen temporal score preferred negative-x corrections at every pilot state.
 
 The all-failure source does not prove absent headroom. Shared nominal equality is forced by the selection rule, and repeated equal outcomes do not prove equal action values. The small sample, noisy discovery selection, privileged snapshot access and narrow correction slice remain limits. [Results and all paired outcomes](reports/mechanism-pilot-2026-10-29/RESULTS.md), [interpretation and evidence links](reports/mechanism-pilot-2026-10-29/README.md).
 
-## Maintenance rule
+## Prospective score-selection findings, October 29
 
-The user subsequently authorized the proposed small prospective score-selection test. Its [separate protocol and execution record](reports/score-selection-pilot-2026-10-29/README.md) fixes new source episodes, the same action map and models, score selection before outcomes, and nominal plus uniform controls. This follows the observed mismatch; it does not rewrite or pool the first geometric pilot. Implementation and execution checks precede collection, and no CEM or new training is included.
+The user subsequently authorized the proposed small prospective score-selection test. Its [separate protocol and execution record](reports/score-selection-pilot-2026-10-29/README.md) fixed eight new pilot sources, the same action map and models, score selection before outcomes, and nominal plus uniform controls. This followed the earlier mismatch without pooling cohorts or retuning the geometry. Twenty-one new runtime/auditor tests passed. Both new replay-check sources passed; all eight pilot sources were eligible and complete. The independent audit passed. Collection used 167 pilot and eight preflight continuations and finished in 6 minutes 20 seconds on four local CPU workers. Correct cluster scheduling probes forecast starts around 05:04–05:05 the next morning, so no real Slurm job was submitted.
+
+Nominal and score-selected execution each succeeded on 52/64 paired continuations; uniform selection succeeded on 48/64. The primary comparison had ten rescues and ten lost successes, with **no observed net improvement**. Repeated futures are nested within just eight independent sources. Equal totals do not imply equivalence or lack of harm. At source 27116, nominal achieved 8/8 while score selection achieved 0/8; improvements at other states offset that loss.
+
+The learned rule selected `minus_full` everywhere. On this cohort it is exactly equivalent to applying the same largest negative-x **relative correction** to every nominal chunk; the base policy's chunk itself remains state-dependent. The difference from uniform cannot therefore demonstrate useful context-dependent scoring. The score's ordering changes neither across the easy states nor the state with concentrated harm in this tested slice.
+
+A post-run inspection of saved member logits found disagreement about the preferred correction at four of eight states. The harmful state's ensemble margin over nominal was about 0.00206 logit units, with one member preferring the opposite direction. This is a descriptive diagnostic, not a calibrated uncertainty bound. No model member, margin threshold or intervention gate was selected from these outcomes.
+
+**Decision:** inspect the existing normalization, action-response curves, ensemble disagreement and saved trajectories/geometry before adding CEM, new training or more simulation. Examine all states; label the harmful state as an outcome-selected diagnostic example. The evidence does not yet distinguish an encoding problem, a learned directional association, or insufficient intervention information. Preserve the primary null result and the losses. Any subsequent correction, abstention rule or supervision study needs a fixed protocol and fresh evaluation. This finding challenges the use of this frozen natural-rollout score for action selection in the tested slice, not failure detection or intervention supervision generally. No adaptive optimization ran and no further experiment has been launched.
+
+## Maintenance rule
 
 For each subsequent round record: question; fixed protocol and source revision; source episodes and outcome budget; what changed and why; observed evidence; uncertainty; decision; and the next unresolved question. Keep development, tuning and final-evaluation data distinct. Preserve earlier reports and failed attempts. Revise this document when the direction changes instead of silently rewriting historical claims.

@@ -30,4 +30,36 @@ Scheduling-only ICE probes forecast an eight-CPU start at 05:04 and a four-CPU s
 
 The implementation passes 11 prospective-runner tests and 10 independent-auditor tests. A separate protocol/code review found no launch blocker. The frozen models still match their original selection receipt.
 
-The local workflow started at **17:56:01 Eastern on October 29**, using frozen source revision `e5da3c271f0d719b3eb25c6e87d2525b85868b4d`. Expected collection completion is 18:06–18:16; the supervisor hard cutoff is 18:56:01. [launch.json](launch.json) records the archive hash, process and command. The frozen bundle is `runs/score-selection-pilot-2026-10-29/collector-source`. Current status: execution checks running; the comparison is gated on their success. No additional study follows automatically.
+The local workflow started at **17:56:01 Eastern on October 29**, using frozen source revision `e5da3c271f0d719b3eb25c6e87d2525b85868b4d`, and completed successfully at **18:02:21**, after 6 minutes 20 seconds. This was faster than the conservative 10–20 minute estimate and within the 18:56:01 hard cutoff. [launch.json](launch.json) records the archive hash, process and command. The frozen bundle is `runs/score-selection-pilot-2026-10-29/collector-source`. All ten allocated source episodes were eligible and complete. Both execution-check states passed all eight preflight continuations; the pilot used 167 of its maximum 192 terminal executions. No recovery or extra simulation round was needed.
+
+The independent audit **passed**, including all source IDs, frozen model/input/code hashes, causal score reinference, exact prospective selections, uniform schedule, event ordering and hashes, candidate/trajectory correspondence, replay checks, complete execution matrices and paired outcome counts. The final figure was visually inspected. See the detailed report for the limits of saved runtime evidence.
+
+## Result and interpretation
+
+| Rule | Successes across 64 paired continuations | Observed rate |
+|---|---:|---:|
+| Nominal | 52/64 | 81.25% |
+| Frozen score selection | 52/64 | 81.25% |
+| Uniform control | 48/64 | 75.00% |
+
+The primary comparison shows **zero observed net improvement**, with **10 rescues and 10 lost successes**. Equal totals do not establish equivalence or harmlessness. At source 27116, nominal succeeded on all eight continuations while the selected correction failed on all eight. Improvements at other states offset this concentrated harm. The score-versus-uniform comparison had 12 rescues and eight losses, an observed difference of four successes; this is a descriptive result on eight sources, not an established population advantage.
+
+The score chose the largest negative-x residual, `minus_full`, at every pilot state. On this cohort its actions are therefore identical to an unscored rule that always applies that same relative correction to the nominal policy chunk. The nominal chunk itself still depends on the state. Consequently, the difference from uniform cannot be attributed to useful context-dependent selection. This exact behavioral equivalence uses the recorded choices and does not require any new counterfactual simulation.
+
+A post-run inspection of the already saved ensemble outputs found disagreement about the highest-scored correction at four of eight states. At the harmful source 27116, the ensemble's selected-versus-nominal score margin was about 0.00206 logit units, with one member preferring the opposite direction. These are exploratory diagnostics, not calibrated uncertainty or grounds for selecting a new member, threshold or gate on this cohort. No such selection was made. All member choices and margins are in [score-member-diagnostic.json](score-member-diagnostic.json).
+
+## Next research decision
+
+Keep this result as evidence about the current natural-rollout score within the tested correction slice. It does not invalidate failure prediction generally, intervention supervision, or the overall framework. No adaptive optimizer ran, so this is not evidence of adaptive optimizer exploitation.
+
+Before adding CEM, larger data collection or new training, inspect the existing action-response curves, feature normalization, member disagreement and the saved geometry/trajectories across the full cohort. Use 27116 as an explicitly outcome-selected diagnostic example while retaining every other state. The question is why this score favors the same correction despite heterogeneous physical effects, and whether that reflects an encoding problem, a learned directional association, or inadequate intervention information. The present results do not distinguish those explanations. Any future abstention rule or revised supervision should be specified before evaluation on new sources; this cohort must not be used to claim a tuned improvement. No further experiment has been launched.
+
+## Evidence and artifacts
+
+- [Complete results and every paired outcome](RESULTS.md)
+- [Comparison figure](score_selection_pilot.png)
+- [Machine-readable results](results.json)
+- [Independent audit and hashes](verification.json)
+- [Execution summary](execution-summary.json)
+- [Source allocation check](allocation-check.json), [model provenance](model-provenance.json), and [resource decision](resource-decision.json)
+- [Living research progress](../../RESEARCH_PROGRESS.md)
