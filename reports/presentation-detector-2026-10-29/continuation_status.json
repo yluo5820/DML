@@ -1,5 +1,5 @@
 {
-  "updated_unix": 1793256984.9883552,
+  "updated_unix": 1793257165.346584,
   "phase": "initial_evaluation_recovery",
   "goal_created": false,
   "initial_run": "runs/presentation-detector-2026-10-29",
@@ -23,5 +23,14 @@
   ],
   "followup_decisions": [],
   "presentation_deadline": "2026-10-29T07:00:00-04:00",
-  "followup_experiment_cutoff": "2026-10-29T06:15:00-04:00"
+  "followup_experiment_cutoff": "2026-10-29T06:15:00-04:00",
+  "private_git_sync": {
+    "status": "pending_ssh_reconnection",
+    "revision_waiting_to_push": "7de1463",
+    "last_failure": "SSH Permission denied: the shared ICE login session has expired.",
+    "reconnect_command": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh",
+    "local_run_blocked": false,
+    "user_notified_once": true,
+    "instruction": "Continue local work; do not repeatedly request reconnection while this condition is unchanged. Retry the private push after the user reconnects."
+  }
 }
