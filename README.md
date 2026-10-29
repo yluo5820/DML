@@ -254,3 +254,11 @@ benefit. Restricting the existing comparison to unmodified policy samples also
 showed diffusion-loss selection at 57.8%, versus 58.3% expected from uniform
 random choice. These analyses reuse previously inspected test episodes and
 require fresh-data confirmation; they used no additional GPU allocation.
+
+The [October 28 constructive critic experiment](reports/constructive-critic-2026-10-28/RESULTS.md)
+completed all 128 fresh test episodes: the gated critic and nominal policy both
+succeeded in 79, with eight rescues offset by eight lost successes. The
+[October 29 diagnosis](reports/constructive-critic-diagnosis-2026-10-29/README.md)
+finds perfect training action ranking but near-chance test ranking, documents
+development learning curves, and proposes repeated-continuation checks followed
+by a larger study tied to the original evaluation hypotheses.

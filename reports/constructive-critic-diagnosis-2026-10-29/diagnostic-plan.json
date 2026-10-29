@@ -1,0 +1,50 @@
+{
+  "scope": "Post-hoc diagnostic; no new confirmatory results or deployment model",
+  "runtime": {
+    "python": "3.10.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "torch": "2.5.1",
+    "numpy": "1.26.4"
+  },
+  "script_sha256": "af43c559bc263a8f54dd1caa70eaf86723cb83fe7f46e17f0f77e8c18f32cc91",
+  "learning_curve_steps": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    400,
+    800,
+    1200,
+    2000
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "new_fit_inputs": "development.npz only; no test arrays supplied to any new fit",
+  "diagnostic_variants": [
+    "full_bce",
+    "full_pairwise",
+    "state_only_bce",
+    "action_only_bce",
+    "smaller_regularized_pairwise"
+  ],
+  "smaller_regularized_pairwise": {
+    "hidden": [
+      16,
+      16
+    ],
+    "weight_decay": 0.01
+  },
+  "normalization": "training-only; same original rule",
+  "original_artifacts_are_read_only": true,
+  "input_hashes": {
+    "configs/constructive_critic_2026-10-28.json": "b5bfc85fee74809b89ce4bd42c4467f3b32a22b032fb24b945d468b30bf64c90",
+    "runs/ice-constructive-critic-2026-10-28/development.npz": "24a0ae43f9b67d0b852e18efc508427e2f51b155ef8bb976a33ddb57d31a4f41",
+    "runs/ice-constructive-critic-2026-10-28/models/fit_summary.json": "828881baf29876952a0ee966cdb9c5ed236e489bc42be7fde76839c406e95488",
+    "runs/ice-constructive-critic-2026-10-28/models/selection.json": "9f8af24f7ac0e79ff9aeff5475cdbf9511884ea147c753acf489e8b689f87e9f",
+    "runs/ice-constructive-critic-2026-10-28/evaluation/raw_predictions.npz": "cf1c95ba63a3209a777c09b7b1aa67162cee74c70d6b5f1cfca9bc7b04f4d147"
+  }
+}

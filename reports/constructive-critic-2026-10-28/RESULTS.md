@@ -1,5 +1,7 @@
 # Constructive critic: completed fresh-test result
 
+**October 29 follow-up:** [Training and data diagnosis, proposal alignment, and the next experiment](../constructive-critic-diagnosis-2026-10-29/README.md). The follow-up finds severe training-to-test generalization failure and clarifies that the hindsight opportunity below is based on single realized continuations, not verified differences in expected action quality.
+
 **The proposed gated pairwise critic did not improve success in this experiment.** It and the original policy both succeeded in 79 of 128 fresh test situations (61.7%). The paired gain is 0.00 percentage points, with a 95% episode-bootstrap interval of **−6.25 to +6.25 points**. This is no demonstrated improvement, not proof that the methods are equivalent.
 
 The full workflow finished at **23:24:46 Eastern on October 28**, 53 minutes 28 seconds after the allocation started. It used 16 CPU cores and no GPU. Training, validation selection, fresh collection, baseline scoring and reporting all completed; the supervisor recorded exit code zero. The eight-hour limit was a ceiling, not the actual application runtime.
@@ -33,7 +35,7 @@ Diffusion loss has the highest success point estimate among executable methods i
 
 The proposed gate was active: it replaced 57 of 128 nominal chunks (44.5%). The null result therefore is not an always-abstain solution. Its eight rescues were exactly offset by eight lost successes. Relative to ungated pairwise selection, gating reduced replacements from 94 to 57, removing four harmful switches but also three rescues, for one additional success overall.
 
-There was useful action diversity: 28 of the 49 nominal failures had a successful alternative. Thus the negative result cannot be explained by every candidate being equally unsuccessful. The learned score did not reliably identify those opportunities.
+There was realized outcome diversity: 28 of the 49 nominal failures had a successful alternative in the recorded continuation. Thus the negative result cannot be explained by every recorded candidate being unsuccessful. The learned score did not reliably identify those observed opportunities. Repeated continuation seeds are still needed to establish whether the differences represent stable advantages in success probability.
 
 Both validation-selected critics achieved 36/64 successes versus 31/64 for the nominal action. The binary-only threshold was 0.5 and the pairwise threshold was 1.0, with disagreement penalty 1.0. Those validation gains did not carry over convincingly to the fresh test cohort. Neither thresholds nor weights were changed after seeing these results.
 
