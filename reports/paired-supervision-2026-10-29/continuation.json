@@ -1,5 +1,5 @@
 {
-  "phase": "collecting_fresh_test_branches",
+  "phase": "complete_independently_verified",
   "job_id": 6667825,
   "fixed_revision": "ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
   "project": "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
@@ -21,23 +21,20 @@
     "Cluster simulator preflight passed",
     "Measured cluster throughput gate passed"
   ],
-  "next_action": "Wait for complete 64-source test collection and cluster audit, then download all output and independently verify cohort, hashes, pre-action choices and paired statistics. Compare final freeze/selection receipts byte-for-byte to the copy preserved during collection.",
+  "next_action": "Deliver completed results in this turn and delete the completion heartbeat. No follow-up run is authorized by this monitor.",
   "automation_id": "finish-dml-paired-supervision-pilot",
-  "updated_utc": "2026-10-30T02:21:25.176358+00:00",
+  "updated_utc": "2026-10-30T03:07:01.344331+00:00",
   "startup_verified": "Temporary environment installed; dependency check passed; workflow entered preflight.",
-  "last_monitor_receipt": "monitor-2026-10-29-2221.json",
+  "last_monitor_receipt": "monitor-2026-10-29-2251.json",
   "source_counts": {
     "train": {
-      "started": 128,
-      "complete_json_count": 128
+      "complete": 128
     },
     "selection": {
-      "started": 32,
-      "complete_json_count": 32
+      "complete": 32
     },
     "test": {
-      "started": 61,
-      "complete_json_count": 30
+      "complete": 64
     }
   },
   "supervisor_deadline_utc": "2026-10-30T04:17:40Z",
@@ -49,6 +46,9 @@
     "fits_budget": true,
     "created_unix": 1793320308.2466729
   },
-  "last_check_note": "All 128 training and 32 selection sources marked complete; nine adapted models fitted and freeze exists. Fresh test collection has 30 of 64 complete. No failures or changes; no partial outcome claims.",
-  "frozen_receipt_backup": "freeze-during-test/download-receipt.json"
+  "last_check_note": "Both cluster and independent local audits passed. All allocated sources complete; no scientific protocol changes or repairs. P and B choices identical on all 64 test states, primary difference zero. Full report prepared.",
+  "frozen_receipt_backup": "freeze-during-test/download-receipt.json",
+  "local_run": "/Users/yluo/Downloads/Projects/DML/runs/paired-supervision-2026-10-29-cluster",
+  "final_report": "RESULTS.md",
+  "independent_audit": "independent-verification.json"
 }

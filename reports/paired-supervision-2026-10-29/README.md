@@ -67,3 +67,7 @@ At **21:51 Eastern**, all **128 training sources** were marked complete and **22
 ## Frozen models and fresh test collection
 
 At **22:21 Eastern**, all **128 training** and **32 selection** sources were marked complete. The nine N/B/P member fits finished under the fixed selection rule, the model freeze was written, and fresh test collection was running (**30 of 64 sources complete** at the snapshot). Copies of the model-freeze and selection receipts were preserved locally during test collection for comparison in the final audit. No partial test outcome or performance conclusion is reported. The job remains healthy within its original budget. See [status receipt](monitor-2026-10-29-2221.json) and [frozen-receipt backup](freeze-during-test/download-receipt.json).
+
+## Completed and independently verified
+
+Job 6667825 completed at **22:41:31 Eastern**, with all 128/32/64 source cohorts and 8,983 cluster terminal executions. The independent local audit passed, including unchanged frozen receipts, exact replay/order checks, model inference and all paired statistics. **P and B chose identically on all 64 test states** and both achieved 60.16%; nominal achieved 61.13%. The added paired loss did not improve selection. The privileged split-half simulator control achieved 72.66%, showing useful distinctions in this action family while leaving learned ranking unresolved. See the [readable final results](RESULTS.md), [independent verification](independent-verification.json), and [comparison figure](cluster-evaluation/comparison.png).
