@@ -1,0 +1,10 @@
+test_coordinates_information_scale_and_nominal (test_action_representation.RepresentationTests) ... ok
+test_history_guard_and_feature_context (test_action_representation.RepresentationTests) ... ok
+test_objective_matches_original_value_and_gradient (test_action_representation.RepresentationTests) ... ok
+test_same_functions_capacity_and_chain_rule (test_action_representation.RepresentationTests) ... ok
+test_training_only_phase_uses_final_iterate_and_preserves_initial (test_action_representation.RepresentationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.503s
+
+OK

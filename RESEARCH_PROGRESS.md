@@ -2,7 +2,7 @@
 
 Updated: October 30, 2026, after the user resumed research following the presentation wrap-up. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: research resumed on October 30.** The [existing-data diagnosis](reports/paired-supervision-diagnosis-2026-10-30/README.md) and [loss-strength development pilot](reports/loss-strength-2026-10-30/RESULTS.md) are complete. Neither changing the loss weight to 32 nor using difference-only training improved the selection-set action-effect error. No new simulator collection or test tuning occurred. The next step is a controlled action-representation and target-fitting study; substantial later rollouts remain cluster-first. The earlier test cohort and presentation packet are preserved.
+**Current execution status: the action-representation study is authorized and entering execution.** It uses existing 128/32 training/selection data only, a fixed 16-state fitting check, and matched absolute-versus-relative action heads with equivalent initial predictions. Capacity, physical scale, loss and training rules are matched within each phase. No old test data or new simulation is used. See the [frozen study protocol](reports/action-representation-2026-10-30/PROTOCOL.md).
 
 ## Current objective
 
@@ -218,3 +218,10 @@ All twelve fits completed under the [fixed loss-strength protocol](reports/loss-
 Ensemble selection action-difference MSE is 0.11882507 for BCE, 0.11883053 for unit-weight paired loss, 0.11889746 for weight 32, and 0.11897979 for difference-only training. Lower is better. The primary development difference is +0.00006692, providing no gain under this training protocol. Selected predicted effect RMS remains under one percentage point in every arm. These are selection-data diagnostics, not held-out test results. All arms and members are reported in [the result record](reports/loss-strength-2026-10-30/RESULTS.md).
 
 Decision: do not enlarge simulation or add CEM merely to compensate for the null result. Next separate target-fitting from generalization using a fixed small training subset, then compare explicit relative-action inputs with a capacity-matched absolute-action control. Hold the base policy and correction map fixed. Any new architecture, normalization or loss is a named method change, not a retroactive repair. Freeze a fresh evaluation before any later success-rate claim. No next-round training or collection is currently running.
+
+
+## Action-representation study authorized — October 30, 2026
+
+The user authorized the next existing-data representation study with matched capacity and training. Both heads receive the same frozen nominal-history context, nominal xyz chunk, and candidate xyz information. The candidate block is absolute coordinates or the explicit correction relative to nominal. Their relation is an invertible linear change of coordinates, with equal 1 cm physical scales and 11,457 trainable parameters each. A first-layer change of basis preserves the initial function, rather than claiming identical numeric weights in different coordinates. The parameterization changes training dynamics, not the function class.
+
+A fixed 16-state training-only fitting phase (2,000 updates) precedes an independently reset 128/32 development comparison using the original unit-weight paired objective and main training settings. Both phases run for all three seeds, regardless of the fitting outcome. The common context/head architecture differs from the earlier end-to-end GRU, so only the new matched comparison isolates coordinates. Five software checks cover information equivalence, physical scale and nominal zero, initialization/capacity/chain-rule gradients, original objective parity, history guards, and isolated training-only fitting. Local single-thread execution has a ten-minute hard cap and needs no simulator or GPU.
