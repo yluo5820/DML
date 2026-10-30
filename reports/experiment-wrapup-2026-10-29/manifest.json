@@ -10,7 +10,7 @@
     "SLIDE_OUTLINE.md": "b8be418c1f081ebea7b8ffc74c044ac43756043a40dea0e612cc8d244c47516d",
     "README.md": "36a626721380d5d528dbce616cf81613e4ef78aa84406e9e36edfdf40716e41c",
     "SLIDE_COPY.txt": "1d3cbf37993e2bb39a82ed2c8624cae6904109862e6b50f67376c919ed4bc5a6",
-    "THREE_MINUTE_OUTLINE.md": "dc6c642076b1aa487e15cc17cd79c3e92da36752f90a0ea66c9538ae72b1e8f3",
+    "THREE_MINUTE_OUTLINE.md": "7274c1caa4aacf8f57fb0d9acdefcbc75384587db3a55160da64fd1b81b0ed39",
     "build_figures.py": "6809c4854ccae55ab666f7299e85ff8f8d931d9fc7462079dd79c30dbd56e7a7",
     "figures/paired_supervision_comparison.png": "f823d14b1857288da1ead7f2b04a2d27549271b89a6fcaa25e724545cae73ddc",
     "figures/paired_supervision_comparison.pdf": "ad3818fde6dd8ffd14e9c3c17e3036b153f60db35f5b591d7d77f6190c7ec07b",
@@ -20,7 +20,14 @@
     "figures/exploratory_policy_samples.png": "b8ec857eda9f8354329c3b0da16ab4c50e8006cfb369b16d7a65d29202c31296",
     "figures/correction_family.pdf": "0c784861cbd12a317c8a189532dc868f658c0ea1029ad25b4b02d8ce754674be",
     "figures/correction_family.png": "db22e5f1f817370822a01be879c21a395326c65b4c5b380a2fc6a0272a13eecd",
-    "figures/can_branching_illustration.png": "8885346eab75ee490a9b267c50d1a34ebeaafe8571863d65f2baada92ce0a5c9"
+    "figures/can_branching_illustration.png": "8885346eab75ee490a9b267c50d1a34ebeaafe8571863d65f2baada92ce0a5c9",
+    "three-minute-visuals/slide2_policy_sampling.png": "2220ea8295dc1794762031c47ea9bcb9e571ea25dbdf1838daf1c57888f1af6a",
+    "three-minute-visuals/slide2_policy_sampling.pdf": "0beb49241eb9d49413549c7f4b16232173bb0e6b01dc4ea6427663dc511dec49",
+    "three-minute-visuals/README.md": "9ef03eb9c764d76015a28b1786e7bc67e95da4cccbea23ba17ee398683f27f2f",
+    "three-minute-visuals/build_charts.py": "6cd4ab579af2e0c98399ac06e9a54c75f634c43a924b8d1134a3a8daf296acb3",
+    "three-minute-visuals/slide1_actual_simulation.png": "8885346eab75ee490a9b267c50d1a34ebeaafe8571863d65f2baada92ce0a5c9",
+    "three-minute-visuals/slide4_correction_results.pdf": "269a284058090eb34f1d37ffa6017d2e8859cafc7176c82995333da2af2ba0b7",
+    "three-minute-visuals/slide4_correction_results.png": "94cd58b26d9c0c73a8ca449daffb197a35c755c4d29251b9b389660ce50279da"
   },
   "checks": [
     "Main numerical comparisons and control table checked against saved results JSON.",
@@ -28,7 +35,8 @@
     "The new paired comparison figure plots paired differences, not marginal success-rate intervals.",
     "Initial and new cohorts remain distinct; no pooled performance claims.",
     "All local outline/README links resolve; nine main slides and four optional backup slides are present.",
-    "Current presentation has exactly four slides with a three-minute timing plan; local links resolve."
+    "Current presentation has exactly four slides with a three-minute timing plan; local links resolve.",
+    "Compact presentation charts inspected for label fit, cohort separation, and explicit simulator-control qualification."
   ],
   "current_presentation": "THREE_MINUTE_OUTLINE.md"
 }

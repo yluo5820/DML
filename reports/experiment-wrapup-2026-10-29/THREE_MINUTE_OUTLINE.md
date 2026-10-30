@@ -40,7 +40,7 @@ Exploratory result within this sampled candidate bank.
 
 “In the first pilot, the alternatives were the original chunk and two additional samples from the same policy. A learned action-conditioned failure score selected among them. Success increased from 57 to about 63 percent across 256 fresh states. Random selection did not improve performance. This shows some utility for the intervention framework. But it only tests selection among policy samples, with one measured future per candidate. It does not yet show that the score can reliably guide a more general action search.”
 
-**Visual:** Use the three-row table, rather than the full seven-method chart.
+**Visual:** [Compact policy-sampling chart](three-minute-visuals/slide2_policy_sampling.png), or the three-row table.
 
 **Notes/source:** The learned score is the predictive GRU, trained on natural rollout outcomes with an auxiliary state-prediction objective. Its advantage over the matched temporal GRU was inconclusive. There were 32 rescues and 17 lost successes. [Verified exploratory results](../presentation-action-utility-2026-10-29/RESULTS.md).
 
@@ -91,6 +91,6 @@ Same correction family and test states:
 
 “The correction family does contain useful choices. If we use four simulator futures to choose a correction and separate futures to evaluate it, success rises to about 73 percent. This is a diagnostic that needs extra simulation, so it is not a learned controller we can directly deploy. Our initial conclusion is that predicting failure and ranking interventions require separate evaluation. The open problem is learning the relative effects of actions well enough to make those choices without extra test-state rollouts.”
 
-**Visual:** Use the two-row table. Do not use the optimistic hindsight number as the main result.
+**Visual:** [Compact correction-results chart](three-minute-visuals/slide4_correction_results.png), or the two-row table. The chart repeats the learned-selector results to contextualize the simulator diagnostic.
 
 **Notes/source:** Split-half simulator comparison: +11.52 pp [+5.66, +17.97], source-cluster bootstrap, with 74 rescued and 15 lost futures. This does not establish that the learned model's available features are sufficient to identify those corrections. All results remain limited to one task, policy and friction condition. [Verified controls](../paired-supervision-2026-10-29/RESULTS.md). Research work remains paused.
