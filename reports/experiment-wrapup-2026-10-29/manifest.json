@@ -8,8 +8,9 @@
   },
   "files_sha256": {
     "SLIDE_OUTLINE.md": "b8be418c1f081ebea7b8ffc74c044ac43756043a40dea0e612cc8d244c47516d",
-    "README.md": "ac22fd208444b26cf109336ff577d418b51f031ddc6c9f1f4483cad9060f194c",
+    "README.md": "36a626721380d5d528dbce616cf81613e4ef78aa84406e9e36edfdf40716e41c",
     "SLIDE_COPY.txt": "1d3cbf37993e2bb39a82ed2c8624cae6904109862e6b50f67376c919ed4bc5a6",
+    "THREE_MINUTE_OUTLINE.md": "dc6c642076b1aa487e15cc17cd79c3e92da36752f90a0ea66c9538ae72b1e8f3",
     "build_figures.py": "6809c4854ccae55ab666f7299e85ff8f8d931d9fc7462079dd79c30dbd56e7a7",
     "figures/paired_supervision_comparison.png": "f823d14b1857288da1ead7f2b04a2d27549271b89a6fcaa25e724545cae73ddc",
     "figures/paired_supervision_comparison.pdf": "ad3818fde6dd8ffd14e9c3c17e3036b153f60db35f5b591d7d77f6190c7ec07b",
@@ -26,6 +27,8 @@
     "Five PNG figures visually inspected, including the existing simulation image and exploratory selection figure.",
     "The new paired comparison figure plots paired differences, not marginal success-rate intervals.",
     "Initial and new cohorts remain distinct; no pooled performance claims.",
-    "All local outline/README links resolve; nine main slides and four optional backup slides are present."
-  ]
+    "All local outline/README links resolve; nine main slides and four optional backup slides are present.",
+    "Current presentation has exactly four slides with a three-minute timing plan; local links resolve."
+  ],
+  "current_presentation": "THREE_MINUTE_OUTLINE.md"
 }

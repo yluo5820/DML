@@ -1,5 +1,7 @@
 # Experiment presentation packet
 
+**Current version: [four slides for three minutes](THREE_MINUTE_OUTLINE.md).** This replaces the longer outline for the user's presentation. The earlier material below is retained as reference only. No additional slides are needed.
+
 Prepared October 29, 2026, at the user's requested stopping point. This packet contains an updated outline and copy for an existing PowerPoint, not a newly authored slide deck. It covers methods, setup, baselines, initial results and implications, without the overall background.
 
 - [Slide outline and presenter notes](SLIDE_OUTLINE.md): nine main slides and four optional backup slides.

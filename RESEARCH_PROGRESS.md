@@ -2,7 +2,7 @@
 
 Updated: October 29, 2026, after the completed and independently verified paired-supervision pilot. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: paused at the user's request.** The paired-supervision job is complete and its monitor has been removed. No new experiment or follow-up is authorized by this wrap-up task. The current deliverable is the [experiment presentation outline](reports/experiment-wrapup-2026-10-29/SLIDE_OUTLINE.md), with [clean slide copy](reports/experiment-wrapup-2026-10-29/SLIDE_COPY.txt) and figures. Earlier plans below remain a record of the research direction, not an instruction to continue execution.
+**Current execution status: paused at the user's request.** The paired-supervision job is complete and its monitor has been removed. No new experiment or follow-up is authorized by this wrap-up task. The current deliverable is the [four-slide presentation outline for three minutes](reports/experiment-wrapup-2026-10-29/THREE_MINUTE_OUTLINE.md), with ready-to-paste text and a timed speaking script. Earlier plans below remain a record of the research direction, not an instruction to continue execution.
 
 ## Current objective
 
@@ -198,3 +198,5 @@ The user requested a stopping point and an updated experiment-only presentation 
 The presentation retains three distinct conclusions: early natural prediction is modest and auxiliary prediction has no established incremental benefit; policy-sample selection shows a limited exploratory gain on its own cohort; paired supervision does not improve the structured correction ranking. The privileged split-half simulator control identifies useful corrections on held-out futures, but does not establish a deployable learned solution. Different candidate mechanisms and test cohorts are explicitly separated.
 
 Figures use existing audited results or the prescribed correction formula. The real simulation illustration is marked outcome-selected. Numerical copy and interval labels were checked against the saved result JSON, and new charts were visually inspected. See [packet index](reports/experiment-wrapup-2026-10-29/README.md). Any future investigation now requires the user to resume research work.
+
+Presentation scope correction: the user has three minutes and requested four slides maximum. The current outline now uses exactly four slides: intervention setup, exploratory policy-sample selection, the latest matched-supervision null result, and the privileged simulator diagnostic with its implication. The longer outline remains reference material only. No research execution resumed.
