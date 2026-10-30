@@ -63,3 +63,7 @@ At **20:52 Eastern**, cluster simulator preflight and the throughput gate had pa
 ## Selection-data collection
 
 At **21:51 Eastern**, all **128 training sources** were marked complete and **22 of 32 selection sources** were complete. The job remained healthy in selection-data collection. Model fitting/freezing and fresh test collection had not started, so no comparative outcome is available. The planned cohort, protocol and running source remain unchanged. See [status receipt](monitor-2026-10-29-2151.json).
+
+## Frozen models and fresh test collection
+
+At **22:21 Eastern**, all **128 training** and **32 selection** sources were marked complete. The nine N/B/P member fits finished under the fixed selection rule, the model freeze was written, and fresh test collection was running (**30 of 64 sources complete** at the snapshot). Copies of the model-freeze and selection receipts were preserved locally during test collection for comparison in the final audit. No partial test outcome or performance conclusion is reported. The job remains healthy within its original budget. See [status receipt](monitor-2026-10-29-2221.json) and [frozen-receipt backup](freeze-during-test/download-receipt.json).

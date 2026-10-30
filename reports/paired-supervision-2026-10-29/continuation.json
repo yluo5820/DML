@@ -1,5 +1,5 @@
 {
-  "phase": "collecting_selection_branches",
+  "phase": "collecting_fresh_test_branches",
   "job_id": 6667825,
   "fixed_revision": "ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
   "project": "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
@@ -21,11 +21,11 @@
     "Cluster simulator preflight passed",
     "Measured cluster throughput gate passed"
   ],
-  "next_action": "Monitor the same job through training-data and selection-data collection, model freeze, fresh test collection and audit. No intervention is needed while healthy.",
+  "next_action": "Wait for complete 64-source test collection and cluster audit, then download all output and independently verify cohort, hashes, pre-action choices and paired statistics. Compare final freeze/selection receipts byte-for-byte to the copy preserved during collection.",
   "automation_id": "finish-dml-paired-supervision-pilot",
-  "updated_utc": "2026-10-30T01:51:21.017129+00:00",
+  "updated_utc": "2026-10-30T02:21:25.176358+00:00",
   "startup_verified": "Temporary environment installed; dependency check passed; workflow entered preflight.",
-  "last_monitor_receipt": "monitor-2026-10-29-2151.json",
+  "last_monitor_receipt": "monitor-2026-10-29-2221.json",
   "source_counts": {
     "train": {
       "started": 128,
@@ -33,11 +33,11 @@
     },
     "selection": {
       "started": 32,
-      "complete_json_count": 22
+      "complete_json_count": 32
     },
     "test": {
-      "started": 0,
-      "complete_json_count": 0
+      "started": 61,
+      "complete_json_count": 30
     }
   },
   "supervisor_deadline_utc": "2026-10-30T04:17:40Z",
@@ -49,5 +49,6 @@
     "fits_budget": true,
     "created_unix": 1793320308.2466729
   },
-  "last_check_note": "All 128 training sources marked complete. Selection collection has 22 of 32 complete. No model freeze or test data yet; no failures or protocol changes observed."
+  "last_check_note": "All 128 training and 32 selection sources marked complete; nine adapted models fitted and freeze exists. Fresh test collection has 30 of 64 complete. No failures or changes; no partial outcome claims.",
+  "frozen_receipt_backup": "freeze-during-test/download-receipt.json"
 }
