@@ -14,5 +14,11 @@
   },
   "end_utc": "2026-10-30T04:32:27Z",
   "elapsed_fit_seconds": 5.7649900913238525,
-  "verification": "independent-verification.json"
+  "verification": "independent-verification.json",
+  "private_sync": {
+    "status": "pending_connection",
+    "local_results_commit": "5f1a9f5",
+    "reason": "Shared .local/ice.sock is absent; noninteractive private push failed authentication.",
+    "reconnect_command": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh"
+  }
 }
