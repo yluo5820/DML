@@ -1,5 +1,5 @@
 {
-  "phase": "running_cluster_preflight",
+  "phase": "collecting_training_branches",
   "job_id": 6667825,
   "fixed_revision": "ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
   "project": "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
@@ -17,10 +17,41 @@
     "2 exact replay sources",
     "complete 40-branch collector source plus 5 reversed-order checks",
     "source allocation audit",
-    "cluster assets and checkpoint hashes"
+    "cluster assets and checkpoint hashes",
+    "Cluster simulator preflight passed",
+    "Measured cluster throughput gate passed"
   ],
-  "next_action": "Check initial job logs, platform preflight and throughput estimate. Main cohort must remain complete; all monitoring in the existing heartbeat.",
+  "next_action": "Monitor the same job through training-data and selection-data collection, model freeze, fresh test collection and audit. No intervention is needed while healthy.",
   "automation_id": "finish-dml-paired-supervision-pilot",
-  "updated_utc": "2026-10-30T00:25:33.487004+00:00",
-  "startup_verified": "Temporary environment installed; dependency check passed; workflow entered preflight."
+  "updated_utc": "2026-10-30T00:52:12.189562+00:00",
+  "startup_verified": "Temporary environment installed; dependency check passed; workflow entered preflight.",
+  "last_monitor_receipt": "monitor-2026-10-29-2052.json",
+  "source_counts": {
+    "train": {
+      "started": 67,
+      "complete_json_count": 35,
+      "completion_marker_names": [
+        "complete.json"
+      ]
+    },
+    "selection": {
+      "started": 0,
+      "complete_json_count": 0,
+      "completion_marker_names": []
+    },
+    "test": {
+      "started": 0,
+      "complete_json_count": 0,
+      "completion_marker_names": []
+    }
+  },
+  "supervisor_deadline_utc": "2026-10-30T04:17:40Z",
+  "throughput": {
+    "mean_branch_seconds": 9.78710855183308,
+    "workers": 32,
+    "conservative_remaining_seconds": 6732.702710123873,
+    "remaining_budget_seconds": 13556.120121002197,
+    "fits_budget": true,
+    "created_unix": 1793320308.2466729
+  }
 }

@@ -55,3 +55,7 @@ Job **6667825** started on ICE at **20:19:35 Eastern on October 29**, 16 seconds
 The fixed checkout is `/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29` at revision `ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564`. Persistent output is `/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29`. The completion heartbeat checks status every 30 minutes and updates this record on meaningful transitions. It must preserve negative results, the complete test cohort and the original comparison.
 
 Startup verification: the temporary compute-node environment installed successfully, its dependency check passed, and the workflow entered simulator preflight. Main-data collection follows those checks and the measured throughput gate.
+
+## First collection check
+
+At **20:52 Eastern**, cluster simulator preflight and the throughput gate had passed. The collector marked **35 of 128 training sources complete**, with 32 additional sources in progress; selection and test collection had not started. Mean branch time in the isolated benchmark was 9.79 seconds, and the conservative remaining-work estimate at 20:31 was 6,733 seconds, within the available budget. This is an execution-progress check, not a scientific result or a complete-cohort audit. The initial result window remains reasonable; no protocol or running-source changes were made. See [status receipt](monitor-2026-10-29-2052.json).

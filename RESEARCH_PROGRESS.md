@@ -166,6 +166,8 @@ Cluster-first execution is retained. Since 4-, 16- and 32-CPU scheduling probes 
 
 The pilot is now running as ICE job **6667825**, started **20:19:35 Eastern on October 29**, with a four-hour cutoff at **00:19:35 October 30**. Initial results are estimated around **22:30–23:30**, pending the throughput measurement. The immutable compute revision is `ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564`; subsequent documentation commits do not change that checkout. A completion monitor is active. The cluster dataset, model selection and test remain separate from the 53 local engineering executions.
 
+At **20:52 Eastern**, cluster simulator preflight and the throughput gate had passed. The collector marked **35 of 128 training sources complete**, with 32 additional sources in progress; selection and test collection had not started. Mean branch time in the isolated benchmark was 9.79 seconds, and the conservative remaining-work estimate at 20:31 was 6,733 seconds, within the available budget. This is an execution-progress check, not a scientific result or a complete-cohort audit. The initial result window remains reasonable; no protocol or running-source changes were made.
+
 ## Maintenance rule
 
 For each subsequent round record: question; fixed protocol and source revision; source episodes and outcome budget; what changed and why; observed evidence; uncertainty; decision; and the next unresolved question. Keep development, tuning and final-evaluation data distinct. Preserve earlier reports and failed attempts. Revise this document when the direction changes instead of silently rewriting historical claims.

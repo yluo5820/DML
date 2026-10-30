@@ -1,0 +1,73 @@
+{
+  "checked_utc": "2026-10-30T00:52:12.189562+00:00",
+  "job_id": 6667825,
+  "slurm_state": "RUNNING",
+  "records": {
+    "supervisor_status.json": {
+      "status": "running",
+      "command": [
+        "/tmp/dml-paired-6667825.txev9a/venv/bin/python",
+        "scripts/run_paired_supervision.py",
+        "--protocol",
+        "configs/paired_supervision_2026-10-29.json",
+        "--output",
+        "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29",
+        "--workers",
+        "32",
+        "--budget-seconds",
+        "14126"
+      ],
+      "cwd": "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
+      "start_utc": "2026-10-30T00:22:14Z",
+      "deadline_utc": "2026-10-30T04:17:40Z",
+      "end_utc": null,
+      "budget_seconds": 14126.0,
+      "supervisor_pid": 1338694,
+      "child_pid": 1338695,
+      "child_pgid": 1338695,
+      "exit_code": null,
+      "stop_reason": null,
+      "log": "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29/workflow.log",
+      "caffeinate_pid": null,
+      "updated_utc": "2026-10-30T00:51:45Z",
+      "elapsed_seconds": 1771.8417088985443,
+      "monotonic_elapsed_seconds": 1771.8416961040348
+    },
+    "workflow_status.json": {
+      "state": "running",
+      "phase": "train",
+      "updated_unix": 1793320308.248978
+    },
+    "throughput.json": {
+      "mean_branch_seconds": 9.78710855183308,
+      "workers": 32,
+      "conservative_remaining_seconds": 6732.702710123873,
+      "remaining_budget_seconds": 13556.120121002197,
+      "fits_budget": true,
+      "created_unix": 1793320308.2466729
+    },
+    "preflight_passed.json": {
+      "passed": true,
+      "created_unix": 1793319879.745534
+    }
+  },
+  "source_counts": {
+    "train": {
+      "started": 67,
+      "complete_json_count": 35,
+      "completion_marker_names": [
+        "complete.json"
+      ]
+    },
+    "selection": {
+      "started": 0,
+      "complete_json_count": 0,
+      "completion_marker_names": []
+    },
+    "test": {
+      "started": 0,
+      "complete_json_count": 0,
+      "completion_marker_names": []
+    }
+  }
+}
