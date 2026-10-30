@@ -158,6 +158,12 @@ The proposed allocation is 128 adaptation, 32 checkpoint-selection and 64 fresh 
 
 The primary comparison is the paired-loss model versus the matched pointwise model in fresh source-averaged success. Held-out action-difference errors, rescues/lost successes, a development-selected constant correction and split-half simulator selection provide complementary checks. A benefit must generalize beyond training states; diversity of choices or a lower training loss is not sufficient. Resource planning prioritizes cluster CPU shards, with timing conditional on a throughput check and no assumed queue availability. This is a plan for discussion, not an authorized or frozen launch protocol; no new experiment has been started.
 
+## Paired supervision execution authorized
+
+The user authorized the matched paired-supervision pilot on October 29. Implementation now includes the shared branch collector, three matched adaptation arms, development-selected checkpoints including epoch zero, a frozen test gate and complete paired evaluation. All 142 software tests pass, including 15 new objective, integrity and statistics checks. Fresh source allocation was checked against 3,019 prior records. The [execution record](reports/paired-supervision-2026-10-29/README.md) tracks the simulator checks and launch.
+
+Cluster-first execution is retained. Since 4-, 16- and 32-CPU scheduling probes predict similar morning availability, the planned request is one 32-CPU job with a four-hour limit and no GPU. Limited persistent storage is handled by saving every observation/action trajectory and outcome while retaining full simulator-state traces on replay/order-check sources, plus full source snapshots everywhere eligible. This reduces expected storage without changing inputs, outcomes or comparisons. Local engineering outcomes will not be pooled with cluster learning or evaluation data. No outcome-dependent parameter or source selection is added.
+
 ## Maintenance rule
 
 For each subsequent round record: question; fixed protocol and source revision; source episodes and outcome budget; what changed and why; observed evidence; uncertainty; decision; and the next unresolved question. Keep development, tuning and final-evaluation data distinct. Preserve earlier reports and failed attempts. Revise this document when the direction changes instead of silently rewriting historical claims.

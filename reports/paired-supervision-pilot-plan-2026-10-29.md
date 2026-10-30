@@ -111,4 +111,4 @@ The original proposal distinguishes prediction evaluation, intervention supervis
 
 FIERCE Section III-C already describes repeated same-state branches and an action-ranking loss, and explicitly distinguishes natural outcome labels from causal action attribution. Its discussion also separates reported prediction/RL results from alternative-action ranking validity. Our comparison therefore concerns evidence and mechanism in this pipeline, not priority for the idea of paired supervision. The continuous difference target above is our proposed pilot objective, not a claimed reproduction of FIERCE's ranking loss. [FIERCE](https://arxiv.org/html/2609.18651v1#S3.SS3)
 
-The plan is ready for discussion. No new collection, fitting or cluster job has been launched.
+The user authorized execution on October 29. The [execution record](paired-supervision-2026-10-29/README.md) contains the concrete allocation, checks, resource decisions and launch status; this document retains the agreed scientific design.

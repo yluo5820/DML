@@ -1,0 +1,8 @@
+{
+  "tests": 142,
+  "passed": true,
+  "new_paired_tests": 15,
+  "first_restricted_attempt": "Only supervisor process-inspection tests were denied ps access; all passed when rerun with process permission.",
+  "test_log_sha256": "8ca5c78e6f57618f5ce2883d661bc8d097913a4aab8af9c05e6f15bee8fcdc2a",
+  "created_unix": 1793319132.5534499
+}
