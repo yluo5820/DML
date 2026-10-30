@@ -23,26 +23,21 @@
   ],
   "next_action": "Monitor the same job through training-data and selection-data collection, model freeze, fresh test collection and audit. No intervention is needed while healthy.",
   "automation_id": "finish-dml-paired-supervision-pilot",
-  "updated_utc": "2026-10-30T00:52:12.189562+00:00",
+  "updated_utc": "2026-10-30T01:21:20.406047+00:00",
   "startup_verified": "Temporary environment installed; dependency check passed; workflow entered preflight.",
-  "last_monitor_receipt": "monitor-2026-10-29-2052.json",
+  "last_monitor_receipt": "monitor-2026-10-29-2121.json",
   "source_counts": {
     "train": {
-      "started": 67,
-      "complete_json_count": 35,
-      "completion_marker_names": [
-        "complete.json"
-      ]
+      "started": 128,
+      "complete_json_count": 105
     },
     "selection": {
       "started": 0,
-      "complete_json_count": 0,
-      "completion_marker_names": []
+      "complete_json_count": 0
     },
     "test": {
       "started": 0,
-      "complete_json_count": 0,
-      "completion_marker_names": []
+      "complete_json_count": 0
     }
   },
   "supervisor_deadline_utc": "2026-10-30T04:17:40Z",
@@ -53,5 +48,6 @@
     "remaining_budget_seconds": 13556.120121002197,
     "fits_budget": true,
     "created_unix": 1793320308.2466729
-  }
+  },
+  "last_check_note": "Job healthy, same training-data collection phase: 105 of 128 sources marked complete; all 128 started. No test collection or model freeze yet. No repair or protocol change."
 }
