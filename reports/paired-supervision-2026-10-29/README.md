@@ -59,3 +59,7 @@ Startup verification: the temporary compute-node environment installed successfu
 ## First collection check
 
 At **20:52 Eastern**, cluster simulator preflight and the throughput gate had passed. The collector marked **35 of 128 training sources complete**, with 32 additional sources in progress; selection and test collection had not started. Mean branch time in the isolated benchmark was 9.79 seconds, and the conservative remaining-work estimate at 20:31 was 6,733 seconds, within the available budget. This is an execution-progress check, not a scientific result or a complete-cohort audit. The initial result window remains reasonable; no protocol or running-source changes were made. See [status receipt](monitor-2026-10-29-2052.json).
+
+## Selection-data collection
+
+At **21:51 Eastern**, all **128 training sources** were marked complete and **22 of 32 selection sources** were complete. The job remained healthy in selection-data collection. Model fitting/freezing and fresh test collection had not started, so no comparative outcome is available. The planned cohort, protocol and running source remain unchanged. See [status receipt](monitor-2026-10-29-2151.json).

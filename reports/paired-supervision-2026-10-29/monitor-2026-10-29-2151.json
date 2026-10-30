@@ -1,0 +1,152 @@
+{
+  "checked_utc": "2026-10-30T01:51:21.017129+00:00",
+  "job_id": 6667825,
+  "scheduler": {
+    "squeue": {
+      "returncode": 0,
+      "stdout": "             JOBID    STATE         TIME   CPUS NODELIST(REASON)\n           6667825  RUNNING      1:31:46     32 atl1-1-01-002-36-0\n",
+      "stderr": ""
+    },
+    "sacct": {
+      "returncode": 0,
+      "stdout": "6667825|RUNNING|01:31:46|0:0|\n6667825.batch|RUNNING|01:31:46|0:0|\n6667825.extern|RUNNING|01:31:46|0:0|\n",
+      "stderr": ""
+    }
+  },
+  "records": {
+    "supervisor_status.json": {
+      "status": "running",
+      "command": [
+        "/tmp/dml-paired-6667825.txev9a/venv/bin/python",
+        "scripts/run_paired_supervision.py",
+        "--protocol",
+        "configs/paired_supervision_2026-10-29.json",
+        "--output",
+        "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29",
+        "--workers",
+        "32",
+        "--budget-seconds",
+        "14126"
+      ],
+      "cwd": "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
+      "start_utc": "2026-10-30T00:22:14Z",
+      "deadline_utc": "2026-10-30T04:17:40Z",
+      "end_utc": null,
+      "budget_seconds": 14126.0,
+      "supervisor_pid": 1338694,
+      "child_pid": 1338695,
+      "child_pgid": 1338695,
+      "exit_code": null,
+      "stop_reason": null,
+      "log": "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29/workflow.log",
+      "caffeinate_pid": null,
+      "updated_utc": "2026-10-30T01:51:19Z",
+      "elapsed_seconds": 5345.262083768845,
+      "monotonic_elapsed_seconds": 5345.262071060948
+    },
+    "workflow_status.json": {
+      "state": "running",
+      "phase": "selection",
+      "updated_unix": 1793324195.3200548
+    },
+    "throughput.json": {
+      "mean_branch_seconds": 9.78710855183308,
+      "workers": 32,
+      "conservative_remaining_seconds": 6732.702710123873,
+      "remaining_budget_seconds": 13556.120121002197,
+      "fits_budget": true,
+      "created_unix": 1793320308.2466729
+    },
+    "preflight_passed.json": {
+      "passed": true,
+      "created_unix": 1793319879.745534
+    }
+  },
+  "source_counts": {
+    "train": {
+      "started": 128,
+      "complete_json_count": 128
+    },
+    "selection": {
+      "started": 32,
+      "complete_json_count": 22
+    },
+    "test": {
+      "started": 0,
+      "complete_json_count": 0
+    }
+  },
+  "logs": {
+    "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29/logs/selection-28202.log": {
+      "age_seconds": 771,
+      "last_lines": [
+        "[robosuite WARNING] No private macro file found! (macros.py:53)",
+        "[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)",
+        "[robosuite WARNING] To setup, run: python /tmp/dml-paired-6667825.txev9a/venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)"
+      ]
+    },
+    "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29/logs/selection-28206.log": {
+      "age_seconds": 857,
+      "last_lines": [
+        "[robosuite WARNING] No private macro file found! (macros.py:53)",
+        "[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)",
+        "[robosuite WARNING] To setup, run: python /tmp/dml-paired-6667825.txev9a/venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)"
+      ]
+    },
+    "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29/logs/selection-28221.log": {
+      "age_seconds": 857,
+      "last_lines": [
+        "[robosuite WARNING] No private macro file found! (macros.py:53)",
+        "[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)",
+        "[robosuite WARNING] To setup, run: python /tmp/dml-paired-6667825.txev9a/venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)"
+      ]
+    },
+    "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29/logs/selection-28214.log": {
+      "age_seconds": 858,
+      "last_lines": [
+        "[robosuite WARNING] No private macro file found! (macros.py:53)",
+        "[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)",
+        "[robosuite WARNING] To setup, run: python /tmp/dml-paired-6667825.txev9a/venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)"
+      ]
+    },
+    "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29/runs/slurm/paired-6667825.err": {
+      "age_seconds": 5359,
+      "last_lines": [
+        "",
+        "[notice] A new release of pip is available: 25.0.1 -> 26.2.2",
+        "[notice] To update, run: pip install --upgrade pip",
+        "",
+        "[notice] A new release of pip is available: 25.0.1 -> 26.2.2",
+        "[notice] To update, run: pip install --upgrade pip",
+        "",
+        "[notice] A new release of pip is available: 25.0.1 -> 26.2.2",
+        "[notice] To update, run: pip install --upgrade pip",
+        "[robosuite WARNING] No private macro file found! (macros.py:53)",
+        "[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)",
+        "[robosuite WARNING] To setup, run: python /tmp/dml-paired-6667825.txev9a/venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)"
+      ]
+    },
+    "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29/runs/slurm/paired-6667825.out": {
+      "age_seconds": 5363,
+      "last_lines": [
+        "  Getting requirements to build editable: finished with status 'done'",
+        "  Preparing editable metadata (pyproject.toml): started",
+        "  Preparing editable metadata (pyproject.toml): finished with status 'done'",
+        "Building wheels for collected packages: dml-pilot",
+        "  Building editable for dml-pilot (pyproject.toml): started",
+        "  Building editable for dml-pilot (pyproject.toml): finished with status 'done'",
+        "  Created wheel for dml-pilot: filename=dml_pilot-0.1.0-0.editable-py3-none-any.whl size=1559 sha256=fffc2fc12f2fc1d375cf0783e69cef7e864e248dca0e9d78edae0e8c06453c95",
+        "  Stored in directory: /tmp/dml-paired-6667825.txev9a/tmp/pip-ephem-wheel-cache-f05w8jsx/wheels/e5/88/76/7adf112e859b8cb67498bdf30816f3de260432f907dfff283b",
+        "Successfully built dml-pilot",
+        "Installing collected packages: dml-pilot",
+        "Successfully installed dml-pilot-0.1.0",
+        "No broken requirements found."
+      ]
+    },
+    "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29/workflow.log": {
+      "last_lines": []
+    }
+  },
+  "freeze_exists": false,
+  "evaluation_exists": false
+}
