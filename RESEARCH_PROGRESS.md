@@ -1,8 +1,8 @@
 # Research progress and current direction
 
-Updated: October 29, 2026, after the completed and independently verified paired-supervision pilot. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
+Updated: October 30, 2026, after the user resumed research following the presentation wrap-up. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: paused at the user's request.** The paired-supervision job is complete and its monitor has been removed. No new experiment or follow-up is authorized by this wrap-up task. The current deliverable is the [four-slide presentation outline for three minutes](reports/experiment-wrapup-2026-10-29/THREE_MINUTE_OUTLINE.md), with ready-to-paste text and a timed speaking script. Earlier plans below remain a record of the research direction, not an instruction to continue execution.
+**Current execution status: resumed by the user on October 30, 2026.** The presentation packet is complete and preserved. The next step is the [existing-data action-effect diagnosis](reports/paired-supervision-diagnosis-2026-10-30/PROTOCOL.md), using only the prior training/selection banks and frozen models. The completed paired pilot and its retired monitor remain unchanged. Substantial subsequent training and rollout work should use ICE when practical. No new simulator job has been launched.
 
 ## Current objective
 
@@ -200,3 +200,12 @@ The presentation retains three distinct conclusions: early natural prediction is
 Figures use existing audited results or the prescribed correction formula. The real simulation illustration is marked outcome-selected. Numerical copy and interval labels were checked against the saved result JSON, and new charts were visually inspected. See [packet index](reports/experiment-wrapup-2026-10-29/README.md). Any future investigation now requires the user to resume research work.
 
 Presentation scope correction: the user has three minutes and requested four slides maximum. The current outline now uses exactly four slides: intervention setup, exploratory policy-sample selection, the latest matched-supervision null result, and the privileged simulator diagnostic with its implication. The longer outline remains reference material only. No research execution resumed.
+
+
+## Research resumed and action-effect diagnosis — October 30, 2026
+
+The user resumed the original mechanism study after slide submission. The prior presentation pause is superseded; no earlier test result or fixed compute checkout is changed. The [existing-data diagnosis](reports/paired-supervision-diagnosis-2026-10-30/README.md) uses all 128 training and 32 selection sources, excludes test outcomes, verifies read-input hashes and checks the original objectives and gradients. It took about two seconds locally.
+
+The P ensemble's training action-effect RMS is only 0.62 percentage points, versus 32.24 points for noisy eight-future empirical effects. The difference loss's parent full-training gradient norm is 1.26–2.76% of BCE's. Individual members are also weakly action-sensitive, so ensemble cancellation alone is insufficient. Numerical differentiation converges to backprop at small steps; the initial coarse-step failure is retained. These results motivate testing optimization strength, but do not establish the unique cause or an optimal loss weight.
+
+A [bounded loss-strength development pilot](reports/loss-strength-2026-10-30/PROTOCOL.md) compares four fixed objectives: BCE only, BCE plus difference loss at weight 1, the same at weight 32, and difference-only target fitting. Architecture, data, parents, normalization, batch ordering and stopping remain matched. All three members and all arms are retained; no old test outcome is loaded. Any later performance claim needs a fresh frozen evaluation. Cluster scheduling is checked first. A one-epoch engineering pass completed all twelve fits, and the standalone model matches the original parent predictions exactly. These engineering fits are not used for scientific model selection.
