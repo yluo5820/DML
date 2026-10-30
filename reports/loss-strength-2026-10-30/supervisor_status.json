@@ -1,0 +1,31 @@
+{
+  "status": "completed",
+  "command": [
+    ".venv/bin/python",
+    "runs/loss-strength-2026-10-30-local/source/loss_strength_probe.py",
+    "--inputs",
+    "runs/loss-strength-2026-10-30-inputs",
+    "--output",
+    "runs/loss-strength-2026-10-30-local/fit"
+  ],
+  "cwd": "/Users/yluo/Downloads/Projects/DML",
+  "start_utc": "2026-10-30T04:16:41Z",
+  "deadline_utc": "2026-10-30T04:26:41Z",
+  "end_utc": "2026-10-30T04:16:47Z",
+  "budget_seconds": 600.0,
+  "supervisor_pid": 70327,
+  "child_pid": 70331,
+  "child_pgid": 70331,
+  "exit_code": 0,
+  "stop_reason": "child_exited",
+  "log": "/Users/yluo/Downloads/Projects/DML/runs/loss-strength-2026-10-30-local/workflow.log",
+  "caffeinate_pid": 70330,
+  "updated_utc": "2026-10-30T04:16:47Z",
+  "elapsed_seconds": 6.487457275390625,
+  "monotonic_elapsed_seconds": 6.48737199997413,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 0
+}

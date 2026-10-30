@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "started_utc": "2026-10-30T04:16:41.188278+00:00",
+  "resource": "one local CPU thread, no GPU",
+  "reason": "ICE test-only probe estimates 2026-10-30T12:20:39 Eastern; tiny existing-data fit uses authorized local fallback",
+  "cluster_job_submitted": false,
+  "revision": "5e557c39841011e850decb2d0589fa7643315367",
+  "source_sha256": "7004dc02b53232938c4b1bb1a56c0cbefba7c80bb2a8bdfbc70045af17900bea",
+  "input_manifest_sha256": "8e47f30a27e35a8d980db205e59398bc92f101843b6ed970a86b60aac2054d60",
+  "budget_seconds": 600,
+  "output": "/Users/yluo/Downloads/Projects/DML/runs/loss-strength-2026-10-30-local",
+  "completion_utc": "2026-10-30T04:16:47Z",
+  "fit_seconds": 5.458908796310425,
+  "verification": "independent-verification.json"
+}

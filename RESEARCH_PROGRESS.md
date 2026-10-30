@@ -2,7 +2,7 @@
 
 Updated: October 30, 2026, after the user resumed research following the presentation wrap-up. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: resumed by the user on October 30, 2026.** The presentation packet is complete and preserved. The next step is the [existing-data action-effect diagnosis](reports/paired-supervision-diagnosis-2026-10-30/PROTOCOL.md), using only the prior training/selection banks and frozen models. The completed paired pilot and its retired monitor remain unchanged. Substantial subsequent training and rollout work should use ICE when practical. No new simulator job has been launched.
+**Current execution status: research resumed on October 30.** The [existing-data diagnosis](reports/paired-supervision-diagnosis-2026-10-30/README.md) and [loss-strength development pilot](reports/loss-strength-2026-10-30/RESULTS.md) are complete. Neither changing the loss weight to 32 nor using difference-only training improved the selection-set action-effect error. No new simulator collection or test tuning occurred. The next step is a controlled action-representation and target-fitting study; substantial later rollouts remain cluster-first. The earlier test cohort and presentation packet are preserved.
 
 ## Current objective
 
@@ -209,3 +209,12 @@ The user resumed the original mechanism study after slide submission. The prior 
 The P ensemble's training action-effect RMS is only 0.62 percentage points, versus 32.24 points for noisy eight-future empirical effects. The difference loss's parent full-training gradient norm is 1.26–2.76% of BCE's. Individual members are also weakly action-sensitive, so ensemble cancellation alone is insufficient. Numerical differentiation converges to backprop at small steps; the initial coarse-step failure is retained. These results motivate testing optimization strength, but do not establish the unique cause or an optimal loss weight.
 
 A [bounded loss-strength development pilot](reports/loss-strength-2026-10-30/PROTOCOL.md) compares four fixed objectives: BCE only, BCE plus difference loss at weight 1, the same at weight 32, and difference-only target fitting. Architecture, data, parents, normalization, batch ordering and stopping remain matched. All three members and all arms are retained; no old test outcome is loaded. Any later performance claim needs a fresh frozen evaluation. Cluster scheduling is checked first. A one-epoch engineering pass completed all twelve fits, and the standalone model matches the original parent predictions exactly. These engineering fits are not used for scientific model selection.
+
+
+## Loss-strength development findings — October 30, 2026
+
+All twelve fits completed under the [fixed loss-strength protocol](reports/loss-strength-2026-10-30/PROTOCOL.md). ICE’s scheduling-only probe predicted a start around 12:20 Eastern; no real cluster job was submitted. The compact local fallback took 5.46 seconds with one CPU thread, and its independent audit passed. Both original controls reproduced selected epochs and parameters closely.
+
+Ensemble selection action-difference MSE is 0.11882507 for BCE, 0.11883053 for unit-weight paired loss, 0.11889746 for weight 32, and 0.11897979 for difference-only training. Lower is better. The primary development difference is +0.00006692, providing no gain under this training protocol. Selected predicted effect RMS remains under one percentage point in every arm. These are selection-data diagnostics, not held-out test results. All arms and members are reported in [the result record](reports/loss-strength-2026-10-30/RESULTS.md).
+
+Decision: do not enlarge simulation or add CEM merely to compensate for the null result. Next separate target-fitting from generalization using a fixed small training subset, then compare explicit relative-action inputs with a capacity-matched absolute-action control. Hold the base policy and correction map fixed. Any new architecture, normalization or loss is a named method change, not a retroactive repair. Freeze a fresh evaluation before any later success-rate claim. No next-round training or collection is currently running.
