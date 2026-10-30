@@ -164,6 +164,8 @@ The user authorized the matched paired-supervision pilot on October 29. Implemen
 
 Cluster-first execution is retained. Since 4-, 16- and 32-CPU scheduling probes predict similar morning availability, the planned request is one 32-CPU job with a four-hour limit and no GPU. Limited persistent storage is handled by saving every observation/action trajectory and outcome while retaining full simulator-state traces on replay/order-check sources, plus full source snapshots everywhere eligible. This reduces expected storage without changing inputs, outcomes or comparisons. Local engineering outcomes will not be pooled with cluster learning or evaluation data. No outcome-dependent parameter or source selection is added.
 
+The pilot is now running as ICE job **6667825**, started **20:19:35 Eastern on October 29**, with a four-hour cutoff at **00:19:35 October 30**. Initial results are estimated around **22:30–23:30**, pending the throughput measurement. The immutable compute revision is `ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564`; subsequent documentation commits do not change that checkout. A completion monitor is active. The cluster dataset, model selection and test remain separate from the 53 local engineering executions.
+
 ## Maintenance rule
 
 For each subsequent round record: question; fixed protocol and source revision; source episodes and outcome budget; what changed and why; observed evidence; uncertainty; decision; and the next unresolved question. Keep development, tuning and final-evaluation data distinct. Preserve earlier reports and failed attempts. Revise this document when the direction changes instead of silently rewriting historical claims.

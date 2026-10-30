@@ -1,0 +1,26 @@
+{
+  "phase": "running_cluster_preflight",
+  "job_id": 6667825,
+  "fixed_revision": "ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
+  "project": "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
+  "output": "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29",
+  "start_eastern": "2026-10-29T20:19:35-04:00",
+  "hard_end_eastern": "2026-10-30T00:19:35-04:00",
+  "launch_and_actual_start_notified": true,
+  "initial_results_estimate": [
+    "2026-10-29T22:30:00-04:00",
+    "2026-10-29T23:30:00-04:00"
+  ],
+  "completed_checks": [
+    "142 software tests",
+    "15 final focused tests",
+    "2 exact replay sources",
+    "complete 40-branch collector source plus 5 reversed-order checks",
+    "source allocation audit",
+    "cluster assets and checkpoint hashes"
+  ],
+  "next_action": "Check initial job logs, platform preflight and throughput estimate. Main cohort must remain complete; all monitoring in the existing heartbeat.",
+  "automation_id": "finish-dml-paired-supervision-pilot",
+  "updated_utc": "2026-10-30T00:25:33.487004+00:00",
+  "startup_verified": "Temporary environment installed; dependency check passed; workflow entered preflight."
+}

@@ -1,0 +1,31 @@
+{
+  "job_id": 6667825,
+  "submitted_utc": "2026-10-30T00:19:19.967408+00:00",
+  "revision": "ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
+  "project": "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
+  "output": "/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29",
+  "cpus": 32,
+  "memory_gib": 64,
+  "wall_limit_hours": 4,
+  "gpus": 0,
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--chdir",
+    "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29",
+    "--export",
+    "ALL,DML_PROJECT=/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29,DML_RESULTS=/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29,DML_REVISION=ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
+    "/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29/cluster/paired_supervision.sbatch"
+  ],
+  "sbatch_stderr": "",
+  "state": "RUNNING",
+  "start_eastern": "2026-10-29T20:19:35-04:00",
+  "hard_end_eastern": "2026-10-30T00:19:35-04:00",
+  "node": "atl1-1-01-002-36-0",
+  "estimated_results_eastern": [
+    "2026-10-29T22:30:00-04:00",
+    "2026-10-29T23:30:00-04:00"
+  ],
+  "estimate_note": "Initial 2\u20133-hour estimate pending measured compute-node throughput; queue test forecasts were superseded by actual start.",
+  "automation_id": "finish-dml-paired-supervision-pilot"
+}

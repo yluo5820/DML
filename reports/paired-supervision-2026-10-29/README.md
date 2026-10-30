@@ -40,10 +40,18 @@ No positive result is required. The 64 independent test sources, rather than 512
 ## Records
 
 - [Allocation check](allocation-check.json)
-- [Initial model provenance](initial-models.json)
+- [Initial model provenance](initial-models.json) and [cluster asset verification](asset-check.json)
 - [Software checks](software-checks.json)
 - [Simulator engineering checks](engineering-checks.json)
-- `launch.json` will record the submitted job, fixed revision and output path.
+- [Launch receipt](launch.json) and [continuation record](continuation.json)
 - Final cluster outputs: `workflow_status.json`, `supervisor_status.json`, `throughput.json`, `development_reliability.json`, `frozen_models.json`, `selection.json`, and `evaluation/`.
 
-Status: software and simulator engineering checks passed. Two exact-replay sources and one complete 40-branch training source, including five reverse-order checks, passed locally (53 terminal executions). The final per-source retry ceiling is 48, keeping the cluster worst case plus these local checks under 11,000 executions. This resource-only tightening does not change actions, loss, data allocation or outcomes; the checked engineering source is archived. Cluster submission is next.
+Status: software and simulator engineering checks passed. Two exact-replay sources and one complete 40-branch training source, including five reverse-order checks, passed locally (53 terminal executions). The final per-source retry ceiling is 48, keeping the cluster worst case plus these local checks under 11,000 executions. This resource-only tightening does not change actions, loss, data allocation or outcomes; the checked engineering source is archived. Cluster submission and actual start are recorded below.
+
+## Actual launch
+
+Job **6667825** started on ICE at **20:19:35 Eastern on October 29**, 16 seconds after submission. The earlier morning scheduling forecasts were superseded by this actual allocation. It is running on `atl1-1-01-002-36-0` with 32 CPUs, 64 GiB and no GPU. Its four-hour hard cutoff is **00:19:35 Eastern on October 30**. Initial audited-result estimate: **22:30–23:30 Eastern tonight**, subject to the first measured cluster throughput check.
+
+The fixed checkout is `/storage/ice1/9/8/yluo432/dml-paired-supervision-2026-10-29` at revision `ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564`. Persistent output is `/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29`. The completion heartbeat checks status every 30 minutes and updates this record on meaningful transitions. It must preserve negative results, the complete test cohort and the original comparison.
+
+Startup verification: the temporary compute-node environment installed successfully, its dependency check passed, and the workflow entered simulator preflight. Main-data collection follows those checks and the measured throughput gate.

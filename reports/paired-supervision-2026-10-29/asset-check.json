@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "revision": "ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
+  "upstream_revision": "5ba07ac6661db573af695b419a7947ecb704690f",
+  "verified_unix": 1793319506.5399299,
+  "files_sha256": {
+    "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt": "23301e7774109a0017eee1df8b292b0f2efbff386e2a447536665d7c72d78044",
+    "runs/presentation-detector-2026-10-29/models/action_gru-11.pt": "eb89d7b0830d17e53a3aa36a2a04af81a7d855c393eaa4b137827ef0f6f6a9de",
+    "runs/presentation-detector-2026-10-29/models/action_gru-33.pt": "63acfafffaaa87695487a5b27abeb12ab2f5726e6fdc807d8995b895d2047c9e",
+    "runs/presentation-detector-2026-10-29/models/action_gru-22.pt": "6ab1ba268e2f30410024593fd0f790d6c075ee99cb34bab7ccad288e3e8791ed"
+  },
+  "original_natural_model_freeze_verified": true
+}
