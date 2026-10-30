@@ -1,0 +1,177 @@
+EXPERIMENT PRESENTATION — COPY FOR POWERPOINT
+Nine main slides; A–D are optional backup slides.
+
+Slide 1 — Simulation and intervention protocol
+- Task: robosuite / MuJoCo PickPlaceCan with a Franka Panda.
+- Policy: a frozen Diffusion Policy checkpoint using low-dimensional observations.
+- Challenging condition: gripper contact friction scaled to 0.07 of the default value.
+- At 2 seconds, replace one 8-command action chunk lasting 0.4 seconds, then resume the same policy.
+- Compare branches from the same saved simulator state; task deadline is 20 seconds.
+
+Caption: Actual simulation, outcome-selected illustration from an earlier pilot. This example demonstrates the branching procedure, not the latest method's performance.
+
+
+Slide 2 — Failure prediction baselines
+Method	Information used / supervision
+Diffusion loss	Policy denoising error; Diff-DAgger scoring adaptation
+RND	Novelty score trained on successful rollouts
+logpZO	Released FAIL-Detect transformed-observation score
+State MLP	Observation history and time; terminal success/failure labels
+State + action MLP	Also includes the proposed action chunk
+Temporal GRU	Causal observation/action history; terminal labels
+Predictive GRU	Same GRU plus auxiliary future-state prediction during training
+
+- Supervised split: 1,024 training / 128 selection / 128 calibration / 256 test episodes.
+- Primary matched comparison: predictive GRU versus temporal GRU.
+- Baseline groups have different training data; this is not a full reproduction of the referenced papers.
+
+
+Slide 3 — Early failure prediction remains modest
+Prediction at 2 seconds, evaluated on 256 fresh natural policy episodes.
+
+Method	Failure AUROC	95% interval
+Diffusion loss	0.520	[0.446, 0.595]
+RND	0.500	[0.427, 0.574]
+logpZO	0.521	[0.448, 0.594]
+State MLP	0.624	[0.551, 0.698]
+State + action MLP	0.617	[0.542, 0.690]
+Temporal GRU	0.632	[0.562, 0.705]
+Predictive GRU	0.638	[0.567, 0.712]
+
+Predictive − temporal: +0.0056 AUROC [−0.0145, +0.0246].
+
+Auxiliary prediction did not establish an improvement over the matched temporal baseline.
+
+
+Slide 4 — Exploratory selection among policy samples
+- Fresh cohort: 256 states, with nominal action plus two new samples from the same policy.
+- The seven frozen detector scores select one chunk; no retraining or test-time threshold tuning.
+- One realized continuation is measured for each candidate.
+
+Selector	Success
+Nominal policy	57.03%
+Uniform random, expected	55.99%
+Temporal GRU, ungated	62.50%
+Predictive GRU, ungated	62.89%
+
+Predictive versus nominal: +5.86 pp [+0.39, +11.33]; 32 rescues and 17 lost successes.
+
+Exploratory evidence of action-selection utility within this sampled candidate bank.
+
+
+Slide 5 — A defined correction family exposes a ranking problem
+Replace a collection of unrelated modifications with five values on one continuous correction map:
+
+Δx(j, z) = 0.01 m × z × sin²(πj / 9)
+
+- Commands j = 1,…,8; correction values z ∈ {−1, −0.5, 0, +0.5, +1}.
+- Modify only world-x position; retain all other commanded components.
+- In an 8-state development pilot, the frozen ensemble selected full negative-x correction in every state.
+- Selected and nominal each succeeded in 52/64 futures, with 10 rescues and 10 lost successes.
+- Existing-data checks found no tested sign, unit, feature-construction or normalization discrepancy.
+
+
+Slide 6 — Paired supervision on identical branch data
+- Data: 128 training / 32 selection / 64 fresh test source states.
+- At each state: five corrections × eight matched stochastic continuation futures.
+- Total: 8,960 main branch rollouts; the test has 64 independent states and 512 nested futures.
+
+Arm	Training objective
+F	Frozen temporal detector
+N	Adapt using nominal-action success/failure labels
+B	Binary cross-entropy on all branch outcomes
+P	Same branch data and BCE, plus measured action-success-difference loss
+
+Primary question: Does P improve action selection over B?
+
+Architecture, normalization, initialization and selection rules are held fixed. Test choices are locked before outcomes are collected.
+
+
+Slide 7 — Paired supervision leaves test choices unchanged
+Method	Test success
+Nominal policy	61.13%
+Frozen detector F	61.72%
+Nominal-label adaptation N	60.16%
+Branch BCE B	60.16%
+BCE + paired loss P	60.16%
+
+- P and B select the same correction at all 64 test states: full negative x at 63 states and full positive x at one.
+- P − B = 0 pp on this cohort; the empirical paired interval is [0, 0].
+- P versus nominal: −0.98 pp [−9.57, +7.81], with 75 rescued and 80 lost futures.
+
+The added paired loss did not improve held-out action selection in this pilot. Identical observed choices do not prove population equivalence.
+
+
+Slide 8 — Additional simulation outcomes identify better choices
+Same 64 test states and the same five corrections:
+
+Control	Success
+Nominal policy	61.13%
+Uniform random, expected	58.09%
+Always full negative x	60.16%
+Split-half simulator selector	72.66%
+Realized hindsight (optimistic)	83.98%
+
+- Split-half selection chooses with four futures and evaluates on the other four, then swaps the halves.
+- Versus nominal: +11.52 pp [+5.66, +17.97], with 74 rescued and 15 lost futures.
+- Useful distinctions exist within this correction family, but the learned selectors have not captured this benefit.
+- Both simulator controls require test-state outcomes; they are not deployable learned selectors.
+
+
+Slide 9 — Initial findings and remaining questions
+- Prediction: early natural failure discrimination is modest; auxiliary future prediction adds no established benefit.
+- Use of predictions: frozen scores improve policy-sample selection in one exploratory cohort, but this does not establish general action-ranking ability.
+- Supervision: matched paired supervision does not improve selection within the structured correction family.
+- Mechanism: extra simulator outcomes support better choices within that family; learning the relevant action differences remains unresolved.
+
+Scope: one task, one frozen policy, one friction condition, and limited action families. The latest evaluation has 64 independent test states.
+
+Future questions: Can relative-action features or a better-trained action-effect objective produce reliable rankings? Does any improvement transfer to fresh tasks and policies?
+
+
+Backup A — Earlier critic and mechanism checks
+Study	Main result	Interpretation
+Earlier action critic, 128 fresh test states	Nominal 61.7%; gated paired critic 61.7%; Δ 0 pp [−6.25, +6.25]	8 rescues and 8 losses; paired supervision alone was already insufficient in this setup
+Four-state correction exploration	Privileged selection 20/32 futures versus nominal 18/32	Engineering / mechanism pilot, too small for a population claim
+Eight-state frozen-score pilot	Selected 52/64 futures versus nominal 52/64	Strong directional preference, no net benefit
+Existing-data implementation audit	No tested sign, unit or normalization discrepancy	Training and representation explanations remain open
+
+
+Backup B — All seven policy-sample selection results
+Exploratory cohort: 256 states, three policy-generated candidates, one future per candidate.
+
+Score	Ungated success	Gated success	Ungated rescues / losses
+Diffusion loss	57.81%	57.42%	21 / 19
+RND	58.59%	56.64%	28 / 24
+logpZO	57.03%	57.03%	0 / 0
+State MLP	57.03%	57.03%	0 / 0
+State + action MLP	61.72%	58.59%	31 / 19
+Temporal GRU	62.50%	58.98%	34 / 20
+Predictive GRU	62.89%	59.38%	32 / 17
+
+Nominal 57.03%; uniform expected 55.99%; realized hindsight 78.13%.
+
+
+Backup C — All paired-supervision controls
+64 independent states; eight matched futures per state. Intervals below are paired success differences from nominal.
+
+Method	Success	Δ nominal, pp [95% interval]	Rescued / lost futures
+Nominal	61.13%	0.00	0 / 0
+F	61.72%	+0.59 [−7.81, +9.18]	75 / 72
+N	60.16%	−0.98 [−9.57, +7.81]	72 / 77
+B	60.16%	−0.98 [−9.57, +7.81]	75 / 80
+P	60.16%	−0.98 [−9.57, +7.81]	75 / 80
+Uniform expected	58.09%	−3.05 [−7.30, +1.41]	51.2 / 66.8 expected
+Always full negative x	60.16%	−0.98 [−9.57, +7.81]	75 / 80
+Development-selected constant	61.13%	0.00	0 / 0
+Split-half simulator	72.66%	+11.52 [+5.66, +17.97]	74 / 15
+Realized hindsight (optimistic)	83.98%	+22.85 [+17.19, +28.91]	117 / 0
+
+
+Backup D — Paper references and adaptation limits
+- Diffusion Policy: Visuomotor Policy Learning via Action Diffusion — source of the frozen base policy. Paper (https://arxiv.org/abs/2303.04137)
+- Can We Detect Failures Without Failure Data? / FAIL-Detect — source of released RND/logpZO components; locally trained checkpoints and pointwise evaluation here. Paper (https://arxiv.org/abs/2503.08558)
+- Diff-DAgger: Uncertainty Estimation with Diffusion Policy for Robotic Manipulation — diffusion-loss scoring adaptation; no interactive DAgger loop here. Paper (https://arxiv.org/abs/2410.14868)
+- Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents — conceptual reference for predictive representations; not reproduced. Paper (https://arxiv.org/abs/2606.23085)
+- FIERCE: From Generalist Robot Policies to Fast Specialists via Progress-Failure Feedback — reference for evaluator-driven policy refinement; not a numerical baseline in these experiments. Paper (https://arxiv.org/abs/2609.18651)
+

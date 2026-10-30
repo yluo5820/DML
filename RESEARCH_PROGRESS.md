@@ -1,6 +1,8 @@
 # Research progress and current direction
 
-Updated: October 29, 2026, both small pilots and the existing-data score diagnosis completed. This is the living record of the project's scientific direction. The original proposal and completed experiment reports remain historical records. Proposed subsequent work below is not a report of completed experiments.
+Updated: October 29, 2026, after the completed and independently verified paired-supervision pilot. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
+
+**Current execution status: paused at the user's request.** The paired-supervision job is complete and its monitor has been removed. No new experiment or follow-up is authorized by this wrap-up task. The current deliverable is the [experiment presentation outline](reports/experiment-wrapup-2026-10-29/SLIDE_OUTLINE.md), with [clean slide copy](reports/experiment-wrapup-2026-10-29/SLIDE_COPY.txt) and figures. Earlier plans below remain a record of the research direction, not an instruction to continue execution.
 
 ## Current objective
 
@@ -187,3 +189,12 @@ P action-difference MSE did not improve over B (+0.00002475; paired interval cro
 ## Maintenance rule
 
 For each subsequent round record: question; fixed protocol and source revision; source episodes and outcome budget; what changed and why; observed evidence; uncertainty; decision; and the next unresolved question. Keep development, tuning and final-evaluation data distinct. Preserve earlier reports and failed attempts. Revise this document when the direction changes instead of silently rewriting historical claims.
+
+
+## Presentation wrap-up and research pause — October 29, 2026
+
+The user requested a stopping point and an updated experiment-only presentation outline for slide submission. Prepared nine main slides plus four optional backup slides, with ready-to-paste text, presenter notes, all seven natural-detection and policy-sampling baselines, complete paired-supervision controls, paper references and adaptation boundaries. Preserved the existing decks and reports. No experiment, retraining, new scientific analysis round or monitor was launched for this packet.
+
+The presentation retains three distinct conclusions: early natural prediction is modest and auxiliary prediction has no established incremental benefit; policy-sample selection shows a limited exploratory gain on its own cohort; paired supervision does not improve the structured correction ranking. The privileged split-half simulator control identifies useful corrections on held-out futures, but does not establish a deployable learned solution. Different candidate mechanisms and test cohorts are explicitly separated.
+
+Figures use existing audited results or the prescribed correction formula. The real simulation illustration is marked outcome-selected. Numerical copy and interval labels were checked against the saved result JSON, and new charts were visually inspected. See [packet index](reports/experiment-wrapup-2026-10-29/README.md). Any future investigation now requires the user to resume research work.

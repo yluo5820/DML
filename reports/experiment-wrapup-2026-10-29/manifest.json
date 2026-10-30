@@ -1,0 +1,31 @@
+{
+  "snapshot": "2026-10-29",
+  "scope": "Presentation copy and figures from previously verified completed experiments; no new experiments.",
+  "source_results_sha256": {
+    "reports/presentation-detector-2026-10-29/results.json": "63eec3471a6441c136ff20537e98f759e1e491f257a3a168af528032e525f506",
+    "reports/presentation-action-utility-2026-10-29/results.json": "f6f96bb3d3e78918d6eeefbadff94f68de054b25bf9369622a565491a9996d91",
+    "reports/paired-supervision-2026-10-29/cluster-evaluation/results.json": "08bc250165277e415f222be3fbbe10b98ccdde1fae27b78b1ed4ce64ca05d15a"
+  },
+  "files_sha256": {
+    "SLIDE_OUTLINE.md": "b8be418c1f081ebea7b8ffc74c044ac43756043a40dea0e612cc8d244c47516d",
+    "README.md": "ac22fd208444b26cf109336ff577d418b51f031ddc6c9f1f4483cad9060f194c",
+    "SLIDE_COPY.txt": "1d3cbf37993e2bb39a82ed2c8624cae6904109862e6b50f67376c919ed4bc5a6",
+    "build_figures.py": "6809c4854ccae55ab666f7299e85ff8f8d931d9fc7462079dd79c30dbd56e7a7",
+    "figures/paired_supervision_comparison.png": "f823d14b1857288da1ead7f2b04a2d27549271b89a6fcaa25e724545cae73ddc",
+    "figures/paired_supervision_comparison.pdf": "ad3818fde6dd8ffd14e9c3c17e3036b153f60db35f5b591d7d77f6190c7ec07b",
+    "figures/early_failure_prediction.pdf": "b3f0b939cd825ad4ca71174fffadc195f59e68ee151528e57dd9453b7603ba37",
+    "figures/early_failure_prediction.png": "f83d6aff4f1d93fb277ae24d05b140d39ee55ef707cd2e3a060fd89ff5884a4c",
+    "figures/exploratory_policy_samples.pdf": "1152099a121cbb500371f49679881d163b5ebfd6997071d3eeaf4955f41250b4",
+    "figures/exploratory_policy_samples.png": "b8ec857eda9f8354329c3b0da16ab4c50e8006cfb369b16d7a65d29202c31296",
+    "figures/correction_family.pdf": "0c784861cbd12a317c8a189532dc868f658c0ea1029ad25b4b02d8ce754674be",
+    "figures/correction_family.png": "db22e5f1f817370822a01be879c21a395326c65b4c5b380a2fc6a0272a13eecd",
+    "figures/can_branching_illustration.png": "8885346eab75ee490a9b267c50d1a34ebeaafe8571863d65f2baada92ce0a5c9"
+  },
+  "checks": [
+    "Main numerical comparisons and control table checked against saved results JSON.",
+    "Five PNG figures visually inspected, including the existing simulation image and exploratory selection figure.",
+    "The new paired comparison figure plots paired differences, not marginal success-rate intervals.",
+    "Initial and new cohorts remain distinct; no pooled performance claims.",
+    "All local outline/README links resolve; nine main slides and four optional backup slides are present."
+  ]
+}
