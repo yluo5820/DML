@@ -2,7 +2,7 @@
 
 Updated: October 31, 2026, for the authorized fixed-budget full-training diagnostic. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: the fixed-budget full-training study is complete and independently verified.** All six models received exactly 2,000 updates. Relative inputs achieve training action-difference MSE 0.00159 and 99.81% training concordance, but only 49.66% development concordance, with development error worse than the zero-effect comparator. Relative choices now use all five corrections (full negative-x on 14/32 development states), so the earlier collapse is not an unavoidable architectural restriction. No old test data or new simulation was used; no follow-up is running. See the [verified results](reports/action-fixed-budget-2026-10-31/RESULTS.md).
+**Current execution status: the label-reliability and state-coverage diagnostic is authorized and entering execution.** It uses the existing 128 training and 32 development banks, all 35 balanced continuation partitions, and nine predetermined input views. Models stay fixed; no new simulation or old test outcomes are used. See the [fixed diagnostic protocol](reports/label-coverage-2026-10-31/PROTOCOL.md).
 
 ## Current objective
 
@@ -259,3 +259,7 @@ All six fits completed under frozen revision `c29e0fc1b65ac4f4957e8cb856bd4fdb13
 **Decision:** more training alone is not supported as the next remedy. The model can fit the larger empirical training banks, so the next proposed existing-data diagnostic is the reliability of action-effect supervision across continuation halves and coverage in accessible input features. Use that evidence to decide whether a subsequent controlled study should add distinct states, more futures per state, or different accessible state information. Do not move to continuous search or claim an effective intervention method yet. No follow-up has been launched. Historical differences from the earlier main recipe also include learning rate, regularization and batching; they cannot be attributed solely to early-stopping removal.
 
 Operational note for this study: all results are saved locally; private Git sync is still pending renewal of the shared ICE connection. This does not affect the completed analysis.
+
+## Label reliability and coverage diagnostic authorized — October 31, 2026
+
+The user approved checking label reliability and state coverage using existing data. The protocol retains paired future streams, enumerates all 35 balanced half splits in both directions, aggregates within source before bootstrap, and reports all nine fixed raw/frozen-feature views. Distance comparisons use training leave-one-out references; fixed 1/5-neighbor effect-transfer errors test local consistency rather than treating proximity alone as coverage. Existing update-2000 ensembles are frozen. This is descriptive development analysis, with no retraining, test access or follow-up collection. Five synthetic checks passed, covering stable signals, paired-randomness cancellation, ties, the variance/half-split identity and leave-one-out exclusion. [Protocol](reports/label-coverage-2026-10-31/PROTOCOL.md).

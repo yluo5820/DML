@@ -1,0 +1,19 @@
+{
+  "schema": "dml-label-reliability-coverage-v1",
+  "roles": ["train", "selection"],
+  "sources": {"train": [28000, 28128], "selection": [28200, 28232]},
+  "candidate_order": ["nominal", "minus_full", "minus_half", "plus_half", "plus_full"],
+  "future_streams": [100, 101, 102, 103, 104, 105, 106, 107],
+  "half_size": 4,
+  "partitions": "all 35 unordered balanced partitions, both selection/evaluation directions",
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026103101,
+  "distance": "RMS Euclidean",
+  "neighbors": [1, 5],
+  "training_constant_threshold": 0.000001,
+  "reference_quantile": 0.95,
+  "parent_seeds": [11, 22, 33],
+  "model_endpoint": 2000,
+  "views": ["raw_current_plus_nominal", "raw_history_plus_nominal", "nominal_xyz", "context_11", "context_22", "context_33", "common_11", "common_22", "common_33"],
+  "resource": {"cpu_threads": 1, "seconds_limit": 600}
+}
