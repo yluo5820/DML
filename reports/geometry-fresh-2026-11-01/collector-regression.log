@@ -1,0 +1,29 @@
+test_causal_features_only_current_candidate_changes (test_paired_supervision.PairedSupervisionTests) ... ok
+test_compact_storage_preserves_observations_and_actions (test_paired_supervision.PairedSupervisionTests) ... ok
+test_concordance_reports_ties_and_denominators (test_paired_supervision.PairedSupervisionTests) ... ok
+test_difference_gradient_rewards_better_action (test_paired_supervision.PairedSupervisionTests) ... ok
+test_epoch_zero_and_matched_schedule (test_paired_supervision.PairedSupervisionTests) ... ok
+test_freeze_refuses_changed_choice_and_prior_execution (test_paired_supervision.PairedSupervisionTests) ... ok
+test_frozen_checkpoint_mutation_rejected (test_paired_supervision.PairedSupervisionTests) ... ok
+test_full_training_receipts_and_test_gate (test_paired_supervision.PairedSupervisionTests) ... {"fit": "N", "seed": 11, "selected_epoch": 0}
+{"fit": "N", "seed": 22, "selected_epoch": 0}
+{"fit": "N", "seed": 33, "selected_epoch": 0}
+{"fit": "B", "seed": 11, "selected_epoch": 0}
+{"fit": "B", "seed": 22, "selected_epoch": 0}
+{"fit": "B", "seed": 33, "selected_epoch": 0}
+{"fit": "P", "seed": 11, "selected_epoch": 0}
+{"fit": "P", "seed": 22, "selected_epoch": 0}
+{"fit": "P", "seed": 33, "selected_epoch": 0}
+ok
+test_invalid_overlapping_allocation_rejected (test_paired_supervision.PairedSupervisionTests) ... ok
+test_nominal_arm_has_no_alternative_training_gradient (test_paired_supervision.PairedSupervisionTests) ... ok
+test_paired_intervals_cluster_by_source (test_paired_supervision.PairedSupervisionTests) ... ok
+test_repeats_do_not_change_source_weight (test_paired_supervision.PairedSupervisionTests) ... ok
+test_soft_target_bce_equals_all_binary_repeats (test_paired_supervision.PairedSupervisionTests) ... ok
+test_split_half_does_not_evaluate_on_selection_futures (test_paired_supervision.PairedSupervisionTests) ... ok
+test_ties_contribute_difference_loss (test_paired_supervision.PairedSupervisionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.648s
+
+OK

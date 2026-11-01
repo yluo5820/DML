@@ -1,0 +1,28 @@
+{
+  "phase": "tested_ready_awaiting_shared_connection",
+  "updated_utc": "2026-11-01T19:09:02.528222+00:00",
+  "protocol": "configs/geometry_fresh_2026-11-01.json",
+  "input_bundle": "runs/geometry-fresh-2026-11-01-inputs",
+  "selected_updates": {
+    "absolute": 250,
+    "object_centered": 100
+  },
+  "checks": [
+    "5 fresh-evaluation tests",
+    "15 paired-collector regression tests",
+    "Exact archived development prediction parity",
+    "Independent coordinate and NumPy head reconstruction on all selected development predictions",
+    "Shell syntax"
+  ],
+  "planned_resources": {
+    "cpus": 32,
+    "memory_gib": 64,
+    "wall_hours": 4,
+    "gpus": 0
+  },
+  "planned_project": "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
+  "planned_output": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
+  "state": "Not submitted; shared SSH session disappeared after initial successful inspection. User has been asked to reconnect.",
+  "next_action": "Push fixed revision and verified model bundle, create isolated fixed cluster checkout, check quota/assets, submit one CPU job, save launch identity and measured ETA, monitor to verified completion.",
+  "no_new_test_outcomes_collected": true
+}

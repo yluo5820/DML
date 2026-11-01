@@ -157,9 +157,9 @@ def verify_complete(folder, config):
             assert check['passed'], check
 
 
-def worker(output, phase, seed):
+def worker(output, phase, seed, *, validator=None, scorer=None):
     torch.set_num_threads(1)
-    config = base.read(output / 'protocol.json'); validate(config); base.verify_inputs(output)
+    config = base.read(output / 'protocol.json'); (validator or validate)(config); base.verify_inputs(output)
     assert seed in config[phase + '_seeds']
     folder = output / phase / f'episode-{seed}'; folder.mkdir(parents=True, exist_ok=True)
     if phase == 'preflight':
@@ -200,7 +200,7 @@ def worker(output, phase, seed):
             selection_hash = base.sha(output / 'selection.json')
         payload = {'seed': seed, 'phase': phase, 'source_sha256': base.sha(folder / 'source.json'),
                    'bank_sha256': base.sha(path), 'selection_sha256': selection_hash,
-                   'candidate_order': config['candidate_order'], 'scores': learning.scores(paths, x),
+                   'candidate_order': config['candidate_order'], 'scores': (scorer or learning.scores)(paths, x),
                    'model_sha256': {p: base.sha(p) for members in paths.values() for p in members},
                    'correction_audits': [audit_correction(full, c['full_prediction'], c['z'], config['correction_limits_m']) for c in bank]}
         choice_hash = freeze(folder / 'choices.json', payload)

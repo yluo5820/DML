@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049",
+  "maximum_errors": {
+    "absolute-11": 0.0,
+    "absolute-22": 0.0,
+    "absolute-33": 0.0,
+    "object_centered-11": 0.0,
+    "object_centered-22": 0.0,
+    "object_centered-33": 0.0
+  },
+  "selected_updates": {
+    "absolute": 250,
+    "object_centered": 100
+  },
+  "test_seen": false,
+  "independent_coordinate_numpy_head_max_errors": {
+    "absolute-11": 3.6084805703495704e-06,
+    "absolute-22": 3.2032254395630844e-06,
+    "absolute-33": 1.011729802957717e-05,
+    "object_centered-11": 9.63878133308782e-07,
+    "object_centered-22": 7.266757036106242e-07,
+    "object_centered-33": 2.3476555641721575e-06
+  }
+}
