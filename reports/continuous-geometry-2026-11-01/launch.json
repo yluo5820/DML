@@ -25,7 +25,14 @@
   "sbatch_exit_code": 0,
   "fixed_checkout": "Sparse shared clone; existing run checkouts unchanged",
   "job_id": 6760425,
-  "state": "PENDING",
+  "state": "RUNNING",
   "automation_id": "finish-dml-continuous-geometry-pilot",
-  "estimate_note": "45\u201390 minutes after allocation, plus queue time; no start time assigned at first scheduler check."
+  "estimate_note": "Initial 45\u201390 minute runtime estimate, rounded; refine after first-source throughput measurement.",
+  "start_eastern": "2026-11-01T16:28:09-05:00",
+  "hard_end_eastern": "2026-11-01T18:28:09-05:00",
+  "node": "atl1-1-01-002-36-0",
+  "estimated_results_eastern": [
+    "2026-11-01T17:15:00-05:00",
+    "2026-11-01T18:00:00-05:00"
+  ]
 }

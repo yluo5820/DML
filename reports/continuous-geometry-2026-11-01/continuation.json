@@ -1,15 +1,18 @@
 {
-  "phase": "queued",
+  "phase": "running_startup",
   "job_id": 6760425,
   "revision": "9213c36b745b1ff516897526803fa6ec40a7774e",
   "project": "/storage/ice1/9/8/yluo432/dml-continuous-geometry-2026-11-01",
   "output": "/home/hice1/yluo432/dml-runs/continuous-geometry-2026-11-01",
-  "last_checked_utc": "2026-11-01T21:29:21.425480+00:00",
-  "stage_a": "passed; all32 development inputs,34592 independent queries; no outcomes loaded",
+  "last_checked_utc": "2026-11-01T21:30:22.048506+00:00",
+  "stage_a": "Passed on all 32 development inputs and 34,592 independent queries; no outcomes loaded.",
   "local_engineering": "4 preflight continuations, excluded; exact replay passed",
-  "software_checks": "7 focused +47 regression tests passed",
-  "models": "frozen object_centered update100, all three members; no new selection",
-  "allocation": "64 sources30000\u201330063,8 futures100\u2013107; both preflight sources repeat on ICE",
+  "software_checks": "Seven focused tests and 47 regression tests passed.",
+  "models": "Frozen object-centered update 100; all three members; no new selection.",
+  "allocation": "64 sources 30000\u201330063, eight futures 100\u2013107; both preflight sources repeat on ICE.",
   "monitor": "finish-dml-continuous-geometry-pilot",
-  "next": "Check actual start and setup/preflight, then throughput and full-cohort completion. Preserve all outputs and frozen source; no extra experiments or new goal."
+  "next": "Check actual start and setup/preflight, then throughput and full-cohort completion. Preserve all outputs and frozen source; no extra experiments or new goal.",
+  "start_eastern": "2026-11-01T16:28:09-05:00",
+  "hard_end_eastern": "2026-11-01T18:28:09-05:00",
+  "start_notification_delivered": true
 }

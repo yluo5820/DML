@@ -1,6 +1,6 @@
 # Continuous correction with the frozen geometry score
 
-Status: submitted as **ICE job 6760425** at **16:27:43 Eastern, November 1**, fixed revision `9213c36b745b1ff516897526803fa6ec40a7774e`. The first scheduler check was pending with no start time assigned. Local inspection and checks passed. Live phase and timing are recorded in `launch.json` and `continuation.json`.
+Status: submitted as **ICE job 6760425** at **16:27:43 Eastern, November 1**, fixed revision `9213c36b745b1ff516897526803fa6ec40a7774e`. The job started at **16:28:09 Eastern**; the hard cutoff is **18:28:09**. Initial results estimate: **17:15–18:00 Eastern**, subject to measured throughput. Local inspection and checks passed. Live phase and timing are recorded in `launch.json` and `continuation.json`.
 
 The previous fresh geometry evaluation established a useful five-point selector in this particular Can setting. This exploratory pilot asks whether the **same score** can guide optimization between those points. It separately measures improvement in the score and improvement in actual robot execution. No model is trained or selected here.
 
