@@ -1,0 +1,12 @@
+test_anchor_incumbent_and_adaptive_distribution (test_continuous_geometry.ContinuousSearchTests) ... ok
+test_budgets_and_reproducible_search (test_continuous_geometry.ContinuousSearchTests) ... ok
+test_fixed_allocation_and_search_settings (test_continuous_geometry.ContinuousSearchTests) ... ok
+test_flat_score_retains_nominal_and_duplicate_slots_count (test_continuous_geometry.ContinuousSearchTests) ... ok
+test_full_cohort_early_success_and_paired_statistics (test_continuous_geometry.ContinuousSearchTests) ... ok
+test_search_does_not_change_numpy_global_rng (test_continuous_geometry.ContinuousSearchTests) ... ok
+test_uniform_coverage_contains_old_five (test_continuous_geometry.ContinuousSearchTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.726s
+
+OK
