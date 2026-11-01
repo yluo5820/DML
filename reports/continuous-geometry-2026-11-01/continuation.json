@@ -1,18 +1,44 @@
 {
-  "phase": "running_startup",
+  "phase": "verified_complete",
   "job_id": 6760425,
   "revision": "9213c36b745b1ff516897526803fa6ec40a7774e",
   "project": "/storage/ice1/9/8/yluo432/dml-continuous-geometry-2026-11-01",
   "output": "/home/hice1/yluo432/dml-runs/continuous-geometry-2026-11-01",
-  "last_checked_utc": "2026-11-01T21:30:22.048506+00:00",
+  "last_checked_utc": "2026-11-01T21:56:15.434430+00:00",
   "stage_a": "Passed on all 32 development inputs and 34,592 independent queries; no outcomes loaded.",
   "local_engineering": "4 preflight continuations, excluded; exact replay passed",
   "software_checks": "Seven focused tests and 47 regression tests passed.",
   "models": "Frozen object-centered update 100; all three members; no new selection.",
   "allocation": "64 sources 30000\u201330063, eight futures 100\u2013107; both preflight sources repeat on ICE.",
   "monitor": "finish-dml-continuous-geometry-pilot",
-  "next": "Check actual start and setup/preflight, then throughput and full-cohort completion. Preserve all outputs and frozen source; no extra experiments or new goal.",
+  "next": "Verified results ready for final delivery in this heartbeat; monitor deleted. No further experiment or goal.",
   "start_eastern": "2026-11-01T16:28:09-05:00",
   "hard_end_eastern": "2026-11-01T18:28:09-05:00",
-  "start_notification_delivered": true
+  "start_notification_delivered": true,
+  "end_eastern": "2026-11-01T16:50:23-05:00",
+  "elapsed_seconds": 1334,
+  "slurm_state": "COMPLETED",
+  "slurm_exit_code": "0:0",
+  "sources": 64,
+  "eligible_sources": 64,
+  "main_continuations": 1344,
+  "total_continuations": 1356,
+  "local_run": "runs/continuous-geometry-2026-11-01-cluster",
+  "independent_audit": "passed",
+  "maximum_independent_logit_error": 1.9515168170336494e-06,
+  "primary": {
+    "difference": 0.0234375,
+    "interval_95": [
+      -0.01171875,
+      0.06640625
+    ],
+    "rescues": 32,
+    "lost_successes": 20
+  },
+  "interpretation": "Corrections outperform nominal here; no established CEM advantage over Grid-5 or equal-budget Uniform-37.",
+  "report": "reports/continuous-geometry-2026-11-01/INTERPRETATION.md",
+  "follow_up_launched": false,
+  "delivery_prepared": true,
+  "monitor_stopped": true,
+  "monitor_stopped_utc": "2026-11-01T21:56:52.993128+00:00"
 }

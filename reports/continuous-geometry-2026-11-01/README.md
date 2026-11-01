@@ -1,6 +1,8 @@
 # Continuous correction with the frozen geometry score
 
-Status: submitted as **ICE job 6760425** at **16:27:43 Eastern, November 1**, fixed revision `9213c36b745b1ff516897526803fa6ec40a7774e`. The job started at **16:28:09 Eastern**; the hard cutoff is **18:28:09**. Initial results estimate: **17:15–18:00 Eastern**, subject to measured throughput. Local inspection and checks passed. Live phase and timing are recorded in `launch.json` and `continuation.json`.
+Status: **completed and independently verified.** ICE job 6760425 ran **16:28:09–16:50:23 Eastern, November 1**, finishing in **22 minutes 14 seconds**, within the two-hour limit. All 64 sources were included. The primary CEM-minus-Grid-5 gain was **+2.34 pp [95% interval −1.17, +6.64]**; CEM minus equal-budget uniform coverage was **+0.20 pp [−1.95, +2.15]**. Neither establishes an adaptive-search advantage. Fixed revision: `9213c36b745b1ff516897526803fa6ec40a7774e`.
+
+Read the [verified interpretation and complete diagnostic tables](INTERPRETATION.md), [original results](RESULTS.md), [comparison figure](comparison.png), and [independent audit receipt](independent-verification.json). Launch history and completion status are preserved in `launch.json` and `continuation.json`. No follow-up experiment was launched.
 
 The previous fresh geometry evaluation established a useful five-point selector in this particular Can setting. This exploratory pilot asks whether the **same score** can guide optimization between those points. It separately measures improvement in the score and improvement in actual robot execution. No model is trained or selected here.
 
