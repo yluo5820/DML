@@ -343,3 +343,61 @@ The completed 32-CPU ICE run (job 6756021, fixed revision `f37b60e9f1318cf84b54d
 **Next proposed question, not a launch:** does this score remain reliable when a specified optimizer chooses corrections adaptively within the same bounded mechanism? Define the objective, admissible correction map, search budget and fresh evaluation before execution; measure score exploitation and harms as well as improvement. Expanding tasks, dimensions or data merely to chase a gain is not justified by this result alone. No new goal, training, test retuning or follow-up experiment was launched under this monitor.
 
 Operational closeout: verified results, raw comparison tables, audit evidence and the progress record were synchronized to the existing private Git remote. The completion heartbeat was stopped. Original cluster data and the fixed checkout remain preserved.
+
+## Proposed continuous-correction pilot — November 1, 2026
+
+**Status: planning only.** The user requested a small pilot to test whether the geometry-aware score can guide continuous optimization. No implementation, new fitting, simulation, submission or monitor has been started for this proposal. The completed fresh geometry result remains unchanged.
+
+### Question and fixed scope
+
+Can maximizing the frozen score over intermediate corrections improve terminal success beyond the original five-amplitude selector? Distinguish (i) score optimization, (ii) real action utility, and (iii) the value of adaptive search over equally costly nonadaptive coverage. A higher optimized score alone is not a successful intervention result.
+
+Keep Panda Can, friction 0.07, the fixed diffusion policy, step-40 decision, one changed eight-command chunk, and the step-400 deadline. Keep the object-centered update-100 ensemble, all members 11/22/33, original normalization and training data; do not retrain or select another checkpoint. Fix nominal history/context during all action queries. The admissible scalar is z in [-1,1], with executable position correction Delta x_j = 0.01*z*sin(pi*j/9)^2 meters for j=1,...,8. Other positions, rotations, gripper commands and unexecuted rows remain unchanged. The 1 cm amplitude is the existing experimental bound, not a controller safety guarantee. Off-grid amplitudes are new action inputs despite lying between training amplitudes.
+
+Optimize the unchanged mean of the three success logits, equivalently its sigmoid. Do not add a confidence penalty, failure gate, action-size cost or new supervision in this pilot. Keeping nominal and the old five-point winner available prevents a lower selected score, but does not guarantee a higher real success probability.
+
+### Stage A: existing-input engineering and score inspection
+
+Use only the 32 existing development source inputs (28200–28231), without using their continuation outcomes to tune the search. Generalize the current five-candidate scorer to arbitrary query amplitudes while keeping its nominal reference fixed: current extraction and feature repetition explicitly assume five candidates. Cache the frozen nominal history context. Verify old-five logit parity, unchanged old-five choices, candidate-order/batch consistency, zero-correction identity, bounds/envelope, and unchanged rotations/gripper/tail. Use one canonical inference path for all search arms and preserve the established model numerical tolerances; comparisons use actual encoded/executable chunks, including float32 rounding.
+
+Inspect a fixed 1,001-point score sweep over [-1,1] and the proposed search traces. Report how often higher-scoring off-grid commands exist, how often each search changes the encoded action, boundary optima, predicted gains, member disagreement and score-query timing. This is a score-only diagnostic, not a simulator-value landscape or an exact global-optimality certificate. Do not use its outcome to select favorable source states. If the adaptive search returns the same executable choice as the old grid on all 32 development sources, pause before spending a new simulation allocation: report that no action change was observed rather than automatically changing the domain or optimizer. Report any engineering adjustment before freezing the fresh protocol.
+
+### One proposed search rule and matched controls
+
+Use a small bounded cross-entropy search (CEM), with **37 ensemble-score slots** per source. First score the original five anchors in their original nominal-first order. Then perform four rounds of eight fresh scalar proposals from a normal distribution truncated to [-1,1]. Start at mean 0 and standard deviation 0.5. Each round ranks its eight proposals together with the saved incumbent, retains the best two distinct encoded actions, and moves mean and standard deviation halfway toward their empirical mean and population standard deviation; keep standard deviation at least 0.05. If fewer than two distinct actions remain, leave the distribution unchanged. Retain the best-scored incumbent over all queries. These are proposed fixed defaults, not settings chosen to maximize simulator success.
+
+Use bounded inverse-CDF sampling, with recorded per-source RNG seeds independent of continuation randomness; no unbounded rejection/resampling. Cache duplicate encoded commands but count every proposal against the slot budget. Exact score ties retain the earlier candidate, starting with the original five-anchor order. Never choose an optimizer seed after seeing outcomes. Report nominal slots, actual unique head evaluations, elapsed scoring time and encoded-action duplicates separately. These defaults describe a CEM variant with incumbent retention, not a reproduction of the full iCEM planner.
+
+| Arm | Selection rule | Ensemble-score slots |
+|---|---|---:|
+| Nominal | Execute the unmodified policy chunk | 1 |
+| Grid-5 | Highest frozen score among the original five amplitudes | 5 |
+| Uniform-37 | Highest frozen score among z=-1+k/18, k=0,...,36 | 37 |
+| CEM-37 | Original anchors plus 32 adaptively proposed continuous amplitudes | 37 |
+
+Uniform-37 contains the original five anchors; evaluate those first in the original tie order, then the additional points. It chooses by the score and is not a random-action baseline. CEM versus Grid-5 tests whether this continuous-search procedure improves the current method; CEM versus Uniform-37 tests whether adaptation helps beyond a larger scoring budget. The latter distinction must survive interpretation even if the first comparison is positive.
+
+CEM provides a distribution-and-update mechanism for proposals. The robotics reference is [Pinneri et al., Sample-efficient Cross-Entropy Method for Real-time Planning (CoRL 2020)](https://arxiv.org/abs/2008.06389). That work adds temporal correlation and memory to trajectory planning; this pilot instead searches one scalar correction using a frozen learned terminal-success score, without simulator feedback inside search. No paper-level reproduction or algorithmic novelty is claimed.
+
+### Stage B: small fresh paired evaluation, after protocol approval and checks
+
+Proposed allocation: **64 fresh sources 30000–30063**, engineering preflight 29990–29991, **eight paired futures 100–107** per distinct selected chunk. These proposed IDs were absent from the existing configuration/report allocations at planning time and must be rechecked before launch. Keep all allocated sources; verified early success stays in the denominator with equal outcomes, excluded only from conditional action diagnostics. Do not enrich the cohort using the score sweep or anticipated improvement.
+
+All four choices and full optimization traces freeze before any continuation. Evaluate only the selected actions, not all 37 search proposals: at most **2,048 main continuations**, plus approximately 16 preflight/reversed-order checks. If different methods choose a bit-identical executable chunk, share its paired continuation outcomes and retain every method/source record. Preserve full snapshots, causal inputs, command hashes, model/source identities and all simulator outcomes. Check reversed method order on the preassigned sources 30000 and 30032. No methods see simulator outcomes during search.
+
+**Primary:** source-average terminal success of CEM-37 minus Grid-5, with paired source-cluster bootstrap intervals (10,000 draws; proposed bootstrap seed 2026110102), rescues/lost successes and improved/worsened/tied source counts. The unit is 64 sources, not 512 independent futures. Report every allocated source whether or not its selected amplitude changes.
+
+**Secondary:** CEM-37 minus Uniform-37, CEM-37 minus nominal, all arm success rates, per-source predicted score/probability gain versus measured success gain, off-grid/action-change frequency, boundary choices and member disagreement. Preserve the CEM incumbent after each round to show score progress; the pilot does not simulate every intermediate incumbent and cannot claim a causal success curve versus search budget. After locking choices, compute the same 1,001-point score-only sweep on every fresh source for an approximate search-gap diagnostic; its results never feed back into the evaluated selectors. A finite sweep may miss a narrow peak and does not certify global optimization.
+
+This is an exploratory mechanism pilot motivated by earlier results. With 64 sources and eight futures, small improvements may remain unresolved. A non-significant difference is not equivalence or proof that interpolation has no benefit; noisy source-level labels cannot establish exploitation in each individual episode. Do not change the primary comparison, tune the search, filter sources, or add a round merely to obtain a gain.
+
+### Interpretation and resources
+
+- If CEM raises the score and improves paired success over Grid-5, the continuous-search extension is useful in this restricted family. Superiority over Uniform-37 is separately needed to attribute benefit to adaptation rather than denser coverage.
+- If both expanded searches outperform Grid-5 but CEM does not outperform Uniform-37, the evidence favors finer candidate resolution, not a special advantage of adaptive search.
+- If CEM selects higher-scoring actions but their real outcomes deteriorate, that is evidence of score misranking under this search distribution. It motivates investigating interpolation/support and optimization-induced error; it does not automatically mean that a different optimizer will fix the score.
+- If the score sweep offers improvements that CEM regularly misses, optimizer accuracy is a plausible bottleneck. If all searches mainly retain the old-grid choices, this scalar score may offer little additional optimization headroom on the sampled states. If intervals are wide, preserve an inconclusive result.
+
+Do inexpensive engineering/score inspection locally. Prioritize ICE for the fresh paired simulation: **32 CPUs, 64 GiB, no GPU, proposed two-hour wall cap**. The last 5,138-execution job took 82 minutes; with at most about 2,064 planned executions, a conservative provisional estimate is **45–90 minutes after allocation**, including setup and verification, plus queue time. Setup, source tails and novel-action episode lengths prevent exact linear scaling. Recheck storage without deleting previous runs, time the unchanged early source, and require the full cohort plus verification to fit the cap; otherwise preserve artifacts and report the resource issue rather than shrinking the cohort. Implementation and local checks precede this runtime estimate.
+
+The next action, if this plan is accepted, is Stage A and a frozen implementation protocol. No cluster job or additional research goal has been created for this proposal.
