@@ -24,5 +24,7 @@
   "planned_output": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
   "state": "Not submitted; shared SSH session disappeared after initial successful inspection. User has been asked to reconnect.",
   "next_action": "Push fixed revision and verified model bundle, create isolated fixed cluster checkout, check quota/assets, submit one CPU job, save launch identity and measured ETA, monitor to verified completion.",
-  "no_new_test_outcomes_collected": true
+  "no_new_test_outcomes_collected": true,
+  "fixed_revision": "f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e",
+  "model_bundle_manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049"
 }
