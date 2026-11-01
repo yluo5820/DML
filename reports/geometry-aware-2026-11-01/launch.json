@@ -1,0 +1,43 @@
+{
+  "status": "completed_verified",
+  "revision": "aba1f64fac61aeba8ece68d87bcb4e161317d8d8",
+  "prepared_utc": "2026-11-01T04:08:13.419073+00:00",
+  "sources": {
+    "geometry_aware_pilot.py": {
+      "repository_path": "scripts/geometry_aware_pilot.py",
+      "sha256": "c81eb09168efccb565e39ce5589c6446f2c8a28443eab5acefdc4e8eff34f7ed"
+    },
+    "action_fixed_budget.py": {
+      "repository_path": "scripts/action_fixed_budget.py",
+      "sha256": "3b28b590333abdd6253596e80e317085eb4792fa0f4585d6ba10d8e7c1f58439"
+    },
+    "action_representation_study.py": {
+      "repository_path": "scripts/action_representation_study.py",
+      "sha256": "02fc4ce64a2743f9628eab51c0580d3e60c020b3f1713e648636d149572206d7"
+    },
+    "loss_strength_probe.py": {
+      "repository_path": "scripts/loss_strength_probe.py",
+      "sha256": "7004dc02b53232938c4b1bb1a56c0cbefba7c80bb2a8bdfbc70045af17900bea"
+    },
+    "config.json": {
+      "repository_path": "configs/geometry_aware_2026-11-01.json",
+      "sha256": "da0841b0a80dd55192ae3b915c1dbc53dc0dc935088d302f4bcc42d156fab126"
+    },
+    "PROTOCOL.md": {
+      "repository_path": "reports/geometry-aware-2026-11-01/PROTOCOL.md",
+      "sha256": "c821d6cc171e5fa450f0a78a2f7944f90ea908047a6929fc210750e28adafe1c"
+    }
+  },
+  "input_manifest_sha256": "4a43818ac0f62d89542c360e5a82955475f13215c7039f331bc7aac2fba31b0b",
+  "auditor_dependencies": {
+    "scripts/audit_geometry_aware.py": "0fc503283477ee0a72ca2226cde376c03a6cb854cf82b8d8aa5badd10064f392",
+    "scripts/audit_action_representation.py": "90dbe3069cf3fa5283d964e1a501cd305a7afbaf556da5e60ce33a3c310c2c03",
+    "scripts/presentation_detector.py": "70b651a3a752c4320fb693d40742fa24514b5988882df479d9d7fb2e2b717606"
+  },
+  "resource": "one local CPU thread; no new simulation",
+  "budget_seconds": 600,
+  "output": "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01",
+  "end_utc": "2026-11-01T04:08:21Z",
+  "elapsed_fit_seconds": 6.534719944000244,
+  "verification": "independent-verification.json"
+}

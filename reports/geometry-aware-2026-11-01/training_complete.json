@@ -1,0 +1,13 @@
+{
+  "completed_fits": 6,
+  "updates_each": 2000,
+  "elapsed_seconds": 6.337538003921509,
+  "receipt_hashes": {
+    "absolute-11": "e468a200e2ea5b2dba7e30aa73ddc793313e0b80c76c014a97a4cf274269809a",
+    "object_centered-11": "e9b2fa07e5ff47824639ce9a3d8cb9a4a6d03edf7ab6028222f6232faba354a6",
+    "absolute-22": "2ac66474e9977ab293f74d1c9072507876c17d5ece23af140df98530eec607eb",
+    "object_centered-22": "3a897b262f91bc4bbc4eac7c585a694197ff65b28c2b50f752c65f64611cdd52",
+    "absolute-33": "9922c39a64ad6ff414641ce0a431ddc35b4d6e25b0874c0efbf1362274432700",
+    "object_centered-33": "4bfbbe7313b17c565f3b4a2b35d481cf00da50657892a8c6240a83ef7487582d"
+  }
+}
