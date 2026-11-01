@@ -2,6 +2,8 @@
 
 November 1, 2026. Decision and proposed protocol only; no new experiment, training run, or goal was launched. This document interprets the completed studies without changing their endpoints or results.
 
+**Current planning follow-through:** [comparative mechanism study plan](MECHANISM_PLAN.md). It prioritizes reference-method evaluation and explanatory tests, while preserving our custom score as a secondary comparison. The earlier six-cell design below is an optional instrument, not the default next run.
+
 ## Scope clarification from the subsequent discussion
 
 The user clarified that the preferred overarching contribution is **benchmarking relevant existing approaches and explaining the mechanisms behind their differences**. Finding missing combinations of design choices can help, but is not the organizing principle. Removing or adding components is one way of testing an explanation, not the definition of mechanistic research. This is closer to the original proposal's explicit evaluation-study objective. Developing a new method that beats existing systems is not a prerequisite.
