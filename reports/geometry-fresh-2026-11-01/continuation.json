@@ -1,6 +1,6 @@
 {
-  "phase": "running_environment_setup",
-  "updated_utc": "2026-11-01T19:21:27.013518+00:00",
+  "phase": "running_test_throughput_source",
+  "updated_utc": "2026-11-01T19:23:28.555828+00:00",
   "protocol": "configs/geometry_fresh_2026-11-01.json",
   "input_bundle": "runs/geometry-fresh-2026-11-01-inputs",
   "selected_updates": {
@@ -12,7 +12,9 @@
     "15 paired-collector regression tests",
     "Exact archived development prediction parity",
     "Independent coordinate and NumPy head reconstruction on all selected development predictions",
-    "Shell syntax"
+    "Shell syntax",
+    "Cluster portable inference passed, maximum observed logit difference 5.25e-6",
+    "Cluster simulator preflight passed on both allocated engineering IDs"
   ],
   "planned_resources": {
     "cpus": 32,
@@ -22,9 +24,9 @@
   },
   "planned_project": "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
   "planned_output": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
-  "state": "Job started; temporary CPU environment setup is healthy.",
-  "next_action": "Monitor portability checks, simulator preflight and first-source throughput; preserve frozen models and all 128 IDs; independently audit after completion.",
-  "no_new_test_outcomes_collected": true,
+  "state": "Cluster portable inference and exact simulator preflight passed. Fresh test collection has begun with the preassigned throughput source.",
+  "next_action": "Monitor throughput.json and all 128 test-source completions; run the independent audit after completion. Do not edit frozen code or selections.",
+  "no_new_test_outcomes_collected": false,
   "fixed_revision": "f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e",
   "model_bundle_manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049",
   "job_id": 6756021,

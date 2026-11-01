@@ -35,5 +35,6 @@
     "2026-11-01T16:50:00-05:00"
   ],
   "estimate_note": "Initial 1.5\u20132.5 hours after start; refine using measured throughput. Temporary environment setup observed running.",
-  "automation_id": "finish-dml-fresh-geometry-evaluation"
+  "automation_id": "finish-dml-fresh-geometry-evaluation",
+  "startup_verified": "Temporary environment and software tests passed; cluster portable inference and simulator preflight passed; fresh test collection started."
 }
