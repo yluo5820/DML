@@ -1,6 +1,6 @@
 {
-  "phase": "running_parallel_test_collection",
-  "updated_utc": "2026-11-01T20:21:58.773296+00:00",
+  "phase": "completed_awaiting_download_and_independent_audit",
+  "updated_utc": "2026-11-01T20:52:26.039057+00:00",
   "protocol": "configs/geometry_fresh_2026-11-01.json",
   "input_bundle": "runs/geometry-fresh-2026-11-01-inputs",
   "selected_updates": {
@@ -24,8 +24,8 @@
   },
   "planned_project": "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
   "planned_output": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
-  "state": "Healthy parallel collection: 92 of 128 source banks complete, 124 started, 4,245 branch records saved; no worker errors.",
-  "next_action": "Check for full cohort and workflow completion at the next monitor. If complete, download the preserved run and perform the independent audit before reporting outcomes.",
+  "state": "Cluster completed successfully at 15:41:51 Eastern. Shared SSH session expired immediately before download. Results preserved remotely; local audit pending.",
+  "next_action": "Reuse restored shared connection to download the full completed run and Slurm logs, run scripts/audit_geometry_fresh.py, then copy verified results, interpret and sync. Do not repeat the connection request while unchanged.",
   "no_new_test_outcomes_collected": false,
   "fixed_revision": "f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e",
   "model_bundle_manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049",
@@ -41,7 +41,7 @@
   "launch_and_actual_start_notified": true,
   "private_git_backlog_synced": true,
   "automation_id": "finish-dml-fresh-geometry-evaluation",
-  "last_monitor_receipt": "monitor-2026-11-01-1522.json",
+  "last_monitor_receipt": "monitor-2026-11-01-1542.json",
   "collection": {
     "sources_started": 124,
     "sources_complete": 92,
@@ -153,5 +153,37 @@
   },
   "conservative_gate_finish_eastern": "2026-11-01T17:48:29.470835-05:00",
   "estimate_note": "About 99 branch records/minute over the latest 20 minutes. The initial 15:50\u201316:50 results window remains plausible, allowing for remaining source tails, reporting, download and independent verification.",
-  "recent_branch_records_per_minute": 98.92845009099828
+  "recent_branch_records_per_minute": 98.92845009099828,
+  "user_action_required": "Run bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh and reply connected.",
+  "independent_verification": "pending",
+  "git_sync": "Pending restored connection",
+  "completion": {
+    "checked_utc": "2026-11-01T20:41:59.543688+00:00",
+    "job_id": 6756021,
+    "slurm_state": "COMPLETED",
+    "slurm_exit_code": "0:0",
+    "slurm_elapsed": "01:22:00",
+    "start_eastern": "2026-11-01T14:19:51-05:00",
+    "end_eastern": "2026-11-01T15:41:51-05:00",
+    "supervisor_status": "completed",
+    "supervisor_exit_code": 0,
+    "workflow_state": "complete",
+    "workflow_phase": "audited",
+    "execution_attempts": 5138,
+    "reported_source_records_including_preflight": 130,
+    "reported_complete_records_including_preflight": 130,
+    "reported_branch_records": 5120,
+    "worker_errors": [],
+    "evaluation_files": [
+      "RESULTS.md",
+      "results.json",
+      "raw_predictions.json",
+      "comparison.png",
+      "verification.json"
+    ],
+    "independent_verification": "Pending download; no final numerical outcome claim.",
+    "download_attempt": "Shared SSH socket disappeared between the successful status check and rsync; no data downloaded. Explicit ssh control check confirmed socket absent.",
+    "connection_requirement": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh",
+    "recorded_utc": "2026-11-01T20:52:26.039057+00:00"
+  }
 }
