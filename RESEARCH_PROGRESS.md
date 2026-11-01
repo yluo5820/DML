@@ -1,8 +1,8 @@
 # Research progress and current direction
 
-Updated: October 30, 2026, after the user resumed research following the presentation wrap-up. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
+Updated: October 31, 2026, for the authorized fixed-budget full-training diagnostic. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: the action-representation study is complete and independently verified.** Relative coordinates fit the fixed 16-state training targets much more closely under equal updates, but the full development comparison produces only a small action-difference-error reduction and no selection-success increase. Both ensembles achieve 59.375% descriptive selection success versus nominal 62.891%; relative selects full negative-x at all 32 selection states. Capacity, information, physical scales, initial functions and training rules were matched. No old test data or new simulation was used. No experiment is currently running. See the [verified results](reports/action-representation-2026-10-30/RESULTS.md).
+**Current execution status: the fixed-budget full-training study is authorized and entering execution.** Six fits reuse the 128 training banks and the original absolute/relative heads, with equal 2,000-update budgets and no early stopping. Development evaluation follows training; all fixed checkpoints and the final endpoint are retained. The prior representation study remains complete and unchanged. No old test data or new simulation will be used. See the [fixed protocol](reports/action-fixed-budget-2026-10-31/PROTOCOL.md).
 
 ## Current objective
 
@@ -239,3 +239,9 @@ All 12 predeclared fits completed in 5.76 seconds on one local CPU thread, under
 **Decision:** retain relative parameterization as a promising conditioning mechanism, without treating it as a proven policy-improvement method. Do not scale collection or add an optimizer on this evidence alone. Full-training target fit remains weak under the main recipe, so the residual problem cannot yet be called purely generalization. The next narrow proposed check is full-training target fitting with a fixed matched update budget, separating the training/early-stopping interaction from generalization before collecting a fresh frozen test. This follow-up has not been launched. Representation, supervision and candidate search remain separate scientific questions, and no conclusion depends on how the base policy was originally trained.
 
 Operational note: the study and report are committed locally. Private Git synchronization is pending because the shared ICE connection expired (control socket absent); no computation depends on reconnection. Reconnect with the existing `cluster/connect.sh` helper before retrying the private push.
+
+## Fixed-budget full-training study authorized — October 31, 2026
+
+The user approved the next bounded check: the same two information-equivalent action representations, original initial weights and three frozen parents, now each trained on all 128 sources for exactly 2,000 full-batch updates using the prior 16-state fitting recipe. Capacity, objective, physical scales, learning rate, regularization and update counts match across representations. The 32 reused development states are evaluated only after all fits finish, at predetermined checkpoints, with update 2000 as the fixed endpoint. No early checkpoint or individual member is selected.
+
+The aim is to separate inability to fit the full training banks under this recipe from a gap between training and development rankings. This changes several settings relative to the earlier main recipe, so any historical improvement cannot be attributed only to removing early stopping. All six fits and negative outcomes are retained. A local one-thread run has a ten-minute cap; this does not authorize fresh simulation or continuous search. [Protocol](reports/action-fixed-budget-2026-10-31/PROTOCOL.md).
