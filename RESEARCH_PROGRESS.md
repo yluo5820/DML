@@ -2,7 +2,7 @@
 
 Updated: November 1, 2026, after the verified geometry-aware pilot. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: the fresh paired geometry evaluation is prepared for ICE.** Both representations use the same frozen development-based selection rule; it selected updates 250 (absolute) and 100 (object-centered), retaining all three members. The new cohort is 128 source episodes (29000–29127), with five corrections and eight paired futures each. No new model training or test tuning is permitted. See the [protocol and status](reports/geometry-fresh-2026-11-01/README.md).
+**Current execution status: fresh paired geometry job 6756021 is RUNNING on ICE.** It started November 1 at 2:19:51 p.m. Eastern, with 32 CPUs, 64 GiB, no GPU and a four-hour cutoff at 6:19:51 p.m. The initial results estimate is 3:50–4:50 p.m., pending measured throughput. Frozen checkpoints are absolute 250 and object-centered 100, each retaining all three members. The 128 fresh source IDs remain 29000–29127. See the [protocol and launch records](reports/geometry-fresh-2026-11-01/README.md).
 
 ## Current objective
 
@@ -311,3 +311,9 @@ The user approved independent fresh evaluation, with a common frozen checkpoint-
 New allocation: 128 source episodes 29000–29127, engineering preflight 28990–28991, the unchanged five x corrections and eight paired streams. Choices and artifact identities freeze before futures; retain early-completion IDs and all harms. Primary is source-average object-centered minus absolute terminal success with a paired source-cluster interval. Also retain nominal, random expectation, fixed/development-selected constants, privileged split-half and hindsight diagnostics, effect errors, ties and all member behavior. No test retuning or extra variants. [Frozen protocol](reports/geometry-fresh-2026-11-01/README.md).
 
 Portable inference exactly reproduces every prior selected development logit, including single-source online batching within numerical tolerance. ICE access was restored; existing job queue was empty at inspection. Planned allocation is 32 CPU cores, 64 GiB, no GPU and a four-hour cap, using a temporary environment and home outputs. The earlier 224-source run occupies about 514 MiB; more than 2 GiB home quota was available at inspection. Full-cohort throughput and storage gates prevent silent cohort reduction. Launch identity and measured ETA will be recorded separately.
+
+## Fresh geometry launch — November 1, 2026
+
+Job **6756021** was submitted at 2:19:35 p.m. Eastern and started at **2:19:51 p.m.** on `atl1-1-01-002-36-0`. It uses 32 CPUs, 64 GiB, no GPU, and ends by **6:19:51 p.m. Eastern**. Initial expected results are **3:50–4:50 p.m. Eastern**, subject to the platform throughput check. Source is fixed at `f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e` in the isolated `dml-geometry-fresh-2026-11-01` checkout. Temporary environment setup was observed running.
+
+All 12 frozen input-bundle files, policy checkpoint and upstream revision were verified on ICE before submission, with 2.12 GiB home quota free. Five new focused tests, 15 collector regression tests and two independent inference paths passed locally. The existing private Git backlog was synchronized; no unrelated jobs or earlier experiment outputs were changed. [Launch receipt](reports/geometry-fresh-2026-11-01/launch.json).
