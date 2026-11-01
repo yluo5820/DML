@@ -4,7 +4,7 @@ November 1, 2026. Decision and proposed protocol only; no new experiment, traini
 
 ## Scope clarification from the subsequent discussion
 
-The user clarified that the preferred overarching contribution is **benchmarking relevant existing approaches and using controlled experiments to resolve important combinations of design choices that their original evaluations leave unclear**. This is closer to the original proposal's explicit evaluation-study objective. Developing a new method that beats existing systems is not a prerequisite.
+The user clarified that the preferred overarching contribution is **benchmarking relevant existing approaches and explaining the mechanisms behind their differences**. Finding missing combinations of design choices can help, but is not the organizing principle. Removing or adding components is one way of testing an explanation, not the definition of mechanistic research. This is closer to the original proposal's explicit evaluation-study objective. Developing a new method that beats existing systems is not a prerequisite.
 
 This clarification broadens the recommendation below. The supervision-by-conditioning factorial remains a useful candidate sub-study; it should not become the project's entire identity or be launched automatically before mapping the closest reference methods. Its proposed fresh-test endpoint remains provisional until that protocol is explicitly approved and frozen. No completed experiment or endpoint changes.
 
@@ -13,7 +13,7 @@ The umbrella question is: **which design choices make failure-related informatio
 ### Two complementary comparisons
 
 1. **Reference-method evaluation.** Select a small number of relevant, feasible published approaches. Verify available implementations against their documented behavior in supported settings, then record every change needed for a common evaluation interface. Preserve their essential training targets, inputs, and use of the score. Do not equalize architectures by silently removing a method's defining component, or call a loss-only adaptation a full reproduction.
-2. **Matched component experiments.** Within a common backbone and resource setting, vary the specific data, objective, input conditioning, or intervention rule whose effect is in question. These controls explain differences; they are not substitutes for checking a reference method's intended behavior.
+2. **Mechanistic investigation.** Establish a reproducible behavior, formulate competing explanations, derive predictions that distinguish them, and choose the appropriate evidence. This may involve conditional analysis, score/outcome response curves, training dynamics, controlled interventions, analytical reasoning, or matched component experiments. An ablation identifies dependence on a component under its intervention; by itself it need not explain how that dependence arises or which consequence of removal matters.
 
 A complete policy-training system and a fixed-policy runtime score do not share the same endpoint automatically. Compare compatible scoring components under the fixed-continuation protocol, labeling adaptations, and keep full policy-improvement results separate if later reproduced. Similarly, evaluate action-independent monitors at alarm decisions with a specified response; their inability to rank pending actions is not a failure of their original intended function.
 
@@ -30,7 +30,19 @@ The natural-detector report explicitly states that Foresight and FIERCE were con
 
 ### Next planning deliverable
 
-Before additional training, make a **paper-to-design-choice matrix** recording: score inputs; training data and labels; auxiliary/ranking objectives; representation; how the score changes behavior; evaluation endpoint; implementation availability/fidelity; and the paper's actual ablations. Mark a comparison as absent only after checking those ablations. Choose one or two reference families and a few high-value missing controls, rather than an exhaustive Cartesian product.
+Before additional training, make a **mechanism-and-evidence map**, supported by a paper-to-design-choice inventory. For each robust reported or observed difference, record competing explanations, their distinct predictions, available evidence, the smallest discriminating analysis/intervention, and a condition under which the explanation should fail. The supporting paper inventory records score inputs, data/labels, objectives, representation, behavioral use, endpoints, implementation fidelity, and existing controls. An empty design-space cell is not itself a reason to run an experiment.
+
+Illustrative hypotheses, not established explanations:
+
+| Candidate explanation | Distinguishing prediction | Suitable evidence beyond adding/removing modules |
+|---|---|---|
+| A score mostly recognizes between-state difficulty rather than within-state action effects | Strong aggregate discrimination can coexist with weak ordering of alternative actions at the same state | Analyze between-state versus within-state score/outcome variation and conditional ranking on matched branches. Centering scores is diagnostic and does not change their within-state ranking. |
+| Coordinate-dependent learning dynamics drive the representation difference | Function-equivalent initial models diverge during fitting in ways related to input scaling/correlation and action-sensitive updates | Track predictions and gradients in a common executable-action coordinate system, then test a specified conditioning/optimizer intervention. Correlated gradient statistics alone do not establish the explanation. |
+| More search increasingly exploits score errors | Predicted improvement grows with search while independently measured utility stalls or falls; error concentrates around selected actions | Compare predicted and measured local response curves and selection error across fixed budgets, separating lack of executable headroom, score error, and failure to maximize the score. Use independent continuation estimates for outcome-based selection diagnostics. |
+
+The existing five-action/eight-future banks permit coarse response and noise analyses. The continuous pilot's 1,001-point sweep contains predictions, not 1,001 measured action outcomes. A dense empirical response surface would require separately authorized collection. Finite-future uncertainty and privileged snapshot information must remain explicit.
+
+The test of an explanation is whether it correctly anticipates behavior under a new condition or targeted intervention, including when the effect should disappear or reverse. The proposed six-cell factorial is one possible instrument if it discriminates the chosen hypotheses; it is not the default next execution. A benchmark difference or a module's ablation effect alone is not a complete mechanism.
 
 For example, a predictive-supervision comparison must hold temporal context constant; a ranking-loss comparison must hold branch data constant; a geometry comparison needs an information-preserving conditioning control; and an adaptive-search comparison needs an equal-query nonadaptive control. We already have parts of this program. These examples are experiment rationales, not a claim that all corresponding combinations are absent from the literature.
 
