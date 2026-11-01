@@ -2,9 +2,43 @@
 
 November 1, 2026. Decision and proposed protocol only; no new experiment, training run, or goal was launched. This document interprets the completed studies without changing their endpoints or results.
 
+## Scope clarification from the subsequent discussion
+
+The user clarified that the preferred overarching contribution is **benchmarking relevant existing approaches and using controlled experiments to resolve important combinations of design choices that their original evaluations leave unclear**. This is closer to the original proposal's explicit evaluation-study objective. Developing a new method that beats existing systems is not a prerequisite.
+
+This clarification broadens the recommendation below. The supervision-by-conditioning factorial remains a useful candidate sub-study; it should not become the project's entire identity or be launched automatically before mapping the closest reference methods. Its proposed fresh-test endpoint remains provisional until that protocol is explicitly approved and frozen. No completed experiment or endpoint changes.
+
+The umbrella question is: **which design choices make failure-related information useful for intervention, and under which evaluation conditions do their benefits hold?** The possible contribution is a controlled answer, including interactions or limitations that whole-method comparisons do not isolate. An untested combination alone is not a scientific contribution; each added cell must distinguish plausible explanations or test a consequential generalization claim.
+
+### Two complementary comparisons
+
+1. **Reference-method evaluation.** Select a small number of relevant, feasible published approaches. Verify available implementations against their documented behavior in supported settings, then record every change needed for a common evaluation interface. Preserve their essential training targets, inputs, and use of the score. Do not equalize architectures by silently removing a method's defining component, or call a loss-only adaptation a full reproduction.
+2. **Matched component experiments.** Within a common backbone and resource setting, vary the specific data, objective, input conditioning, or intervention rule whose effect is in question. These controls explain differences; they are not substitutes for checking a reference method's intended behavior.
+
+A complete policy-training system and a fixed-policy runtime score do not share the same endpoint automatically. Compare compatible scoring components under the fixed-continuation protocol, labeling adaptations, and keep full policy-improvement results separate if later reproduced. Similarly, evaluate action-independent monitors at alarm decisions with a specified response; their inability to rank pending actions is not a failure of their original intended function.
+
+### Coverage today
+
+| Layer | Existing evidence | What remains |
+|---|---|---|
+| Evaluation infrastructure | Audited state restoration, matched continuations, executable correction families, source-level intervals, and frozen test choices | Broader tasks/policies and a stable comparison specification |
+| Literature-based scoring components | Released FAIL-Detect RND/logpZO networks adapted to local inputs; numerically checked Diff-DAgger loss adaptation | Fidelity records and compatible reference implementations for the closest learned approaches |
+| Matched controls | Predictive versus temporal supervision; branch BCE versus paired effect loss; representation and fitting controls; grid/uniform/CEM search | A literature-linked matrix distinguishing tested, untested, incompatible, and confounded combinations |
+| Generality | Fresh-source checks within Panda Can and the current policy/correction setting | Training-dataset replication and targeted transfer tests |
+
+The natural-detector report explicitly states that Foresight and FIERCE were conceptual references rather than reproduced systems. As checked on November 1, the [linked FIERCE repository](https://github.com/ar-mine/FIERCE) still contains only a preparation README. A paper-based implementation is possible but must be identified as such and audited; it is not an available official code baseline. This is an implementation-feasibility constraint, not evidence against the paper.
+
+### Next planning deliverable
+
+Before additional training, make a **paper-to-design-choice matrix** recording: score inputs; training data and labels; auxiliary/ranking objectives; representation; how the score changes behavior; evaluation endpoint; implementation availability/fidelity; and the paper's actual ablations. Mark a comparison as absent only after checking those ablations. Choose one or two reference families and a few high-value missing controls, rather than an exhaustive Cartesian product.
+
+For example, a predictive-supervision comparison must hold temporal context constant; a ranking-loss comparison must hold branch data constant; a geometry comparison needs an information-preserving conditioning control; and an adaptive-search comparison needs an equal-query nonadaptive control. We already have parts of this program. These examples are experiment rationales, not a claim that all corresponding combinations are absent from the literature.
+
+A common evaluation should retain three distinct outcomes: natural failure prediction, within-state action-effect/ranking accuracy where the method accepts actions, and actual intervention utility under a specified rule. Differences in data access, model capacity, and inference cost belong in the report. Selected matched controls can isolate their effects; a method leaderboard alone cannot.
+
 ## Decision
 
-**Make the contribution a controlled empirical study of when intervention supervision produces useful action effects at unseen robot states.** The immediate scientific distinction is between supervision and input conditioning. Study data allocation only after establishing that distinction. A new detector, paired loss, relative coordinate system, or CEM implementation is not the contribution.
+**Within the comparative program above, study when intervention supervision produces useful action effects at unseen robot states.** A promising component question is supervision versus input conditioning. Its priority should follow the reference-method and design-choice map. A new detector, paired loss, relative coordinate system, or CEM implementation is not required as the contribution.
 
 Working title: **When Does Counterfactual Supervision Improve Robot Actions?**
 
