@@ -1,8 +1,8 @@
 # Research progress and current direction
 
-Updated: October 31, 2026, after the label-reliability and state-coverage diagnostic. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
+Updated: November 1, 2026, for the authorized geometry-aware pilot. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
-**Current execution status: the label-reliability and state-coverage diagnostic is complete and independently verified.** Existing intervention labels have repeatable signal across continuation halves. Development states are broadly comparable in distance to training states under the nine fixed views, but local action-effect transfer is weak. No models changed, no old test outcomes were loaded and no new simulation was run. The next proposed mechanism check is a matched test of explicit state–action geometry; it has not been launched. See the [verified report](reports/label-coverage-2026-10-31/RESULTS.md).
+**Current execution status: the geometry-aware pilot is authorized and entering execution.** Existing data only; six matched heads compare direct absolute positions with object-centered gripper/plan translations. Both receive the same state information, 11,841 parameters, equivalent initial functions and exactly 2,000 updates. Development outcomes are evaluated after fitting at fixed checkpoints; no test outcomes or new simulation are used. See the [frozen protocol](reports/geometry-aware-2026-11-01/PROTOCOL.md).
 
 ## Current objective
 
@@ -281,3 +281,9 @@ Tie-aware opposite-half pair concordance is **74.35% / 73.15%** (training/develo
 **Decision:** prioritize a matched existing-data test of task-relevant state–action geometry (for example, gripper-to-object and planned-action-to-object relationships from available observations), with an information/capacity-matched control and a frozen evaluation rule. This is a proposed mechanism, not a proven solution. The present results give less reason to spend the next budget solely on more futures at the same states; additional distinct states may still be necessary. Learning success at a restored snapshot and predicting the effect from the score-visible history remain separate requirements. Do not launch a broader search or claim general policy improvement from these diagnostics. No follow-up has been launched.
 
 Operational note: this diagnostic and its report are saved locally. Private Git synchronization remains pending renewal of the shared ICE connection.
+
+## Geometry-aware pilot authorized — November 1, 2026
+
+The user approved a geometry-aware existing-data pilot with matched capacity and training. Both new heads retain the same frozen history context and receive direct current object/gripper positions, nominal chunk positions and candidate residuals. The control uses absolute positions; the geometry arm expresses gripper and nominal plan relative to the object, retaining the object world anchor. An invertible first-layer basis change preserves initial predictions and the function class; any within-pilot difference reflects parameterization under the fixed optimizer, not extra information or expressivity.
+
+Each arm has 11,841 trainable parameters and the same 2,000-update full-batch recipe across three seeds. This is 384 more parameters than the historical context-only head because both controls receive six direct position coordinates; historical comparisons cannot isolate geometry. The observations already include relative pose information, so this is not a new sensor. Geometry concerns object-centered translations in world axes, with no claimed whole-score translation/rotation invariance. All nine fixed checkpoints and the final endpoint will be retained. Synthetic checks validate information recovery, relative-block translation behavior, matched initial functions/gradients and physical observation extraction. Recorded gripper-frame geometry agrees within 1.8e-8 m on training and 1.1e-8 m on development. [Protocol](reports/geometry-aware-2026-11-01/PROTOCOL.md).

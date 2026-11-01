@@ -1,0 +1,21 @@
+{
+  "schema": "dml-object-centered-geometry-v1",
+  "seeds": [11, 22, 33],
+  "representations": ["absolute", "object_centered"],
+  "head_width": 64,
+  "head_seed_offset": 50000,
+  "input_dim": 118,
+  "parameters": 11841,
+  "train_sources": 128,
+  "selection_sources": 32,
+  "physical_scale_m": 0.01,
+  "updates": 2000,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "gradient_clip": 5.0,
+  "difference_weight": 1.0,
+  "record_updates": [0, 1, 10, 50, 100, 250, 500, 1000, 2000],
+  "endpoint": "fixed update 2000, no model selection",
+  "primary": "object_centered minus absolute ensemble development action-difference MSE at update 2000",
+  "resource": {"cpu_threads": 1, "seconds_limit": 600}
+}
