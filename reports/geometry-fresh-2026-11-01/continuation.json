@@ -1,6 +1,6 @@
 {
-  "phase": "running_test_throughput_source",
-  "updated_utc": "2026-11-01T19:23:28.555828+00:00",
+  "phase": "running_parallel_test_collection",
+  "updated_utc": "2026-11-01T19:41:59.133852+00:00",
   "protocol": "configs/geometry_fresh_2026-11-01.json",
   "input_bundle": "runs/geometry-fresh-2026-11-01-inputs",
   "selected_updates": {
@@ -24,8 +24,8 @@
   },
   "planned_project": "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
   "planned_output": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
-  "state": "Cluster portable inference and exact simulator preflight passed. Fresh test collection has begun with the preassigned throughput source.",
-  "next_action": "Monitor throughput.json and all 128 test-source completions; run the independent audit after completion. Do not edit frozen code or selections.",
+  "state": "Measured throughput gate passed; 32 workers collecting the unchanged cohort, with no worker errors.",
+  "next_action": "Monitor completion of the first parallel wave and refine ETA from sustained throughput. Do not inspect partial scientific outcomes or alter the frozen protocol.",
   "no_new_test_outcomes_collected": false,
   "fixed_revision": "f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e",
   "model_bundle_manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049",
@@ -40,5 +40,26 @@
   ],
   "launch_and_actual_start_notified": true,
   "private_git_backlog_synced": true,
-  "automation_id": "finish-dml-fresh-geometry-evaluation"
+  "automation_id": "finish-dml-fresh-geometry-evaluation",
+  "last_monitor_receipt": "monitor-2026-11-01-1442.json",
+  "collection": {
+    "sources_started": 33,
+    "sources_complete": 1,
+    "branch_records": 231,
+    "complete_ids": [
+      29000
+    ]
+  },
+  "throughput": {
+    "mean_branch_seconds": 23.850953562674114,
+    "measured": true,
+    "workers": 32,
+    "conservative_remaining_seconds": 11284.480752657128,
+    "remaining_budget_seconds": 13052.467284440994,
+    "fits_budget": true,
+    "created_unix": 1793562024.990082,
+    "early_success_benchmark_fallback_seconds": 15
+  },
+  "conservative_gate_finish_eastern": "2026-11-01T17:48:29.470835-05:00",
+  "estimate_note": "The first-source gate projects a conservative finish around 17:48 Eastern, including its 2.5x allowance and verification reserve. This is a safety projection rather than a stable ETA; the first parallel wave has only just begun. Earlier 15:50\u201316:50 estimate remains provisional."
 }

@@ -1,0 +1,165 @@
+{
+  "checked_utc": "2026-11-01T19:41:59.133852+00:00",
+  "squeue": {
+    "stdout": "             JOBID      STATE       TIME   CPUS NODELIST(REASON)\n           6756021    RUNNING      22:08     32 atl1-1-01-002-36-0\n",
+    "stderr": "",
+    "exit_code": 0
+  },
+  "sacct": {
+    "stdout": "JobID|State|ExitCode|Elapsed|Start|End\n6756021|RUNNING|0:0|00:22:08|2026-11-01T14:19:51|Unknown\n6756021.batch|RUNNING|0:0|00:22:08|2026-11-01T14:19:51|Unknown\n6756021.extern|RUNNING|0:0|00:22:08|2026-11-01T14:19:51|Unknown\n",
+    "stderr": "",
+    "exit_code": 0
+  },
+  "supervisor_status.json": {
+    "status": "running",
+    "command": [
+      "/tmp/dml-geometry-6756021.pMmKWE/venv/bin/python",
+      "scripts/run_geometry_fresh.py",
+      "--protocol",
+      "configs/geometry_fresh_2026-11-01.json",
+      "--output",
+      "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
+      "--workers",
+      "32",
+      "--budget-seconds",
+      "14212"
+    ],
+    "cwd": "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
+    "start_utc": "2026-11-01T19:21:03Z",
+    "deadline_utc": "2026-11-01T23:17:55Z",
+    "end_utc": null,
+    "budget_seconds": 14212,
+    "supervisor_pid": 2860113,
+    "child_pid": 2860114,
+    "child_pgid": 2860114,
+    "exit_code": null,
+    "stop_reason": null,
+    "log": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01/workflow.log",
+    "caffeinate_pid": null,
+    "updated_utc": "2026-11-01T19:41:34Z",
+    "elapsed_seconds": 1230.9684510231018,
+    "monotonic_elapsed_seconds": 1230.9684450938366
+  },
+  "workflow_status.json": {
+    "state": "running",
+    "phase": "test",
+    "updated_unix": 1793562024.9922645,
+    "deadline_unix": 1793575077.4573653,
+    "workers": 32
+  },
+  "throughput.json": {
+    "mean_branch_seconds": 23.850953562674114,
+    "measured": true,
+    "workers": 32,
+    "conservative_remaining_seconds": 11284.480752657128,
+    "remaining_budget_seconds": 13052.467284440994,
+    "fits_budget": true,
+    "created_unix": 1793562024.990082,
+    "early_success_benchmark_fallback_seconds": 15
+  },
+  "collection": {
+    "sources_started": 33,
+    "sources_complete": 1,
+    "branch_records": 231,
+    "complete_ids": [
+      29000
+    ]
+  },
+  "source_status": {
+    "episode-29004": {
+      "phase": "collecting",
+      "completed_stream": 101,
+      "updated_unix": 1793562118.824648
+    },
+    "episode-29006": {
+      "phase": "collecting",
+      "completed_stream": 101,
+      "updated_unix": 1793562104.6097603
+    },
+    "episode-29007": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562071.6047752
+    },
+    "episode-29008": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562099.7356408
+    },
+    "episode-29009": {
+      "phase": "collecting",
+      "completed_stream": 101,
+      "updated_unix": 1793562109.9190745
+    },
+    "episode-29010": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562072.2727418
+    },
+    "episode-29015": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562079.2111285
+    },
+    "episode-29017": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562072.476651
+    },
+    "episode-29021": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562096.571083
+    },
+    "episode-29022": {
+      "phase": "collecting",
+      "completed_stream": 102,
+      "updated_unix": 1793562113.7724059
+    },
+    "episode-29025": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562096.0857778
+    },
+    "episode-29026": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562075.8980992
+    },
+    "episode-29029": {
+      "phase": "collecting",
+      "completed_stream": 101,
+      "updated_unix": 1793562108.5213618
+    },
+    "episode-29031": {
+      "phase": "collecting",
+      "completed_stream": 101,
+      "updated_unix": 1793562108.304966
+    },
+    "episode-29032": {
+      "phase": "collecting",
+      "completed_stream": 100,
+      "updated_unix": 1793562099.2480576
+    }
+  },
+  "logs": {
+    "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01/runs/slurm/geometry-fresh-6756021.out": [
+      "  Created wheel for dml-pilot: filename=dml_pilot-0.1.0-0.editable-py3-none-any.whl size=1559 sha256=36e0d44d8be91dc697d798e64a35a31ebc12c034e3560186038e6c232ec09420",
+      "  Stored in directory: /tmp/dml-geometry-6756021.pMmKWE/tmp/pip-ephem-wheel-cache-gq1zkw7o/wheels/df/96/45/e85de919a1e248bf80ea4f32acbce00a613951bfed439a52ab",
+      "Successfully built dml-pilot",
+      "Installing collected packages: dml-pilot",
+      "Successfully installed dml-pilot-0.1.0",
+      "No broken requirements found."
+    ],
+    "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01/runs/slurm/geometry-fresh-6756021.err": [
+      "",
+      "[notice] A new release of pip is available: 25.0.1 -> 26.2.2",
+      "[notice] To update, run: pip install --upgrade pip",
+      "[robosuite WARNING] No private macro file found! (macros.py:53)",
+      "[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)",
+      "[robosuite WARNING] To setup, run: python /tmp/dml-geometry-6756021.pMmKWE/venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)"
+    ],
+    "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01/workflow.log": []
+  },
+  "worker_errors": []
+}
