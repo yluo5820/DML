@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049",
+  "maximum_errors": {
+    "absolute-11": 4.76837158203125e-06,
+    "absolute-22": 5.245208740234375e-06,
+    "absolute-33": 2.4437904357910156e-06,
+    "object_centered-11": 1.1920928955078125e-06,
+    "object_centered-22": 1.430511474609375e-06,
+    "object_centered-33": 1.6689300537109375e-06
+  },
+  "selected_updates": {
+    "absolute": 250,
+    "object_centered": 100
+  },
+  "test_seen": false
+}

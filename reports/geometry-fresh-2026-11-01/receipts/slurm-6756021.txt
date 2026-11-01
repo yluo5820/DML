@@ -1,0 +1,30 @@
+JobId=6756021 JobName=dml-geometry-fresh
+   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A
+   Priority=583333 Nice=0 Account=coc QOS=coc-ice
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:05 TimeLimit=04:00:00 TimeMin=N/A
+   SubmitTime=2026-11-01T14:19:35 EligibleTime=2026-11-01T14:19:35
+   AccrueTime=2026-11-01T14:19:35
+   StartTime=2026-11-01T14:19:51 EndTime=2026-11-01T18:19:51 Deadline=N/A
+   PreemptEligibleTime=2026-11-01T14:49:51 PreemptTime=None
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-01T14:19:51 Scheduler=Backfill
+   Partition=ice-cpu AllocNode:Sid=login-ice-gnr-2.pace.gatech.edu:3249261
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=atl1-1-01-002-36-0
+   BatchHost=atl1-1-01-002-36-0
+   NumNodes=1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=32,mem=64G,node=1,billing=32
+   AllocTRES=cpu=32,mem=64G,node=1,billing=32
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=32 MinMemoryNode=64G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01/cluster/geometry_fresh.sbatch
+   SubmitLine=sbatch --parsable --chdir /storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01 --export ALL,DML_PROJECT=/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01,DML_RESULTS=/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01,DML_REVISION=f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e /storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01/cluster/geometry_fresh.sbatch
+   WorkDir=/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01
+   StdErr=/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01/runs/slurm/geometry-fresh-6756021.err
+   StdIn=/dev/null
+   StdOut=/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01/runs/slurm/geometry-fresh-6756021.out
+   TresPerTask=cpu=32
+

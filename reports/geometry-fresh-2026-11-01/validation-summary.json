@@ -1,0 +1,12 @@
+{
+  "independent_audit_attempt_003": "passed",
+  "supplementary_member_and_zero_effect_checks": "passed",
+  "software_checks": {
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=src:scripts .venv/bin/python -m unittest discover -s tests -p test_geometry_fresh.py -v",
+    "passed": 5,
+    "failed": 0
+  },
+  "initial_test_runner_attempt": "pytest was unavailable; the project unittest suite was run successfully instead",
+  "figure_visual_check": "comparison.png inspected; labels, intervals and axes legible",
+  "git_diff_check": "passed"
+}

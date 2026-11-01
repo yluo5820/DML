@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "created_utc": "2026-11-01T20:59:56.302382+00:00",
+  "zero_effect_mse": 0.10076904296875,
+  "members": {
+    "absolute_11": {
+      "mse": 0.10485650754673538,
+      "concordance": 0.5910931039082299,
+      "success_interval_95": [
+        0.5673583984375,
+        0.6884765625
+      ],
+      "informative_sources": 119,
+      "unequal_pairs": 878,
+      "score_ties": 0
+    },
+    "absolute_22": {
+      "mse": 0.10574365963027639,
+      "concordance": 0.6003568093904227,
+      "success_interval_95": [
+        0.55859375,
+        0.685546875
+      ],
+      "informative_sources": 119,
+      "unequal_pairs": 878,
+      "score_ties": 0
+    },
+    "absolute_33": {
+      "mse": 0.11178545374091181,
+      "concordance": 0.569861277844471,
+      "success_interval_95": [
+        0.5283203125,
+        0.6611328125
+      ],
+      "informative_sources": 119,
+      "unequal_pairs": 878,
+      "score_ties": 0
+    },
+    "object_centered_11": {
+      "mse": 0.08750060550068257,
+      "concordance": 0.700563558756836,
+      "success_interval_95": [
+        0.6181640625,
+        0.732421875
+      ],
+      "informative_sources": 119,
+      "unequal_pairs": 878,
+      "score_ties": 0
+    },
+    "object_centered_22": {
+      "mse": 0.0854976948436584,
+      "concordance": 0.7251233826864079,
+      "success_interval_95": [
+        0.6201171875,
+        0.7373291015624996
+      ],
+      "informative_sources": 119,
+      "unequal_pairs": 878,
+      "score_ties": 0
+    },
+    "object_centered_33": {
+      "mse": 0.08731960171751746,
+      "concordance": 0.7068060557556356,
+      "success_interval_95": [
+        0.599609375,
+        0.7158447265624996
+      ],
+      "informative_sources": 119,
+      "unequal_pairs": 878,
+      "score_ties": 0
+    }
+  },
+  "source_comparisons": {
+    "object_centered_minus_absolute": {
+      "improved_sources": 32,
+      "worsened_sources": 12,
+      "tied_sources": 84
+    },
+    "object_centered_minus_nominal": {
+      "improved_sources": 57,
+      "worsened_sources": 28,
+      "tied_sources": 43
+    }
+  }
+}

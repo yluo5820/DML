@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "command": [
+    "/tmp/dml-geometry-6756021.pMmKWE/venv/bin/python",
+    "scripts/run_geometry_fresh.py",
+    "--protocol",
+    "configs/geometry_fresh_2026-11-01.json",
+    "--output",
+    "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
+    "--workers",
+    "32",
+    "--budget-seconds",
+    "14212"
+  ],
+  "cwd": "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
+  "start_utc": "2026-11-01T19:21:03Z",
+  "deadline_utc": "2026-11-01T23:17:55Z",
+  "end_utc": "2026-11-01T20:41:50Z",
+  "budget_seconds": 14212.0,
+  "supervisor_pid": 2860113,
+  "child_pid": 2860114,
+  "child_pgid": 2860114,
+  "exit_code": 0,
+  "stop_reason": "child_exited",
+  "log": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01/workflow.log",
+  "caffeinate_pid": null,
+  "updated_utc": "2026-11-01T20:41:50Z",
+  "elapsed_seconds": 4847.297865629196,
+  "monotonic_elapsed_seconds": 4847.297860240098,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 0
+}

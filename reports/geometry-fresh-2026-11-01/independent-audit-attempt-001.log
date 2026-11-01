@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/scripts/audit_geometry_fresh.py", line 189, in <module>
+    main(args.run.resolve(),args.report.resolve())
+  File "/Users/yluo/Downloads/Projects/DML/scripts/audit_geometry_fresh.py", line 134, in main
+    p=Path(path);relative=p.relative_to(remote_project)
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/pathlib.py", line 818, in relative_to
+    raise ValueError("{!r} is not in the subpath of {!r}"
+ValueError: '/storage/ice1/9/8/yluo432/dml-pilot/artifacts/checkpoints/can_ph_diffusion_transformer.ckpt' is not in the subpath of '/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01' OR one path is relative and the other is absolute.
