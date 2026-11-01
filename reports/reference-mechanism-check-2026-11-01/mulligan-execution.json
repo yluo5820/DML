@@ -1,0 +1,24 @@
+{
+  "source_url": "https://github.com/ankile/mulligan",
+  "revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "-m",
+    "mulligan.release.verify_results",
+    "--cache-dir",
+    "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/hub-cache",
+    "--out",
+    "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/official-verification.json"
+  ],
+  "level": "recount released records; no new simulation or training",
+  "start_unix": 1793573982.062884,
+  "timeout_seconds": 1200,
+  "files": {
+    "release/revisions.json": "51fe5cb680f54beda485f793be926b1e562cccaddc763caa7b343734a156dce4",
+    "release/paper-results.json": "5a460c37f8efc168904ec7c464120bd31febefe156ff753d442584300281548e",
+    "mulligan/release/verify_results.py": "e493a6fbe40945e01dcd2fa9c5666a9b1ffcefaebb470a508148c26f73386f12"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 128.58984398841858,
+  "complete": true
+}

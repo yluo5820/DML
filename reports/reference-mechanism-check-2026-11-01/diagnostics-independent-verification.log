@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "original_input_hashes_checked": 51,
+  "diagnostics_sha256": "f083bdd6f09474820837f1031147d83902077524a77a42726b27813015545d5e",
+  "script_sha256": "6fa1fad2f8df6607859ab4f02f85e25014cdd5a74f7fe907f33a859346e792d3",
+  "geometry_checks": {
+    "absolute": {
+      "brute_pair_auc": 0.6021134602250794,
+      "concordance": {
+        "mean": 0.6001200480192077,
+        "interval_95": [
+          0.5359134487128184,
+          0.6626000400160061
+        ],
+        "sources": 119
+      },
+      "effect_mse": {
+        "mean": 0.100925524555339,
+        "interval_95": [
+          0.08218354249696637,
+          0.12108326569046259
+        ],
+        "sources": 128
+      },
+      "success": 0.6142578125
+    },
+    "object_centered": {
+      "brute_pair_auc": 0.700668606665281,
+      "concordance": {
+        "mean": 0.7195878351340534,
+        "interval_95": [
+          0.665404745231426,
+          0.7720729958650128
+        ],
+        "sources": 119
+      },
+      "effect_mse": {
+        "mean": 0.08592199190276126,
+        "interval_95": [
+          0.06985957805733504,
+          0.10359050914882385
+        ],
+        "sources": 128
+      },
+      "success": 0.671875
+    }
+  },
+  "continuous_checks": {
+    "cem37-minus-grid5": {
+      "mean": 0.0234375,
+      "interval_95": [
+        -0.01171875,
+        0.06640625
+      ],
+      "sources": 64
+    },
+    "uniform37-minus-grid5": {
+      "mean": 0.021484375,
+      "interval_95": [
+        -0.0078125,
+        0.05859375
+      ],
+      "sources": 64
+    },
+    "cem37-minus-uniform37": {
+      "mean": 0.001953125,
+      "interval_95": [
+        -0.01953125,
+        0.021484375
+      ],
+      "sources": 64
+    }
+  },
+  "paired_concordance_geometry_minus_absolute_exploratory": {
+    "mean": 0.11946778711484594,
+    "interval_95": [
+      0.06319452781112446,
+      0.17832916499933307
+    ],
+    "sources": 119
+  },
+  "cross_half_selector_minus_geometry_exploratory": {
+    "mean": 0.028097098214285715,
+    "interval_95": [
+      -0.01024204799107143,
+      0.06903180803571424
+    ],
+    "sources": 128
+  },
+  "notes": "Extra contrasts are descriptive, after initial diagnostics. Cross-half selector uses privileged outcomes and is not a deployable method or an upper bound. Bootstrap unit is source."
+}
