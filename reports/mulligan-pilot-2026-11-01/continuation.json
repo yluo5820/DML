@@ -1,6 +1,6 @@
 {
   "phase": "submitted_pending_priority",
-  "updated_utc": "2026-11-02T02:46:10.344205+00:00",
+  "updated_utc": "2026-11-02T04:33:54.319334+00:00",
   "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
   "scientific_collection_started": false,
   "job_id": 6768594,
@@ -44,5 +44,14 @@
     "conservative_scenario_hours": 64.8719860479931,
     "decision": "Keep approved cluster job; do not start scientific cohort locally. No method/protocol/backend changes to fixed run.",
     "scientific_collection_started": false
+  },
+  "access_status": {
+    "state": "awaiting_shared_connection",
+    "first_detected_utc": "2026-11-02T04:33:54.319334+00:00",
+    "reconnect_request_notified": true,
+    "requirement": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh",
+    "last_verified_job_state": "PENDING/Priority at 2026-11-02T03:49:20.868080+00:00",
+    "interpretation": "Both control socket files are absent. This is lost monitoring access, not evidence of job failure. Keep monitor active and do not repeat the same unresolved reconnect request.",
+    "remote_documentation_sync": "pending reconnection"
   }
 }
