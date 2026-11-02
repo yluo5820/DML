@@ -1,0 +1,12 @@
+2026-11-01T19:27:37-05:00
+Disk quotas for usr yluo432 (uid 3184198):
+      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace
+   /storage/ice1 310518420  314572800 314572800       -  974365  1000000 1000000       -
+Disk quotas for user yluo432 (uid 3184198): 
+     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace
+172.27.5.33:/ice/ice_home/5/1/wsun377 28851288  31457280 31457280       0  332772  4294967295 4294967295       0
+Python 3.11.7
+Python 3.11.7
+             JOBID      STATE                             NAME
+           6745493    PENDING                   pgm-e6-compare
+           6745492    RUNNING           pgm-e6-test-spatialevo
