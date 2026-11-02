@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "full_horizon": false,
+  "device": "cpu",
+  "lanes": 1,
+  "sources": [
+    {
+      "source": 30990,
+      "native_prediction_max_error": {
+        "normalized_actions": 0.0,
+        "min_q": 0.0
+      },
+      "exact_replay_and_order": true,
+      "timings": [
+        {
+          "elapsed": 58.149804042011965,
+          "inference_seconds": 58.05634308300796,
+          "physics_seconds": 0.09339962599915452,
+          "queries": 3
+        },
+        {
+          "elapsed": 75.73428304199479,
+          "inference_seconds": 75.61638162503368,
+          "physics_seconds": 0.11783475000993349,
+          "queries": 3
+        }
+      ],
+      "recorded_steps": 48,
+      "recorded_array_bytes": 7632,
+      "retained_bytes_per_step": 159.0
+    }
+  ],
+  "elapsed_seconds": 1251.1884241104126,
+  "scientific_collection_started": false,
+  "comparison_contract": "Exact commands, causal policy inputs, integration traces and outcome replay within fixed device/batch layout."
+}

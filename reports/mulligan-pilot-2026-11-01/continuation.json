@@ -1,0 +1,25 @@
+{
+  "phase": "local_checks_passed_preparing_submission",
+  "updated_utc": "2026-11-02T00:42:49.634905+00:00",
+  "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
+  "scientific_collection_started": false,
+  "job_id": null,
+  "home_free_bytes": 2668535808,
+  "ice_storage_free_bytes": 4151685120,
+  "storage_note": "Requested cleanup complete: only pip download cache and Conda compressed archives removed. Research artifacts and installed environments retained. User quota verified: project 3.87 GiB, home 2.49 GiB. All remaining pilot preflight gates still apply.",
+  "local_short_replay": "runs/mulligan-pilot-2026-11-01-preflight/local-replay-001/verification.json",
+  "remaining_checks": [
+    "Full-horizon CUDA/16-lane replay and native parity on allocated node",
+    "Measured full-cohort time and storage gate",
+    "Independent full-data audit after collection"
+  ],
+  "storage_cleanup_report": "reports/storage-review-2026-11-01/SUMMARY.md",
+  "cache_bytes_reclaimed": 4168359936,
+  "local_checks": {
+    "software_checks": 11,
+    "current_live_restore": true,
+    "batch_order_native_max_error": 0.0,
+    "numpy_critic_max_absolute_error": 2.595089080292823e-07,
+    "supervisor_checks": 6
+  }
+}
