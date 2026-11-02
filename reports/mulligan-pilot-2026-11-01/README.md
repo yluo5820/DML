@@ -50,3 +50,7 @@ No automatic scientific follow-up is authorized under the pilot monitor. Repairs
 Remote fixed checkout: `/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01`. Main output: `/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01`. Second-half banks: `/storage/ice1/9/8/yluo432/dml-mulligan-banks-2026-11-01`. Download with symlink dereferencing. The original fixed checkout remains unchanged when subsequent documentation is synced.
 
 Monitor `finish-dml-mulligan-pilot` checks every 30 minutes, stays quiet on unchanged healthy progress, and reports actual start, material failure/action required, and verified completion. It must stop after completed delivery or a terminal scientific/execution blocker. No goal or automatic follow-up experiment was created. Current usable SSH session is VLM's `benchmarks/.local/ice.sock`; DML's normal helper can be used after its socket is restored.
+
+## Local Apple-GPU benchmark — November 1, 21:45 Eastern
+
+The user requested a local alternative to the queue. A bounded engineering-only benchmark on the M4 Pro passed exact native API, independent critic and full-horizon reversed-order replay checks. The measured full workload scenario is about 43–54 hours locally, about 65 hours with margin/allowance, based on one excluded source. This supports retaining job 6768594; no scientific collection or cluster configuration changed. See [benchmark details](LOCAL_GPU_BENCHMARK.md). The GPU compute-node gate and final scientific audit remain required.

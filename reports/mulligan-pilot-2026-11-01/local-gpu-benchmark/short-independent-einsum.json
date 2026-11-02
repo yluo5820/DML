@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "scope": "Separate finite-value and critic audit using explicit einsum contractions, without BLAS matmul; unchanged atol 5e-5 / rtol 2e-5. Original BLAS warnings preserved.",
+  "checks": [
+    {
+      "batch_size": 1,
+      "all_arrays_finite": true,
+      "max_absolute_error": 2.3513988511858486e-07,
+      "bank_sha256": "bc771d63cb8f432b9cece90c31fe5437b53a533190c56629125e4a0d8ca23d45"
+    },
+    {
+      "batch_size": 4,
+      "all_arrays_finite": true,
+      "max_absolute_error": 3.0326627561971797e-07,
+      "bank_sha256": "27e9cd686fcd6a350caeb1ca8c63fa7201de818246c592a9065b5e4fc39b0b02"
+    },
+    {
+      "batch_size": 16,
+      "all_arrays_finite": true,
+      "max_absolute_error": 4.222715287438561e-07,
+      "bank_sha256": "206515f6e41ef08c72273ed33615e974f5d1c54d245938c4a1a36b4b2940cee9"
+    }
+  ]
+}

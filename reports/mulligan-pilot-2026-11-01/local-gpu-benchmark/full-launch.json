@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-11-02T02:33:16.246716+00:00",
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/bin/python",
+    "scripts/benchmark_mulligan_mps_rollout.py",
+    "--inputs",
+    "runs/mulligan-pilot-2026-11-01-inputs",
+    "--previous",
+    "runs/mulligan-pilot-2026-11-01-preflight/local-replay-001",
+    "--output",
+    "/Users/yluo/Downloads/Projects/DML/runs/mulligan-pilot-2026-11-01-preflight/mps-full-timing-001"
+  ],
+  "timeout_seconds": 720,
+  "scope": "Excluded engineering source 30990, fixed proposals 0 and 1, full-horizon timing and exact reversed-order replay; no scientific collection.",
+  "sampled_process_tree_peak_rss_bytes": 9877848064,
+  "pid": 36931,
+  "exit_code": 0,
+  "finished_utc": "2026-11-02T02:44:50.161673+00:00"
+}

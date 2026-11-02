@@ -1,6 +1,6 @@
 {
   "phase": "submitted_pending_priority",
-  "updated_utc": "2026-11-02T00:49:35.316719+00:00",
+  "updated_utc": "2026-11-02T02:46:10.344205+00:00",
   "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
   "scientific_collection_started": false,
   "job_id": 6768594,
@@ -31,5 +31,18 @@
   "submission_notified": true,
   "queue_estimate": "Actual submitted job reports StartTime=Unknown. Earlier 32-CPU test-only probe suggested 2026-11-02 12:09:30 Eastern; tentative, not a reservation.",
   "active_session_socket": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock",
-  "monitoring": "Every 30 minutes; notify actual start, failures/action required, and verified completion; keep quiet on unchanged healthy progress."
+  "monitoring": "Every 30 minutes; notify actual start, failures/action required, and verified completion; keep quiet on unchanged healthy progress.",
+  "local_gpu_benchmark": {
+    "phase": "complete_independently_verified",
+    "source": 30990,
+    "report": "reports/mulligan-pilot-2026-11-01/LOCAL_GPU_BENCHMARK.md",
+    "raw_run": "runs/mulligan-pilot-2026-11-01-preflight/mps-full-timing-001",
+    "engineering_projection_hours": [
+      42.82272163555854,
+      53.50443281777203
+    ],
+    "conservative_scenario_hours": 64.8719860479931,
+    "decision": "Keep approved cluster job; do not start scientific cohort locally. No method/protocol/backend changes to fixed run.",
+    "scientific_collection_started": false
+  }
 }

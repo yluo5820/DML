@@ -1,0 +1,57 @@
+objc[37722]: Class AVFFrameReceiver is implemented in both /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x16cd7c3a8) and /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x3075103a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[37722]: Class AVFAudioReceiver is implemented in both /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x16cd7c3f8) and /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x3075103f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+[robosuite WARNING] No private macro file found! (macros.py:57)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)
+WARNING:robosuite_logs:To setup, run: python /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+WARNING:robosuite_logs:Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+WARNING:robosuite_logs:Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot.
+{
+  "passed": true,
+  "source": 30990,
+  "scope": "Engineering only; one source, two predetermined proposals. No scientific outcomes or performance conclusions.",
+  "critic_checks": [
+    {
+      "file": "runs/mulligan-pilot-2026-11-01-preflight/mps-benchmark-001/bank-b1.npz",
+      "sha256": "bc771d63cb8f432b9cece90c31fe5437b53a533190c56629125e4a0d8ca23d45",
+      "max_q_error": 2.3513988511858486e-07
+    },
+    {
+      "file": "runs/mulligan-pilot-2026-11-01-preflight/mps-benchmark-001/bank-b4.npz",
+      "sha256": "27e9cd686fcd6a350caeb1ca8c63fa7201de818246c592a9065b5e4fc39b0b02",
+      "max_q_error": 3.0326627561971797e-07
+    },
+    {
+      "file": "runs/mulligan-pilot-2026-11-01-preflight/mps-benchmark-001/bank-b16.npz",
+      "sha256": "206515f6e41ef08c72273ed33615e974f5d1c54d245938c4a1a36b4b2940cee9",
+      "max_q_error": 4.222715287438561e-07
+    },
+    {
+      "file": "runs/mulligan-pilot-2026-11-01-preflight/mps-full-timing-001/bank.npz",
+      "sha256": "522de207ea68122f89d7554538f01a52fbf0034c760d1b5faadd7a39d1ffb539",
+      "max_q_error": 2.4541165674629717e-07
+    }
+  ],
+  "trace_sha256": {
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-benchmark-001/replay-0-candidate-0.npz": "4169121a35fe80c5585ca7051a7624d84553175c435790367ee8dc006055224e",
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-benchmark-001/replay-3-candidate-0.npz": "4169121a35fe80c5585ca7051a7624d84553175c435790367ee8dc006055224e",
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-benchmark-001/replay-1-candidate-1.npz": "6c31dd5dd183d9e7383dee9f982d61a5f772e33f3725c528a015a3fafe71f099",
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-benchmark-001/replay-2-candidate-1.npz": "6c31dd5dd183d9e7383dee9f982d61a5f772e33f3725c528a015a3fafe71f099",
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-full-timing-001/full-0-candidate-0.npz": "011367b3989272dc82980f9b0d01df3abbd03aa71659eb0c494e83f88cf01aa3",
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-full-timing-001/full-3-candidate-0.npz": "011367b3989272dc82980f9b0d01df3abbd03aa71659eb0c494e83f88cf01aa3",
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-full-timing-001/full-1-candidate-1.npz": "6f329db11a653393fda60cdfdb26a2904301255388aa480de9c76983fc2f8601",
+    "runs/mulligan-pilot-2026-11-01-preflight/mps-full-timing-001/full-2-candidate-1.npz": "6f329db11a653393fda60cdfdb26a2904301255388aa480de9c76983fc2f8601"
+  },
+  "integration_state_hash_records_checked": 11194,
+  "short_and_full_replay_order_exact": true,
+  "projection_hours_if_all_banks_cost_like_engineering": [
+    42.82272163555854,
+    53.50443281777203
+  ],
+  "conservative_scenario_hours": 64.8719860479931,
+  "caveat": "Scenario extrapolation from one engineering source, not a measured full-cohort ETA; includes 20% margin and 40-minute allowance only in conservative scenario."
+}
