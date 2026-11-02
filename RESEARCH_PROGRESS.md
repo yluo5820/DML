@@ -587,3 +587,7 @@ Decision: retain the cluster allocation request; the Mac GPU is useful for small
 ## Mulligan monitoring access interrupted — November 1, 23:33 Eastern
 
 Both the DML and fallback VLM shared SSH control sockets are now absent. The last successful check at 22:49 Eastern found job 6768594 pending for priority; its current cluster state is unknown, and no job failure is inferred. The user was asked once to reopen the shared session with `bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh`. Monitoring remains active and will avoid repeating the same unresolved request. No frozen files, jobs, protocol or outputs were changed. This access record is local; remote documentation sync awaits reconnection.
+
+## Mulligan monitoring restored — November 2, 09:49 Eastern
+
+The authenticated DML shared session is available again. Job 6768594 remains pending, now for node availability/reservation. The actual scheduler tentatively predicts a November 2 19:20 Eastern start and November 3 03:20 allocation end; these are not guarantees. Runtime remains zero and no job logs were present. The earlier noon test-only estimate is superseded. A scientific runtime estimate still requires the allocated-node CUDA engineering gate. No resources, frozen code, protocol or cohort were changed.

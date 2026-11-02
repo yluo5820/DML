@@ -1,6 +1,6 @@
 {
-  "phase": "submitted_pending_priority",
-  "updated_utc": "2026-11-02T04:33:54.319334+00:00",
+  "phase": "submitted_pending_node_availability",
+  "updated_utc": "2026-11-02T14:49:54.001640+00:00",
   "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
   "scientific_collection_started": false,
   "job_id": 6768594,
@@ -29,8 +29,8 @@
   "automation_id": "finish-dml-mulligan-pilot",
   "actual_start_notified": false,
   "submission_notified": true,
-  "queue_estimate": "Actual submitted job reports StartTime=Unknown. Earlier 32-CPU test-only probe suggested 2026-11-02 12:09:30 Eastern; tentative, not a reservation.",
-  "active_session_socket": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock",
+  "queue_estimate": "Actual scheduler tentative start November 2 19:20 Eastern; projected allocation end November 3 03:20 Eastern. Pending, not allocated; runtime estimate still awaits CUDA engineering.",
+  "active_session_socket": "/Users/yluo/Downloads/Projects/DML/.local/ice.sock",
   "monitoring": "Every 30 minutes; notify actual start, failures/action required, and verified completion; keep quiet on unchanged healthy progress.",
   "local_gpu_benchmark": {
     "phase": "complete_independently_verified",
@@ -46,12 +46,13 @@
     "scientific_collection_started": false
   },
   "access_status": {
-    "state": "awaiting_shared_connection",
+    "state": "restored",
     "first_detected_utc": "2026-11-02T04:33:54.319334+00:00",
     "reconnect_request_notified": true,
     "requirement": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh",
-    "last_verified_job_state": "PENDING/Priority at 2026-11-02T03:49:20.868080+00:00",
-    "interpretation": "Both control socket files are absent. This is lost monitoring access, not evidence of job failure. Keep monitor active and do not repeat the same unresolved reconnect request.",
-    "remote_documentation_sync": "pending reconnection"
+    "last_verified_job_state": "PENDING/ReqNodeNotAvail at November 2 09:49 Eastern",
+    "interpretation": "Authenticated DML shared session restored; job has not started.",
+    "remote_documentation_sync": "pending push",
+    "restored_utc": "2026-11-02T14:49:54.001640+00:00"
   }
 }
