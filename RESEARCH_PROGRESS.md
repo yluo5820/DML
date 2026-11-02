@@ -591,3 +591,7 @@ Both the DML and fallback VLM shared SSH control sockets are now absent. The las
 ## Mulligan monitoring restored — November 2, 09:49 Eastern
 
 The authenticated DML shared session is available again. Job 6768594 remains pending, now for node availability/reservation. The actual scheduler tentatively predicts a November 2 19:20 Eastern start and November 3 03:20 allocation end; these are not guarantees. Runtime remains zero and no job logs were present. The earlier noon test-only estimate is superseded. A scientific runtime estimate still requires the allocated-node CUDA engineering gate. No resources, frozen code, protocol or cohort were changed.
+
+## Mulligan queue estimate delayed — November 2, 10:19 Eastern
+
+The scheduler now tentatively predicts Thursday November 5 at 22:00 Eastern, superseding the earlier Monday-evening estimate. Job 6768594 is still pending for node availability, elapsed zero, with no workflow logs present. This is a scheduling delay, not an experiment failure or a guaranteed start time. The user’s Tuesday presentation will use completed prior results. The approved job and its resource/protocol limits remain unchanged; no duplicate allocation was launched.
