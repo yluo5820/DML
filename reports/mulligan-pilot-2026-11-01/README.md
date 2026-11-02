@@ -1,6 +1,6 @@
 # Mulligan native proposal-bank pilot — November 1, 2026
 
-Status: local execution checks passed; **cluster submission being prepared**. Scientific collection starts only after full-horizon CUDA replay and a conservative whole-cohort time/storage gate. No scientific episodes have been collected locally.
+Status: **submitted as ICE job 6768594 at 19:47:54 Eastern on November 1; pending priority at the 19:48:44 check**. One H200, 32 CPUs, 64 GiB, eight-hour wall limit. Fixed DML revision `23e34f98b7fa05ba5f776d29c98b00a165fe60af`. Scientific collection starts only after full-horizon CUDA replay and a conservative whole-cohort time/storage gate. No scientific episodes have been collected locally.
 
 ## Mechanism question
 
@@ -42,3 +42,11 @@ Runtime, Python/packages and public checkpoint downloads live on job-owned compu
 Source 31000–31015 outputs live in home;31016–31031 in a new project-storage bank directory linked from home. Download with **symlink dereferencing** (`rsync -L`). Home reserve 512 MiB; project reserve 256 MiB. The separate [cache cleanup](../storage-review-2026-11-01/SUMMARY.md) recovered 3.88 GiB without removing research artifacts. Do not delete older outputs to make room.
 
 No automatic scientific follow-up is authorized under the pilot monitor. Repairs must preserve the protocol and prior data and remain within the original eight-GPU-hour budget. Do not edit healthy frozen code or change unrelated jobs. A scheduling test-only probe is not a submitted job; consult launch.json for the actual ID and allocation state.
+
+## Launch and monitoring
+
+[Launch receipt](launch.json) and [scheduler snapshot](submission-status.txt) verify the actual submission. The submitted job currently has no assigned start time. An earlier test-only probe for this resource request suggested Monday November 2 around 12:09 Eastern; it is a provisional queue estimate, not an allocation or a promise of results. Planning window: up to eight hours after allocation, with a measured runtime estimate after the GPU engineering gate.
+
+Remote fixed checkout: `/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01`. Main output: `/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01`. Second-half banks: `/storage/ice1/9/8/yluo432/dml-mulligan-banks-2026-11-01`. Download with symlink dereferencing. The original fixed checkout remains unchanged when subsequent documentation is synced.
+
+Monitor `finish-dml-mulligan-pilot` checks every 30 minutes, stays quiet on unchanged healthy progress, and reports actual start, material failure/action required, and verified completion. It must stop after completed delivery or a terminal scientific/execution blocker. No goal or automatic follow-up experiment was created. Current usable SSH session is VLM's `benchmarks/.local/ice.sock`; DML's normal helper can be used after its socket is restored.

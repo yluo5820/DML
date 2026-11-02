@@ -1,9 +1,9 @@
 {
-  "phase": "local_checks_passed_preparing_submission",
-  "updated_utc": "2026-11-02T00:42:49.634905+00:00",
+  "phase": "submitted_pending_priority",
+  "updated_utc": "2026-11-02T00:49:35.316719+00:00",
   "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
   "scientific_collection_started": false,
-  "job_id": null,
+  "job_id": 6768594,
   "home_free_bytes": 2668535808,
   "ice_storage_free_bytes": 4151685120,
   "storage_note": "Requested cleanup complete: only pip download cache and Conda compressed archives removed. Research artifacts and installed environments retained. User quota verified: project 3.87 GiB, home 2.49 GiB. All remaining pilot preflight gates still apply.",
@@ -21,5 +21,15 @@
     "batch_order_native_max_error": 0.0,
     "numpy_critic_max_absolute_error": 2.595089080292823e-07,
     "supervisor_checks": 6
-  }
+  },
+  "fixed_dml_revision": "23e34f98b7fa05ba5f776d29c98b00a165fe60af",
+  "remote_project": "/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01",
+  "remote_output": "/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01",
+  "remote_banks": "/storage/ice1/9/8/yluo432/dml-mulligan-banks-2026-11-01",
+  "automation_id": "finish-dml-mulligan-pilot",
+  "actual_start_notified": false,
+  "submission_notified": true,
+  "queue_estimate": "Actual submitted job reports StartTime=Unknown. Earlier 32-CPU test-only probe suggested 2026-11-02 12:09:30 Eastern; tentative, not a reservation.",
+  "active_session_socket": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock",
+  "monitoring": "Every 30 minutes; notify actual start, failures/action required, and verified completion; keep quiet on unchanged healthy progress."
 }

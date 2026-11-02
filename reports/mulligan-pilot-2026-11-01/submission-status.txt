@@ -1,0 +1,32 @@
+2026-11-01T19:48:44-05:00
+             JOBID      STATE          START_TIME            END_TIME          NODELIST(REASON)
+           6768594    PENDING                 N/A                 N/A                (Priority)
+JobId=6768594 JobName=dml-mulligan-pilot
+   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A
+   Priority=583333 Nice=0 Account=coc QOS=coc-ice
+   JobState=PENDING Reason=Priority Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A
+   SubmitTime=2026-11-01T19:47:54 EligibleTime=2026-11-01T19:47:54
+   AccrueTime=2026-11-01T19:47:56
+   StartTime=Unknown EndTime=Unknown Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-01T19:48:23 Scheduler=Main
+   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2281421
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=
+   NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=32,mem=64G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1
+   AllocTRES=(null)
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=32 MinMemoryNode=64G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01/cluster/mulligan_pilot.sbatch
+   SubmitLine=sbatch --parsable --chdir /storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01 --export ALL,DML_PROJECT=/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01,DML_RESULTS=/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01,DML_BANKS=/storage/ice1/9/8/yluo432/dml-mulligan-banks-2026-11-01,DML_REVISION=23e34f98b7fa05ba5f776d29c98b00a165fe60af /storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01/cluster/mulligan_pilot.sbatch
+   WorkDir=/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01
+   StdErr=/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01/runs/slurm/mulligan-6768594.err
+   StdIn=/dev/null
+   StdOut=/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01/runs/slurm/mulligan-6768594.out
+   TresPerNode=gres/gpu:h200:1
+   TresPerTask=cpu=32
+
