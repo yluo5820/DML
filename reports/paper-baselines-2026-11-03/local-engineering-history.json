@@ -24,5 +24,14 @@
     "interpretation": "first-draw graphics transient, not demonstrated physics or pose error"
   },
   "repair": "one unrecorded camera warm-up draw before any recorded RGB; exact checks unchanged",
-  "attempt4": "running"
+  "attempt4": {
+    "state": "passed",
+    "sources": [
+      61990,
+      61991
+    ],
+    "executed_control_steps_per_source": 18,
+    "exact_physics_and_pixel_replay": true,
+    "checks_relaxed": false
+  }
 }

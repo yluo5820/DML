@@ -7,7 +7,7 @@ The user authorized proceeding with Foresight and explicitly authorized a custom
 | Item | Implementation choice | Reason / limitation |
 |---|---|---|
 | Visual representation | Official frozen V-JEPA 2-AC ViT-Giant encoder; explicit public `vjepa2-ac-vitg.pt`; strict weight loading; record full checkpoint hash | Retains the stated backbone. Avoids the pinned hub loader's localhost URL. |
-| Image preprocessing | RGB uint8; 256×256 bilinear antialiased resize; ImageNet channel normalization | No random image augmentation in engineering. Camera orientation is verified separately. |
+| Image preprocessing | RGB uint8; 256×256 bilinear antialiased resize; ImageNet channel normalization | No random image augmentation in engineering. Agentview orientation was inspected; one unrecorded first-draw warm-up precedes recorded images. Geometry is recomputed on separate MuJoCo data; live physics is unchanged. |
 | Frame encoding | Each observed image is duplicated into a two-frame clip, encoded independently, then token-wise LayerNorm | Follows upstream AC training, avoids encoding future frames into earlier queries. Foresight does not fully specify this alignment. |
 | Prediction context | Up to eight real observed frames, without invented left padding; one known executable command per context position | Eight predictor input frames may require a ninth image as the final training target. Short prefixes remain short. |
 | Predictor | Fresh 24-layer / width-1024 / 16-head upstream AC predictor, 256 spatial tokens per frame, 1408 output features | Retains the stated scale. Eight encoded frames use 16 pre-tubelet positions in the upstream constructor. |
