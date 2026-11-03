@@ -866,5 +866,6 @@
       "fused_hex": "0x1.00588775ff1c4p-1",
       "fused_differs": false
     }
-  ]
+  ],
+  "macos_numpy_uniform_matches_fma_all_96": true
 }

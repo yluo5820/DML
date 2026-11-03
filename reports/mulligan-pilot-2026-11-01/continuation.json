@@ -67,6 +67,12 @@
     0.083984375
   ],
   "interpretation": "reports/mulligan-pilot-2026-11-01/INTERPRETATION.md",
-  "remote_sync": "pending current result commit",
+  "remote_sync": {
+    "state": "verified",
+    "results_commit": "0916ae38ba37b111e8cf5116070b19596aadc15f",
+    "remote": "ice",
+    "branch": "codex/mechanism-pilot",
+    "checked_utc": "2026-11-03T19:43:57.190052+00:00"
+  },
   "automation_status": "deleted after verified completion"
 }
