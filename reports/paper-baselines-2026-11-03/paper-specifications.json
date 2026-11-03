@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "scope": "Full visual reconstructions; component extraction only in a separate later comparison.",
+  "foresight": {
+    "paper": "https://arxiv.org/html/2606.23085v1",
+    "native_role": "causal rollout failure monitoring",
+    "encoder": {
+      "family": "V-JEPA 2-AC ViT-Giant",
+      "checkpoint": "vjepa2-ac-vitg.pt",
+      "frozen": true,
+      "image_hw": [
+        256,
+        256
+      ],
+      "normalization": "ImageNet",
+      "patch_size": 16,
+      "tubelet_size": 2,
+      "context_frames": 8,
+      "spatial_tokens": 256,
+      "latent_dim": 1408
+    },
+    "predictor": {
+      "initialization": "from_scratch",
+      "layers": 24,
+      "width": 1024,
+      "heads": 16,
+      "frame_causal": true,
+      "loss": "LayerNorm-normalized teacher-forced L1 plus two-step autoregressive L1",
+      "libero_optimizer": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "weight_decay": 0.04,
+      "epochs": 200,
+      "warmup_epochs": 10,
+      "start_lr": 2.5e-05,
+      "peak_lr": 0.0002,
+      "final_lr": 0,
+      "libero_batch_size": 256
+    },
+    "detector": {
+      "input_dim": 1408,
+      "hidden_dim": 256,
+      "layers": 2,
+      "heads": 4,
+      "feedforward_dim": 1024,
+      "pre_norm": true,
+      "positional_encoding": "sinusoidal",
+      "dropout": 0.1,
+      "epochs": 300,
+      "optimizer": "Adam",
+      "lr": 0.0001,
+      "l2": 0.01,
+      "batch_size": 512,
+      "early_detection_weights": null
+    },
+    "native_table_target": {
+      "table": 2,
+      "benchmark": "LIBERO-Long",
+      "policy": "pi0-FAST, fine-tuned 30000 steps",
+      "rollouts": 500,
+      "tasks": 10,
+      "folds": 3,
+      "non_test_train_val_cal_ratio": [
+        6,
+        1,
+        1
+      ],
+      "predictor_sees_all_non_test": true,
+      "auroc": 0.89,
+      "auroc_fold_sd": 0.02,
+      "balanced_accuracy": 0.94,
+      "balanced_accuracy_fold_sd": 0.06,
+      "interpretation": "Reported reference, not newly reproduced. Different OpenVLA rollouts cannot be substituted for this table."
+    },
+    "unresolved": [
+      "RGB timing and initial padding",
+      "upstream state-token interface",
+      "planned chunk versus executed-prefix training alignment",
+      "early-detection loss weights and reduction",
+      "fold IDs and final policy/checkpoint",
+      "time-grid/scale/quantile conventions and alpha-selection split"
+    ],
+    "native_training_ready": false
+  },
+  "fierce": {
+    "paper": "https://arxiv.org/html/2609.18651v1",
+    "native_role": "training-time progress/failure feedback for policy refinement",
+    "foundation": "Cosmos 3 Edge; exact checkpoint/features unresolved",
+    "evaluator_release": "README only at checked public revision",
+    "implemented_equations": [
+      "episode-normalized failure BCE (4)",
+      "same-state paired risk rank (5)",
+      "masked stop-gradient latent L1",
+      "variable-length refinement reward (6)"
+    ],
+    "unresolved": [
+      "encoder layer/pooling/history and text interface",
+      "action predictor/progress/risk architectures",
+      "LoRA modules/rank",
+      "restored general-data manifest and command-validity masks",
+      "task splits and branch continuation identities",
+      "loss weights and optimizers",
+      "calibration and reward coefficients",
+      "trained evaluator and reference outputs"
+    ],
+    "native_first_target": {
+      "table": "I B",
+      "benchmark": "VLABench, three held-out task splits",
+      "rollout_auroc": 0.822,
+      "prefix_50_auroc": 0.693,
+      "balanced_accuracy": 0.648,
+      "interpretation": "Reported reference, not reproduced. Splits/checkpoint absent."
+    },
+    "native_training_ready": false
+  },
+  "mulligan": {
+    "paper": "https://arxiv.org/html/2610.05882v1",
+    "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
+    "native_role": "performance-guided data collection plus HiL-IDQL proposal selection",
+    "release_recount_passed": true,
+    "native_runtime_and_independent_critic_passed": true,
+    "full_training_campaign_reproduced": false,
+    "existing_report": "reports/mulligan-pilot-2026-11-01/INTERPRETATION.md",
+    "proposed_optional_next_check": "One released Square-Narrow checkpoint on its complete locked 8000-start native grid, not a five-seed result."
+  },
+  "common_decision_evaluation": {
+    "ready": false,
+    "task": null,
+    "candidate_bank": null,
+    "training_splits": null,
+    "fresh_test_ids": null,
+    "primary": null,
+    "reason": "Specify only after native interfaces and visual training protocol are established. Do not reuse already inspected tests as fresh evaluation."
+  }
+}

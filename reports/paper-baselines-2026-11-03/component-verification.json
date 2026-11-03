@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-11-03T21:17:11.806572+00:00",
+  "passed": true,
+  "tests_run": 14,
+  "failures": 0,
+  "errors": 0,
+  "torch_version": "2.5.1",
+  "device": "cpu",
+  "threads": 1,
+  "scope": "Paper-specified component equations and causal head only; no trained backbone, data-interface parity, training reproduction or new scientific outcome.",
+  "foresight_head_parameters": 1940481,
+  "implementation_choices_unverified": [
+    "ReLU for engineering head tests; activation is mandatory in constructor",
+    "PyTorch Linear/Transformer defaults for bias, LayerNorm epsilon, initialization; no extra final encoder norm",
+    "Dynamics feature reduction is mandatory; tests cover mean and sum",
+    "FCP scale/alignment/quantile must be declared externally"
+  ],
+  "file_sha256": {
+    "src/dml_pilot/paper_baselines/foresight.py": "4533224358621516211afa8f702040b6a6f9d73e112f8d13bfd39724cc2682a4",
+    "src/dml_pilot/paper_baselines/fierce.py": "40df57c3912b8646324b01215895fb4f8152a5992392a8d89fc6afa1e3e8766f",
+    "src/dml_pilot/paper_baselines/__init__.py": "57692fe98381a8faba52f3d8b94378295663e14c3489700c9db4190f99d52b57",
+    "tests/test_paper_baseline_components.py": "7ea1d7f27cb3b7fb863d3b98fb663a46e1914b0057fed0159374d060af3f5425"
+  }
+}

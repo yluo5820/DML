@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-11-03T21:16:18.748751+00:00",
+  "shared_connection": "connected; read-only check passed",
+  "home": {
+    "used_MiB": 29072,
+    "limit_MiB": 30720,
+    "available_GiB": 1.609375
+  },
+  "project": {
+    "used_KiB": 310852520,
+    "limit_KiB": 314572800,
+    "available_GiB": 3.5479354858398438,
+    "used_inodes": 975925,
+    "inode_limit": 1000000
+  },
+  "unrelated_jobs_seen": [
+    {
+      "job_id": 6784121,
+      "state": "RUNNING"
+    },
+    {
+      "job_id": 6784122,
+      "state": "PENDING",
+      "reason": "Dependency"
+    }
+  ],
+  "action": "No job submitted or changed; no artifacts removed.",
+  "constraint": "Foundation weights/environments must not be downloaded to the nearly full persistent cluster filesystems. Use allocated node temporary storage and measured output/reserve gates; preserve outputs locally.",
+  "new_gpu_hours_used": 0
+}
