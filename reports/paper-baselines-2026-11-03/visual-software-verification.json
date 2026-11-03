@@ -1,0 +1,17 @@
+{
+  "updated_utc": "2026-11-03T21:42:21.811061+00:00",
+  "passed": true,
+  "new_visual_tests": 7,
+  "previous_component_tests": 14,
+  "scientific_performance_test": false,
+  "log": "visual-tests.log",
+  "files": {
+    "src/dml_pilot/paper_baselines/foresight.py": "4533224358621516211afa8f702040b6a6f9d73e112f8d13bfd39724cc2682a4",
+    "src/dml_pilot/paper_baselines/fierce.py": "40df57c3912b8646324b01215895fb4f8152a5992392a8d89fc6afa1e3e8766f",
+    "src/dml_pilot/paper_baselines/visual_data.py": "f18384f4cf3b27a6af101aae2f0bdf5112a8462fc8f8af05a3ef2a3dbcb1630c",
+    "src/dml_pilot/paper_baselines/__init__.py": "57692fe98381a8faba52f3d8b94378295663e14c3489700c9db4190f99d52b57",
+    "src/dml_pilot/paper_baselines/visual_world_model.py": "b8df25966c289a1d69439190edb1557d5e24b9e8c3c74581421e0551cc0826b1",
+    "src/dml_pilot/paper_baselines/fierce_adaptation.py": "7e00333346ad62e4100b872df39dee61f84c98f5aed57720c4e2e19668469381",
+    "tests/test_visual_reconstruction.py": "a08f8c37549f7ce3aae81aabccf97ee9afd05945e1fa55391c62dc2e95615476"
+  }
+}
