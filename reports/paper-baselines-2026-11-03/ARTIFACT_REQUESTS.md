@@ -2,6 +2,8 @@
 
 Prepared November 3, 2026. These are concrete requests for the authors or a future release; **no message or issue has been sent**.
 
+This is a verification wish list, not a list of prerequisites to any execution. Foresight can be independently implemented and trained with declared assumptions and newly collected data. Its author artifacts mainly disambiguate temporal/training conventions and enable closer numerical comparison. FIERCE's missing evaluator architecture and restored-data recipe are more substantial; obtaining its trained evaluator plus configuration and preprocessing would avoid reconstructing an unverified general-pretraining pipeline.
+
 ## Foresight
 
 1. The 500 π₀-FAST LIBERO rollout IDs/data, exact fine-tuned policy revision, three fold assignments and per-fold train/validation/calibration partitions used for Table 2. OpenVLA results would be a different target.

@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-03T21:18:23.856073+00:00",
-  "phase": "components_verified_full_reproductions_blocked_on_external_artifacts",
+  "updated_utc": "2026-11-03T21:21:23.655993+00:00",
+  "phase": "components_verified_foresight_reconstruction_can_proceed_fierce_fidelity_unresolved",
   "direction": "Faithful visual methods first; reproduce available published results; decide component extraction later.",
   "components_tested": true,
   "three_way_comparison_ready": false,
@@ -8,11 +8,13 @@
   "cluster_access": "restored",
   "resource_checks": "resource-check.json",
   "native_mulligan_validation": "Already passed released-record recount and fresh native-runtime checks; no full retraining claim.",
-  "next_dependency": "ARTIFACT_REQUESTS.md",
-  "next_local_work_after_resolution": "Complete temporal/command interfaces and visual data ingestion, then measured GPU engineering gate before scientific launch.",
+  "next_dependency": "Foresight implementation/data choices; FIERCE author evaluator/config or a clearly labeled independent reconstruction",
+  "next_local_work_after_resolution": "Complete Foresight temporal/command interface and RGB ingestion using documented choices; measure GPU requirements before scientific launch.",
   "do_not_modify": [
     "previous completed experiments",
     "user-edited presentation",
     "unrelated cluster jobs"
-  ]
+  ],
+  "author_artifacts_required_to_start_foresight": false,
+  "clarification": "Original data/splits are required to recover the original experiment exactly, not to run a legitimate independent replication."
 }
