@@ -1,0 +1,870 @@
+{
+  "passed": true,
+  "original_failure": "Mac NumPy uniform generates fused multiply-add results; cluster uses separately rounded multiply and add. Strict equality failed first at source31002 nut_yaw. No tolerance change.",
+  "rows": [
+    {
+      "source": 31000,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d3b7c18668548p-4",
+      "uniform01_hex": "0x1.4c38677f3f02cp-3",
+      "separate_hex": "-0x1.d3b7c18668548p-4",
+      "fused_hex": "-0x1.d3b7c18668548p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31000,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.e5a1a3c711f83p-4",
+      "uniform01_hex": "0x1.30f7ff7521d28p-4",
+      "separate_hex": "0x1.e5a1a3c711f83p-4",
+      "fused_hex": "0x1.e5a1a3c711f83p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31000,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.f5bf21a172c10p+0",
+      "uniform01_hex": "0x1.9fb5fde470314p-1",
+      "separate_hex": "0x1.f5bf21a172c10p+0",
+      "fused_hex": "0x1.f5bf21a172c10p+0",
+      "fused_differs": false
+    },
+    {
+      "source": 31001,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c705d829d47f8p-4",
+      "uniform01_hex": "0x1.906de3ea3f8c8p-1",
+      "separate_hex": "-0x1.c705d829d47f8p-4",
+      "fused_hex": "-0x1.c705d829d47f8p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31001,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.5374732bed287p-3",
+      "uniform01_hex": "0x1.f0699bb3da998p-2",
+      "separate_hex": "0x1.5374732bed287p-3",
+      "fused_hex": "0x1.5374732bed287p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31001,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.39ef94517e7c5p+0",
+      "uniform01_hex": "0x1.382468f04cdf6p-2",
+      "separate_hex": "-0x1.39ef94517e7c5p+0",
+      "fused_hex": "-0x1.39ef94517e7c5p+0",
+      "fused_differs": false
+    },
+    {
+      "source": 31002,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d53a351655daep-4",
+      "uniform01_hex": "0x1.6a86868cecff8p-4",
+      "separate_hex": "-0x1.d53a351655daep-4",
+      "fused_hex": "-0x1.d53a351655daep-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31002,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.2e993bd5bd416p-3",
+      "uniform01_hex": "0x1.502aede415756p-2",
+      "separate_hex": "0x1.2e993bd5bd416p-3",
+      "fused_hex": "0x1.2e993bd5bd416p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31002,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.1800ef26402e8p-1",
+      "uniform01_hex": "0x1.2c905ffffc4d0p-1",
+      "separate_hex": "0x1.1800ef26402e8p-1",
+      "fused_hex": "0x1.1800ef26402e9p-1",
+      "fused_differs": true
+    },
+    {
+      "source": 31003,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.ccfc583361a0ap-4",
+      "uniform01_hex": "0x1.f6b6c5f6eea18p-2",
+      "separate_hex": "-0x1.ccfc583361a0ap-4",
+      "fused_hex": "-0x1.ccfc583361a0ap-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31003,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.0ddf0e16f52fap-3",
+      "uniform01_hex": "0x1.83c02179b83a0p-3",
+      "separate_hex": "0x1.0ddf0e16f52fap-3",
+      "fused_hex": "0x1.0ddf0e16f52fap-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31003,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.a5592ef29c500p-4",
+      "uniform01_hex": "0x1.ef3c2e4399ef2p-2",
+      "separate_hex": "-0x1.a5592ef29c500p-4",
+      "fused_hex": "-0x1.a5592ef29c4fap-4",
+      "fused_differs": true
+    },
+    {
+      "source": 31004,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d07c709510be5p-4",
+      "uniform01_hex": "0x1.47b202e2bad4ep-2",
+      "separate_hex": "-0x1.d07c709510be5p-4",
+      "fused_hex": "-0x1.d07c709510be5p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31004,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.c7f7816571ddap-3",
+      "uniform01_hex": "0x1.f57e3ab002aa2p-1",
+      "separate_hex": "0x1.c7f7816571ddap-3",
+      "fused_hex": "0x1.c7f7816571ddap-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31004,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.52c2cb7c5f8c0p-3",
+      "uniform01_hex": "0x1.e50ad1baf7456p-2",
+      "separate_hex": "-0x1.52c2cb7c5f8c0p-3",
+      "fused_hex": "-0x1.52c2cb7c5f8bep-3",
+      "fused_differs": true
+    },
+    {
+      "source": 31005,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d68a3d60fe855p-4",
+      "uniform01_hex": "0x1.900030e49f600p-6",
+      "separate_hex": "-0x1.d68a3d60fe855p-4",
+      "fused_hex": "-0x1.d68a3d60fe855p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31005,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.35f9060c34ca5p-3",
+      "uniform01_hex": "0x1.703ab61ecf432p-2",
+      "separate_hex": "0x1.35f9060c34ca5p-3",
+      "fused_hex": "0x1.35f9060c34ca5p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31005,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.3f1a10d7892dep+1",
+      "uniform01_hex": "0x1.a6d3e94b21618p-4",
+      "separate_hex": "-0x1.3f1a10d7892dep+1",
+      "fused_hex": "-0x1.3f1a10d7892dep+1",
+      "fused_differs": false
+    },
+    {
+      "source": 31006,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cefb92346fe4dp-4",
+      "uniform01_hex": "0x1.92dd71c225514p-2",
+      "separate_hex": "-0x1.cefb92346fe4dp-4",
+      "fused_hex": "-0x1.cefb92346fe4dp-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31006,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.bcf870189ab6cp-3",
+      "uniform01_hex": "0x1.dd968462026bdp-1",
+      "separate_hex": "0x1.bcf870189ab6cp-3",
+      "fused_hex": "0x1.bcf870189ab6cp-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31006,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.b74f9c934dafcp-1",
+      "uniform01_hex": "0x1.45eb23c3e284ep-1",
+      "separate_hex": "0x1.b74f9c934dafcp-1",
+      "fused_hex": "0x1.b74f9c934dafbp-1",
+      "fused_differs": true
+    },
+    {
+      "source": 31007,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.caf1c990fc6fcp-4",
+      "uniform01_hex": "0x1.2e6350d759162p-1",
+      "separate_hex": "-0x1.caf1c990fc6fcp-4",
+      "fused_hex": "-0x1.caf1c990fc6fcp-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31007,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.627c8de990272p-3",
+      "uniform01_hex": "0x1.18e23fa2b3cf8p-1",
+      "separate_hex": "0x1.627c8de990272p-3",
+      "fused_hex": "0x1.627c8de990272p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31007,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.70c816c077216p+1",
+      "uniform01_hex": "0x1.539f1a6c90bb0p-5",
+      "separate_hex": "-0x1.70c816c077216p+1",
+      "fused_hex": "-0x1.70c816c077216p+1",
+      "fused_differs": false
+    },
+    {
+      "source": 31008,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.ce82600870889p-4",
+      "uniform01_hex": "0x1.aa893e5a0555cp-2",
+      "separate_hex": "-0x1.ce82600870889p-4",
+      "fused_hex": "-0x1.ce82600870889p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31008,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.53cfca3c6d112p-3",
+      "uniform01_hex": "0x1.f1f6bd333e60ap-2",
+      "separate_hex": "0x1.53cfca3c6d112p-3",
+      "fused_hex": "0x1.53cfca3c6d112p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31008,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.6fb58c9bbb9b4p-1",
+      "uniform01_hex": "0x1.8af45c53ac368p-2",
+      "separate_hex": "-0x1.6fb58c9bbb9b4p-1",
+      "fused_hex": "-0x1.6fb58c9bbb9b5p-1",
+      "fused_differs": true
+    },
+    {
+      "source": 31009,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c594d9f4b5929p-4",
+      "uniform01_hex": "0x1.b476b71a44afap-1",
+      "separate_hex": "-0x1.c594d9f4b5929p-4",
+      "fused_hex": "-0x1.c594d9f4b5929p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31009,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.b422bef838cedp-3",
+      "uniform01_hex": "0x1.ca61cbac4ef94p-1",
+      "separate_hex": "0x1.b422bef838cedp-3",
+      "fused_hex": "0x1.b422bef838cedp-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31009,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.045a853aa762cp+0",
+      "uniform01_hex": "0x1.5a40f5facb5bap-2",
+      "separate_hex": "-0x1.045a853aa762cp+0",
+      "fused_hex": "-0x1.045a853aa762cp+0",
+      "fused_differs": false
+    },
+    {
+      "source": 31010,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cf231e690b241p-4",
+      "uniform01_hex": "0x1.8b240f7bd2f56p-2",
+      "separate_hex": "-0x1.cf231e690b241p-4",
+      "fused_hex": "-0x1.cf231e690b241p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31010,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.c8c470e86bac1p-3",
+      "uniform01_hex": "0x1.f73bbdccbd8c4p-1",
+      "separate_hex": "0x1.c8c470e86bac1p-3",
+      "fused_hex": "0x1.c8c470e86bac1p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31010,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.5c413afa06918p-1",
+      "uniform01_hex": "0x1.376d2d6401419p-1",
+      "separate_hex": "0x1.5c413afa06918p-1",
+      "fused_hex": "0x1.5c413afa06918p-1",
+      "fused_differs": false
+    },
+    {
+      "source": 31011,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cbd3076825e93p-4",
+      "uniform01_hex": "0x1.186446d44c39ep-1",
+      "separate_hex": "-0x1.cbd3076825e93p-4",
+      "fused_hex": "-0x1.cbd3076825e93p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31011,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.5d4646a285cc0p-3",
+      "uniform01_hex": "0x1.0d8da4af391f9p-1",
+      "separate_hex": "0x1.5d4646a285cc0p-3",
+      "fused_hex": "0x1.5d4646a285cbfp-3",
+      "fused_differs": true
+    },
+    {
+      "source": 31011,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.dd98c8d9e5440p-4",
+      "uniform01_hex": "0x1.ecff3d217c88ap-2",
+      "separate_hex": "-0x1.dd98c8d9e5440p-4",
+      "fused_hex": "-0x1.dd98c8d9e5436p-4",
+      "fused_differs": true
+    },
+    {
+      "source": 31012,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c499126b2dd36p-4",
+      "uniform01_hex": "0x1.cd0d3388865bcp-1",
+      "separate_hex": "-0x1.c499126b2dd36p-4",
+      "fused_hex": "-0x1.c499126b2dd36p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31012,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.32bc676a3da36p-3",
+      "uniform01_hex": "0x1.62280469be142p-2",
+      "separate_hex": "0x1.32bc676a3da36p-3",
+      "fused_hex": "0x1.32bc676a3da36p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31012,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.178b4ce579e9cp-1",
+      "uniform01_hex": "0x1.a704b1aa20fdap-2",
+      "separate_hex": "-0x1.178b4ce579e9cp-1",
+      "fused_hex": "-0x1.178b4ce579e9cp-1",
+      "fused_differs": false
+    },
+    {
+      "source": 31013,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d3dcdf6e07d6bp-4",
+      "uniform01_hex": "0x1.3db8b904f0264p-3",
+      "separate_hex": "-0x1.d3dcdf6e07d6bp-4",
+      "fused_hex": "-0x1.d3dcdf6e07d6bp-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31013,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.918e6f5c3d132p-3",
+      "uniform01_hex": "0x1.7f35a42cb14aep-1",
+      "separate_hex": "0x1.918e6f5c3d132p-3",
+      "fused_hex": "0x1.918e6f5c3d131p-3",
+      "fused_differs": true
+    },
+    {
+      "source": 31013,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.0454aa4206522p+1",
+      "uniform01_hex": "0x1.a5bb4fbee1502p-1",
+      "separate_hex": "0x1.0454aa4206522p+1",
+      "fused_hex": "0x1.0454aa4206523p+1",
+      "fused_differs": true
+    },
+    {
+      "source": 31014,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.ccdb5c401a4d0p-4",
+      "uniform01_hex": "0x1.fd27fb7adcf5ep-2",
+      "separate_hex": "-0x1.ccdb5c401a4d0p-4",
+      "fused_hex": "-0x1.ccdb5c401a4d0p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31014,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.724410e08ed54p-3",
+      "uniform01_hex": "0x1.3b2fcba563072p-1",
+      "separate_hex": "0x1.724410e08ed54p-3",
+      "fused_hex": "0x1.724410e08ed53p-3",
+      "fused_differs": true
+    },
+    {
+      "source": 31014,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.ed93b7f3971dcp+0",
+      "uniform01_hex": "0x1.9d1c463eaa87ep-1",
+      "separate_hex": "0x1.ed93b7f3971dcp+0",
+      "fused_hex": "0x1.ed93b7f3971dbp+0",
+      "fused_differs": true
+    },
+    {
+      "source": 31015,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cecedb73701c6p-4",
+      "uniform01_hex": "0x1.9b9923741a75ep-2",
+      "separate_hex": "-0x1.cecedb73701c6p-4",
+      "fused_hex": "-0x1.cecedb73701c6p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31015,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.2500f031d96d1p-3",
+      "uniform01_hex": "0x1.2673623ce8fb8p-2",
+      "separate_hex": "0x1.2500f031d96d1p-3",
+      "fused_hex": "0x1.2500f031d96d1p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31015,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.f3c19abf11774p+0",
+      "uniform01_hex": "0x1.83b0c86055e0cp-3",
+      "separate_hex": "-0x1.f3c19abf11774p+0",
+      "fused_hex": "-0x1.f3c19abf11774p+0",
+      "fused_differs": false
+    },
+    {
+      "source": 31016,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cef50b3e218f4p-4",
+      "uniform01_hex": "0x1.9423cddd7205cp-2",
+      "separate_hex": "-0x1.cef50b3e218f4p-4",
+      "fused_hex": "-0x1.cef50b3e218f4p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31016,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.a49f4dae76ffep-3",
+      "uniform01_hex": "0x1.a8a8399188428p-1",
+      "separate_hex": "0x1.a49f4dae76ffep-3",
+      "fused_hex": "0x1.a49f4dae76ffep-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31016,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.2d562fdb9b8a0p-3",
+      "uniform01_hex": "0x1.0bfd63dd276aep-1",
+      "separate_hex": "0x1.2d562fdb9b8a0p-3",
+      "fused_hex": "0x1.2d562fdb9b8a1p-3",
+      "fused_differs": true
+    },
+    {
+      "source": 31017,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c5bf92e7d6e48p-4",
+      "uniform01_hex": "0x1.b04aa75c03af4p-1",
+      "separate_hex": "-0x1.c5bf92e7d6e48p-4",
+      "fused_hex": "-0x1.c5bf92e7d6e48p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31017,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.aa849f3b8177ep-3",
+      "uniform01_hex": "0x1.b5795a28511adp-1",
+      "separate_hex": "0x1.aa849f3b8177ep-3",
+      "fused_hex": "0x1.aa849f3b8177ep-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31017,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.33808cb8c6000p-1",
+      "uniform01_hex": "0x1.30f0c3bd4511ap-1",
+      "separate_hex": "0x1.33808cb8c6000p-1",
+      "fused_hex": "0x1.33808cb8c5ffep-1",
+      "fused_differs": true
+    },
+    {
+      "source": 31018,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c499d4ee06295p-4",
+      "uniform01_hex": "0x1.ccfa34c165f6dp-1",
+      "separate_hex": "-0x1.c499d4ee06295p-4",
+      "fused_hex": "-0x1.c499d4ee06295p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31018,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.2b40d9972cad8p-3",
+      "uniform01_hex": "0x1.419f8586266ccp-2",
+      "separate_hex": "0x1.2b40d9972cad8p-3",
+      "fused_hex": "0x1.2b40d9972cad8p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31018,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.1ab3b9bcb4160p+0",
+      "uniform01_hex": "0x1.4c06ba8325cbap-2",
+      "separate_hex": "-0x1.1ab3b9bcb4160p+0",
+      "fused_hex": "-0x1.1ab3b9bcb415fp+0",
+      "fused_differs": true
+    },
+    {
+      "source": 31019,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cd9b86ccd837bp-4",
+      "uniform01_hex": "0x1.d79fabfdc51fcp-2",
+      "separate_hex": "-0x1.cd9b86ccd837bp-4",
+      "fused_hex": "-0x1.cd9b86ccd837bp-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31019,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.426adaf7e0471p-3",
+      "uniform01_hex": "0x1.a65627571d088p-2",
+      "separate_hex": "0x1.426adaf7e0471p-3",
+      "fused_hex": "0x1.426adaf7e0471p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31019,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.355ae5c699978p-2",
+      "uniform01_hex": "0x1.189e21347f529p-1",
+      "separate_hex": "0x1.355ae5c699978p-2",
+      "fused_hex": "0x1.355ae5c699976p-2",
+      "fused_differs": true
+    },
+    {
+      "source": 31020,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d4115d83f44d8p-4",
+      "uniform01_hex": "0x1.2937787491b9cp-3",
+      "separate_hex": "-0x1.d4115d83f44d8p-4",
+      "fused_hex": "-0x1.d4115d83f44d8p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31020,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.baf2d5da17bfcp-3",
+      "uniform01_hex": "0x1.d9314b548cac0p-1",
+      "separate_hex": "0x1.baf2d5da17bfcp-3",
+      "fused_hex": "0x1.baf2d5da17bfcp-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31020,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.4c25b9ea0e772p+1",
+      "uniform01_hex": "0x1.6463290d12608p-4",
+      "separate_hex": "-0x1.4c25b9ea0e772p+1",
+      "fused_hex": "-0x1.4c25b9ea0e772p+1",
+      "fused_differs": false
+    },
+    {
+      "source": 31021,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c5a4e8ac6a6bfp-4",
+      "uniform01_hex": "0x1.b2e547299b765p-1",
+      "separate_hex": "-0x1.c5a4e8ac6a6bfp-4",
+      "fused_hex": "-0x1.c5a4e8ac6a6bfp-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31021,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.40715adb05964p-3",
+      "uniform01_hex": "0x1.9dc0535f39ae8p-2",
+      "separate_hex": "0x1.40715adb05964p-3",
+      "fused_hex": "0x1.40715adb05964p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31021,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.c856aaa8d46e0p+0",
+      "uniform01_hex": "0x1.baf8c2d8628c8p-3",
+      "separate_hex": "-0x1.c856aaa8d46e0p+0",
+      "fused_hex": "-0x1.c856aaa8d46e0p+0",
+      "fused_differs": false
+    },
+    {
+      "source": 31022,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d4ef4ffa99ae4p-4",
+      "uniform01_hex": "0x1.a5098437efdf8p-4",
+      "separate_hex": "-0x1.d4ef4ffa99ae4p-4",
+      "fused_hex": "-0x1.d4ef4ffa99ae4p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31022,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.bd92afae54864p-3",
+      "uniform01_hex": "0x1.dee5d6f569d5dp-1",
+      "separate_hex": "0x1.bd92afae54864p-3",
+      "fused_hex": "0x1.bd92afae54863p-3",
+      "fused_differs": true
+    },
+    {
+      "source": 31022,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.352c8c9a56828p-2",
+      "uniform01_hex": "0x1.189a71012e0f4p-1",
+      "separate_hex": "0x1.352c8c9a56828p-2",
+      "fused_hex": "0x1.352c8c9a5682ap-2",
+      "fused_differs": true
+    },
+    {
+      "source": 31023,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c85b25d4bf292p-4",
+      "uniform01_hex": "0x1.6f194e3954fc3p-1",
+      "separate_hex": "-0x1.c85b25d4bf292p-4",
+      "fused_hex": "-0x1.c85b25d4bf292p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31023,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.88edfd9931ddap-3",
+      "uniform01_hex": "0x1.6c74acddba512p-1",
+      "separate_hex": "0x1.88edfd9931ddap-3",
+      "fused_hex": "0x1.88edfd9931ddap-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31023,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.75e2398dcd88ap+1",
+      "uniform01_hex": "0x1.ee05916993f40p-1",
+      "separate_hex": "0x1.75e2398dcd88ap+1",
+      "fused_hex": "0x1.75e2398dcd889p+1",
+      "fused_differs": true
+    },
+    {
+      "source": 31024,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cbe480a312d63p-4",
+      "uniform01_hex": "0x1.16af701329161p-1",
+      "separate_hex": "-0x1.cbe480a312d63p-4",
+      "fused_hex": "-0x1.cbe480a312d63p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31024,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.b13daef7eaf6cp-3",
+      "uniform01_hex": "0x1.c416ca477939cp-1",
+      "separate_hex": "0x1.b13daef7eaf6cp-3",
+      "fused_hex": "0x1.b13daef7eaf6cp-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31024,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.84a1a9f9fa420p-1",
+      "uniform01_hex": "0x1.844b74d5a69dap-2",
+      "separate_hex": "-0x1.84a1a9f9fa420p-1",
+      "fused_hex": "-0x1.84a1a9f9fa420p-1",
+      "fused_differs": false
+    },
+    {
+      "source": 31025,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.ccf1f8aa92653p-4",
+      "uniform01_hex": "0x1.f8bd6eaf683d4p-2",
+      "separate_hex": "-0x1.ccf1f8aa92653p-4",
+      "fused_hex": "-0x1.ccf1f8aa92653p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31025,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.a48bc9dd54ac9p-3",
+      "uniform01_hex": "0x1.a87dcd18ce55cp-1",
+      "separate_hex": "0x1.a48bc9dd54ac9p-3",
+      "fused_hex": "0x1.a48bc9dd54ac9p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31025,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.bda199a408f6dp+0",
+      "uniform01_hex": "0x1.c89acb9c18f4cp-3",
+      "separate_hex": "-0x1.bda199a408f6dp+0",
+      "fused_hex": "-0x1.bda199a408f6dp+0",
+      "fused_differs": false
+    },
+    {
+      "source": 31026,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c6578ab2af070p-4",
+      "uniform01_hex": "0x1.a173748ce850dp-1",
+      "separate_hex": "-0x1.c6578ab2af070p-4",
+      "fused_hex": "-0x1.c6578ab2af070p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31026,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.6ae3e22e21034p-3",
+      "uniform01_hex": "0x1.2b270d165e071p-1",
+      "separate_hex": "0x1.6ae3e22e21034p-3",
+      "fused_hex": "0x1.6ae3e22e21034p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31026,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.48fb3ddf4de66p+1",
+      "uniform01_hex": "0x1.7482ec998a7c8p-4",
+      "separate_hex": "-0x1.48fb3ddf4de66p+1",
+      "fused_hex": "-0x1.48fb3ddf4de65p+1",
+      "fused_differs": true
+    },
+    {
+      "source": 31027,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cd5ccef6a040cp-4",
+      "uniform01_hex": "0x1.e3df93d4b35ccp-2",
+      "separate_hex": "-0x1.cd5ccef6a040cp-4",
+      "fused_hex": "-0x1.cd5ccef6a040bp-4",
+      "fused_differs": true
+    },
+    {
+      "source": 31027,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.2500f5fa6b179p-3",
+      "uniform01_hex": "0x1.26737b622aa94p-2",
+      "separate_hex": "0x1.2500f5fa6b179p-3",
+      "fused_hex": "0x1.2500f5fa6b179p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31027,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.011526021ef76p+0",
+      "uniform01_hex": "0x1.5c560c6418352p-2",
+      "separate_hex": "-0x1.011526021ef76p+0",
+      "fused_hex": "-0x1.011526021ef75p+0",
+      "fused_differs": true
+    },
+    {
+      "source": 31028,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c33be69da78cap-4",
+      "uniform01_hex": "0x1.ef267a9aa3452p-1",
+      "separate_hex": "-0x1.c33be69da78cap-4",
+      "fused_hex": "-0x1.c33be69da78cap-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31028,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.b192e36e329fap-3",
+      "uniform01_hex": "0x1.c4d004acc7183p-1",
+      "separate_hex": "0x1.b192e36e329fap-3",
+      "fused_hex": "0x1.b192e36e329fap-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31028,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.39aa5059fc3a6p+1",
+      "uniform01_hex": "0x1.c7af7e8a67553p-1",
+      "separate_hex": "0x1.39aa5059fc3a6p+1",
+      "fused_hex": "0x1.39aa5059fc3a7p+1",
+      "fused_differs": true
+    },
+    {
+      "source": 31029,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.cc102268cc7acp-4",
+      "uniform01_hex": "0x1.126ca3c408043p-1",
+      "separate_hex": "-0x1.cc102268cc7acp-4",
+      "fused_hex": "-0x1.cc102268cc7acp-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31029,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.83c012c34a3f9p-3",
+      "uniform01_hex": "0x1.61323f0cb7ab9p-1",
+      "separate_hex": "0x1.83c012c34a3f9p-3",
+      "fused_hex": "0x1.83c012c34a3f9p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31029,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.0d0041ad242f4p-1",
+      "uniform01_hex": "0x1.2ad0163a9f10ep-1",
+      "separate_hex": "0x1.0d0041ad242f4p-1",
+      "fused_hex": "0x1.0d0041ad242f3p-1",
+      "fused_differs": true
+    },
+    {
+      "source": 31030,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.c6f101731b176p-4",
+      "uniform01_hex": "0x1.9276dbc25ab78p-1",
+      "separate_hex": "-0x1.c6f101731b176p-4",
+      "fused_hex": "-0x1.c6f101731b176p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31030,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.0f31cfaba9906p-3",
+      "uniform01_hex": "0x1.8f41d62dc2780p-3",
+      "separate_hex": "0x1.0f31cfaba9906p-3",
+      "fused_hex": "0x1.0f31cfaba9906p-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31030,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "-0x1.2c8d5ba7e8eaap+1",
+      "uniform01_hex": "0x1.02a670cf070acp-3",
+      "separate_hex": "-0x1.2c8d5ba7e8eaap+1",
+      "fused_hex": "-0x1.2c8d5ba7e8ea9p+1",
+      "fused_differs": true
+    },
+    {
+      "source": 31031,
+      "coordinate": "nut_x",
+      "recorded_hex": "-0x1.d1d9f80155e13p-4",
+      "uniform01_hex": "0x1.036d8fbd3a040p-2",
+      "separate_hex": "-0x1.d1d9f80155e13p-4",
+      "fused_hex": "-0x1.d1d9f80155e13p-4",
+      "fused_differs": false
+    },
+    {
+      "source": 31031,
+      "coordinate": "nut_y",
+      "recorded_hex": "0x1.7d80231e986afp-3",
+      "uniform01_hex": "0x1.539c1fd335150p-1",
+      "separate_hex": "0x1.7d80231e986afp-3",
+      "fused_hex": "0x1.7d80231e986afp-3",
+      "fused_differs": false
+    },
+    {
+      "source": 31031,
+      "coordinate": "nut_yaw",
+      "recorded_hex": "0x1.00588775ff1c4p-1",
+      "uniform01_hex": "0x1.28cc77dc0bbbfp-1",
+      "separate_hex": "0x1.00588775ff1c4p-1",
+      "fused_hex": "0x1.00588775ff1c4p-1",
+      "fused_differs": false
+    }
+  ]
+}

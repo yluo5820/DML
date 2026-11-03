@@ -1,0 +1,4 @@
+JobID|State|Start|End|Elapsed|ExitCode|AllocTRES
+6768594|COMPLETED|2026-11-03T11:01:55|2026-11-03T12:38:10|01:36:15|0:0|billing=32,cpu=32,gres/gpu:h200=1,gres/gpu=1,mem=64G,node=1
+6768594.batch|COMPLETED|2026-11-03T11:01:55|2026-11-03T12:38:10|01:36:15|0:0|cpu=32,gres/gpu:h200=1,gres/gpu=1,mem=64G,node=1
+6768594.extern|COMPLETED|2026-11-03T11:01:55|2026-11-03T12:38:10|01:36:15|0:0|billing=32,cpu=32,gres/gpu:h200=1,gres/gpu=1,mem=64G,node=1

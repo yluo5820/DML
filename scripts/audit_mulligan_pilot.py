@@ -37,11 +37,17 @@ def numpy_q(observation,actions,stats,weights):
     result=[]
     for model in weights:
         z=x.copy()
+        assert np.isfinite(z).all() and all(np.isfinite(w).all() for w in model.values())
         for j in [0,3,6]:
-            z=z@model[f'mlp.network.{j}.weight'].T+model[f'mlp.network.{j}.bias']
+            # Explicit contractions avoid spurious Accelerate matmul floating-point
+            # flags on macOS; prediction tolerances remain unchanged.
+            z=np.einsum('bi,oi->bo',z,model[f'mlp.network.{j}.weight'],optimize=False)+model[f'mlp.network.{j}.bias']
             z=(z-z.mean(1,keepdims=True))/np.sqrt(z.var(1,keepdims=True)+1e-5)
             z=np.maximum(z*model[f'mlp.network.{j+1}.weight']+model[f'mlp.network.{j+1}.bias'],0)
-        result.append((z@model['mlp.network.9.weight'].T+model['mlp.network.9.bias'])[:,0])
+            assert np.isfinite(z).all()
+        last=np.einsum('bi,oi->bo',z,model['mlp.network.9.weight'],optimize=False)+model['mlp.network.9.bias']
+        assert np.isfinite(last).all()
+        result.append(last[:,0])
     return np.stack(result,1)
 
 
@@ -110,7 +116,13 @@ def audit(run,inputs,reference,revision,report_dir):
     frozen_time=locations['created_unix'];outcomes=[];qs=[];raw=[];max_q_error=0.;eligible=0;unique=0
     for source in cfg['source_ids']:
         rng=np.random.default_rng(seed('mulligan-pilot-placement-v1',source))
-        expected={'nut_x':float(rng.uniform(-.115,-.110)),'nut_y':float(rng.uniform(.110,.225)),'nut_yaw':float(rng.uniform(-np.pi,np.pi))}
+        # Reproduce the Linux collector's two binary64 roundings exactly.
+        # macOS NumPy can fuse multiply/add inside uniform(), changing the
+        # least-significant bits. Draw identical PCG64 uniforms, then perform
+        # separate Python float operations. Do not replace equality by tolerance.
+        unit=rng.random(3)
+        expected={name:lo+((hi-lo)*float(u)) for name,lo,hi,u in zip(
+            ['nut_x','nut_y','nut_yaw'],[-.115,.110,-float(np.pi)],[-.110,.225,float(np.pi)],unit)}
         assert locations['placements'][str(source)]==expected
         folder=run/'test'/str(source);complete=json.loads((folder/'complete.json').read_text());assert complete['source']==source
         for name,h in complete['sha256'].items():assert sha(folder/name)==h

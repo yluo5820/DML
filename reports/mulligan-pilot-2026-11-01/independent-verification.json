@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "allocated_sources": 32,
+  "eligible_sources": 32,
+  "unique_action_banks": 1024,
+  "main_continuations": 16384,
+  "primary_independent": {
+    "mean": 0.0390625,
+    "interval_95": [
+      0.001953125,
+      0.083984375
+    ],
+    "rescues": 24,
+    "lost_successes": 4,
+    "sources_improved": 4,
+    "sources_worsened": 0,
+    "sources_tied": 28
+  },
+  "numpy_critic_max_absolute_error": 6.161418722172574e-07,
+  "numpy_critic_atol": 5e-05,
+  "numpy_critic_rtol": 2e-05,
+  "fixed_revision": "23e34f98b7fa05ba5f776d29c98b00a165fe60af",
+  "model_manifest_sha256": "347ba2fa6cc7aaba0b2341dbe7a67604c87c88e9e9f3fbe6e801090c98a7b1bd",
+  "protocol_sha256": "da5811a2a71f8f8a927feeb86afe9d8f642d17f7b5b7805ab8a164f6442a43b8",
+  "dml_source_archive_sha256": "8bbdaf3e187fef98ccf4af91d43500ca209e0d9e0f39b7f8e749951e854fcb52",
+  "reference_source_archive_sha256": "8c28869a10f84c37f1f17afe4c3a7de6e04d44cbc28f22c7b545cf5f14abd4b0",
+  "verified_report_files": {
+    "raw_predictions.json": "b30316d70f1b4f67dcbd987460140cda7c7ec76d6adb8817b538093c63c296d6",
+    "results.json": "d24bd00ba096045ba3cb0951fb0140efbfb84820cd47f77e3ead5efdde14e007",
+    "comparison.png": "aa2e7a22b00943d47ce9ac2197168f6b49d1125be91cdea85e64448a42277250",
+    "RESULTS.md": "387818ef65ade8b140897c86bf889f85647f6968bfde0c6db43dc6628ffb50af",
+    "verification.json": "293a22d7e2cc5c04bd3a03ae0c2e2748813941c97190e22b78b7ce99baf39331"
+  },
+  "scope": "Complete IDs, pre-action identities, causal source inputs, NumPy critic/normalization, exact stored replay/order traces, all paired intervals and rescues/losses. No claim of physical replay on another hardware/runtime."
+}

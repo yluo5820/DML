@@ -1,18 +1,14 @@
 {
-  "phase": "submitted_pending_node_availability",
-  "updated_utc": "2026-11-02T15:19:20.541321+00:00",
+  "phase": "complete_independently_verified_local",
+  "updated_utc": "2026-11-03T19:41:51.202584+00:00",
   "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
-  "scientific_collection_started": false,
+  "scientific_collection_started": true,
   "job_id": 6768594,
   "home_free_bytes": 2668535808,
   "ice_storage_free_bytes": 4151685120,
   "storage_note": "Requested cleanup complete: only pip download cache and Conda compressed archives removed. Research artifacts and installed environments retained. User quota verified: project 3.87 GiB, home 2.49 GiB. All remaining pilot preflight gates still apply.",
   "local_short_replay": "runs/mulligan-pilot-2026-11-01-preflight/local-replay-001/verification.json",
-  "remaining_checks": [
-    "Full-horizon CUDA/16-lane replay and native parity on allocated node",
-    "Measured full-cohort time and storage gate",
-    "Independent full-data audit after collection"
-  ],
+  "remaining_checks": [],
   "storage_cleanup_report": "reports/storage-review-2026-11-01/SUMMARY.md",
   "cache_bytes_reclaimed": 4168359936,
   "local_checks": {
@@ -27,11 +23,11 @@
   "remote_output": "/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01",
   "remote_banks": "/storage/ice1/9/8/yluo432/dml-mulligan-banks-2026-11-01",
   "automation_id": "finish-dml-mulligan-pilot",
-  "actual_start_notified": false,
+  "actual_start_notified": true,
   "submission_notified": true,
-  "queue_estimate": "At November 2 10:49 Eastern, tentative scheduler start November 5 17:20 Eastern; still pending, not a reservation.",
+  "queue_estimate": "Superseded by actual completed allocation November 3, 11:01:55\u201312:38:10 Eastern.",
   "active_session_socket": "/Users/yluo/Downloads/Projects/DML/.local/ice.sock",
-  "monitoring": "Every 30 minutes; notify actual start, failures/action required, and verified completion; keep quiet on unchanged healthy progress.",
+  "monitoring": "Completed; no further experiment or recurring checks needed.",
   "local_gpu_benchmark": {
     "phase": "complete_independently_verified",
     "source": 30990,
@@ -46,13 +42,31 @@
     "scientific_collection_started": false
   },
   "access_status": {
-    "state": "restored",
+    "state": "available",
     "first_detected_utc": "2026-11-02T04:33:54.319334+00:00",
     "reconnect_request_notified": true,
     "requirement": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh",
-    "last_verified_job_state": "PENDING/ReqNodeNotAvail at November 2 10:49 Eastern",
-    "interpretation": "Authenticated DML shared session restored; job has not started.",
+    "last_verified_job_state": "COMPLETED November 3 12:38:10 Eastern",
+    "interpretation": "Authenticated DML shared session works; completed cluster workflow and node audit confirmed November 3.",
     "remote_documentation_sync": "Previous backlog synced through 4a27006; latest queue note pending sync.",
     "restored_utc": "2026-11-02T14:49:54.001640+00:00"
-  }
+  },
+  "slurm_state": "COMPLETED",
+  "actual_start_eastern": "2026-11-03T11:01:55-05:00",
+  "actual_end_eastern": "2026-11-03T12:38:10-05:00",
+  "slurm_elapsed": "01:36:15",
+  "node_independent_audit_passed": true,
+  "local_download": "runs/mulligan-pilot-2026-11-01-cluster",
+  "local_download_audit_passed": true,
+  "secondary_audit_passed": true,
+  "verified_sources": 32,
+  "verified_continuations": 16384,
+  "primary_difference": 0.0390625,
+  "primary_interval_95": [
+    0.001953125,
+    0.083984375
+  ],
+  "interpretation": "reports/mulligan-pilot-2026-11-01/INTERPRETATION.md",
+  "remote_sync": "pending current result commit",
+  "automation_status": "deleted after verified completion"
 }

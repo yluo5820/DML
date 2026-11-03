@@ -1,6 +1,6 @@
 # Mulligan native proposal-bank pilot — November 1, 2026
 
-Status: **submitted as ICE job 6768594 at 19:47:54 Eastern on November 1; pending priority at the 19:48:44 check**. One H200, 32 CPUs, 64 GiB, eight-hour wall limit. Fixed DML revision `23e34f98b7fa05ba5f776d29c98b00a165fe60af`. Scientific collection starts only after full-horizon CUDA replay and a conservative whole-cohort time/storage gate. No scientific episodes have been collected locally.
+Status: **completed and independently verified on November 3, 2026**. ICE job 6768594 ran 11:01:55–12:38:10 Eastern. All 32 sources, 1,024 distinct proposals and 16,384 continuations are preserved locally. Node and local audits passed. The prespecified privileged opposite-half selector minus native critic K32 result is **+3.91 pp [95% source interval +0.20,+8.40]**, with gains concentrated in four sources. Start with the [interpretation](INTERPRETATION.md), [full results](results.json), [independent audit](independent-verification.json), and [secondary verification](secondary-verification.json). Historical launch and queue notes below are preserved.
 
 ## Mechanism question
 
