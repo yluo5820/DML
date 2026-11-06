@@ -1,0 +1,15 @@
+{
+  "updated_utc": "2026-11-06T18:05:46.654877+00:00",
+  "goal": "active",
+  "state": "local_model_and_collector_engineering_passed",
+  "scientific_training_started": false,
+  "test_outcomes_seen": false,
+  "next": [
+    "freeze source snapshot and collect disjoint data",
+    "encode full-model RGB features",
+    "fit predictor and readouts",
+    "calibrate and lock held-out choices",
+    "execute and audit paired continuations"
+  ],
+  "protocol": "configs/visual_baselines_local_2026-11-06.json"
+}

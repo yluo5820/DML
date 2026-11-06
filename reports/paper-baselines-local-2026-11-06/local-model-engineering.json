@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "device": "mps",
+  "precision": "float32",
+  "torch": "2.11.0",
+  "implicit_cpu_fallback": false,
+  "engineering_only": true,
+  "scientific_model_trained": false,
+  "input_hashes": {
+    "engineering-61990.npz": "14c8864b3006b3a64782625ce87e0650cca24f0125dd0c5fa6be9aae84bb2ab1",
+    "engineering-61991.npz": "b575787466a5350504c78395eaade0e30f250e10eeddc95dbbef9926a659ffdb"
+  },
+  "encoder_parameters": 1012173952,
+  "predictor_parameters": 305220992,
+  "predictor_step_seconds": [
+    9.14749141599168,
+    7.0935149579891,
+    6.408334874984575
+  ],
+  "exact_predictor_causality": true,
+  "exact_candidate_order_and_isolation": true,
+  "last_command_effect_max": 2.4497509002685547e-05,
+  "local_readout_backward_passed": true
+}

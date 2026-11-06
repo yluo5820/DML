@@ -1,0 +1,19 @@
+test_band_uses_reference_and_finite_sample_order (test_visual_calibration.VisualCalibrationTests) ... ok
+test_positive_calibration_preserves_rank_and_single_class_is_explicit (test_visual_calibration.VisualCalibrationTests) ... ok
+test_progress_updates_shared_representation_without_invalid_padding_gradients (test_visual_calibration.VisualCalibrationTests) ... ok
+test_too_small_calibration_is_not_faked (test_visual_calibration.VisualCalibrationTests) ... ok
+test_branch_order_independence_and_last_command (test_visual_features.FeaturesTest) ... ok
+test_future_observations_and_actions_are_ignored (test_visual_features.FeaturesTest) ... ok
+test_observed_and_imagined_lengths_can_differ (test_visual_features.FeaturesTest) ... ok
+test_alignment_and_source_leakage_rejected (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_ar_does_not_read_real_next_frame_as_context (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_causal_data_query_excludes_future_and_outcome (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_chunk_branching_uses_later_commands_without_cross_branch_history (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_encoder_stays_frozen_and_frame_local (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_progress_independent_of_candidate_and_future (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_progress_labels_mask_and_gradient_direction (test_visual_reconstruction.VisualReconstructionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.203s
+
+OK
