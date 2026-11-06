@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-11-03T21:45:45.719359+00:00",
-  "state": "engineering_queued",
+  "updated_utc": "2026-11-06T17:42:46.081011+00:00",
+  "state": "engineering_verified_local_goal_active",
   "job_id": 6790987,
   "launch": "launch.json",
   "fixed_checkout_must_not_be_modified": "/storage/ice1/9/8/yluo432/dml-visual-engineering-2026-11-03",
   "output": "/home/hice1/yluo432/dml-runs/visual-engineering-2026-11-03",
   "access": "cluster/ssh.sh shared session; reconnect only if expired",
   "next_check": [
-    "squeue/sacct 6790987",
-    "stdout/stderr",
-    "workflow_status.json",
-    "logs/setup.log",
-    "logs/backbone-download.log",
-    "logs/engineering.log",
-    "engineering/status.json",
-    "engineering/verification.json"
+    "local CPU/MPS capability and storage",
+    "actual checkpoint local loading",
+    "complete training/calibration and common candidate adapter",
+    "small frozen held-out local diagnostic"
   ],
   "completion_gate": "workflow state complete AND engineering verification passed; then download and independently inspect receipts",
   "on_failure": "Preserve attempt and inspect actual cause; do not weaken exact replay/numerical checks. No automatic resubmission or hidden resource increase.",
   "next_scientific_work": "Freeze fresh aligned RGB data/splits, progress supervision, full-prefix adapter, training and calibration conventions using measured compute/storage costs; no scientific experiment is claimed by this engineering job.",
   "notification_policy": "Notify only on meaningful transition, failure, action required or verified completion; no unchanged status pings.",
   "local_rgb_gate": "passed exactly on both fixed engineering sources; local-rgb-audit.json",
-  "scheduler_state": "PENDING (Priority); no start estimate"
+  "scheduler_state": "COMPLETED 2026-11-04",
+  "gpu_engineering_state": "COMPLETED, node verification passed; local receipt audit passed",
+  "gpu_engineering_audit": "gpu-engineering-receipt-audit.json",
+  "local_run": "runs/visual-engineering-2026-11-03-cluster",
+  "goal_status": "active: complete all three locally runnable and tested baselines"
 }
