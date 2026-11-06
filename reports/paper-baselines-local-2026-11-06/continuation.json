@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-06T18:46:23.242552+00:00",
+  "updated_utc": "2026-11-06T20:16:33.652691+00:00",
   "goal": "active",
   "state": "encoding_verified_predictor_training_running",
   "scientific_training_started": true,
@@ -22,9 +22,9 @@
   "predictor_start_utc": "2026-11-06T18:26:03Z",
   "predictor_deadline_utc": "2026-11-07T06:26:03Z",
   "execution_note": "The 196e0bf continuation runner owns all remaining post-fit stages. Fitting stays frozen at 2726ee8; audit/execution uses archived 196e0bf. Final report delivery is manual and the goal remains active.",
-  "predictor_last_verified_epoch": 1,
+  "predictor_last_verified_epoch": 44,
   "first_epoch_seconds": 115.0509189160075,
-  "runtime_estimate": "roughly 6\u20138 hours for predictor based on first full accumulated epoch; refine from later epochs without retuning",
+  "runtime_estimate": "Sustained recent epochs approximately 200 seconds; predictor completion around midnight Eastern, within original 01:26 Eastern cutoff. Subsequent fit/execution/audit still pending.",
   "postfit_budget_note": "features + heads + calibration + lock + trained-predictor verification share 3600 seconds. Keep receipts for elapsed time; do not silently extend if gate fails.",
   "continuation_runner": {
     "state": "live_waiting_for_predictor",
@@ -43,5 +43,6 @@
     "pinned_native_runtime": 36,
     "passed": true,
     "receipt": "reports/paper-baselines-local-2026-11-06/pinned-runtime-tests.log"
-  }
+  },
+  "monitor_receipt": "runs/paper-baselines-2026-11-06/monitor-2026-11-06T2016.json"
 }

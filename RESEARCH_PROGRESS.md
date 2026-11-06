@@ -746,3 +746,6 @@ A further local CPU engineering check verified that the saved RGB-source snapsho
 
 
 A paper-fidelity recheck explicitly separates the frozen diagnostic calibration convention from Foresight's published band equations. The original calibration-mean band algebra was already implemented; the inclusive first-crossing/latching rule is now exposed and boundary-tested as a separate API. A real-input calibration-only check will exercise that original equation path after the head is fitted, without changing the running model, pilot choices, or reading test outcomes. This receipt is a required final completion item; the diagnostic's alternative convention will not be presented as the original paper's calibration.
+
+
+At approximately 15:16 Eastern, both training and its continuation runner were verified live. The first 43 completed epochs have finite losses; recent epochs take about 200 seconds rather than the initial 115–135 seconds. Sustained-throughput projection moves predictor completion to around midnight Eastern, still before the original 01:26 cutoff. This is a runtime update, not model selection or an efficacy result. The full 200-epoch schedule and all blind-test requirements remain unchanged.
