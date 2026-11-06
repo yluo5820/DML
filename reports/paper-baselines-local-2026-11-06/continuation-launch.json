@@ -1,0 +1,9 @@
+{
+  "revision": "196e0bf914a9e60c84e37924253044967c846a53",
+  "source_archive_sha256": "b1b6a0e85e45347d6b73dc8b4be7f292c35aa14565625e9e53c3f976aec6a597",
+  "source": "runs/paper-baselines-2026-11-06/validation-source-196e0bf",
+  "preserves_running_fit_source": "fit-source-2726ee8",
+  "automatic_training_restart": false,
+  "automatic_stage_retry": false,
+  "manual_final_delivery_required": true
+}

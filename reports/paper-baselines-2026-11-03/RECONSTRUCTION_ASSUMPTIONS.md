@@ -51,3 +51,10 @@ Sources: [Foresight paper](https://arxiv.org/html/2606.23085v1), [pinned V-JEPA 
 ## November 6 local diagnostic specification
 
 The local completion goal now has a frozen [small diagnostic protocol](../../configs/visual_baselines_local_2026-11-06.json) and [detailed interpretation boundaries](../paper-baselines-local-2026-11-06/README.md). This adds the native Square-Narrow data splits, native physical-stage progress labels (training supervision only), shared residual visual adapter, fixed training schedules, decision-point calibration and full-six-command transfer rule. It resolves those choices for this explicitly scoped adaptation without claiming they are recovered author settings. Canonical batch-one inference removes batch-shape-dependent MPS roundoff from the execution contract. All prior engineering/scientific records remain preserved; no old result is relabeled as a visual method result.
+
+
+### Explicit differences from specified paper settings
+
+The current pilot retains predicted-latent tokens, as specified in Foresight Equation 7. Some departures are deliberate diagnostic choices, not missing author details: the paper fits its predictor on all non-test splits, while this pilot uses training sources only; the paper estimates the band mean from successful calibration rollouts, while this pilot uses a separate training-success reference. The paper's time-varying alarm uses a greater-than-or-equal boundary; this fixed-query diagnostic uses the already declared strict-above convention. These differences limit any reproduction or coverage claim and do not change candidate ranking. The running protocol remains frozen. [Foresight, Sections 4 and Appendices 7–9](https://arxiv.org/html/2606.23085v1).
+
+Rechecked November 6: [Foresight's project page](https://haoranzhangumich.github.io/Forsight_web/) still marks code TBD, and [FIERCE's repository](https://github.com/ar-mine/FIERCE) still contains a preparation README only. These observations support retaining the explicitly independent/custom labels; no author contact or new artifact dependency was introduced.
