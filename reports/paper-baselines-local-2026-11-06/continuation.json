@@ -35,7 +35,7 @@
     "log": "runs/paper-baselines-2026-11-06/continuation-workflow.log"
   },
   "manual_completion_requirements": [
-    "After trained heads exist, run scripts/check_foresight_native_calibration.py on calibration data only; save its real-input paper-equation receipt separately from the frozen diagnostic band.",
+    "After trained heads exist, run the archived 4ab1ffb scripts/check_foresight_native_calibration.py on calibration data only, using its frozen src/scripts in PYTHONPATH; save its real-input paper-equation receipt separately from the frozen diagnostic band. Source identity is in native-calibration-source.json.",
     "Independently inspect the final audit/results and report all numerical limitations, including near-tie scores and unequal native/visual training regimes.",
     "Copy only verified final artifacts into the tracked report, update interpretation/progress and push; then perform goal completion audit."
   ],
@@ -53,5 +53,6 @@
     "requirement": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh; credentials in user terminal only",
     "does_not_block_local_training": true,
     "pending_note": "All local commits after 4ab1ffb await the already-requested reconnection; do not repeatedly request it."
-  }
+  },
+  "native_calibration_validation_source": "native-calibration-source.json"
 }

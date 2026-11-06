@@ -104,3 +104,5 @@ PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
 ```
 
 This receipt is required before claiming local completion of the Foresight calibration implementation. It is software verification, not an additional held-out method result or a coverage demonstration.
+
+For the active November 6 run, execute this check from the isolated `native-calibration-source-4ab1ffb` snapshot and place that snapshot’s `src` and `scripts` directories in `PYTHONPATH`. [The source receipt](native-calibration-source.json) records its archive and entrypoint hashes. This snapshot is separate from the healthy fitting and continuation processes.
