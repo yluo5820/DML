@@ -97,6 +97,8 @@ def main():
         else:
             for name,h in lock['input_hashes'].items():assert sha(a.data/'sources'/str(source)/name)==h
             bank=np.load(a.data/'sources'/str(source)/'bank.npz',allow_pickle=False);commands=bank['commands'][0]
+            assert all(np.isfinite(bank[key]).all() for key in ('commands','normalized','q_members','scores'))
+            np.testing.assert_array_equal(bank['scores'],bank['q_members'].min(-1))
             assert int(np.argmax(bank['q_members'][0].min(-1)))==lock['choices']['mulligan_min_q32']
             random_seed=int.from_bytes(hashlib.sha256(json.dumps(['visual-local-uniform-v1',source],separators=(',',':')).encode()).digest()[:8],'little')%(2**63-1)
             assert lock['choices']['uniform_one_frozen_random_slot']==int(np.random.default_rng(random_seed).integers(32)) and lock['choices']['first_proposal']==0
@@ -149,7 +151,14 @@ def main():
                 order_sources.append(source)
         for name in arm_names:
             np.testing.assert_array_equal(observed[name],result['arms'][name]);values[name].append(observed[name])
-        raw.append({'source':source,'eligible':result['eligible'],'success':{k:v.tolist() for k,v in observed.items()}})
+        source_record={'source':source,'eligible':result['eligible'],'success':{k:v.tolist() for k,v in observed.items()}}
+        if result['eligible']:
+            source_record.update(choices=lock['choices'],representatives=lock['representatives'],
+                                 raw_failure_logits=lock['logits'],native_min_q=bank['scores'][0].tolist(),
+                                 native_q_members=bank['q_members'][0].tolist(),
+                                 selected_command_sha256=lock['selected_command_sha256'],
+                                 features_sha256=lock['features_sha256'],choice_lock_sha256=lock_hash[source])
+        raw.append(source_record)
     values={k:np.asarray(v,dtype=float) for k,v in values.items()};n=len(cfg['sources']['test']);nominal=values['mulligan_min_q32']
     draws=np.random.default_rng(cfg['random_seeds']['bootstrap']).integers(n,size=(10000,n));results={}
     for name,matrix in values.items():
@@ -157,6 +166,7 @@ def main():
         results[name]={'success_rate':float(source_mean.mean()),'source_success_ci95':np.quantile(source_mean[draws].mean(1),[.025,.975]).tolist(),
                        'difference_vs_nominal':float(difference.mean()),'paired_source_ci95':np.quantile(difference[draws].mean(1),[.025,.975]).tolist(),
                        'rescued_nested_futures':int(((matrix==1)&(nominal==0)).sum()),'lost_nested_futures':int(((matrix==0)&(nominal==1)).sum()),
+                       'sources_with_changed_executable_choice':sum(r['eligible'] and r['selected_command_sha256'][name]!=r['selected_command_sha256']['mulligan_min_q32'] for r in raw),
                        'improved_sources':int((difference>0).sum()),'worsened_sources':int((difference<0).sum()),'tied_sources':int((difference==0).sum())}
     verification={'passed':True,'created_unix':time.time(),'allocated_sources':n,'eligible_sources':sum(r['eligible'] for r in raw),'futures_per_source':len(cfg['futures']),
                   'checked_selected_traces':checked_traces,'checked_integration_states':checked_states,'exact_order_sources':order_sources,
