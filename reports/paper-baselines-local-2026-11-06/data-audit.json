@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "allocated_sources": 72,
+  "split_counts": {
+    "train": {
+      "allocated": 32,
+      "eligible": 32,
+      "early_success": 0
+    },
+    "validation": {
+      "allocated": 8,
+      "eligible": 8,
+      "early_success": 0
+    },
+    "calibration": {
+      "allocated": 16,
+      "eligible": 16,
+      "early_success": 0
+    },
+    "test": {
+      "allocated": 16,
+      "eligible": 16,
+      "early_success": 0
+    }
+  },
+  "files_hashed": 344,
+  "all_test_prefixes_blind": true,
+  "pre_action_snapshot_bank_alignment_exact": true,
+  "protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "collector_revision": "675ccfc46e26a9de94e789a8a3525393bcb8f06f"
+}

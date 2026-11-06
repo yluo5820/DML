@@ -1,15 +1,19 @@
 {
-  "updated_utc": "2026-11-06T18:05:46.654877+00:00",
+  "updated_utc": "2026-11-06T18:18:12.301581+00:00",
   "goal": "active",
-  "state": "local_model_and_collector_engineering_passed",
+  "state": "fresh_data_verified_encoding_running",
   "scientific_training_started": false,
   "test_outcomes_seen": false,
   "next": [
-    "freeze source snapshot and collect disjoint data",
-    "encode full-model RGB features",
-    "fit predictor and readouts",
-    "calibrate and lock held-out choices",
-    "execute and audit paired continuations"
+    "finish full encoder extraction",
+    "run 200-epoch predictor fitting with fixed 12-hour cap",
+    "fit/readouts/calibrate/lock using combined one-hour cap",
+    "execute all locked sources and independently audit"
   ],
-  "protocol": "configs/visual_baselines_local_2026-11-06.json"
+  "protocol": "configs/visual_baselines_local_2026-11-06.json",
+  "data_run": "runs/paper-baselines-2026-11-06/data",
+  "fit_run": "runs/paper-baselines-2026-11-06/fit",
+  "fit_source": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
+  "encoding_supervisor": "runs/paper-baselines-2026-11-06/encode-supervisor.json",
+  "data_audit": "data-audit.json"
 }

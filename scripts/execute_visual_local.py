@@ -17,6 +17,10 @@ def main():
     p.add_argument('--fit',type=Path,required=True);p.add_argument('--inputs',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
     p.add_argument('--device',choices=['cpu','mps'],required=True);a=p.parse_args();cfg=json.loads(a.config.read_text())
     locks=a.fit/'choices';manifest=json.loads((locks/'manifest.json').read_text())
+    prediction_gate=a.fit/'features/causal_verification.json'
+    gate=json.loads(prediction_gate.read_text())
+    if not gate['passed'] or gate['test_outcomes_seen'] or gate['protocol_sha256']!=sha256(a.config):raise ValueError('Trained predictor gate missing or invalid')
+    if gate['predictor_sha256']!=sha256(a.fit/'predictor/predictor.pt'):raise ValueError('Verified predictor changed')
     if not manifest['passed'] or manifest['source_ids']!=cfg['sources']['test'] or manifest['test_outcomes_seen']:raise ValueError('Incomplete or contaminated choice locks')
     frozen={row['source']:row['sha256'] for row in manifest['locks']}
     if set(frozen)!=set(cfg['sources']['test']):raise ValueError('Wrong allocated cohort')
@@ -34,7 +38,7 @@ def main():
             if sha256(a.data/'sources'/str(source)/name)!=h:raise ValueError('Causal source input changed')
     if shutil.disk_usage(a.output.parent).free<2*1024**3:raise RuntimeError('Need 2 GiB free local storage')
     a.output.mkdir(exist_ok=False,parents=True)
-    atomic_json(a.output/'start.json',{'started_unix':time.time(),'choice_manifest_sha256':sha256(locks/'manifest.json'),'protocol_sha256':sha256(a.config),'sources':cfg['sources']['test'],'futures':cfg['futures']})
+    atomic_json(a.output/'start.json',{'started_unix':time.time(),'choice_manifest_sha256':sha256(locks/'manifest.json'),'predictor_gate_sha256':sha256(prediction_gate),'protocol_sha256':sha256(a.config),'sources':cfg['sources']['test'],'futures':cfg['futures']})
     policy=ReferencePolicy(a.inputs/'divl/seed-1',a.device)
     if sha256(a.inputs/'divl/seed-1/policy.pt')!=cfg['mulligan_policy_sha256']:raise ValueError('Continuation policy changed')
     farm=Farm(len(cfg['futures']));records=[]

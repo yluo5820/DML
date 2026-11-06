@@ -52,6 +52,19 @@ Stages are `encode`, `predictor`, `features`, `heads`, `calibrate`, `lock`; `all
 
 `predictor/predictor.pt` is the fixed final-epoch model. `heads/*-complete.json` identifies validation-selected readouts. Calibration keeps its raw scores and honest insufficiency statuses. `choices/manifest.json` is required before any test execution; it covers every allocated test source, input/model hashes, raw scores and exact canonical reversed-order scoring checks. A completed fit/lock stage is **not** a completed scientific diagnostic.
 
+## Trained-predictor gate
+
+After features/heads/calibration/locking, before any test execution:
+
+```sh
+runs/mulligan-reference-2026-11-01/source/.venv/bin/python scripts/check_visual_predictions.py \
+  --config configs/visual_baselines_local_2026-11-06.json \
+  --data runs/paper-baselines-2026-11-06/data --fit <verified-fit-directory> \
+  --source runs/paper-baselines-2026-11-03/sources/vjepa2 --device mps
+```
+
+This independently replays all 32 candidate feature sequences in reverse order on the two predeclared test sources and checks temporal causality with the fitted weights. The execution command requires its passing receipt.
+
 ## Paired execution
 
 ```sh
@@ -65,3 +78,15 @@ runs/mulligan-reference-2026-11-01/source/.venv/bin/python scripts/execute_visua
 This checks **all** locks first, then executes only their selected union and preserves full traces. Early successes remain in all arm denominators. Order checks use predeclared sources. `collected_audit_pending` is not final completion. Independent audit/report delivery remains required.
 
 Long stages use `scripts/local_job_supervisor.py` with the predeclared per-stage time bounds and idle-sleep prevention. Scientific running code is archived before launch; development continues only in the working checkout. No extra cluster allocation is needed.
+
+## Independent audit
+
+```sh
+PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+  runs/mulligan-reference-2026-11-01/source/.venv/bin/python scripts/audit_visual_local.py \
+  --config configs/visual_baselines_local_2026-11-06.json \
+  --data runs/paper-baselines-2026-11-06/data --fit <verified-fit-directory> \
+  --outcomes <collected-outcome-directory> --report <new-audit-report-directory>
+```
+
+The independent NumPy readout uses float64 equations with declared atol 5e-5/rtol 2e-5 against canonical float32 inference. These are prediction-reconstruction tolerances; exact choice-from-stored-score, command, integration, replay and order checks remain exact. Near-tied choices are disclosed rather than silently replaced by the float64 selector. This audit implementation must itself pass on the completed real artifacts before results are promoted to the final report.

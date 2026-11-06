@@ -46,3 +46,8 @@ The public backbone file is approximately 11.76 GB. It and the environment live 
 After the gate, freeze a fresh visual-data protocol: policy/task/camera, whole-episode split IDs, candidate chunk encoding, complete versus truncated command masks, training/validation/calibration roles, progress supervision, loss weights, compute/storage estimates and source-level evaluation. The released Square-Narrow policy is the practical initial common-task candidate because its actor and critic already passed native checks; the existing Can state-only datasets are unsuitable. No test-set retuning or favorable-source filtering is allowed.
 
 Sources: [Foresight paper](https://arxiv.org/html/2606.23085v1), [pinned V-JEPA source](https://github.com/facebookresearch/vjepa2/tree/204698b45b3712590f06245fbfba32d3be539812), [FIERCE paper](https://arxiv.org/html/2609.18651v1), [FIERCE release repository](https://github.com/ar-mine/FIERCE).
+
+
+## November 6 local diagnostic specification
+
+The local completion goal now has a frozen [small diagnostic protocol](../../configs/visual_baselines_local_2026-11-06.json) and [detailed interpretation boundaries](../paper-baselines-local-2026-11-06/README.md). This adds the native Square-Narrow data splits, native physical-stage progress labels (training supervision only), shared residual visual adapter, fixed training schedules, decision-point calibration and full-six-command transfer rule. It resolves those choices for this explicitly scoped adaptation without claiming they are recovered author settings. Canonical batch-one inference removes batch-shape-dependent MPS roundoff from the execution contract. All prior engineering/scientific records remain preserved; no old result is relabeled as a visual method result.
