@@ -1,0 +1,25 @@
+{
+  "splits": {
+    "train": {
+      "allocated": 32,
+      "successes": 25,
+      "failures": 7,
+      "eligible": 32
+    },
+    "validation": {
+      "allocated": 8,
+      "successes": 5,
+      "failures": 3,
+      "eligible": 8
+    },
+    "calibration": {
+      "allocated": 16,
+      "successes": 15,
+      "failures": 1,
+      "eligible": 16
+    }
+  },
+  "test_outcomes_uncollected": true,
+  "read_after_protocol_and_training_launch": true,
+  "no_selection_or_retuning": true
+}

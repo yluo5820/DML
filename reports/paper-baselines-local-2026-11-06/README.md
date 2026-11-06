@@ -40,3 +40,11 @@ Completion still requires fitted/calibrated artifacts, real blind candidate choi
 ### Numerical execution convention
 
 An engineering comparison found 2.38e-7 maximum float32 MPS readout differences between batch-32 and batch-one inference. This is batch-shape arithmetic, not evidence of cross-candidate information flow. Candidate feature/scoring inference therefore uses a canonical batch of one, including nominal calibration scores. Reverse-order repeat scoring must match **exactly** at that fixed layout; exact replay/action checks remain unchanged. Training still uses its declared accumulated/full batches. This implementation convention was fixed before any visual fitting or held-out outcomes.
+
+### Current run status
+
+All 72 source records and all 1,512 encoded pre-decision frames have passed independent integrity/alignment checks. The full predictor began its fixed 200-epoch training at 13:26 Eastern November 6; the hard cutoff is 01:26 Eastern November 7. Fitting code is frozen at `2726ee8`. Later independent prediction/execution audit gates are separate validation code and do not modify the running training checkout. No held-out continuation has been run.
+
+The visual predictor receives the seven **recorded executable controller commands**, after native actor denormalization, with no test-fitted action transformation. This action interface, the per-controller-step image sampling and constant-zero auxiliary state tokens are declared reconstruction choices. Native actor/critic preprocessing retains its released normalization.
+
+The first complete accumulated training epoch passed with finite training/validation losses in 115 seconds, supporting a rough six-to-eight-hour predictor estimate. Fixed split labels are train 25 success/7 failure, validation 5/3 and calibration 15/1; these counts were inspected after protocol freeze and training launch and did not change any choice. The calibration split's single observed failure limits empirical calibration assessment. Held-out test outcomes are still unknown.

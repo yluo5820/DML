@@ -1,19 +1,30 @@
 {
-  "updated_utc": "2026-11-06T18:18:12.301581+00:00",
+  "updated_utc": "2026-11-06T18:29:00.300947+00:00",
   "goal": "active",
-  "state": "fresh_data_verified_encoding_running",
-  "scientific_training_started": false,
+  "state": "encoding_verified_predictor_training_running",
+  "scientific_training_started": true,
   "test_outcomes_seen": false,
   "next": [
-    "finish full encoder extraction",
-    "run 200-epoch predictor fitting with fixed 12-hour cap",
-    "fit/readouts/calibrate/lock using combined one-hour cap",
-    "execute all locked sources and independently audit"
+    "verify complete 200-epoch predictor artifact without changing frozen source",
+    "features/heads/calibrate/lock under combined one-hour bound",
+    "run check_visual_predictions.py exact trained-predictor gate",
+    "execute all locked sources using current audit-gated executor",
+    "independently audit results then deliver all three local baselines"
   ],
   "protocol": "configs/visual_baselines_local_2026-11-06.json",
   "data_run": "runs/paper-baselines-2026-11-06/data",
   "fit_run": "runs/paper-baselines-2026-11-06/fit",
   "fit_source": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
   "encoding_supervisor": "runs/paper-baselines-2026-11-06/encode-supervisor.json",
-  "data_audit": "data-audit.json"
+  "data_audit": "data-audit.json",
+  "encoding_audit": "encoding-audit.json",
+  "predictor_supervisor": "runs/paper-baselines-2026-11-06/predictor-supervisor.json",
+  "predictor_log": "runs/paper-baselines-2026-11-06/predictor.log",
+  "predictor_start_utc": "2026-11-06T18:26:03Z",
+  "predictor_deadline_utc": "2026-11-07T06:26:03Z",
+  "execution_note": "Fitting source is archived 2726ee8. Executor/auditor gates were added at 5198681 after fitting archive; freeze their current code separately before execution. Do not run the older executor inside the fit archive.",
+  "predictor_last_verified_epoch": 1,
+  "first_epoch_seconds": 115.0509189160075,
+  "runtime_estimate": "roughly 6\u20138 hours for predictor based on first full accumulated epoch; refine from later epochs without retuning",
+  "postfit_budget_note": "features + heads + calibration + lock + trained-predictor verification share 3600 seconds. Keep receipts for elapsed time; do not silently extend if gate fails."
 }
