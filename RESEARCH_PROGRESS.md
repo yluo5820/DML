@@ -749,3 +749,6 @@ A paper-fidelity recheck explicitly separates the frozen diagnostic calibration 
 
 
 At approximately 15:16 Eastern, both training and its continuation runner were verified live. The first 43 completed epochs have finite losses; recent epochs take about 200 seconds rather than the initial 115–135 seconds. Sustained-throughput projection moves predictor completion to around midnight Eastern, still before the original 01:26 cutoff. This is a runtime update, not model selection or an efficacy result. The full 200-epoch schedule and all blind-test requirements remain unchanged.
+
+
+The full predictor passed its halfway point at approximately 18:42 Eastern: 101/200 epochs completed with finite losses, and both original process handles remain live. Recent throughput recovered to approximately 185 seconds/epoch after a slower period, placing the predictor near midnight Eastern again. No budget, epoch schedule, model, or frozen code was changed. Held-out continuations have not started; fitting losses are not evidence of action-selection utility. Progress commits after `4ab1ffb` remain saved locally while the previously requested private-remote reconnection is pending.
