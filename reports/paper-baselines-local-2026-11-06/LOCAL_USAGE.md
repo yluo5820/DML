@@ -90,3 +90,17 @@ PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
 ```
 
 The independent NumPy readout uses float64 equations with declared atol 5e-5/rtol 2e-5 against canonical float32 inference. These are prediction-reconstruction tolerances; exact choice-from-stored-score, command, integration, replay and order checks remain exact. Near-tied choices are disclosed rather than silently replaced by the float64 selector. This audit implementation must itself pass on the completed real artifacts before results are promoted to the final report.
+
+## Original Foresight band: separate real-input verification
+
+The fixed diagnostic and the paper-equation calibration are explicitly distinct. After readout fitting, the following bounded CPU check uses only the existing calibration split and twenty causal past prediction queries; it does not change models, action rankings or the diagnostic protocol. It verifies the native mean/quantile/threshold calculation and inclusive first-crossing alarm on real features.
+
+```sh
+PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+  runs/mulligan-reference-2026-11-01/source/.venv/bin/python scripts/check_foresight_native_calibration.py \
+  --config configs/visual_baselines_local_2026-11-06.json \
+  --data runs/paper-baselines-2026-11-06/data --fit <verified-fit-directory> \
+  --output <new-native-calibration-check-directory>
+```
+
+This receipt is required before claiming local completion of the Foresight calibration implementation. It is software verification, not an additional held-out method result or a coverage demonstration.

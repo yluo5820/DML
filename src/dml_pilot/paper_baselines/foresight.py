@@ -109,3 +109,19 @@ def functional_band(success_scores, scale, *, alpha: float, quantile_method: str
     q = float(np.quantile(residual, 1 - alpha, method=quantile_method))
     return {"mean": mean, "scale": scale, "nonconformity": residual,
             "quantile": q, "threshold": mean + q * scale}
+
+
+def paper_band_alarms(scores, threshold):
+    """Paper Eq. 18: inclusive boundary, first crossing, then latched alarm.
+
+    Separate from our frozen fixed-query diagnostic's strict-above convention.
+    The caller must supply the same aligned query grid used for calibration.
+    """
+    scores=np.asarray(scores,dtype=np.float64);threshold=np.asarray(threshold,dtype=np.float64)
+    if scores.ndim!=2 or min(scores.shape)==0 or threshold.shape!=scores.shape[1:]:
+        raise ValueError('Need nonempty aligned score curves and one threshold per query')
+    if not np.isfinite(scores).all() or not np.isfinite(threshold).all() or ((scores<0)|(scores>1)).any():
+        raise ValueError('Finite probability scores and thresholds required')
+    crossing=scores>=threshold
+    first=np.where(crossing.any(1),crossing.argmax(1),-1)
+    return {'crossing':crossing,'latched':np.maximum.accumulate(crossing,axis=1),'first_crossing_index':first}

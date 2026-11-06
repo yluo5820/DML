@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-06T18:40:18.854775+00:00",
+  "updated_utc": "2026-11-06T18:46:23.242552+00:00",
   "goal": "active",
   "state": "encoding_verified_predictor_training_running",
   "scientific_training_started": true,
@@ -33,5 +33,15 @@
     "source": "runs/paper-baselines-2026-11-06/validation-source-196e0bf",
     "status": "runs/paper-baselines-2026-11-06/continuation_workflow.json",
     "log": "runs/paper-baselines-2026-11-06/continuation-workflow.log"
+  },
+  "manual_completion_requirements": [
+    "After trained heads exist, run scripts/check_foresight_native_calibration.py on calibration data only; save its real-input paper-equation receipt separately from the frozen diagnostic band.",
+    "Independently inspect the final audit/results and report all numerical limitations, including near-tie scores and unequal native/visual training regimes.",
+    "Copy only verified final artifacts into the tracked report, update interpretation/progress and push; then perform goal completion audit."
+  ],
+  "software_tests": {
+    "pinned_native_runtime": 36,
+    "passed": true,
+    "receipt": "reports/paper-baselines-local-2026-11-06/pinned-runtime-tests.log"
   }
 }
