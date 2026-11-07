@@ -772,3 +772,6 @@ The failure is isolated to the first MPS backward pass through the shared adapte
 
 
 Both readouts have now completed their fixed 300 epochs: Foresight validation-selected epoch 297 and FIERCE-inspired epoch 10. The explicit CPU repair checked every gradient before updating. Calibration and all 16 held-out action choices are locked; the original trained-predictor gate is running before outcomes. The working CLI has an explicit CPU-only head-training switch for reproducibility; its focused training integration test and all 23 existing visual regressions passed. This changes no running archive or scientific setting.
+
+
+At 01:01 Eastern November 7, the original trained-predictor gate passed exact reverse-order feature replay for all 32 candidates and temporal causality on both fixed check sources 65056 and 65064. The complete model/choice locks predate all held-out execution. The unchanged paired-continuation stage is now running on the 16 test sources under its original four-hour guard. Final numerical findings remain pending the full independent audit.

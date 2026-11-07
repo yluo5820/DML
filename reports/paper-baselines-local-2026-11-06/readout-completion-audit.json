@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "created_unix": 1794031149.494421,
+  "models": [
+    {
+      "name": "foresight",
+      "completed_epochs": 300,
+      "selected_epoch": 297,
+      "validation_bce": 0.6488815546035767,
+      "model_sha256": "ede6c291aa137d1c45645d23aaa18dcac16e2e13fa9af91ae68bd9417ecd8c47",
+      "all_checkpoint_values_finite": true,
+      "training_device": "mps"
+    },
+    {
+      "name": "fierce_inspired",
+      "completed_epochs": 300,
+      "selected_epoch": 10,
+      "validation_bce": 0.6640406250953674,
+      "model_sha256": "d5e7c4d24b8b4330b6413a52d19d3477a47cd8852fd56c21d03af27908b721ef",
+      "all_checkpoint_values_finite": true,
+      "training_device": "cpu"
+    }
+  ],
+  "selected_by_original_validation_rule": true,
+  "train_ids": [
+    65000,
+    65001,
+    65002,
+    65003,
+    65004,
+    65005,
+    65006,
+    65007,
+    65008,
+    65009,
+    65010,
+    65011,
+    65012,
+    65013,
+    65014,
+    65015,
+    65016,
+    65017,
+    65018,
+    65019,
+    65020,
+    65021,
+    65022,
+    65023,
+    65024,
+    65025,
+    65026,
+    65027,
+    65028,
+    65029,
+    65030,
+    65031
+  ],
+  "validation_ids": [
+    65032,
+    65033,
+    65034,
+    65035,
+    65036,
+    65037,
+    65038,
+    65039
+  ],
+  "no_test_outcomes_read": true,
+  "foresight_preserved_exactly": true
+}

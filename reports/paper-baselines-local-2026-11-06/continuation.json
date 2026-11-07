@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-11-07T05:54:09.522106+00:00",
+  "updated_utc": "2026-11-07T06:02:38.118763+00:00",
   "goal": "active",
-  "state": "cpu_head_completion_running",
+  "state": "heldout_execution_running",
   "scientific_training_started": true,
   "test_outcomes_seen": false,
   "next": [
@@ -24,21 +24,21 @@
   "execution_note": "Foresight model/features/predictor are reused unchanged from prior attempts. Only the first-update-failed FIERCE-inspired readout is fitted on CPU with the same fixed seed/data/architecture/optimizer/300 epochs; CPU dropout stream can differ. Calibration/locks use original 2726ee8 MPS; prediction/execution/audit use original 196e0bf. No new post-fit time is added.",
   "predictor_last_verified_epoch": 200,
   "first_epoch_seconds": 115.0509189160075,
-  "runtime_estimate": "Four remaining full-bank sources, detector fitting/calibration/locks and trained-predictor gate are active under the added 90-minute guard. Execution and independent audit follow.",
+  "runtime_estimate": "Both heads/calibration/choices and exact trained-predictor gate passed; original 4-hour held-out execution guard began 2026-11-07T06:01:16Z. No completed-result claim until the full audit passes.",
   "postfit_budget_note": "Original one-hour guard preserved as failed at 68/72 complete features. Explicit execution amendment adds one bounded 90-minute continuation; all scientific settings unchanged.",
   "continuation_runner": {
-    "state": "live_cpu_head_repair",
+    "state": "live_execute",
     "session_id": 88425,
     "source": "runs/paper-baselines-2026-11-06/cpu-head-repair-source-30800d6",
     "status": "runs/paper-baselines-2026-11-06/completion-attempt3/continuation_workflow.json",
-    "log": "runs/paper-baselines-2026-11-06/completion-attempt3.log"
+    "log": "runs/paper-baselines-2026-11-06/completion-attempt3.log",
+    "pid": 38680
   },
   "manual_completion_requirements": [
-    "After trained heads exist, run the archived 4ab1ffb scripts/check_foresight_native_calibration.py on calibration data only, using its frozen src/scripts in PYTHONPATH; save its real-input paper-equation receipt separately from the frozen diagnostic band. Source identity is in native-calibration-source.json.",
-    "Replay every candidate for first resumed source 65068 with scripts/check_resumed_visual_feature.py and original fit-source-2726ee8 src/scripts on PYTHONPATH, after active GPU work finishes. Exact matches required; bounded verification only, no new outcomes. Source is fixed now before held-out execution.",
-    "Independently inspect the final audit/results and report all numerical limitations, including near-tie scores and unequal native/visual training regimes.",
-    "Copy only verified final artifacts into the tracked report, update interpretation/progress and push; then perform goal completion audit.",
-    "Run scripts/audit_visual_feature_reuse.py to independently check the complete 72-file feature manifest, byte-identical reuse of 68 files, original completion log/terminal guard, and all source/model identities; save its receipt."
+    "Inspect final independent audit and all 16 source identities, exact selected-union pairing/replay, model hashes, uncertainty and result denominators.",
+    "Verify attempt3 uses the complete attempt2 features and unchanged Foresight checkpoint, plus the disclosed CPU-trained FIERCE-inspired head.",
+    "Both extra original-paper calibration and first-resumed-source reverse-prediction checks are already passed; preserve their original receipts and metadata correction.",
+    "Promote verified results only, finish README/usage/progress, preserve all attempted artifacts and sync to the existing private remote if available."
   ],
   "software_tests": {
     "pinned_native_runtime": 36,
@@ -47,12 +47,13 @@
   },
   "monitor_receipt": "runs/paper-baselines-2026-11-06/monitor-halfway.json",
   "git_sync": {
-    "state": "later_sync_pending_socket_disappeared",
+    "state": "persistent_reconnection_requested_for_final_sync",
     "last_successful_commit": "87c9eee53d5c0107d90c84663a247515114b9ec3",
     "checked_utc": "2026-11-07T03:46:05.578194+00:00",
     "receipt": "Push confirmed 4ab1ffb..87c9eee to ice/codex/mechanism-pilot after user reconnected.",
     "pending_from_commit": "c26fe4f",
-    "note": "First restored-connection push through 87c9eee succeeded. Later c26fe4f push timed out; shared-socket check then found no socket. Preserve work locally and request a persistent connection once final artifacts are ready, rather than repeatedly prompting during healthy local work."
+    "note": "Both saved socket paths were absent. Asked once after the successful earlier sync to reconnect and leave the terminal session open; do not repeat while unanswered.",
+    "requested_utc": "2026-11-07T06:03:47.372848+00:00"
   },
   "native_calibration_validation_source": "native-calibration-source.json",
   "predictor_completed_utc": "2026-11-07T04:10:57Z",
