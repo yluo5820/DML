@@ -1,0 +1,6 @@
+test_explicit_cpu_path_updates_identity_adapter_and_records_device (test_visual_cpu_head.CPUHeadTrainingTests.test_explicit_cpu_path_updates_identity_adapter_and_records_device) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.726s
+
+OK

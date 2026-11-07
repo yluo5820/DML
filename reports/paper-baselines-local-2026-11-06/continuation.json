@@ -1,16 +1,18 @@
 {
-  "updated_utc": "2026-11-07T05:49:22.735987+00:00",
+  "updated_utc": "2026-11-07T05:54:09.522106+00:00",
   "goal": "active",
-  "state": "head_failure_under_diagnosis",
+  "state": "cpu_head_completion_running",
   "scientific_training_started": true,
   "test_outcomes_seen": false,
   "next": [
-    "Preserve successful Foresight 300-epoch model and all 72 feature files. Diagnose first-step FIERCE-inspired MPS LayerNorm nonfinite gradients before any further fitting.",
-    "The native Foresight calibration equation check passed; the original-code reference replay on first resumed source 65068 is running."
+    "Monitor active session 88425 / completion-attempt3. No other scientific runner remains live.",
+    "Verify the original prediction gate, all pre-action choices, paired outcomes and independent audit.",
+    "Both mandatory extra checks already passed: native Foresight calibration and exact original-code replay of all 32 candidates for resumed source 65068.",
+    "On verified_delivery_pending check all attempts/source/model identities, update final interpretation and usage, then sync when access is restored."
   ],
   "protocol": "configs/visual_baselines_local_2026-11-06.json",
   "data_run": "runs/paper-baselines-2026-11-06/data",
-  "fit_run": "runs/paper-baselines-2026-11-06/completion-attempt2/fit",
+  "fit_run": "runs/paper-baselines-2026-11-06/completion-attempt3/fit",
   "fit_source": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
   "encoding_supervisor": "runs/paper-baselines-2026-11-06/encode-supervisor.json",
   "data_audit": "data-audit.json",
@@ -19,18 +21,17 @@
   "predictor_log": "runs/paper-baselines-2026-11-06/predictor.log",
   "predictor_start_utc": "2026-11-06T18:26:03Z",
   "predictor_deadline_utc": "2026-11-07T06:26:03Z",
-  "execution_note": "The 196e0bf continuation runner owns all remaining post-fit stages. Fitting stays frozen at 2726ee8; audit/execution uses archived 196e0bf. Final report delivery is manual and the goal remains active.",
+  "execution_note": "Foresight model/features/predictor are reused unchanged from prior attempts. Only the first-update-failed FIERCE-inspired readout is fitted on CPU with the same fixed seed/data/architecture/optimizer/300 epochs; CPU dropout stream can differ. Calibration/locks use original 2726ee8 MPS; prediction/execution/audit use original 196e0bf. No new post-fit time is added.",
   "predictor_last_verified_epoch": 200,
   "first_epoch_seconds": 115.0509189160075,
   "runtime_estimate": "Four remaining full-bank sources, detector fitting/calibration/locks and trained-predictor gate are active under the added 90-minute guard. Execution and independent audit follow.",
   "postfit_budget_note": "Original one-hour guard preserved as failed at 68/72 complete features. Explicit execution amendment adds one bounded 90-minute continuation; all scientific settings unchanged.",
   "continuation_runner": {
-    "state": "failed_heads_exited",
-    "pid": 38003,
-    "session_id": 74902,
-    "source": "runs/paper-baselines-2026-11-06/completion-source-8f2bee6",
-    "status": "runs/paper-baselines-2026-11-06/completion-attempt2/continuation_workflow.json",
-    "log": "runs/paper-baselines-2026-11-06/completion-attempt2.log"
+    "state": "live_cpu_head_repair",
+    "session_id": 88425,
+    "source": "runs/paper-baselines-2026-11-06/cpu-head-repair-source-30800d6",
+    "status": "runs/paper-baselines-2026-11-06/completion-attempt3/continuation_workflow.json",
+    "log": "runs/paper-baselines-2026-11-06/completion-attempt3.log"
   },
   "manual_completion_requirements": [
     "After trained heads exist, run the archived 4ab1ffb scripts/check_foresight_native_calibration.py on calibration data only, using its frozen src/scripts in PYTHONPATH; save its real-input paper-equation receipt separately from the frozen diagnostic band. Source identity is in native-calibration-source.json.",
@@ -57,8 +58,16 @@
   "predictor_completed_utc": "2026-11-07T04:10:57Z",
   "predictor_audit": "predictor-completion-audit.json",
   "execution_amendment_plan": "execution-amendment-plan.json",
-  "active_run": "runs/paper-baselines-2026-11-06/completion-attempt2",
+  "active_run": "runs/paper-baselines-2026-11-06/completion-attempt3",
   "original_attempt_preserved": "runs/paper-baselines-2026-11-06",
   "resumed_feature_validation_source": "resumed-feature-check-source.json",
-  "archived_sources_audit": "archived-sources-audit.json"
+  "archived_sources_audit": "archived-sources-audit.json",
+  "manual_checks_passed": {
+    "native_band": "native-calibration-verification.json",
+    "reused_features": "preserved-features-audit.json",
+    "new_source_reference_replay": "resumed-feature-reference-verification.json",
+    "reference_identity_metadata_correction": "resumed-feature-reference-identity.json"
+  },
+  "postfit_deadline_utc": "2026-11-07T06:42:16Z",
+  "head_backend_amendment": "head-backend-amendment.json"
 }

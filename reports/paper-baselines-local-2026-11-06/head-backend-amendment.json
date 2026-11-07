@@ -1,0 +1,23 @@
+{
+  "reason": "First-update shared adapter LayerNorm parameter gradients are nonfinite on MPS and finite on CPU with the same real training inputs",
+  "previous_attempt": "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/completion-attempt2",
+  "preserved_foresight": {
+    "foresight.pt": "ede6c291aa137d1c45645d23aaa18dcac16e2e13fa9af91ae68bd9417ecd8c47",
+    "foresight-complete.json": "02d67691380702f93e7814fc8b1a4b6da8bf967ff873d93cb6c1521baf77743d",
+    "foresight-training.jsonl": "03b8592feac62fda11daf9460acbffd0f145b8b4b07a0d15afcb6cdc2e51d569"
+  },
+  "new_training_device_for_fierce_only": "cpu",
+  "predictor_and_foresight_training_device": "mps",
+  "inference_device_unchanged": "mps",
+  "same_architecture_data_seed_optimizer_epochs_and_selection": true,
+  "cpu_dropout_stream_may_differ_from_mps": true,
+  "no_test_outcomes_seen": true,
+  "no_new_postfit_budget": true,
+  "deadline_unix": 1794033736.0,
+  "created_unix": 1794030802.5662131,
+  "protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "original_failed_supervisor_sha256": "dfebda966503ad2b7f714e18f4a7be2d9f1943e9cae889cf1ad9c79a875ab0c4",
+  "features_manifest_sha256": "7d57bb8bc883b279989a905dc80388f1681cd4cfdcf611ef0820e7f5ce5307df",
+  "repair_entrypoint_sha256": "a19f0713872d714822905f977d8337ff3e6dfdc1f160fd0c690a7041baf24f7b",
+  "original_fit_helper_sha256": "499c8816f73db26491c9f40423a3fcbfb26a6b570ee449a4c049897b8bbc8b25"
+}

@@ -235,19 +235,25 @@ def train_heads(a):
     destination=a.output/'heads';destination.mkdir(exist_ok=False)
     train=readout_data(a,'train');validation=readout_data(a,'validation');settings=a.protocol['head_training']
     for name in ('foresight','fierce_inspired'):
-        seed(a.protocol['random_seeds'][name]);model=(CausalFailureTransformer(activation='gelu') if name=='foresight' else ProgressRiskEvaluator()).to(a.device)
+        head_device=(getattr(a,'fierce_training_device',None) or a.device) if name=='fierce_inspired' else a.device
+        head_train={k:v.to(head_device) if isinstance(v,torch.Tensor) else v for k,v in train.items()}
+        head_validation={k:v.to(head_device) if isinstance(v,torch.Tensor) else v for k,v in validation.items()}
+        seed(a.protocol['random_seeds'][name]);model=(CausalFailureTransformer(activation='gelu') if name=='foresight' else ProgressRiskEvaluator()).to(head_device)
         optimizer=torch.optim.Adam(model.parameters(),lr=settings['lr'],weight_decay=settings['weight_decay']);best=float('inf');selected=None
         for epoch in range(settings['epochs']):
-            model.train();optimizer.zero_grad(set_to_none=True);loss=head_loss(model,name,train)
+            model.train();optimizer.zero_grad(set_to_none=True);loss=head_loss(model,name,head_train)
             if not torch.isfinite(loss):raise ValueError('Nonfinite readout loss')
-            loss.backward();optimizer.step();model.eval()
-            with torch.no_grad():value=float(episode_failure_loss(logits(model,name,validation),validation['success'],validation['valid']))
+            loss.backward()
+            for key,parameter in model.named_parameters():
+                if parameter.grad is not None and not torch.isfinite(parameter.grad).all():raise ValueError('Nonfinite readout gradient: '+key)
+            optimizer.step();model.eval()
+            with torch.no_grad():value=float(episode_failure_loss(logits(model,name,head_validation),head_validation['success'],head_validation['valid']))
             if value<best:
                 best=value;selected=epoch+1;save_model(destination/f'{name}.pt',{'model':model.state_dict(),'epoch':selected,'validation_bce':best,'protocol_sha256':sha256(a.config)})
             row={'epoch':epoch+1,'training_objective':float(loss.detach()),'validation_bce':value,'selected_epoch':selected}
             with (destination/f'{name}-training.jsonl').open('a') as f:f.write(json.dumps(row,allow_nan=False)+'\n')
             if (epoch+1)%25==0:status(a,'head_training',method=name,**row)
-        atomic_json(destination/f'{name}-complete.json',{'passed':True,'selected_epoch':selected,'validation_bce':best,'model_sha256':sha256(destination/f'{name}.pt'),'train_sources':train['sources'],'validation_sources':validation['sources']})
+        atomic_json(destination/f'{name}-complete.json',{'passed':True,'selected_epoch':selected,'validation_bce':best,'model_sha256':sha256(destination/f'{name}.pt'),'train_sources':train['sources'],'validation_sources':validation['sources'],'explicit_training_device':head_device,'all_gradients_finite':True})
         del model,optimizer;gc.collect()
         if a.device=='mps':torch.mps.empty_cache()
 
@@ -334,13 +340,14 @@ def main():
     p.add_argument('--source',type=Path,required=True);p.add_argument('--checkpoint',type=Path,required=True);p.add_argument('--device',choices=['cpu','mps'],required=True)
     p.add_argument('--stage',choices=['encode','predictor','features','heads','calibrate','lock','all'],required=True)
     p.add_argument('--reuse-features',type=Path,help='Verified preserved-attempt receipt; features stage only')
+    p.add_argument('--fierce-training-device',choices=['cpu','mps'],help='Explicit FIERCE-inspired head training device; inference still uses --device. Use cpu on the verified local PyTorch/MPS setup.')
     a=p.parse_args();a.protocol=json.loads(a.config.read_text());a.output.mkdir(parents=True,exist_ok=True)
     if a.reuse_features and a.stage!='features':raise ValueError('Feature reuse is limited to the explicit features stage')
     torch.set_num_threads(4);torch.use_deterministic_algorithms(True)
     if a.device=='mps' and not torch.backends.mps.is_available():raise RuntimeError('MPS requested but unavailable; no silent fallback')
     root=Path(__file__).resolve().parents[1]
     identity={'protocol_sha256':sha256(a.config),'collection_sha256':sha256(a.data/'collection.json'),
-              'device':a.device,'torch':torch.__version__,'implicit_cpu_fallback':os.environ.get('PYTORCH_ENABLE_MPS_FALLBACK','0')!='0',
+              'device':a.device,'fierce_training_device':a.fierce_training_device or a.device,'torch':torch.__version__,'implicit_cpu_fallback':os.environ.get('PYTORCH_ENABLE_MPS_FALLBACK','0')!='0',
               'code':{str(p.relative_to(root)):sha256(p) for p in list((root/'src/dml_pilot/paper_baselines').glob('*.py'))+[Path(__file__).resolve(),root/'scripts/mulligan_runtime.py']}}
     if identity['implicit_cpu_fallback']:raise ValueError('Implicit MPS fallback is not permitted')
     atomic_json(a.output/f'invocation-{a.stage}-{time.time_ns()}.json',identity)

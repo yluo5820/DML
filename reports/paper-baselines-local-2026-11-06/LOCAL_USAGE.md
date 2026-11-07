@@ -45,7 +45,7 @@ runs/mulligan-reference-2026-11-01/source/.venv/bin/python scripts/fit_visual_lo
   --output <new-fit-directory> \
   --source runs/paper-baselines-2026-11-03/sources/vjepa2 \
   --checkpoint runs/paper-baselines-2026-11-03/weights/vjepa2-ac-vitg.pt \
-  --device mps --stage all
+  --device mps --fierce-training-device cpu --stage all
 ```
 
 Stages are `encode`, `predictor`, `features`, `heads`, `calibrate`, `lock`; `all` runs them in that order. Each stage creates a new directory and refuses to overwrite an existing attempt. A later stage can reuse successfully verified earlier stages in the same fit directory. A partially failed stage needs an explicit preserved-attempt repair, not automatic restart or epoch/cohort shrinkage. Predictor recovery state is periodically saved, but automatic mid-stage resumption is deliberately not implemented yet.
@@ -129,3 +129,10 @@ runs/mulligan-reference-2026-11-01/source/.venv/bin/python \
 ```
 
 After this continuation, the final audit and separate native Foresight calibration check must use `completion-attempt2/fit` and `completion-attempt2/outcomes`, while the source data remain unchanged. No completed claim follows from the continuation merely starting.
+
+
+## Explicit CPU path for the progress/risk head
+
+Use `--fierce-training-device cpu` with the working fitting CLI on this pinned Mac environment. The first real MPS update produced nonfinite shared-adapter LayerNorm gradients; CPU fitting passed. This switch affects only FIERCE-inspired head training. Encoder/predictor/Foresight fitting and canonical scoring remain on the explicitly requested device. There is no automatic device fallback or retry; all gradient values are checked before updating parameters. Models, losses, data, schedules and validation selection are unchanged, while device-specific dropout streams can differ. The focused CPU training regression and all 23 existing visual regressions passed.
+
+For the preserved current run, `completion-attempt3/fit` is authoritative. It reuses the original predictor/encoding, all 72 features from attempt 2, and its successful Foresight model exactly; the failed attempt remains untouched. The one-time CPU repair is archived at `cpu-head-repair-source-30800d6`. It must be invoked as a module with original `fit-source-2726ee8/src`, `fit-source-2726ee8/scripts`, and `validation-source-196e0bf/scripts` before the repair scripts directory in `PYTHONPATH`. Import identities are asserted. Calibration/locking and prediction/execution/audit retain those original implementations. The existing post-fit deadline remains November 7 01:42:16 Eastern. Do not rerun the preserved repair over its output.

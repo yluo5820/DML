@@ -4,6 +4,7 @@ Verification only: no outcome reads, model fitting, or action choice changes.
 Run with the original fit-source-2726ee8 src/scripts on PYTHONPATH.
 """
 import argparse
+import inspect
 import json
 from pathlib import Path
 import time
@@ -37,6 +38,7 @@ def main():
         np.testing.assert_array_equal(f['predicted'][0].cpu().numpy(),stored['predicted'][slot])
         np.testing.assert_array_equal(f['observed'].cpu().numpy(),stored['observed'])
         np.testing.assert_array_equal(f['remaining'][0].cpu().numpy(),stored['remaining'])
-    result={'passed':True,'source':source,'selection':'first remaining source in pre-outcome execution amendment','all_32_candidates_reverse_replay_exact':True,'predictor_sha256':identity,'features_sha256':row['sha256'],'reference_feature_implementation':str(Path(readout_features.__code__.co_filename).resolve()),'reference_implementation_sha256':sha256(Path(readout_features.__code__.co_filename)),'no_outcomes_read':True,'no_action_choices_changed':True,'created_unix':time.time()}
+    implementation=Path(inspect.unwrap(readout_features).__code__.co_filename)
+    result={'passed':True,'source':source,'selection':'first remaining source in pre-outcome execution amendment','all_32_candidates_reverse_replay_exact':True,'predictor_sha256':identity,'features_sha256':row['sha256'],'reference_feature_implementation':str(implementation.resolve()),'reference_implementation_sha256':sha256(implementation),'no_outcomes_read':True,'no_action_choices_changed':True,'created_unix':time.time()}
     a.output.mkdir(parents=True,exist_ok=False);(a.output/'verification.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
 if __name__=='__main__':main()
