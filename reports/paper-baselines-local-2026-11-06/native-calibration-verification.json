@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "model_sha256": "ede6c291aa137d1c45645d23aaa18dcac16e2e13fa9af91ae68bd9417ecd8c47",
+  "protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "sources": [
+    {
+      "source": 65040,
+      "success": true,
+      "features_sha256": "09f2574b35a7bef68f1b9c4e3682fb17e48e7bd6f9fc2bbec716b33b7575e4bf"
+    },
+    {
+      "source": 65041,
+      "success": true,
+      "features_sha256": "81233cc6517676529fc17d37e40f33f5646b3eade044ce4b21a18c40ac83558f"
+    },
+    {
+      "source": 65042,
+      "success": true,
+      "features_sha256": "1af8d5916afd8a044d7e4c59e0fc85615ae5dd8582c32f68b0924dbccef3b632"
+    },
+    {
+      "source": 65043,
+      "success": true,
+      "features_sha256": "fb38306c14bbda18bb45890077f4b1e11ec134d4c849449dcd3bec31528b2d55"
+    },
+    {
+      "source": 65044,
+      "success": true,
+      "features_sha256": "4d46c703b2d341cc3bb780b6f81df786ad4fd3b8f508354fe24135287956d768"
+    },
+    {
+      "source": 65045,
+      "success": true,
+      "features_sha256": "a0504cff89dd9e42ab9fbc3de42eac0a07816b37c5c5d3a72cdb3ac47104daf5"
+    },
+    {
+      "source": 65046,
+      "success": true,
+      "features_sha256": "735053868e59102e7a91a1ca2cf2f2eead8b44816ba9a3b63f6380bc5b652e02"
+    },
+    {
+      "source": 65047,
+      "success": false,
+      "features_sha256": "21d9a61a9adc8259334aa356cd0d6be26225ad81ef37ac259054ffd68cf64e6d"
+    },
+    {
+      "source": 65048,
+      "success": true,
+      "features_sha256": "f785637f6a6c392133c1c2a2dd21e3d1c127efa290a6b74365869b7fd28380fe"
+    },
+    {
+      "source": 65049,
+      "success": true,
+      "features_sha256": "308d0eeb5c7ff39cc090459693324dac1aa6fe8c089a009a20fca4aef73d6114"
+    },
+    {
+      "source": 65050,
+      "success": true,
+      "features_sha256": "98033e5ec4cf6e1c8fe60176a89dfeba16302e2968474f0464163941e6490a4c"
+    },
+    {
+      "source": 65051,
+      "success": true,
+      "features_sha256": "2d8d48579bfd43b90fc704502f172bf00be12892177f8d953e9100c1dcb04d4e"
+    },
+    {
+      "source": 65052,
+      "success": true,
+      "features_sha256": "6ec2c533ec45186f6b6bc84f2b271b57758f72c2d872bc94b8788e98c1b36fe4"
+    },
+    {
+      "source": 65053,
+      "success": true,
+      "features_sha256": "7bf362963b549940298d50d00f92e6f432a39a0d23ecce847351898d83649ca5"
+    },
+    {
+      "source": 65054,
+      "success": true,
+      "features_sha256": "80d06fd41aa42a238da07706435222e12cdaa8723924b29ca2be2d32312f64a2"
+    },
+    {
+      "source": 65055,
+      "success": true,
+      "features_sha256": "21619db4e9bae67417a8b4942b1cc651f2a1013138a816fd35310f08d178f3ea"
+    }
+  ],
+  "queries": 20,
+  "query_grid": "causal one-command predictions 41..60; no imagined candidate-future queries",
+  "alpha": 0.1,
+  "mean_source": "successful calibration sources",
+  "scale": "sample std, ddof1, floor .02 (declared reconstruction choice)",
+  "quantile_method": "linear empirical quantile (declared reconstruction choice)",
+  "alarm_boundary": ">=; first crossing latches",
+  "independent_numpy_head_max_abs_error": 1.2520946979233116e-06,
+  "no_test_data_used": true,
+  "no_ranking_or_pilot_protocol_change": true,
+  "interpretation": "real-input software verification of native band equations; not a paper-scale monitoring result or empirical coverage guarantee",
+  "scores_sha256": "2935b188458d1e550f87e3b3daa78a774e5556b9667d494316fbe1d0ec96234f"
+}

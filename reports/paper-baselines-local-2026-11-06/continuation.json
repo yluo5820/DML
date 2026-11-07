@@ -1,13 +1,12 @@
 {
-  "updated_utc": "2026-11-07T05:23:22.901002+00:00",
+  "updated_utc": "2026-11-07T05:49:22.735987+00:00",
   "goal": "active",
-  "state": "preserved_completion_attempt2_running",
+  "state": "head_failure_under_diagnosis",
   "scientific_training_started": true,
   "test_outcomes_seen": false,
   "next": [
-    "Monitor only active session 74902 / completion-attempt2; original sessions 45870 and 37284 are terminal. Do not duplicate stages.",
-    "After trained heads exist, run the separately archived native Foresight calibration check using completion-attempt2/fit.",
-    "On verified_delivery_pending inspect all audit coverage/results, including reused-file provenance, then update reports/progress and privately sync."
+    "Preserve successful Foresight 300-epoch model and all 72 feature files. Diagnose first-step FIERCE-inspired MPS LayerNorm nonfinite gradients before any further fitting.",
+    "The native Foresight calibration equation check passed; the original-code reference replay on first resumed source 65068 is running."
   ],
   "protocol": "configs/visual_baselines_local_2026-11-06.json",
   "data_run": "runs/paper-baselines-2026-11-06/data",
@@ -26,7 +25,7 @@
   "runtime_estimate": "Four remaining full-bank sources, detector fitting/calibration/locks and trained-predictor gate are active under the added 90-minute guard. Execution and independent audit follow.",
   "postfit_budget_note": "Original one-hour guard preserved as failed at 68/72 complete features. Explicit execution amendment adds one bounded 90-minute continuation; all scientific settings unchanged.",
   "continuation_runner": {
-    "state": "live_running_features",
+    "state": "failed_heads_exited",
     "pid": 38003,
     "session_id": 74902,
     "source": "runs/paper-baselines-2026-11-06/completion-source-8f2bee6",
