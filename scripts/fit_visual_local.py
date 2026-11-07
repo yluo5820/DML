@@ -11,6 +11,7 @@ import math
 import os
 from pathlib import Path
 import random
+import shutil
 import time
 import numpy as np
 import torch
@@ -146,8 +147,15 @@ def train_predictor(a):
 
 def features(a):
     dest=a.output/'features';dest.mkdir(exist_ok=False)
+    reuse={}
+    if getattr(a,'reuse_features',None):
+        prior=json.loads(a.reuse_features.read_text())
+        if prior['protocol_sha256']!=sha256(a.config):raise ValueError('Reuse protocol mismatch')
+        reuse={r['source']:r for r in prior['files']}
+        if len(reuse)!=len(prior['files']):raise ValueError('Duplicate preserved feature source')
     receipt=json.loads((a.output/'predictor/complete.json').read_text());path=a.output/'predictor/predictor.pt'
     if sha256(path)!=receipt['model_sha256']:raise ValueError('Predictor checkpoint changed')
+    if reuse and prior['predictor_sha256']!=receipt['model_sha256']:raise ValueError('Reuse predictor mismatch')
     model=build_predictor(a.source).to(a.device);model.load_state_dict(torch.load(path,map_location='cpu',weights_only=True)['model'],strict=True);model.eval()
     rows=[]
     for row in source_rows(a):
@@ -156,6 +164,18 @@ def features(a):
         observed,executed=decision_prefix(z['encoded'],z['steps'],stored['commands'])
         bank=np.load(directory/'bank.npz',allow_pickle=False);commands=bank['commands'][0];nominal=int(bank['choices'][0])
         slots=list(range(len(commands))) if row['role']=='test' else [nominal]
+        if source in reuse:
+            from dml_pilot.paper_baselines.feature_resume import validate_feature
+            previous=reuse[source];old=Path(previous['path'])
+            if sha256(old)!=previous['sha256']:raise ValueError('Preserved feature changed')
+            if previous['prefix_sha256']!=sha256(directory/'prefix.npz') or previous['bank_sha256']!=sha256(directory/'bank.npz'):
+                raise ValueError('Preserved feature inputs changed')
+            validate_feature(old,observed=observed,progress=stored['progress'],slots=slots,nominal=nominal)
+            out=dest/f'{source}.npz';shutil.copy2(old,out)
+            if sha256(out)!=previous['sha256']:raise ValueError('Feature copy changed')
+            rows.append({'source':source,'role':row['role'],'sha256':sha256(out),'prefix_sha256':sha256(directory/'prefix.npz'),'bank_sha256':sha256(directory/'bank.npz')})
+            status(a,'readout_features',source=source,completed=len(rows),reused_exact_file=True)
+            continue
         outputs=[]
         observed_t=torch.from_numpy(observed).to(a.device);executed_t=torch.from_numpy(executed).to(a.device)
         past=past_risk_features(model,observed_t,executed_t)
@@ -165,6 +185,7 @@ def features(a):
         out=dest/f'{source}.npz';np.savez_compressed(out,predicted=np.concatenate(outputs),observed=f['observed'].cpu().numpy(),remaining=f['remaining'][0].cpu().numpy(),progress=stored['progress'],slots=np.array(slots),nominal=nominal)
         rows.append({'source':source,'role':row['role'],'sha256':sha256(out),'prefix_sha256':sha256(directory/'prefix.npz'),'bank_sha256':sha256(directory/'bank.npz')})
         status(a,'readout_features',source=source,completed=len(rows))
+    if set(reuse)-{r['source'] for r in rows}:raise ValueError('Preserved feature outside the allocated cohort')
     atomic_json(dest/'manifest.json',{'passed':True,'predictor_sha256':receipt['model_sha256'],'sources':rows})
     del model;gc.collect()
     if a.device=='mps':torch.mps.empty_cache()
@@ -312,7 +333,9 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('--config',type=Path,required=True);p.add_argument('--data',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
     p.add_argument('--source',type=Path,required=True);p.add_argument('--checkpoint',type=Path,required=True);p.add_argument('--device',choices=['cpu','mps'],required=True)
     p.add_argument('--stage',choices=['encode','predictor','features','heads','calibrate','lock','all'],required=True)
+    p.add_argument('--reuse-features',type=Path,help='Verified preserved-attempt receipt; features stage only')
     a=p.parse_args();a.protocol=json.loads(a.config.read_text());a.output.mkdir(parents=True,exist_ok=True)
+    if a.reuse_features and a.stage!='features':raise ValueError('Feature reuse is limited to the explicit features stage')
     torch.set_num_threads(4);torch.use_deterministic_algorithms(True)
     if a.device=='mps' and not torch.backends.mps.is_available():raise RuntimeError('MPS requested but unavailable; no silent fallback')
     root=Path(__file__).resolve().parents[1]

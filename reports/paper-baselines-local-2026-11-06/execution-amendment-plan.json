@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-07T04:46:01.439838+00:00",
+  "state": "prepared_not_launched",
+  "condition": "Original feature supervisor has terminal budget_exhausted status, all its process IDs are gone, original workflow failed, and no later stage/outcome exists",
+  "reason": "Actual first three 32-candidate test sources require about 197 seconds each; feature extraction alone projects beyond the original one-hour combined post-fit guard",
+  "scientific_protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "predictor_sha256": "6406ebb6e98f63b9d1582c2b4c3f9d9428e28f8973531037046f90dffbc5bf6c",
+  "original_postfit_guard_seconds": 3600,
+  "additional_postfit_guard_seconds": 5400,
+  "total_postfit_guard_seconds": 9000,
+  "new_attempt": "runs/paper-baselines-2026-11-06/completion-attempt2",
+  "preservation": "Original attempt untouched; reuse only the logged allocated prefix after full file/alignment/hash checks, copy bytes exactly, preserve unlogged tail separately",
+  "compute_change": "Explicit local runtime-guard amendment within the active completion goal; no new cluster allocation",
+  "unchanged": [
+    "all 72 source identities and split roles",
+    "all trained weights and 200 predictor epochs",
+    "all 300 readout epochs and validation selection",
+    "all five arms, 32 proposals, four paired futures and outcome rules",
+    "all replay, causality, independent numerical and audit checks"
+  ],
+  "no_test_outcomes_seen": true
+}
