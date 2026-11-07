@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-07T06:02:38.118763+00:00",
+  "updated_utc": "2026-11-07T06:04:46.913079+00:00",
   "goal": "active",
   "state": "heldout_execution_running",
   "scientific_training_started": true,
@@ -70,5 +70,23 @@
     "reference_identity_metadata_correction": "resumed-feature-reference-identity.json"
   },
   "postfit_deadline_utc": "2026-11-07T06:42:16Z",
-  "head_backend_amendment": "head-backend-amendment.json"
+  "head_backend_amendment": "head-backend-amendment.json",
+  "execution_workload": {
+    "allocated_sources": 16,
+    "distinct_locked_executable_prefixes": 76,
+    "paired_futures_per_prefix": 4,
+    "planned_nonrepeat_continuations": 304,
+    "repeat_sources": [
+      65056,
+      65064
+    ],
+    "execution_status": "runs/paper-baselines-2026-11-06/completion-attempt3/outcomes/status.json",
+    "execution_deadline_utc": "2026-11-07T10:01:16Z"
+  },
+  "pending_final_artifacts": [
+    "completion-attempt3/independent-audit/results.json",
+    "completion-attempt3/independent-audit/verification.json",
+    "Final checked results/interpretation in tracked report",
+    "Final local commit and private sync if restored"
+  ]
 }
