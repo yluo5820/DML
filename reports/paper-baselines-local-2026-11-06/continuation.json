@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-07T05:14:11.806297+00:00",
+  "updated_utc": "2026-11-07T05:23:22.901002+00:00",
   "goal": "active",
   "state": "preserved_completion_attempt2_running",
   "scientific_training_started": true,
@@ -37,7 +37,8 @@
     "After trained heads exist, run the archived 4ab1ffb scripts/check_foresight_native_calibration.py on calibration data only, using its frozen src/scripts in PYTHONPATH; save its real-input paper-equation receipt separately from the frozen diagnostic band. Source identity is in native-calibration-source.json.",
     "Replay every candidate for first resumed source 65068 with scripts/check_resumed_visual_feature.py and original fit-source-2726ee8 src/scripts on PYTHONPATH, after active GPU work finishes. Exact matches required; bounded verification only, no new outcomes. Source is fixed now before held-out execution.",
     "Independently inspect the final audit/results and report all numerical limitations, including near-tie scores and unequal native/visual training regimes.",
-    "Copy only verified final artifacts into the tracked report, update interpretation/progress and push; then perform goal completion audit."
+    "Copy only verified final artifacts into the tracked report, update interpretation/progress and push; then perform goal completion audit.",
+    "Run scripts/audit_visual_feature_reuse.py to independently check the complete 72-file feature manifest, byte-identical reuse of 68 files, original completion log/terminal guard, and all source/model identities; save its receipt."
   ],
   "software_tests": {
     "pinned_native_runtime": 36,
@@ -58,5 +59,7 @@
   "predictor_audit": "predictor-completion-audit.json",
   "execution_amendment_plan": "execution-amendment-plan.json",
   "active_run": "runs/paper-baselines-2026-11-06/completion-attempt2",
-  "original_attempt_preserved": "runs/paper-baselines-2026-11-06"
+  "original_attempt_preserved": "runs/paper-baselines-2026-11-06",
+  "resumed_feature_validation_source": "resumed-feature-check-source.json",
+  "archived_sources_audit": "archived-sources-audit.json"
 }
