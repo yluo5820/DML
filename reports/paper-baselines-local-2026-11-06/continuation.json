@@ -35,6 +35,7 @@
   },
   "manual_completion_requirements": [
     "After trained heads exist, run the archived 4ab1ffb scripts/check_foresight_native_calibration.py on calibration data only, using its frozen src/scripts in PYTHONPATH; save its real-input paper-equation receipt separately from the frozen diagnostic band. Source identity is in native-calibration-source.json.",
+    "Replay every candidate for first resumed source 65068 with scripts/check_resumed_visual_feature.py and original fit-source-2726ee8 src/scripts on PYTHONPATH, after active GPU work finishes. Exact matches required; bounded verification only, no new outcomes. Source is fixed now before held-out execution.",
     "Independently inspect the final audit/results and report all numerical limitations, including near-tie scores and unequal native/visual training regimes.",
     "Copy only verified final artifacts into the tracked report, update interpretation/progress and push; then perform goal completion audit."
   ],
