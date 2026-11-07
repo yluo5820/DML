@@ -1,6 +1,6 @@
 """Explicit CPU head repair after verified first-update MPS normalization failure.
 
-Run with original fit-source-2726ee8 imports. No automatic retries; the earlier
+Run as a module with original fit-source-2726ee8 imports first. No automatic retries; the earlier
 post-fit deadline is retained. Prior features and Foresight model are immutable.
 """
 import argparse
@@ -74,6 +74,8 @@ def main():
     for name in ('root', 'previous', 'run', 'fit_source', 'validation_source'):
         setattr(a, name, getattr(a, name).resolve())
     a.python = a.python.absolute()
+    assert Path(head_loss.__code__.co_filename).resolve() == a.fit_source/'scripts/fit_visual_local.py'
+    assert Path(run_stage.__code__.co_filename).resolve() == a.validation_source/'scripts/continue_visual_local.py'
     config_path = a.fit_source/'configs/visual_baselines_local_2026-11-06.json'
     cfg = read(config_path)
     failure = read(a.previous/'postfit-heads-supervisor.json')
