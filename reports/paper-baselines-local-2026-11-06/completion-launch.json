@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-11-07T05:12:27.386472+00:00",
+  "run": "runs/paper-baselines-2026-11-06/completion-attempt2",
+  "session_id": 74902,
+  "pid": 38003,
+  "repair_revision": "8f2bee6c5d00d612afdd661747f9b143f08aed82",
+  "repair_source": "runs/paper-baselines-2026-11-06/completion-source-8f2bee6",
+  "unchanged_fit_source": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
+  "unchanged_validation_source": "runs/paper-baselines-2026-11-06/validation-source-196e0bf",
+  "reused_verified_files": 68,
+  "remaining_feature_sources": [
+    65068,
+    65069,
+    65070,
+    65071
+  ],
+  "additional_postfit_seconds": 5400,
+  "test_outcomes_seen": false
+}

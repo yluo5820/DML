@@ -106,3 +106,26 @@ PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
 This receipt is required before claiming local completion of the Foresight calibration implementation. It is software verification, not an additional held-out method result or a coverage demonstration.
 
 For the active November 6 run, execute this check from the isolated `native-calibration-source-4ab1ffb` snapshot and place that snapshot’s `src` and `scripts` directories in `PYTHONPATH`. [The source receipt](native-calibration-source.json) records its archive and entrypoint hashes. This snapshot is separate from the healthy fitting and continuation processes.
+
+## Preserved continuation after the feature time guard
+
+The original one-hour combined post-fit guard was shorter than the measured full-bank extraction cost. [The explicit resource amendment](execution-amendment-plan.json) allows one additional 90-minute post-fit attempt. It does not change the frozen scientific configuration, trained weights, IDs, schedules, choices or checks. The original attempt must have stopped at its time guard; a live attempt, an unexpected failure, or an existing later stage is rejected.
+
+The archived continuation validates the completed prefix from the original log, all preserved files and their source alignment; copies those files byte-for-byte into a new directory; preserves any unlogged tail without reusing it; and computes only the remaining features. Original predictor and encoding artifacts are reused read-only. Head fitting and evaluation still use their original frozen implementations.
+
+For this already-authorized run, after verifying the original terminal receipts:
+
+```sh
+export PYTHONPATH=runs/paper-baselines-2026-11-06/python-extra:runs/paper-baselines-2026-11-06/completion-source-8f2bee6/src:runs/paper-baselines-2026-11-06/completion-source-8f2bee6/scripts
+runs/mulligan-reference-2026-11-01/source/.venv/bin/python \
+  runs/paper-baselines-2026-11-06/completion-source-8f2bee6/scripts/resume_visual_local_completion.py \
+  --root /Users/yluo/Downloads/Projects/DML \
+  --original runs/paper-baselines-2026-11-06 \
+  --run runs/paper-baselines-2026-11-06/completion-attempt2 \
+  --fit-source runs/paper-baselines-2026-11-06/fit-source-2726ee8 \
+  --validation-source runs/paper-baselines-2026-11-06/validation-source-196e0bf \
+  --repair-source runs/paper-baselines-2026-11-06/completion-source-8f2bee6 \
+  --python runs/mulligan-reference-2026-11-01/source/.venv/bin/python
+```
+
+After this continuation, the final audit and separate native Foresight calibration check must use `completion-attempt2/fit` and `completion-attempt2/outcomes`, while the source data remain unchanged. No completed claim follows from the continuation merely starting.

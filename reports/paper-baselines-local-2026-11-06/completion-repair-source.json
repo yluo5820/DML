@@ -1,0 +1,10 @@
+{
+  "revision": "8f2bee6c5d00d612afdd661747f9b143f08aed82",
+  "source": "runs/paper-baselines-2026-11-06/completion-source-8f2bee6",
+  "archive": "runs/paper-baselines-2026-11-06/completion-source-8f2bee6.tar",
+  "archive_sha256": "6906c16d481e1d4830cb348c0f2699d34bf8d02b57d9f57d2050a590363cb00c",
+  "prepared_utc": "2026-11-07T04:46:55.658183+00:00",
+  "not_yet_launched": true,
+  "original_fit_source": "fit-source-2726ee8",
+  "unchanged_audit_source": "validation-source-196e0bf"
+}

@@ -1,19 +1,17 @@
 {
-  "updated_utc": "2026-11-07T04:11:58.166480+00:00",
+  "updated_utc": "2026-11-07T05:14:11.806297+00:00",
   "goal": "active",
-  "state": "predictor_verified_features_running",
+  "state": "preserved_completion_attempt2_running",
   "scientific_training_started": true,
   "test_outcomes_seen": false,
   "next": [
-    "Monitor the existing continuation runner; predictor session 45870 completed successfully and must not be restarted. No duplicate post-fit stages.",
-    "If the original features stage reaches its time guard, inspect the terminal receipts and preserve all outputs. A separately archived, tested continuation is prepared; do not run it while the original attempt is live.",
-    "if a stage fails, preserve outputs and inspect its actual cause; no automatic retries or budget expansion",
-    "on verified_delivery_pending independently review audit coverage, results and limitations",
-    "update interpretation/progress and sync final artifacts before marking goal complete"
+    "Monitor only active session 74902 / completion-attempt2; original sessions 45870 and 37284 are terminal. Do not duplicate stages.",
+    "After trained heads exist, run the separately archived native Foresight calibration check using completion-attempt2/fit.",
+    "On verified_delivery_pending inspect all audit coverage/results, including reused-file provenance, then update reports/progress and privately sync."
   ],
   "protocol": "configs/visual_baselines_local_2026-11-06.json",
   "data_run": "runs/paper-baselines-2026-11-06/data",
-  "fit_run": "runs/paper-baselines-2026-11-06/fit",
+  "fit_run": "runs/paper-baselines-2026-11-06/completion-attempt2/fit",
   "fit_source": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
   "encoding_supervisor": "runs/paper-baselines-2026-11-06/encode-supervisor.json",
   "data_audit": "data-audit.json",
@@ -25,15 +23,15 @@
   "execution_note": "The 196e0bf continuation runner owns all remaining post-fit stages. Fitting stays frozen at 2726ee8; audit/execution uses archived 196e0bf. Final report delivery is manual and the goal remains active.",
   "predictor_last_verified_epoch": 200,
   "first_epoch_seconds": 115.0509189160075,
-  "runtime_estimate": "Full predictor finished in 9h45m within the original cap. Features, heads, calibration, locking and prediction gate now share their unchanged 3600-second budget; execution and final audit follow.",
-  "postfit_budget_note": "features + heads + calibration + lock + trained-predictor verification share 3600 seconds. Keep receipts for elapsed time; do not silently extend if gate fails.",
+  "runtime_estimate": "Four remaining full-bank sources, detector fitting/calibration/locks and trained-predictor gate are active under the added 90-minute guard. Execution and independent audit follow.",
+  "postfit_budget_note": "Original one-hour guard preserved as failed at 68/72 complete features. Explicit execution amendment adds one bounded 90-minute continuation; all scientific settings unchanged.",
   "continuation_runner": {
     "state": "live_running_features",
-    "pid": 22246,
-    "session_id": 37284,
-    "source": "runs/paper-baselines-2026-11-06/validation-source-196e0bf",
-    "status": "runs/paper-baselines-2026-11-06/continuation_workflow.json",
-    "log": "runs/paper-baselines-2026-11-06/continuation-workflow.log"
+    "pid": 38003,
+    "session_id": 74902,
+    "source": "runs/paper-baselines-2026-11-06/completion-source-8f2bee6",
+    "status": "runs/paper-baselines-2026-11-06/completion-attempt2/continuation_workflow.json",
+    "log": "runs/paper-baselines-2026-11-06/completion-attempt2.log"
   },
   "manual_completion_requirements": [
     "After trained heads exist, run the archived 4ab1ffb scripts/check_foresight_native_calibration.py on calibration data only, using its frozen src/scripts in PYTHONPATH; save its real-input paper-equation receipt separately from the frozen diagnostic band. Source identity is in native-calibration-source.json.",
@@ -57,5 +55,7 @@
   "native_calibration_validation_source": "native-calibration-source.json",
   "predictor_completed_utc": "2026-11-07T04:10:57Z",
   "predictor_audit": "predictor-completion-audit.json",
-  "execution_amendment_plan": "execution-amendment-plan.json"
+  "execution_amendment_plan": "execution-amendment-plan.json",
+  "active_run": "runs/paper-baselines-2026-11-06/completion-attempt2",
+  "original_attempt_preserved": "runs/paper-baselines-2026-11-06"
 }
