@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-11-06T23:43:11.958969+00:00",
+  "updated_utc": "2026-11-07T04:11:58.166480+00:00",
   "goal": "active",
-  "state": "encoding_verified_predictor_training_running",
+  "state": "predictor_verified_features_running",
   "scientific_training_started": true,
   "test_outcomes_seen": false,
   "next": [
-    "monitor the existing live predictor and continuation runner; do not launch duplicate stages",
+    "Monitor the existing continuation runner; predictor session 45870 completed successfully and must not be restarted. No duplicate post-fit stages.",
     "if a stage fails, preserve outputs and inspect its actual cause; no automatic retries or budget expansion",
     "on verified_delivery_pending independently review audit coverage, results and limitations",
     "update interpretation/progress and sync final artifacts before marking goal complete"
@@ -22,12 +22,12 @@
   "predictor_start_utc": "2026-11-06T18:26:03Z",
   "predictor_deadline_utc": "2026-11-07T06:26:03Z",
   "execution_note": "The 196e0bf continuation runner owns all remaining post-fit stages. Fitting stays frozen at 2726ee8; audit/execution uses archived 196e0bf. Final report delivery is manual and the goal remains active.",
-  "predictor_last_verified_epoch": 101,
+  "predictor_last_verified_epoch": 200,
   "first_epoch_seconds": 115.0509189160075,
-  "runtime_estimate": "Recent epochs approximately 185 seconds after an earlier slower period; midpoint projection near midnight Eastern. No guard, schedule or method changed.",
+  "runtime_estimate": "Full predictor finished in 9h45m within the original cap. Features, heads, calibration, locking and prediction gate now share their unchanged 3600-second budget; execution and final audit follow.",
   "postfit_budget_note": "features + heads + calibration + lock + trained-predictor verification share 3600 seconds. Keep receipts for elapsed time; do not silently extend if gate fails.",
   "continuation_runner": {
-    "state": "live_waiting_for_predictor",
+    "state": "live_running_features",
     "pid": 22246,
     "session_id": 37284,
     "source": "runs/paper-baselines-2026-11-06/validation-source-196e0bf",
@@ -46,13 +46,12 @@
   },
   "monitor_receipt": "runs/paper-baselines-2026-11-06/monitor-halfway.json",
   "git_sync": {
-    "last_successful_commit": "4ab1ffb",
-    "pending_commit": "9879a70",
-    "state": "saved_locally_connection_expired",
-    "reconnection_requested_utc": "2026-11-06T20:17:15.689037+00:00",
-    "requirement": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh; credentials in user terminal only",
-    "does_not_block_local_training": true,
-    "pending_note": "All local commits after 4ab1ffb await the already-requested reconnection; do not repeatedly request it."
+    "state": "connection_restored_progress_pushed",
+    "last_successful_commit": "87c9eee53d5c0107d90c84663a247515114b9ec3",
+    "checked_utc": "2026-11-07T03:46:05.578194+00:00",
+    "receipt": "Push confirmed 4ab1ffb..87c9eee to ice/codex/mechanism-pilot after user reconnected."
   },
-  "native_calibration_validation_source": "native-calibration-source.json"
+  "native_calibration_validation_source": "native-calibration-source.json",
+  "predictor_completed_utc": "2026-11-07T04:10:57Z",
+  "predictor_audit": "predictor-completion-audit.json"
 }

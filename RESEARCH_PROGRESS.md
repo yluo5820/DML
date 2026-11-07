@@ -752,3 +752,8 @@ At approximately 15:16 Eastern, both training and its continuation runner were v
 
 
 The full predictor passed its halfway point at approximately 18:42 Eastern: 101/200 epochs completed with finite losses, and both original process handles remain live. Recent throughput recovered to approximately 185 seconds/epoch after a slower period, placing the predictor near midnight Eastern again. No budget, epoch schedule, model, or frozen code was changed. Held-out continuations have not started; fitting losses are not evidence of action-selection utility. Progress commits after `4ab1ffb` remain saved locally while the previously requested private-remote reconnection is pending.
+
+
+### Full local predictor fitting completed — November 6, 2026, 23:10 Eastern
+
+The actual 305.22M-parameter predictor completed its fixed 200 epochs locally in approximately 9h45m, exit 0, within the original 12-hour guard. The complete ordered epoch log is finite; train/validation identities match the frozen 32/8 split, and the final-epoch checkpoint hash independently matches its receipt (`6406ebb6…bf6c`). No early stopping, resume, budget extension, model selection or scientific protocol change was used. The continuation runner started the fixed feature/readout/calibration/choice stages at 23:11 Eastern. Test continuation outcomes remain uncollected. This proves the full local fitting path, not action-selection benefit. The restored private connection synchronized the earlier progress commits.

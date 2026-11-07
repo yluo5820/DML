@@ -43,7 +43,7 @@ An engineering comparison found 2.38e-7 maximum float32 MPS readout differences 
 
 ### Current run status
 
-All 72 source records and all 1,512 encoded pre-decision frames have passed independent integrity/alignment checks. The full predictor began its fixed 200-epoch training at 13:26 Eastern November 6; the hard cutoff is 01:26 Eastern November 7. Fitting code is frozen at `2726ee8`. Later independent prediction/execution audit gates are separate validation code and do not modify the running training checkout. No held-out continuation has been run.
+All 72 source records and all 1,512 encoded pre-decision frames passed independent integrity/alignment checks. The full predictor completed all 200 epochs at 23:10 Eastern November 6, in approximately 9h45m, before its original 01:26 cutoff. Its final checkpoint and complete training log passed [an independent completion check](predictor-completion-audit.json). Fitting code remains frozen at `2726ee8`; the continuation runner has started feature extraction for the readouts. Held-out action choices, outcomes and final verification remain pending.
 
 The visual predictor receives the seven **recorded executable controller commands**, after native actor denormalization, with no test-fitted action transformation. This action interface, the per-controller-step image sampling and constant-zero auxiliary state tokens are declared reconstruction choices. Native actor/critic preprocessing retains its released normalization.
 
