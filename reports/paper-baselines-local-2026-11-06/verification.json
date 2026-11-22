@@ -1,0 +1,220 @@
+{
+  "passed": true,
+  "created_unix": 1794033620.348011,
+  "allocated_sources": 16,
+  "eligible_sources": 16,
+  "futures_per_source": 4,
+  "checked_selected_traces": 304,
+  "checked_integration_states": 46393,
+  "exact_order_sources": [
+    65056,
+    65064
+  ],
+  "numpy_head_max_abs_error": {
+    "foresight": 8.583427550945544e-07,
+    "fierce_inspired": 8.361130224288083e-07
+  },
+  "numpy_tolerances": {
+    "atol": 5e-05,
+    "rtol": 2e-05
+  },
+  "numerically_close_choice_sources": {
+    "foresight": [
+      {
+        "source": 65056,
+        "score_gap": 1.627206802368164e-05,
+        "independent_float64_choice": 30,
+        "executed_float32_choice": 30
+      },
+      {
+        "source": 65057,
+        "score_gap": 5.543231964111328e-06,
+        "independent_float64_choice": 22,
+        "executed_float32_choice": 22
+      },
+      {
+        "source": 65059,
+        "score_gap": 5.960464477539063e-08,
+        "independent_float64_choice": 3,
+        "executed_float32_choice": 24
+      },
+      {
+        "source": 65060,
+        "score_gap": 4.172325134277344e-07,
+        "independent_float64_choice": 12,
+        "executed_float32_choice": 12
+      },
+      {
+        "source": 65061,
+        "score_gap": 1.1920928955078125e-06,
+        "independent_float64_choice": 4,
+        "executed_float32_choice": 4
+      },
+      {
+        "source": 65062,
+        "score_gap": 1.6689300537109375e-06,
+        "independent_float64_choice": 0,
+        "executed_float32_choice": 0
+      },
+      {
+        "source": 65063,
+        "score_gap": 4.76837158203125e-07,
+        "independent_float64_choice": 8,
+        "executed_float32_choice": 8
+      },
+      {
+        "source": 65064,
+        "score_gap": 2.0265579223632812e-06,
+        "independent_float64_choice": 31,
+        "executed_float32_choice": 31
+      },
+      {
+        "source": 65065,
+        "score_gap": 5.4717063903808594e-05,
+        "independent_float64_choice": 18,
+        "executed_float32_choice": 18
+      },
+      {
+        "source": 65066,
+        "score_gap": 1.5497207641601562e-06,
+        "independent_float64_choice": 31,
+        "executed_float32_choice": 31
+      },
+      {
+        "source": 65067,
+        "score_gap": 4.172325134277344e-07,
+        "independent_float64_choice": 24,
+        "executed_float32_choice": 24
+      },
+      {
+        "source": 65068,
+        "score_gap": 4.470348358154297e-06,
+        "independent_float64_choice": 18,
+        "executed_float32_choice": 18
+      },
+      {
+        "source": 65069,
+        "score_gap": 1.0594725608825684e-05,
+        "independent_float64_choice": 25,
+        "executed_float32_choice": 25
+      },
+      {
+        "source": 65070,
+        "score_gap": 2.0265579223632812e-06,
+        "independent_float64_choice": 6,
+        "executed_float32_choice": 6
+      },
+      {
+        "source": 65071,
+        "score_gap": 1.9073486328125e-06,
+        "independent_float64_choice": 1,
+        "executed_float32_choice": 1
+      }
+    ],
+    "fierce_inspired": [
+      {
+        "source": 65056,
+        "score_gap": 2.0831823348999023e-05,
+        "independent_float64_choice": 12,
+        "executed_float32_choice": 12
+      },
+      {
+        "source": 65057,
+        "score_gap": 2.4437904357910156e-06,
+        "independent_float64_choice": 1,
+        "executed_float32_choice": 1
+      },
+      {
+        "source": 65058,
+        "score_gap": 3.1888484954833984e-06,
+        "independent_float64_choice": 20,
+        "executed_float32_choice": 20
+      },
+      {
+        "source": 65059,
+        "score_gap": 2.5331974029541016e-06,
+        "independent_float64_choice": 14,
+        "executed_float32_choice": 14
+      },
+      {
+        "source": 65060,
+        "score_gap": 4.279613494873047e-05,
+        "independent_float64_choice": 31,
+        "executed_float32_choice": 31
+      },
+      {
+        "source": 65061,
+        "score_gap": 8.940696716308594e-08,
+        "independent_float64_choice": 14,
+        "executed_float32_choice": 14
+      },
+      {
+        "source": 65062,
+        "score_gap": 1.7285346984863281e-06,
+        "independent_float64_choice": 10,
+        "executed_float32_choice": 10
+      },
+      {
+        "source": 65063,
+        "score_gap": 2.980232238769531e-07,
+        "independent_float64_choice": 18,
+        "executed_float32_choice": 18
+      },
+      {
+        "source": 65064,
+        "score_gap": 1.4007091522216797e-06,
+        "independent_float64_choice": 8,
+        "executed_float32_choice": 8
+      },
+      {
+        "source": 65065,
+        "score_gap": 4.887580871582031e-06,
+        "independent_float64_choice": 27,
+        "executed_float32_choice": 27
+      },
+      {
+        "source": 65066,
+        "score_gap": 3.933906555175781e-06,
+        "independent_float64_choice": 7,
+        "executed_float32_choice": 7
+      },
+      {
+        "source": 65067,
+        "score_gap": 3.2782554626464844e-07,
+        "independent_float64_choice": 29,
+        "executed_float32_choice": 5
+      },
+      {
+        "source": 65068,
+        "score_gap": 1.1920928955078125e-06,
+        "independent_float64_choice": 9,
+        "executed_float32_choice": 9
+      },
+      {
+        "source": 65069,
+        "score_gap": 5.155801773071289e-06,
+        "independent_float64_choice": 26,
+        "executed_float32_choice": 26
+      },
+      {
+        "source": 65070,
+        "score_gap": 1.1056661605834961e-05,
+        "independent_float64_choice": 16,
+        "executed_float32_choice": 16
+      },
+      {
+        "source": 65071,
+        "score_gap": 3.8743019104003906e-07,
+        "independent_float64_choice": 1,
+        "executed_float32_choice": 1
+      }
+    ]
+  },
+  "choice_rule": "exact argmin of frozen canonical float32 scores; float64 audit is a numerical reproduction check, not a replacement selector",
+  "protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "model_sha256": {
+    "foresight": "ede6c291aa137d1c45645d23aaa18dcac16e2e13fa9af91ae68bd9417ecd8c47",
+    "fierce_inspired": "d5e7c4d24b8b4330b6413a52d19d3477a47cd8852fd56c21d03af27908b721ef"
+  },
+  "outcome_collection_sha256": "09cff9cb640733bd9527def18a4f84ff304b57c5b8958cf7cb8920fff1d60acd"
+}

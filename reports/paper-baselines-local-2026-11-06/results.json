@@ -1,0 +1,97 @@
+{
+  "scope": "small held-out implementation diagnostic; not a paper-scale reproduction or confirmatory superiority test",
+  "sampling_unit": "source; four futures nested",
+  "sources": 16,
+  "arms": {
+    "mulligan_min_q32": {
+      "success_rate": 0.828125,
+      "source_success_ci95": [
+        0.640625,
+        1.0
+      ],
+      "difference_vs_nominal": 0.0,
+      "paired_source_ci95": [
+        0.0,
+        0.0
+      ],
+      "rescued_nested_futures": 0,
+      "lost_nested_futures": 0,
+      "sources_with_changed_executable_choice": 0,
+      "improved_sources": 0,
+      "worsened_sources": 0,
+      "tied_sources": 16
+    },
+    "foresight_full_prefix_min_risk": {
+      "success_rate": 0.84375,
+      "source_success_ci95": [
+        0.65625,
+        1.0
+      ],
+      "difference_vs_nominal": 0.015625,
+      "paired_source_ci95": [
+        0.0,
+        0.046875
+      ],
+      "rescued_nested_futures": 1,
+      "lost_nested_futures": 0,
+      "sources_with_changed_executable_choice": 14,
+      "improved_sources": 1,
+      "worsened_sources": 0,
+      "tied_sources": 15
+    },
+    "fierce_inspired_full_prefix_min_risk": {
+      "success_rate": 0.828125,
+      "source_success_ci95": [
+        0.640625,
+        0.96875
+      ],
+      "difference_vs_nominal": 0.0,
+      "paired_source_ci95": [
+        -0.09375,
+        0.09375
+      ],
+      "rescued_nested_futures": 2,
+      "lost_nested_futures": 2,
+      "sources_with_changed_executable_choice": 16,
+      "improved_sources": 1,
+      "worsened_sources": 1,
+      "tied_sources": 14
+    },
+    "uniform_one_frozen_random_slot": {
+      "success_rate": 0.8125,
+      "source_success_ci95": [
+        0.625,
+        1.0
+      ],
+      "difference_vs_nominal": -0.015625,
+      "paired_source_ci95": [
+        -0.046875,
+        0.0
+      ],
+      "rescued_nested_futures": 0,
+      "lost_nested_futures": 1,
+      "sources_with_changed_executable_choice": 16,
+      "improved_sources": 0,
+      "worsened_sources": 1,
+      "tied_sources": 15
+    },
+    "first_proposal": {
+      "success_rate": 0.8125,
+      "source_success_ci95": [
+        0.625,
+        1.0
+      ],
+      "difference_vs_nominal": -0.015625,
+      "paired_source_ci95": [
+        -0.046875,
+        0.0
+      ],
+      "rescued_nested_futures": 0,
+      "lost_nested_futures": 1,
+      "sources_with_changed_executable_choice": 16,
+      "improved_sources": 0,
+      "worsened_sources": 1,
+      "tied_sources": 15
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Local completion of the three literature baselines
 
+**Status checked November 21:** all 16 held-out sources and 304 distinct selected continuations finished; the independent audit and additional exact source/future/first-observation contract passed. See [results](RESULTS.md) and [verification](verification.json). Historical running-status entries below are preserved as the execution record. The larger fresh evaluation is tracked [separately](../visual-baselines-fresh-2026-11-21/README.md).
+
 This is the active implementation goal authorized November 6. Mulligan uses the released native actor/critic. Foresight is an independent visual implementation with declared assumptions. The third method is explicitly **FIERCE-inspired**, not a reproduction of the missing Cosmos/Robometer evaluator or policy-training system. No positive result is required for completion.
 
 ## What is already verified

@@ -15,7 +15,7 @@ from dml_pilot.paper_baselines.visual_world_model import sha256
 def main():
     p=argparse.ArgumentParser();p.add_argument('--config',type=Path,required=True);p.add_argument('--data',type=Path,required=True)
     p.add_argument('--fit',type=Path,required=True);p.add_argument('--inputs',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
-    p.add_argument('--device',choices=['cpu','mps'],required=True);a=p.parse_args();cfg=json.loads(a.config.read_text())
+    p.add_argument('--device',choices=['cpu','mps','cuda'],required=True);a=p.parse_args();cfg=json.loads(a.config.read_text())
     locks=a.fit/'choices';manifest=json.loads((locks/'manifest.json').read_text())
     prediction_gate=a.fit/'features/causal_verification.json'
     gate=json.loads(prediction_gate.read_text())

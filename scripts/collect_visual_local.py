@@ -138,7 +138,7 @@ def verify_recorded_episode(env, directory):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--config',type=Path,required=True);p.add_argument('--inputs',type=Path,required=True)
-    p.add_argument('--output',type=Path,required=True);p.add_argument('--device',choices=['mps','cpu'],required=True)
+    p.add_argument('--output',type=Path,required=True);p.add_argument('--device',choices=['mps','cpu','cuda'],required=True)
     p.add_argument('--engineering',action='store_true')
     a=p.parse_args();config=json.loads(a.config.read_text())
     assert_disjoint_sources(**config['sources'],engineering=config['engineering_sources'])

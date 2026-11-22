@@ -337,7 +337,7 @@ def lock_choices(a):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--config',type=Path,required=True);p.add_argument('--data',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
-    p.add_argument('--source',type=Path,required=True);p.add_argument('--checkpoint',type=Path,required=True);p.add_argument('--device',choices=['cpu','mps'],required=True)
+    p.add_argument('--source',type=Path,required=True);p.add_argument('--checkpoint',type=Path,required=True);p.add_argument('--device',choices=['cpu','mps','cuda'],required=True)
     p.add_argument('--stage',choices=['encode','predictor','features','heads','calibrate','lock','all'],required=True)
     p.add_argument('--reuse-features',type=Path,help='Verified preserved-attempt receipt; features stage only')
     p.add_argument('--fierce-training-device',choices=['cpu','mps'],help='Explicit FIERCE-inspired head training device; inference still uses --device. Use cpu on the verified local PyTorch/MPS setup.')

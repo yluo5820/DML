@@ -11,10 +11,12 @@ from mulligan_runtime import atomic_json
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--config',type=Path,required=True);p.add_argument('--data',type=Path,required=True);p.add_argument('--fit',type=Path,required=True);p.add_argument('--source',type=Path,required=True);p.add_argument('--device',choices=['mps','cpu'],required=True)
+    p=argparse.ArgumentParser();p.add_argument('--config',type=Path,required=True);p.add_argument('--data',type=Path,required=True);p.add_argument('--fit',type=Path,required=True);p.add_argument('--source',type=Path,required=True);p.add_argument('--device',choices=['mps','cpu','cuda'],required=True)
     a=p.parse_args();cfg=json.loads(a.config.read_text());dest=a.fit/'features/causal_verification.json'
     if dest.exists():raise ValueError('Preserve existing predictor verification')
     torch.set_num_threads(4);torch.use_deterministic_algorithms(True)
+    torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False
+    torch.backends.cudnn.benchmark=False
     path=a.fit/'predictor/predictor.pt';identity=sha256(path);receipt=json.loads((a.fit/'predictor/complete.json').read_text());assert identity==receipt['model_sha256']
     model=build_predictor(a.source).to(a.device);model.load_state_dict(torch.load(path,map_location='cpu',weights_only=True)['model'],strict=True);model.eval();rows=[]
     for source in cfg['order_checks']:
