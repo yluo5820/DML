@@ -1,0 +1,29 @@
+JobId=7244941 JobName=dml-visual-fullbank
+   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A
+   Priority=583333 Nice=0 Account=coc QOS=coc-ice
+   JobState=PENDING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:00 TimeLimit=16:00:00 TimeMin=N/A
+   SubmitTime=2026-11-22T17:40:52 EligibleTime=2026-11-22T17:40:52
+   AccrueTime=Unknown
+   StartTime=Unknown EndTime=Unknown Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-22T17:40:52 Scheduler=Main
+   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-2.pace.gatech.edu:3036821
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=
+   NumNodes=1-1 NumCPUs=18 NumTasks=1 CPUs/Task=18 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=18,mem=64G,node=1,billing=18,gres/gpu=1,gres/gpu:h200=1
+   AllocTRES=(null)
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=18 MinMemoryNode=64G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22/cluster/visual_fullbank.sbatch
+   SubmitLine=sbatch --parsable cluster/visual_fullbank.sbatch
+   WorkDir=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22
+   StdErr=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22/runs/slurm/visual-fullbank-7244941.err
+   StdIn=/dev/null
+   StdOut=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22/runs/slurm/visual-fullbank-7244941.out
+   TresPerNode=gres/gpu:h200:1
+   TresPerTask=cpu=18
+

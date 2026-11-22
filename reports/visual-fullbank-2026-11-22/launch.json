@@ -1,7 +1,7 @@
 {
-  "state": "prepared_not_submitted",
-  "job_id": null,
-  "updated_eastern": "2026-11-22T17:32:49.563811-05:00",
+  "state": "submitted_pending",
+  "job_id": 7244941,
+  "updated_eastern": "2026-11-22T17:40:52-05:00",
   "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22",
   "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
   "parent_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
@@ -16,6 +16,26 @@
     "no_automatic_retries": true
   },
   "scientific_protocol": "configs/visual_fullbank_2026-11-22.json",
-  "runtime_estimate": "6\u20138 hours after allocation, provisional; strict measured on-node full-cohort gate before scientific collection",
-  "frozen_revision": null
+  "runtime_estimate": "7\u201310 hours after allocation plus final local audit; provisional, mandatory measured engineering gate before science",
+  "frozen_revision": "7685c8cf01cc46d98051cc206bb21e48c87fc2c1",
+  "submitted_eastern": "2026-11-22T17:40:52-05:00",
+  "protocol_sha256": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
+  "remote_preflight": {
+    "passed": true,
+    "checked_unix": 1795387220.8535018,
+    "bundle_files": 489,
+    "parent_receipts": 6,
+    "project_free_bytes": 61484654592,
+    "project_free_inodes": 11905,
+    "protocol_sha256": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
+    "revision": "7685c8cf01cc46d98051cc206bb21e48c87fc2c1",
+    "cleanup_performed": false
+  },
+  "scheduler_start_estimate_at_submission": null,
+  "scheduler_test_only_estimate": {
+    "start_eastern": "2026-11-24T10:24:20-05:00",
+    "not_a_reservation": true,
+    "probe_id_not_a_real_allocation": 7244939
+  },
+  "all_128_sources_required": true
 }

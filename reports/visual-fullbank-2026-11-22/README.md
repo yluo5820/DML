@@ -1,6 +1,6 @@
 # Full candidate-bank mechanism diagnostic
 
-Authorized November 22, 2026: execute every fixed candidate on all 128 previously inspected states, after runtime and storage checks. Submission status and fixed revision are in [launch.json](launch.json). This is a post-result diagnostic, not an untouched confirmatory cohort.
+Authorized November 22, 2026: execute every fixed candidate on all 128 previously inspected states, after runtime and storage checks. **Submitted as ICE job 7244941 at 17:40:52 Eastern**, from fixed revision `7685c8cf01cc46d98051cc206bb21e48c87fc2c1`. The initial actual job status is pending with no scheduled start. A prior test-only estimate suggested November 24 at 10:24 Eastern; this is not a reservation. Details are in [launch.json](launch.json). This is a post-result diagnostic, not an untouched confirmatory cohort.
 
 ## Question and fixed experiment
 

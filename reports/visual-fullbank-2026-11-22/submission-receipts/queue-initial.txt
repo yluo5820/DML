@@ -1,0 +1,2 @@
+             JOBID PARTITION     NAME     USER ST          START_TIME  NODES SCHEDNODES           NODELIST(REASON)
+           7244941   ice-gpu dml-visu  yluo432 PD                 N/A      1 (null)               (None)

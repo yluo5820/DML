@@ -1,10 +1,32 @@
 {
-  "state": "preparing",
-  "next": [
-    "Finish exact excluded-source local engineering",
-    "Freeze and push only new full-bank code/protocol",
-    "Verify shared inputs and quota on ICE",
-    "Submit one 16-GPU-hour maximum job; record job ID and estimate"
+  "state": "submitted_pending",
+  "job_id": 7244941,
+  "updated_eastern": "2026-11-22T17:40:52-05:00",
+  "start_notified": false,
+  "fixed_revision": "7685c8cf01cc46d98051cc206bb21e48c87fc2c1",
+  "protocol_sha256": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
+  "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22",
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
+  "parent_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
+  "bundle_remote": "/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21",
+  "scientific_sources": [
+    67000,
+    67127
   ],
-  "parent_records_preserved": true
+  "all_128_sources_required": true,
+  "no_new_goal_or_automation_created": true,
+  "next": [
+    "Read README, launch and this continuation plus latest research progress",
+    "Use cluster/ssh.sh or shared ice-login session; credentials only in user terminal",
+    "Check squeue/sacct, runs/slurm/visual-fullbank-7244941.out/.err and all workflow/supervisor/failure/engineering/throughput/collection statuses",
+    "Do not alter fixed checkout or healthy job; gate failure stops before science and needs diagnosis",
+    "On workflow completion download into a new ignored local directory; preserve parent and new outputs separately",
+    "Run independent local audit_visual_fullbank.py with pinned reference Python and one BLAS thread; compare node/local results exactly before reporting",
+    "Update progress and sync compact results through private ICE Git; do not publish to GitHub without request"
+  ],
+  "constraints": [
+    "One H200, 18 CPUs, 64 GiB, 16-hour original total cap",
+    "No retraining, source selection, new variants, silent allocation extension, pooling or weakened replay checks",
+    "Original four-future inference batch preserved; added twelve futures separate; no prior output overwritten"
+  ]
 }

@@ -1,0 +1,1 @@
+sbatch: Job 7244939 to start at 2026-11-24T10:24:20 a using 18 processors on nodes atl1-1-03-017-2-0 in partition ice-gpu
