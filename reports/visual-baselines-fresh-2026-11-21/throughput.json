@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "estimated_seconds_with_margin": 17786.596632163455,
+  "remaining_seconds": 28282.85396552086,
+  "sources": 128,
+  "max_selected_candidates_per_source": 5,
+  "paired_futures": [
+    100,
+    101,
+    102,
+    103
+  ],
+  "full_horizon_seconds_per_candidate": 4.987587919944654,
+  "safety_multiplier": 1.5,
+  "audit_reserve_seconds": 1800,
+  "scope": "engineering-only measured gate, no scientific outcomes inspected"
+}

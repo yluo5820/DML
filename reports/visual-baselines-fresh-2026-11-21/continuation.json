@@ -1,5 +1,5 @@
 {
-  "state": "running_evaluation_features",
+  "state": "verified_complete",
   "job_id": 7235351,
   "launch_record": "launch.json",
   "no_goal_created": true,
@@ -8,31 +8,25 @@
   "ssh": "bash cluster/ssh.sh; uses default shared ice-login connection from /Users/yluo/.local/bin/ice-connect",
   "queued_checkout": "/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21",
   "output": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
-  "runtime_estimate": "Approximately 10:30\u201312:00 Eastern November 22, conditional on remaining continuations and independent verification passing.",
-  "next": [
-    "Check actual job 7235351; do not confuse the earlier test-only probe with an allocation.",
-    "On allocation, preserve setup/CUDA engineering/throughput receipts; do not change frozen checkout or models.",
-    "Completion requires full 128-source cohort and both node audits; download with symlink dereferencing and independently audit locally.",
-    "No new allocation, source filtering, cohort shrinkage, retuning or weakened checks on failure."
-  ],
+  "runtime_estimate": "Completed November 22 at 10:09:26 Eastern; independent local verification passed.",
+  "next": [],
   "last_check": {
-    "checked_eastern": "2026-11-22T09:28:45-05:00",
     "job_id": 7235351,
-    "state": "RUNNING",
+    "verified_eastern": "2026-11-22T16:53:47.038544-05:00",
     "started_eastern": "2026-11-22T08:34:14-05:00",
-    "phase": "evaluation",
-    "stage": "features",
-    "fresh_prefixes_collected": 128,
-    "fresh_candidate_features_completed": 108,
-    "fresh_sources_allocated": 128,
-    "engineering_audit_passed": true,
-    "engineering_exact_execution_contract_passed": true,
-    "full_cohort_throughput_gate_passed": true,
-    "initial_gate_conservative_remaining_seconds": 17786.596632163455,
-    "full_horizon_seconds_per_candidate_group": 4.987587919944654,
-    "hard_slurm_end_eastern": "2026-11-22T16:34:14-05:00",
-    "revised_estimate": "Approximately 10:30\u201312:00 Eastern November 22, conditional on remaining continuations and independent verification passing.",
-    "access": "Default shared socket expired; existing VLM shared socket worked without new authentication."
+    "completed_eastern": "2026-11-22T10:09:26-05:00",
+    "slurm_state": "COMPLETED",
+    "exit_code": "0:0",
+    "selected_continuations": 2288,
+    "all_128_allocated_sources_eligible_and_verified": true,
+    "results_and_raw_predictions_exact_node_local_agreement": true
   },
-  "working_fallback_socket": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock"
+  "working_fallback_socket": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock",
+  "local_download": "runs/visual-baselines-fresh-2026-11-21-cluster",
+  "local_audit": "runs/visual-baselines-fresh-2026-11-21-local-audit",
+  "updated_eastern": "2026-11-22T16:53:47.038544-05:00",
+  "actual_completed_eastern": "2026-11-22T10:09:26-05:00",
+  "completion_record": "completion.json",
+  "connection": "Default ice-login shared session via /Users/yluo/.local/bin/ice-connect worked for retrieval and verification.",
+  "delivery": "Verified results and interpretation prepared; all requested computation and independent local verification complete."
 }

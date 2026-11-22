@@ -1,6 +1,6 @@
 # Fresh evaluation of three frozen paper-based baselines
 
-**November 22, 09:28 Eastern update:** job 7235351 started at 08:34, passed full CUDA engineering and its throughput gate, and collected all 128 fresh prefixes. Candidate features are complete for 108/128 fresh sources. Continuation execution and final audit remain pending. Revised estimate is roughly 10:30–12:00 Eastern today if remaining stages pass; the earlier Monday queue estimate is superseded. [Status receipt](status-2026-11-22-0928.json).
+**Verified complete — November 22, 2026:** ICE job 7235351 ran from 08:34:14 to 10:09:26 Eastern (1h 35m), exit 0. All 128 fresh sources and 2,288 selected-action continuations passed node and independent local audits. The full 10.80 GB logical output is downloaded and checksum-matched. Native Mulligan: **416/512 (81.25%)**; Foresight reconstruction: **409/512 (79.88%)**; FIERCE-inspired adaptation: **412/512 (80.47%)**; fixed random: **416/512**; first proposal: **411/512**. Neither visual selector demonstrates an advantage in this test. [Interpretation and limitations](INTERPRETATION.md), [complete results](results.json), [completion receipt](completion.json).
 
 Authorized November 21, 2026 after the completed local diagnostic. This compares the released Mulligan/DIVL controller, an independent Foresight visual reconstruction, and a FIERCE-inspired progress/risk adaptation. The latter two use our full-prefix minimum-risk ranking adapter. It is not a full-paper reproduction or an isolated causal comparison of paradigms.
 
@@ -27,11 +27,11 @@ Raw RGB/source snapshots, all candidate scores, selected commands, full continua
 - Bundle: `runs/visual-baselines-fresh-2026-11-21-inputs`; manifest SHA256 `c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49`.
 - Runner: `scripts/run_visual_frozen_evaluation.py`; launcher: `cluster/visual_frozen_evaluation.sbatch`.
 - Old diagnostic and assumptions: [local report](../paper-baselines-local-2026-11-06/README.md), [reconstruction assumptions](../paper-baselines-2026-11-03/RECONSTRUCTION_ASSUMPTIONS.md).
-- Actual job ID, source revision, paths and submission time go in `launch.json` after submission. `continuation.json` records the current state.
+- Actual job ID, source revision, paths and submission time are in `launch.json`. `continuation.json` records the completed state.
 
-Local validation before submission: 28 visual/regression tests passed, including frozen-model mutation rejection, cohort isolation and budget rejection; all 304 prior selected traces passed the additional exact execution-contract audit. CUDA engineering remains an allocation-time gate, not a claimed pre-submission pass.
+Local validation before submission: 28 visual/regression tests passed, including frozen-model mutation rejection, cohort isolation and budget rejection; all 304 prior selected traces passed the additional exact execution-contract audit. CUDA engineering was an allocation-time gate; it subsequently passed on the allocated H200 before scientific collection.
 
-## Submission status
+## Submission history
 
 **Submitted: ICE job 7235351 at 23:31:41 Eastern November 21.** All 489 files (3.62 GB) passed remote hash verification before submission. Fixed source revision is `aad77492861ee941991c00d45c901ca52e255123`. The updated default `ice-login` shared connection works. Storage is sufficient and no cleanup was performed. The job was pending with no actual start estimate immediately after submission; the earlier test-only scheduler check projected November 23 at 16:01 Eastern, which is provisional. Expected runtime is roughly 3–5 hours after allocation, refined by actual engineering throughput, with an eight-hour total cap. Exact receipts are in `submission-receipts/` and [launch.json](launch.json).
 

@@ -1,0 +1,36 @@
+{
+  "sampling_unit": "128 starting sources; four paired futures per source",
+  "all_sources_eligible": true,
+  "all_five_arms_identical_paired_outcome_vectors_sources": 112,
+  "sources_with_any_selected_arm_outcome_difference": 16,
+  "nested_futures_with_any_selected_arm_outcome_difference": 36,
+  "success_counts": {
+    "mulligan_min_q32": 416,
+    "foresight_full_prefix_min_risk": 409,
+    "fierce_inspired_full_prefix_min_risk": 412,
+    "uniform_one_frozen_random_slot": 416,
+    "first_proposal": 411
+  },
+  "score_margin_diagnostics": {
+    "foresight": {
+      "smallest_two_score_gap_min_median_max": [
+        1.4901161193847656e-07,
+        1.4290213584899902e-05,
+        0.0029261112213134766
+      ],
+      "exact_minimum_ties_sources": 0,
+      "candidate_score_range_median": 0.0002622455358505249
+    },
+    "fierce_inspired": {
+      "smallest_two_score_gap_min_median_max": [
+        0.0,
+        2.637505531311035e-06,
+        0.00033715367317199707
+      ],
+      "exact_minimum_ties_sources": 1,
+      "candidate_score_range_median": 5.793571472167969e-05
+    }
+  },
+  "limitation": "Only selected candidates were executed; these diagnostics do not estimate full proposal-bank headroom.",
+  "raw_predictions_sha256": "af7491521618322eff5ab619036cb99be57269b09755e25a5965bbb9b9a9fff9"
+}

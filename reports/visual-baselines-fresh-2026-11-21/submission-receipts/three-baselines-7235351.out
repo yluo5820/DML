@@ -1,0 +1,23 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-22-2026 08:34:15
+Job ID:    7235351
+User ID:   yluo432
+Account:   coc
+Job name:  dml-three-baselines
+Partition: ice-gpu
+QOS:       coc-ice
+---------------------------------------
+Host: atl1-1-03-017-2-0; Slurm job: 7235351; GPUs: 1
+NVIDIA H200, 143771 MiB
+---------------------------------------
+Begin Slurm Epilog: Nov-22-2026 10:09:26
+Job ID:        7235351
+User ID:       yluo432
+Account:       coc
+Job name:      dml-three-baselines
+Resources:     cpu=8,gres/gpu:h200=1,mem=64G,node=1
+Rsrc Used:     cput=12:41:36,vmem=0,walltime=01:35:12,mem=34756252K,energy_used=0
+Partition:     ice-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-017-2-0
+---------------------------------------
