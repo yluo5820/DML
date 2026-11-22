@@ -1,7 +1,7 @@
 {
-  "state": "authorized_upload_in_progress",
-  "updated_utc": "2026-11-22T04:10:41.714477+00:00",
-  "job_id": null,
+  "state": "submitted_pending",
+  "updated_utc": "2026-11-22T04:32:17.142433+00:00",
+  "job_id": 7235351,
   "authorization": "User explicitly approved the 3.62 GB upload and one bounded evaluation job after the prior automatic-review rejection.",
   "bundle_local": "runs/visual-baselines-fresh-2026-11-21-inputs",
   "bundle_manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49",
@@ -159,10 +159,10 @@
   "cuda_engineering": "must pass after allocation; no scientific collection if full cohort budget gate fails",
   "verification": "28 visual tests, real frozen-bundle staging and all 489 input file hashes passed; prior 304-trace execution-contract audit passed",
   "next": [
-    "Commit exact prepared source and verify private Git remote synchronization.",
-    "Transfer and hash-verify the new input bundle.",
-    "Create a separate immutable sparse checkout, perform scheduler test-only check, submit exactly one job, and record actual job ID/state.",
-    "Do not relaunch or shrink the cohort on a failed gate."
+    "Check actual job 7235351; do not confuse the earlier test-only probe with an allocation.",
+    "On allocation, preserve setup/CUDA engineering/throughput receipts; do not change frozen checkout or models.",
+    "Completion requires full 128-source cohort and both node audits; download with symlink dereferencing and independently audit locally.",
+    "No new allocation, source filtering, cohort shrinkage, retuning or weakened checks on failure."
   ],
   "connection": "Default ice-login ControlMaster via /Users/yluo/.local/bin/ice-connect; cluster/ssh.sh succeeds without explicit legacy socket.",
   "storage_preflight": {
@@ -170,5 +170,36 @@
     "project_inodes_free": 17086,
     "home_free_MiB": 1485,
     "cleanup_required": false
+  },
+  "revision": "aad77492861ee941991c00d45c901ca52e255123",
+  "scheduler_probe": {
+    "test_only": true,
+    "allocation_created": false,
+    "predicted_start_cluster_time": "2026-11-23T16:01:00",
+    "timezone": "America/New_York",
+    "node": "atl1-1-03-017-2-0",
+    "note": "Only a scheduler estimate; actual submitted job may differ."
+  },
+  "runtime_estimate": "Approximately 3\u20135 hours after allocation, provisional from earlier full-horizon CUDA measurements; measured engineering gate will refine. Eight-hour total allocation cap.",
+  "submitted_unix": 1795321901.290313,
+  "submitted_eastern": "2026-11-21T23:31:41.290313-05:00",
+  "upload_verified": {
+    "passed": true,
+    "files": 489,
+    "bytes": 3617913971,
+    "manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49"
+  },
+  "scheduler_start_estimate_at_submission": null,
+  "latest_status": {
+    "checked_utc": "2026-11-22T04:33:05.517475+00:00",
+    "state": "PENDING",
+    "start_time": null,
+    "elapsed": "00:00:00",
+    "time_limit": "08:00:00"
+  },
+  "storage_after_upload": {
+    "project_free_KiB": 65212272,
+    "project_inodes_free": 16136,
+    "cleanup_performed": false
   }
 }

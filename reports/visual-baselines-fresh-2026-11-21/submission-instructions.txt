@@ -1,0 +1,9 @@
+SUBMITTED — DO NOT SUBMIT AGAIN.
+Actual ICE job: 7235351, submitted November 21, 2026 at 23:31:41 Eastern.
+Input upload completed and all 489 hashes passed before submission.
+Fixed code: aad77492861ee941991c00d45c901ca52e255123.
+Use the default ice-login shared SSH connection via cluster/ssh.sh; reconnect only through /Users/yluo/.local/bin/ice-connect in the user terminal if necessary.
+Remote submission receipts: /storage/ice1/9/8/yluo432/dml-submissions/visual-baselines-fresh-2026-11-21.
+Read launch.json and continuation.json for paths and monitoring instructions.
+Exactly one H200/8 CPU/64 GiB/8h job is authorized/submitted. No automatic retries or new allocations. Check Slurm and preserved output if a failure occurs.
+The original upload and submission process sessions have completed; they must not be restarted.

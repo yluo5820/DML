@@ -31,4 +31,16 @@ Local validation before submission: 28 visual/regression tests passed, including
 
 ## Submission status
 
-User explicitly renewed upload/submission authorization. Transfer is underway through the updated default `ice-login` shared connection. A new quota check found 65.6 GiB and 17,086 project inodes free; no cleanup is required. The earlier automatic-review rejection is preserved in the progress history. Actual submission details will be recorded in [launch.json](launch.json).
+**Submitted: ICE job 7235351 at 23:31:41 Eastern November 21.** All 489 files (3.62 GB) passed remote hash verification before submission. Fixed source revision is `aad77492861ee941991c00d45c901ca52e255123`. The updated default `ice-login` shared connection works. Storage is sufficient and no cleanup was performed. The job was pending with no actual start estimate immediately after submission; the earlier test-only scheduler check projected November 23 at 16:01 Eastern, which is provisional. Expected runtime is roughly 3–5 hours after allocation, refined by actual engineering throughput, with an eight-hour total cap. Exact receipts are in `submission-receipts/` and [launch.json](launch.json).
+
+## Retrieval and local verification after completion
+
+Check `workflow_status.json`, `supervisor_status.json`, engineering logs, `throughput.json`, and both `evaluation/audit/verification.json` and `evaluation/audit/execution-contract.json`. Download only into a new ignored local directory, preserving all engineering and scientific records. The output references frozen inputs through symlinks, so dereference them:
+
+```sh
+rsync -aL -e 'ssh -o BatchMode=yes -o ConnectTimeout=15' \
+  ice-login:/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21/ \
+  runs/visual-baselines-fresh-2026-11-21-cluster/
+```
+
+Use the pinned local reference environment with `PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1` to run `scripts/audit_visual_local.py` against the downloaded `evaluation/data`, `evaluation/fit`, and `evaluation/outcomes`, the frozen fresh-evaluation config, and a **new** local audit output directory. Also rerun `scripts/audit_visual_execution_contract.py` and `scripts/audit_visual_native_banks.py` with the matching inputs. Verify the archived source against fixed revision `aad77492861ee941991c00d45c901ca52e255123` and all original input/model hashes before promoting results. Numerical near-ties remain disclosed; failed audits must be investigated rather than weakened.

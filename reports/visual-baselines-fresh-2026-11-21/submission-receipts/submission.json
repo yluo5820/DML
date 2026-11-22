@@ -1,0 +1,21 @@
+{
+  "job_id": 7235351,
+  "submitted_unix": 1795321901.290313,
+  "revision": "aad77492861ee941991c00d45c901ca52e255123",
+  "project": "/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21",
+  "bundle": "/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21",
+  "output": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
+  "upload_verification": {
+    "passed": true,
+    "created_unix": 1795321897.3711605,
+    "files": 489,
+    "manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49",
+    "bytes": 3617913971
+  },
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--export=ALL",
+    "cluster/visual_frozen_evaluation.sbatch"
+  ]
+}

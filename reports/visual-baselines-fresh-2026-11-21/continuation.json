@@ -1,6 +1,18 @@
 {
-  "state": "authorized_upload_in_progress",
-  "job_id": null,
+  "state": "submitted_pending",
+  "job_id": 7235351,
   "launch_record": "launch.json",
-  "no_goal_created": true
+  "no_goal_created": true,
+  "fixed_revision": "aad77492861ee941991c00d45c901ca52e255123",
+  "input_upload": "complete; all 489 hashes independently verified on ICE",
+  "ssh": "bash cluster/ssh.sh; uses default shared ice-login connection from /Users/yluo/.local/bin/ice-connect",
+  "queued_checkout": "/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21",
+  "output": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
+  "runtime_estimate": "3\u20135 hours after allocation, provisional from prior CUDA engineering; fixed 8-hour total cutoff; actual engineering throughput gate refines.",
+  "next": [
+    "Check actual job 7235351; do not confuse the earlier test-only probe with an allocation.",
+    "On allocation, preserve setup/CUDA engineering/throughput receipts; do not change frozen checkout or models.",
+    "Completion requires full 128-source cohort and both node audits; download with symlink dereferencing and independently audit locally.",
+    "No new allocation, source filtering, cohort shrinkage, retuning or weakened checks on failure."
+  ]
 }
