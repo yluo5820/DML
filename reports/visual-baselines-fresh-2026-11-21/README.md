@@ -1,5 +1,7 @@
 # Fresh evaluation of three frozen paper-based baselines
 
+**November 22, 09:28 Eastern update:** job 7235351 started at 08:34, passed full CUDA engineering and its throughput gate, and collected all 128 fresh prefixes. Candidate features are complete for 108/128 fresh sources. Continuation execution and final audit remain pending. Revised estimate is roughly 10:30–12:00 Eastern today if remaining stages pass; the earlier Monday queue estimate is superseded. [Status receipt](status-2026-11-22-0928.json).
+
 Authorized November 21, 2026 after the completed local diagnostic. This compares the released Mulligan/DIVL controller, an independent Foresight visual reconstruction, and a FIERCE-inspired progress/risk adaptation. The latter two use our full-prefix minimum-risk ranking adapter. It is not a full-paper reproduction or an isolated causal comparison of paradigms.
 
 ## Frozen comparison

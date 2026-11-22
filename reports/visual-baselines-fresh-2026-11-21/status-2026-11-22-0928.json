@@ -1,0 +1,19 @@
+{
+  "checked_eastern": "2026-11-22T09:28:45-05:00",
+  "job_id": 7235351,
+  "state": "RUNNING",
+  "started_eastern": "2026-11-22T08:34:14-05:00",
+  "phase": "evaluation",
+  "stage": "features",
+  "fresh_prefixes_collected": 128,
+  "fresh_candidate_features_completed": 108,
+  "fresh_sources_allocated": 128,
+  "engineering_audit_passed": true,
+  "engineering_exact_execution_contract_passed": true,
+  "full_cohort_throughput_gate_passed": true,
+  "initial_gate_conservative_remaining_seconds": 17786.596632163455,
+  "full_horizon_seconds_per_candidate_group": 4.987587919944654,
+  "hard_slurm_end_eastern": "2026-11-22T16:34:14-05:00",
+  "revised_estimate": "Approximately 10:30\u201312:00 Eastern November 22, conditional on remaining continuations and independent verification passing.",
+  "access": "Default shared socket expired; existing VLM shared socket worked without new authentication."
+}
