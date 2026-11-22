@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "created_unix": 1795387023.380268,
+  "elapsed_seconds": 383.3607568740845,
+  "frozen_bundle_and_128_source_staging_passed": true,
+  "original_32_source_primary_exactly_reproduced": true,
+  "model_identities": [
+    {
+      "source": 66990,
+      "current_xml_sha256": "56a5a8c6832d99c6696a6ba9b8aacf78cd15943ce487a8366befc2d265bbe98a",
+      "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+      "current_asset_root": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/robosuite/models/assets",
+      "asset_count": 70,
+      "exact_relocated_xml_match": true
+    },
+    {
+      "source": 66990,
+      "current_xml_sha256": "56a5a8c6832d99c6696a6ba9b8aacf78cd15943ce487a8366befc2d265bbe98a",
+      "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+      "current_asset_root": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/robosuite/models/assets",
+      "asset_count": 70,
+      "exact_relocated_xml_match": true
+    },
+    {
+      "source": 66990,
+      "current_xml_sha256": "56a5a8c6832d99c6696a6ba9b8aacf78cd15943ce487a8366befc2d265bbe98a",
+      "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+      "current_asset_root": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/robosuite/models/assets",
+      "asset_count": 70,
+      "exact_relocated_xml_match": true
+    },
+    {
+      "source": 66990,
+      "current_xml_sha256": "56a5a8c6832d99c6696a6ba9b8aacf78cd15943ce487a8366befc2d265bbe98a",
+      "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+      "current_asset_root": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/robosuite/models/assets",
+      "asset_count": 70,
+      "exact_relocated_xml_match": true
+    }
+  ],
+  "cpu_engineering_source": 66990,
+  "end_step": 72,
+  "native_parity": {
+    "normalized_actions": 0.0,
+    "min_q": 0.0
+  },
+  "exact_order_checks": [
+    {
+      "exact": true,
+      "max_integration_error": 0.0
+    },
+    {
+      "exact": true,
+      "max_integration_error": 0.0
+    }
+  ],
+  "scientific_continuations_collected": 0,
+  "cuda_full_horizon_bridge_and_budget_gate": "Required on allocated node before collection",
+  "protocol_sha256": "1fb75f05dc53c04d79a895444afd670785950629bb0b787060227fb0687e7322"
+}

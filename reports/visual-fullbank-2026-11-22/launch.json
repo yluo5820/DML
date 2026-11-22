@@ -1,0 +1,21 @@
+{
+  "state": "prepared_not_submitted",
+  "job_id": null,
+  "updated_eastern": "2026-11-22T17:32:49.563811-05:00",
+  "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22",
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
+  "parent_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
+  "bundle_remote": "/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21",
+  "resources": {
+    "gpus": 1,
+    "gpu_type": "H200",
+    "cpus": 18,
+    "memory_GiB": 64,
+    "wall_seconds": 57600,
+    "setup_and_engineering_included": true,
+    "no_automatic_retries": true
+  },
+  "scientific_protocol": "configs/visual_fullbank_2026-11-22.json",
+  "runtime_estimate": "6\u20138 hours after allocation, provisional; strict measured on-node full-cohort gate before scientific collection",
+  "frozen_revision": null
+}

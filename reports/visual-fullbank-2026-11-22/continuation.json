@@ -1,0 +1,10 @@
+{
+  "state": "preparing",
+  "next": [
+    "Finish exact excluded-source local engineering",
+    "Freeze and push only new full-bank code/protocol",
+    "Verify shared inputs and quota on ICE",
+    "Submit one 16-GPU-hour maximum job; record job ID and estimate"
+  ],
+  "parent_records_preserved": true
+}
