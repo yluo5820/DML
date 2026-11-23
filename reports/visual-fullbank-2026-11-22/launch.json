@@ -1,7 +1,7 @@
 {
   "state": "submitted_pending",
   "job_id": 7244941,
-  "updated_eastern": "2026-11-22T17:40:52-05:00",
+  "updated_eastern": "2026-11-23T15:04:01-05:00",
   "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22",
   "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
   "parent_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
@@ -37,5 +37,25 @@
     "not_a_reservation": true,
     "probe_id_not_a_real_allocation": 7244939
   },
-  "all_128_sources_required": true
+  "all_128_sources_required": true,
+  "latest_status": {
+    "checked_eastern": "2026-11-23T15:04:01-05:00",
+    "job_id": 7244941,
+    "slurm_state": "PENDING",
+    "reason": "Priority",
+    "actual_started": false,
+    "elapsed": "00:00:00",
+    "scheduler_start_estimate_eastern": "2026-11-23T19:20:00-05:00",
+    "scheduler_estimate_not_a_reservation": true,
+    "scheduled_node": "atl1-1-03-017-9-0",
+    "workflow_outputs_exist": false,
+    "completed_sources": 0,
+    "provisional_completion_if_start_holds_eastern": [
+      "2026-11-24T02:20:00-05:00",
+      "2026-11-24T05:20:00-05:00"
+    ],
+    "local_verification_additional": true,
+    "connection": "Previously authenticated VLM control socket; default shared socket unavailable",
+    "job_or_protocol_modified": false
+  }
 }

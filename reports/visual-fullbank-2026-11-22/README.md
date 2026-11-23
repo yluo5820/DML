@@ -2,6 +2,8 @@
 
 Authorized November 22, 2026: execute every fixed candidate on all 128 previously inspected states, after runtime and storage checks. **Submitted as ICE job 7244941 at 17:40:52 Eastern**, from fixed revision `7685c8cf01cc46d98051cc206bb21e48c87fc2c1`. The initial actual job status is pending with no scheduled start. A prior test-only estimate suggested November 24 at 10:24 Eastern; this is not a reservation. Details are in [launch.json](launch.json). This is a post-result diagnostic, not an untouched confirmatory cohort.
 
+Latest check, **November 23 at 15:04 Eastern**: still pending for priority, with an actual-job scheduler estimate of **19:20 Eastern today**. This replaces the earlier test-only forecast and remains tentative. If it holds, the provisional 7–10-hour run would finish November 24 around 02:20–05:20, followed by local verification. No execution logs or scientific outputs exist yet.
+
 ## Question and fixed experiment
 
 Do the frozen candidate banks contain repeatably useful alternatives that the current selectors miss, or is the measured selection opportunity limited at this decision point?
@@ -36,4 +38,4 @@ After node completion, download into a new ignored local run directory, preservi
 
 ## Repository record
 
-The codebase already has local Git history on `codex/mechanism-pilot` and the private ICE bare remote `ice-login:/storage/ice1/9/8/yluo432/dml.git`. No GitHub remote is configured, and the connected GitHub account search found no DML repository. This task does not create or publish a GitHub repository. Large scientific data remain outside Git under ignored `runs/`; compact reports, manifests and reproducible code are committed.
+The codebase already has local Git history on `codex/mechanism-pilot` and the private ICE bare remote `ice-login:/storage/ice1/9/8/yluo432/dml.git`. At initial submission no GitHub repository existed. Subsequently, at the user's explicit request, private [yluo5820/DML](https://github.com/yluo5820/DML) was created as `origin`, with the current research branch as default and the ICE remote retained. Large scientific data remain outside Git under ignored `runs/`; compact reports, manifests and reproducible code are committed.
