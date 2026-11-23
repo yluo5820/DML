@@ -838,3 +838,10 @@ The excluded-source local engineering retry passed in 383 seconds: exact restore
 The actual job is pending, with no scheduled start at submission. A test-only probe predicted **Tuesday November 24 around 10:24 Eastern**, which is not a reservation. Provisional execution is **7–10 hours after allocation**, followed by local download/verification; the on-node full-horizon CUDA/original-trace and conservative full-cohort runtime/storage gates must pass before science. No results are yet claimed. The original four-future inference shape is preserved, with twelve added futures in a separate native-checked batch. All earlier outputs/choices/models and unrelated jobs remain unchanged. [Submission receipts and continuation](reports/visual-fullbank-2026-11-22/launch.json).
 
 The new code/protocol/progress commit is pushed to the existing private ICE Git remote. No GitHub repository has been created; local Git and the private remote remain the versioned code/report record.
+
+
+### Private GitHub repository created — November 22, 2026
+
+At the user's explicit request, created the private repository [yluo5820/DML](https://github.com/yluo5820/DML) using the authenticated GitHub CLI. Uploaded both existing local branches with the complete committed ancestry (122 commits on the current research branch before this documentation entry), and independently matched both remote branch tips to the local records. GitHub's default branch is `codex/mechanism-pilot`, which contains the current research code and verified reports; `main` is retained at its existing historical tip.
+
+`origin` now points to `https://github.com/yluo5820/DML.git`, and the local branches track their corresponding GitHub branches. The existing private `ice` remote remains configured as the additional backup. The committed-history scan found no credential-pattern matches or oversized files; raw runs and large generated artifacts stay in ignored storage. Existing uncommitted cluster connection edits and earlier local draft/report files were not included or altered. The fixed ICE experiment checkout and job 7244941 are unchanged.
