@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "device": "cuda",
+  "lanes": 16,
+  "inference_batches": [
+    4,
+    12
+  ],
+  "full_horizon_seconds_per_candidate": 25.481847597530578,
+  "scientific_collection_started": false
+}

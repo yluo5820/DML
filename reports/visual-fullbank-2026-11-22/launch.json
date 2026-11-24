@@ -1,7 +1,7 @@
 {
-  "state": "submitted_pending",
+  "state": "stopped_runtime_gate",
   "job_id": 7244941,
-  "updated_eastern": "2026-11-23T15:04:01-05:00",
+  "updated_eastern": "2026-11-23T20:05:19-05:00",
   "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22",
   "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
   "parent_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
@@ -16,7 +16,7 @@
     "no_automatic_retries": true
   },
   "scientific_protocol": "configs/visual_fullbank_2026-11-22.json",
-  "runtime_estimate": "7\u201310 hours after allocation plus final local audit; provisional, mandatory measured engineering gate before science",
+  "runtime_estimate": "Withdrawn: engineering runtime gate failed; no active job or new result ETA",
   "frozen_revision": "7685c8cf01cc46d98051cc206bb21e48c87fc2c1",
   "submitted_eastern": "2026-11-22T17:40:52-05:00",
   "protocol_sha256": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
@@ -39,23 +39,29 @@
   },
   "all_128_sources_required": true,
   "latest_status": {
-    "checked_eastern": "2026-11-23T15:04:01-05:00",
+    "checked_eastern": "2026-11-23T20:05:19-05:00",
     "job_id": 7244941,
-    "slurm_state": "PENDING",
-    "reason": "Priority",
-    "actual_started": false,
-    "elapsed": "00:00:00",
-    "scheduler_start_estimate_eastern": "2026-11-23T19:20:00-05:00",
-    "scheduler_estimate_not_a_reservation": true,
-    "scheduled_node": "atl1-1-03-017-9-0",
-    "workflow_outputs_exist": false,
+    "slurm_state": "FAILED",
+    "actual_started_eastern": "2026-11-23T19:18:15-05:00",
+    "actual_ended_eastern": "2026-11-23T19:21:42-05:00",
+    "elapsed_seconds": 207,
+    "exit_code": "1:0",
+    "failure": "Conservative full-cohort runtime gate exceeded original allocation; storage passed",
+    "engineering_passed": true,
+    "scientific_collection_started": false,
     "completed_sources": 0,
-    "provisional_completion_if_start_holds_eastern": [
-      "2026-11-24T02:20:00-05:00",
-      "2026-11-24T05:20:00-05:00"
-    ],
-    "local_verification_additional": true,
-    "connection": "Previously authenticated VLM control socket; default shared socket unavailable",
-    "job_or_protocol_modified": false
-  }
+    "full_cohort_required": 128,
+    "gate_projected_hours": 34.44587747405174,
+    "gate_remaining_hours": 15.910408752097023,
+    "prior_completion_estimate_withdrawn": true,
+    "new_completion_estimate": null,
+    "local_preservation": "runs/visual-fullbank-2026-11-22-attempt1-failed",
+    "preservation_checksum_verified": true,
+    "independent_engineering_audit": "reports/visual-fullbank-2026-11-22/attempt1-failure/independent-failure-audit.json",
+    "automatic_retry_launched": false,
+    "job_or_frozen_checkout_modified": false
+  },
+  "actual_started_eastern": "2026-11-23T19:18:15-05:00",
+  "actual_ended_eastern": "2026-11-23T19:21:42-05:00",
+  "prior_runtime_estimate": "7\u201310 hours after allocation plus final local audit; provisional, mandatory measured engineering gate before science"
 }

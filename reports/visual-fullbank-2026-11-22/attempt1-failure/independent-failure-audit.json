@@ -1,0 +1,81 @@
+{
+  "artifact_and_engineering_checks_passed": true,
+  "full_scientific_experiment_completed": false,
+  "reason": "Time gate stopped before collection",
+  "fixed_revision": "7685c8cf01cc46d98051cc206bb21e48c87fc2c1",
+  "protocol_sha256": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
+  "allocated_scientific_sources": 128,
+  "scientific_sources_run": 0,
+  "staged_sources_including_engineering": 130,
+  "exact_reverse_order_pairs": 6,
+  "exact_replayed_engineering_continuations": 96,
+  "exact_prior_future_overlap_traces": 16,
+  "node_gate_exactly_recomputed": true,
+  "node_estimated_hours_with_margin": 34.44587747405174,
+  "node_remaining_hours": 15.910408752097023,
+  "storage_passed": true,
+  "free_GiB": 56.478179931640625,
+  "timings": [
+    {
+      "source": 66990,
+      "slot": 0,
+      "elapsed": 8.882708746008575,
+      "inference_seconds": 2.6637463986407965,
+      "physics_seconds": 6.218370457412675,
+      "queries": 19,
+      "full_horizon_without_storage": 25.315719926124437
+    },
+    {
+      "source": 66990,
+      "slot": 1,
+      "elapsed": 4.45277354400605,
+      "inference_seconds": 2.6636885311454535,
+      "physics_seconds": 1.7884929229039699,
+      "queries": 19,
+      "full_horizon_without_storage": 12.690404600417242
+    },
+    {
+      "source": 66990,
+      "slot": 16,
+      "elapsed": 4.510347140952945,
+      "inference_seconds": 2.66515662916936,
+      "physics_seconds": 1.8445697645656765,
+      "queries": 19,
+      "full_horizon_without_storage": 12.854489351715893
+    },
+    {
+      "source": 66991,
+      "slot": 0,
+      "elapsed": 3.9392863670364022,
+      "inference_seconds": 2.38443533773534,
+      "physics_seconds": 1.554271567845717,
+      "queries": 17,
+      "full_horizon_without_storage": 12.474406828948608
+    },
+    {
+      "source": 66991,
+      "slot": 1,
+      "elapsed": 4.128721965011209,
+      "inference_seconds": 2.3825699735898525,
+      "physics_seconds": 1.7456171619705856,
+      "queries": 17,
+      "full_horizon_without_storage": 13.074286222535497
+    },
+    {
+      "source": 66991,
+      "slot": 17,
+      "elapsed": 3.9805528519209474,
+      "inference_seconds": 2.3845862930174917,
+      "physics_seconds": 1.5954198744148016,
+      "queries": 17,
+      "full_horizon_without_storage": 12.605084031083
+    }
+  ],
+  "diagnostic_only_excluding_first_and_storage": {
+    "estimated_hours": 17.957607024613836,
+    "still_fails_original_time_gate": true,
+    "not_a_replacement_gate": true
+  },
+  "original_outputs_preserved": true,
+  "automatic_retry_launched": false
+}

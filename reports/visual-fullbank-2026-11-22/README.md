@@ -2,7 +2,7 @@
 
 Authorized November 22, 2026: execute every fixed candidate on all 128 previously inspected states, after runtime and storage checks. **Submitted as ICE job 7244941 at 17:40:52 Eastern**, from fixed revision `7685c8cf01cc46d98051cc206bb21e48c87fc2c1`. The initial actual job status is pending with no scheduled start. A prior test-only estimate suggested November 24 at 10:24 Eastern; this is not a reservation. Details are in [launch.json](launch.json). This is a post-result diagnostic, not an untouched confirmatory cohort.
 
-Latest check, **November 23 at 15:04 Eastern**: still pending for priority, with an actual-job scheduler estimate of **19:20 Eastern today**. This replaces the earlier test-only forecast and remains tentative. If it holds, the provisional 7–10-hour run would finish November 24 around 02:20–05:20, followed by local verification. No execution logs or scientific outputs exist yet.
+Latest check, **November 23 at 20:05 Eastern**: the job started at 19:18:15 and stopped at 19:21:42 after its time gate failed. CUDA native parity, prior-trace agreement and reverse-order replay passed; storage passed. **No scientific collection began: 0/128 states run.** The gate projected 34.45 hours conservatively against 15.91 hours remaining. The earlier completion ETA is withdrawn. All outputs are preserved and independently checked locally; see [failure diagnosis](FAILURE.md). No replacement job has been launched.
 
 ## Question and fixed experiment
 

@@ -1,0 +1,9 @@
+{
+  "all_remote_output_files_checksum_match": true,
+  "checksum_dry_run_exit_code": 0,
+  "checksum_differences": [],
+  "local_directory": "runs/visual-fullbank-2026-11-22-attempt1-failed",
+  "remote_directory": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
+  "slurm_stdout_stderr_also_preserved": true,
+  "local_files_including_slurm": 553
+}
