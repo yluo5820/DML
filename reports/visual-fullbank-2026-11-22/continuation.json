@@ -56,5 +56,12 @@
   "actual_started_eastern": "2026-11-23T19:18:15-05:00",
   "actual_ended_eastern": "2026-11-23T19:21:42-05:00",
   "failure_notified": true,
-  "terminal_execution_blocker": "Current verified execution plan does not fit original runtime gate; a reviewed execution/resource plan is required before resubmission"
+  "terminal_execution_blocker": "Current verified execution plan does not fit original runtime gate; a reviewed execution/resource plan is required before resubmission",
+  "authorized_retry": {
+    "date": "2026-11-26",
+    "report": "reports/visual-fullbank-2026-11-26",
+    "state": "awaiting_reconnection_before_submission",
+    "job_id": null,
+    "original_attempt_and_outputs_preserved": true
+  }
 }

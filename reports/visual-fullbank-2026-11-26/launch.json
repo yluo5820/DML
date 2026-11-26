@@ -1,0 +1,25 @@
+{
+  "state": "prepared_not_submitted",
+  "job_id": null,
+  "fixed_revision": "bab9f974dabdf1b651576cb5a58f5ff5ab30669c",
+  "protocol_sha256": "9c5024f080e035140ae0adef5213745c2b0410e9183e0895a4e3cd956c27f613",
+  "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26",
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-26",
+  "resources": {
+    "gpus": 1,
+    "gpu_type": "H200",
+    "cpus": 32,
+    "memory_GiB": 96,
+    "wall_seconds": 57300,
+    "setup_and_engineering_included": true,
+    "no_automatic_retries": true
+  },
+  "prior_job_id": 7244941,
+  "prior_gpu_seconds": 207,
+  "cumulative_max_gpu_seconds": 57507,
+  "local_engineering_passed": true,
+  "remote_input_verification_passed": true,
+  "scheduler_test_only_estimate": "2026-11-28T17:23:32-05:00",
+  "not_a_reservation": true,
+  "required_action": "bash /Users/yluo/.local/bin/ice-connect"
+}

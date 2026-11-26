@@ -1,6 +1,6 @@
 {
-  "state": "verified_ready_for_submission",
-  "updated_eastern": "2026-11-26T11:33:08.330451-05:00",
+  "state": "awaiting_reconnection_before_submission",
+  "updated_eastern": "2026-11-26T12:07:08.224831-05:00",
   "prior_job_id": 7244941,
   "prior_gpu_seconds": 207,
   "new_wall_seconds": 57300,
@@ -9,14 +9,24 @@
   "original_attempt_preserved": true,
   "scientific_protocol_unchanged": true,
   "next": [
-    "Freeze final receipt-preservation changes and submit exactly one bounded job",
-    "Check actual job ID/status and record receipts",
-    "Require exact CUDA and complete-cohort gate before science"
+    "Wait for user to reconnect the shared session; do not ask for credentials in chat",
+    "Push current research branch to private ICE remote using BatchMode shared SSH",
+    "Execute submit-prepared.py on ICE via cluster/ssh.sh with the base Python; it checks duplicates, storage, fixed revision and protocol before one submission",
+    "Record actual job ID and squeue/sacct status; update launch/progress and sync compact records",
+    "No automatic retry or scientific collection if mandatory CUDA/parity/runtime gate fails"
   ],
   "remote_input_verification_passed": true,
   "remote_preflight": "remote-preflight.json",
   "local_engineering_passed": true,
   "local_engineering_elapsed_seconds": 787.1858696660001,
   "scheduler_test_only_estimate": "2026-11-28T17:23:32-05:00",
-  "scheduler_test_is_not_allocation": true
+  "scheduler_test_is_not_allocation": true,
+  "job_id": null,
+  "fixed_revision": "bab9f974dabdf1b651576cb5a58f5ff5ab30669c",
+  "remote_checkout_current_revision": "306cc9132c2667c4047787f03e32aa23c9b0a9ed",
+  "github_synced_revision": "bab9f974dabdf1b651576cb5a58f5ff5ab30669c",
+  "ice_synced_revision": "306cc9132c2667c4047787f03e32aa23c9b0a9ed",
+  "connection_requirement": "bash /Users/yluo/.local/bin/ice-connect",
+  "connection_failure": "Default shared socket disappeared after successful earlier reads/uploads; all prior fallback sockets absent. Final ICE Git push timed out. Submission command never executed.",
+  "scientific_collection_started": false
 }
