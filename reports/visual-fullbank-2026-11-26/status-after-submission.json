@@ -1,0 +1,26 @@
+{
+  "squeue": {
+    "returncode": 0,
+    "stdout": "             JOBID      STATE          START_TIME            END_TIME   TIME_LIMIT                     NODELIST(REASON)\n           7353925    PENDING                 N/A                 N/A     15:55:00                               (None)\n",
+    "stderr": ""
+  },
+  "squeue_start": {
+    "returncode": 0,
+    "stdout": "             JOBID PARTITION     NAME     USER ST          START_TIME  NODES SCHEDNODES           NODELIST(REASON)\n           7353925   ice-gpu dml-visu  yluo432 PD                 N/A      1 (null)               (None)\n",
+    "stderr": ""
+  },
+  "scontrol": {
+    "returncode": 0,
+    "stdout": "JobId=7353925 JobName=dml-visual-fullbank UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583333 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=15:55:00 TimeMin=N/A SubmitTime=2026-11-26T12:11:51 EligibleTime=2026-11-26T12:11:51 AccrueTime=2026-11-26T12:11:53 StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-26T12:12:01 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-2.pace.gatech.edu:1165993 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=32,mem=96G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=32 MinMemoryNode=96G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/cluster/visual_fullbank_pipeline.sbatch SubmitLine=sbatch --parsable cluster/visual_fullbank_pipeline.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26 StdErr=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/runs/slurm/visual-fullbank-7353925.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/runs/slurm/visual-fullbank-7353925.out TresPerNode=gres/gpu:h200:1 TresPerTask=cpu=32\n",
+    "stderr": ""
+  },
+  "sacct": {
+    "returncode": 0,
+    "stdout": "JobID|State|Start|End|ElapsedRaw|AllocCPUS|ReqTRES\n7353925|PENDING|Unknown|Unknown|0|0|billing=32,cpu=32,gres/gpu:h200=1,gres/gpu=1,mem=96G,node=1\n",
+    "stderr": ""
+  },
+  "fixed_revision": "bab9f974dabdf1b651576cb5a58f5ff5ab30669c",
+  "output_exists": false,
+  "job_id": 7353925,
+  "checked_eastern": "2026-11-26T12:12:08.727841-05:00"
+}

@@ -60,8 +60,9 @@
   "authorized_retry": {
     "date": "2026-11-26",
     "report": "reports/visual-fullbank-2026-11-26",
-    "state": "awaiting_reconnection_before_submission",
-    "job_id": null,
-    "original_attempt_and_outputs_preserved": true
+    "state": "submitted_pending",
+    "job_id": 7353925,
+    "original_attempt_and_outputs_preserved": true,
+    "submitted_eastern": "2026-11-26T12:11:51.562107-05:00"
   }
 }
