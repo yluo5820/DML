@@ -58,6 +58,9 @@ def engineering(cfg, parent, previous, output, policy, farms):
                 for i,t in enumerate(r['traces']):
                     for k,v in t.items(): np.testing.assert_array_equal(v, ref[f'lane{i}_{k}'][:len(v)])
                     np.testing.assert_array_equal(r['integration'][i], ref[f'lane{i}_integration'][:len(r['integration'][i])])
+        for group,r in enumerate(warm):
+            save_candidate(dest/f'{source}-warm-{group}.npz',r,
+                           {'source':source,'group':group,'slot':0,'futures':cfg['futures'],'engineering':True,'end_step':66})
         cold.append(dict(source=source, seconds=time.perf_counter()-begun, timing=wt, exact=True))
         prior = parent_candidates(parent, 'engineering', source)
         native_slot = int(lock['choices']['mulligan_min_q32'])

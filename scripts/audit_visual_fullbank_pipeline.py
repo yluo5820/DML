@@ -55,6 +55,11 @@ def audit_pipeline(run):
             assert row['model_identities']==row['second_group_model_identities']
     for row in eng['sources']:
         source=row['source']
+        for group in range(2):
+            with np.load(run/'engineering'/f'{source}-warm-{group}.npz',allow_pickle=False) as warm, np.load(refs/f'{source}-candidate-00.npz',allow_pickle=False) as previous_trace:
+                assert set(warm.files)==set(previous_trace.files)
+                for key in warm.files:
+                    if key!='metadata_json': np.testing.assert_array_equal(warm[key],previous_trace[key][:6])
         assert row['exact_previous_serial_slots']==sorted({0,1,read(run/'inputs'/str(source)/'choice.json')['choices']['mulligan_min_q32']})
         for slot in row['exact_previous_serial_slots']:
             name=f'{source}-candidate-{slot:02d}.npz'

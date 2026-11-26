@@ -1,6 +1,6 @@
 {
-  "state": "local_verification",
-  "updated_eastern": "2026-11-26T09:02:45.447043-05:00",
+  "state": "verified_ready_for_submission",
+  "updated_eastern": "2026-11-26T11:33:08.330451-05:00",
   "prior_job_id": 7244941,
   "prior_gpu_seconds": 207,
   "new_wall_seconds": 57300,
@@ -9,9 +9,14 @@
   "original_attempt_preserved": true,
   "scientific_protocol_unchanged": true,
   "next": [
-    "Finish local real simulator serial/pipeline/reverse check",
-    "Freeze code and verify existing inputs/storage on ICE",
-    "Scheduler feasibility probe then submit one job",
-    "Verify native CUDA traces and complete-cohort gate before science"
-  ]
+    "Freeze final receipt-preservation changes and submit exactly one bounded job",
+    "Check actual job ID/status and record receipts",
+    "Require exact CUDA and complete-cohort gate before science"
+  ],
+  "remote_input_verification_passed": true,
+  "remote_preflight": "remote-preflight.json",
+  "local_engineering_passed": true,
+  "local_engineering_elapsed_seconds": 787.1858696660001,
+  "scheduler_test_only_estimate": "2026-11-28T17:23:32-05:00",
+  "scheduler_test_is_not_allocation": true
 }

@@ -1,0 +1,14 @@
+{
+  "original_revision": "7685c8cf01cc46d98051cc206bb21e48c87fc2c1",
+  "all_equal": true,
+  "files": {
+    "scripts/run_visual_fullbank.py": "7df4ea2bb2c4d6e81396a00ce75d260f57d363920daf6a9a7247182792a1ffb4",
+    "scripts/visual_fullbank_runtime.py": "9df4d1ddb48c1be3c45669ebc88124db3edb10c6c71e6d10c3b2e84a6fb3ed1e",
+    "scripts/visual_fullbank_common.py": "b032f4bb611c1001d4fd3db20afb7e435f036b2c6feab1a31a0e6b8537898aa8",
+    "scripts/audit_visual_fullbank.py": "4525184865b2edbfc15949861fafec529245f698e758e614dff4339551c60891",
+    "scripts/visual_fullbank_statistics.py": "a2626744a52f21ab5b339a60432fe4e749e975e40ffc42b46c6e08a3ac223ce2",
+    "scripts/mulligan_runtime.py": "fbe15361bc40e734297d5ed85fd63e823609fd170b365adf5d6e22085cfb825e",
+    "scripts/preflight_mulligan.py": "41a6b048dc985ff8abdb31bbfee9928a45c4bea46d2afad4d675a55ffbbae291",
+    "configs/visual_fullbank_2026-11-22.json": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98"
+  }
+}
