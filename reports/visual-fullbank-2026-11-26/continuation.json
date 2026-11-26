@@ -1,0 +1,17 @@
+{
+  "state": "local_verification",
+  "updated_eastern": "2026-11-26T09:02:45.447043-05:00",
+  "prior_job_id": 7244941,
+  "prior_gpu_seconds": 207,
+  "new_wall_seconds": 57300,
+  "cumulative_max_gpu_seconds": 57507,
+  "all_128_sources_required": true,
+  "original_attempt_preserved": true,
+  "scientific_protocol_unchanged": true,
+  "next": [
+    "Finish local real simulator serial/pipeline/reverse check",
+    "Freeze code and verify existing inputs/storage on ICE",
+    "Scheduler feasibility probe then submit one job",
+    "Verify native CUDA traces and complete-cohort gate before science"
+  ]
+}

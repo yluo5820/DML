@@ -1,0 +1,27 @@
+test_all_equal_banks_keep_all_source_denominators (test_visual_fullbank.FullBankTests.test_all_equal_banks_keep_all_source_denominators) ... ok
+test_asset_relocation_requires_original_full_model_hash (test_visual_fullbank.FullBankTests.test_asset_relocation_requires_original_full_model_hash) ... ok
+test_budget_rejects_time_or_storage_or_inode_failure (test_visual_fullbank.FullBankTests.test_budget_rejects_time_or_storage_or_inode_failure) ... ok
+test_concordance_tie_denominators (test_visual_fullbank.FullBankTests.test_concordance_tie_denominators) ... ok
+test_cross_evaluation_does_not_select_on_test_half (test_visual_fullbank.FullBankTests.test_cross_evaluation_does_not_select_on_test_half) ... ok
+test_exact_dedup_does_not_merge_nearby_commands (test_visual_fullbank.FullBankTests.test_exact_dedup_does_not_merge_nearby_commands) ... ok
+test_exact_dedup_preserves_signed_zero_bytes (test_visual_fullbank.FullBankTests.test_exact_dedup_preserves_signed_zero_bytes) ... ok
+test_half_swap_preserves_cross_utility (test_visual_fullbank.FullBankTests.test_half_swap_preserves_cross_utility) ... ok
+test_inference_preserves_old_batch_and_future_order (test_visual_fullbank.FullBankTests.test_inference_preserves_old_batch_and_future_order) ... ok
+test_overlap_rejects_one_changed_action (test_visual_fullbank.FullBankTests.test_overlap_rejects_one_changed_action) ... ok
+test_primary_matches_independent_original_auditor (test_visual_fullbank.FullBankTests.test_primary_matches_independent_original_auditor) ... ok
+test_saved_trace_roundtrip_and_no_overwrite (test_visual_fullbank.FullBankTests.test_saved_trace_roundtrip_and_no_overwrite) ... ok
+test_trace_rejects_missing_first_success_stop (test_visual_fullbank.FullBankTests.test_trace_rejects_missing_first_success_stop) ... ok
+test_trace_rejects_wrong_first_observation (test_visual_fullbank.FullBankTests.test_trace_rejects_wrong_first_observation) ... ok
+test_uniform_keeps_duplicate_multiplicity (test_visual_fullbank.FullBankTests.test_uniform_keeps_duplicate_multiplicity) ... ok
+test_gate_charges_startup_once_and_all_repeats (test_visual_fullbank_pipeline.PipelineTests.test_gate_charges_startup_once_and_all_repeats) ... ok
+test_gate_storage_time_and_incomplete_profiles (test_visual_fullbank_pipeline.PipelineTests.test_gate_storage_time_and_incomplete_profiles) ... ok
+test_inflight_request_guard (test_visual_fullbank_pipeline.PipelineTests.test_inflight_request_guard) ... ok
+test_no_scientific_or_budget_changes (test_visual_fullbank_pipeline.PipelineTests.test_no_scientific_or_budget_changes) ... ok
+test_seed_and_observation_sequence_preserved (test_visual_fullbank_pipeline.PipelineTests.test_seed_and_observation_sequence_preserved) ... ok
+test_serial_equality_asymmetric_termination_and_reversal (test_visual_fullbank_pipeline.PipelineTests.test_serial_equality_asymmetric_termination_and_reversal) ... ok
+test_single_candidate_and_compact_traces (test_visual_fullbank_pipeline.PipelineTests.test_single_candidate_and_compact_traces) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.093s
+
+OK

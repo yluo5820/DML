@@ -1,0 +1,37 @@
+{
+  "analytical_only_not_measured": true,
+  "one_time_cold_not_in_steady_samples": true,
+  "samples": [
+    {
+      "source": 66990,
+      "inference_per_query": 0.14019413321818175,
+      "stepping_per_chunk": 0.08942464614519849
+    },
+    {
+      "source": 66990,
+      "inference_per_query": 0.14027140153522946,
+      "stepping_per_chunk": 0.09222848822828382
+    },
+    {
+      "source": 66991,
+      "inference_per_query": 0.14026090221972587,
+      "stepping_per_chunk": 0.08634842043587317
+    },
+    {
+      "source": 66991,
+      "inference_per_query": 0.14015117491705015,
+      "stepping_per_chunk": 0.09697873122058809
+    },
+    {
+      "source": 66991,
+      "inference_per_query": 0.1402697819422054,
+      "stepping_per_chunk": 0.08863443746748897
+    }
+  ],
+  "max_inference_per_query": 0.14027140153522946,
+  "max_stepping_per_chunk": 0.09697873122058809,
+  "ideal_two_group_pair_horizon_seconds": 15.990939775016159,
+  "ideal_2080_pairs_with_15pct_plus_reserves_hours": 11.208424428288515,
+  "omits_extra_restore_storage_source_overhead": true,
+  "full_cohort_cuda_gate_required": true
+}
