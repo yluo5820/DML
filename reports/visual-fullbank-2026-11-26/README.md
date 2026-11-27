@@ -1,4 +1,4 @@
-# Full 128-state bank: authorized execution retry, November 26
+# Full 128-state bank: execution retry stopped at runtime gate
 
 The user explicitly authorized repairing runtime profiling, finding a feasible plan for **all 128 sources**, and requeueing. This is attempt 2 of the November 22 diagnostic, not a new scientific experiment. The failed first attempt and its exact 207 GPU-seconds remain preserved. No scientific bank was collected in that attempt.
 
@@ -33,10 +33,10 @@ Historical warmed serial measurements suggest a useful overlap opportunity: appr
 
 On completion preserve all run files, Slurm/source/model/input receipts and previous serial engineering references in a new ignored local directory. Run `scripts/audit_visual_fullbank_pipeline.py --run <download> --parent runs/visual-baselines-fresh-2026-11-21-cluster --bundle runs/visual-baselines-fresh-2026-11-21-inputs --report reports/visual-fullbank-2026-11-26` with the pinned reference Python and one BLAS/OpenMP thread. It independently checks the new gate and both simulator groups before running the original complete scientific audit. Only verified findings may be reported. Retain all original attempted work and sync compact documentation/results to both private remotes. Do not modify a healthy running checkout.
 
-## Submitted retry
+## Latest status: stopped before scientific collection
 
-**ICE job 7353925**, submitted **November 26 at 12:11:51 Eastern**, fixed revision `bab9f974dabdf1b651576cb5a58f5ff5ab30669c`. As of November 26 at 23:23 Eastern, the actual job is pending for priority with a tentative start estimate of **Friday November 27 at 00:18 Eastern**, superseding the previous estimates. No execution or scientific collection has started. If that start holds, the allocation cutoff would be 16:13 Friday; this is not a completion forecast. See `submission.json`, `launch.json`, and `status-2026-11-26-2323.json`.
+**ICE job 7353925** started November 26 at 23:55:28 Eastern and stopped at 23:59:00, before any of the 128 scientific sources. CUDA parity/replay and storage passed, but the complete-cohort runtime projection was **16h12m** against about **15h50m** remaining. The shortfall was **22m33s**. An independent local audit reproduced the gate and verified the preserved engineering records and frozen inputs/code.
 
-All 128 states remain allocated. The job requests one H200, 32 CPUs, 96 GiB and 15h55m, including setup and independent node audit. Exact CUDA replay and the repaired complete-cohort timing/storage gate must pass before scientific collection. A reliable completion estimate requires the actual start and measured pipeline throughput. Storage at submission is 36.23 GiB and 13,433 inodes free; no cleanup occurred. Earlier artifacts and unrelated jobs are unchanged.
+See [FAILURE.md](FAILURE.md) for the verified diagnosis. The job is finished and the active-chat hourly monitor is stopped. No new job was submitted. All outputs are preserved locally and remotely. Another execution/resource plan is required before retrying; both attempts together consumed 419 GPU-seconds. The planned scientific comparisons and all 128 source identities remain unchanged.
 
 The saved `submit-prepared.py` is the executed submission receipt helper, **not an instruction to resubmit**. It refuses existing submission records and active duplicate jobs. The earlier connection interruption is resolved. Compact code/progress records are versioned; the compute checkout stays fixed at the submitted revision.

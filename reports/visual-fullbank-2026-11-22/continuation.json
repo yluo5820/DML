@@ -60,9 +60,12 @@
   "authorized_retry": {
     "date": "2026-11-26",
     "report": "reports/visual-fullbank-2026-11-26",
-    "state": "submitted_pending",
+    "state": "stopped_runtime_gate",
     "job_id": 7353925,
     "original_attempt_and_outputs_preserved": true,
-    "submitted_eastern": "2026-11-26T12:11:51.562107-05:00"
+    "submitted_eastern": "2026-11-26T12:11:51.562107-05:00",
+    "actual_started_eastern": "2026-11-26T23:55:28-05:00",
+    "actual_ended_eastern": "2026-11-26T23:59:00-05:00",
+    "scientific_sources_run": 0
   }
 }
