@@ -1,7 +1,10 @@
 {
-  "state": "prepared_not_submitted",
-  "updated_eastern": "2026-11-27T12:39:32.816555-05:00",
-  "job_ids": [],
+  "state": "submitted_pending",
+  "updated_eastern": "2026-11-27T12:44:05.718927-05:00",
+  "job_ids": [
+    7386071,
+    7386072
+  ],
   "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27",
   "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-27",
   "parent_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
@@ -169,10 +172,39 @@
   "completed_sources": 0,
   "connection_requirement": "bash /Users/yluo/.local/bin/ice-connect",
   "next": [
-    "Finish immutable code sync, frozen-input/storage verification and scheduler test-only check, then submit both fixed jobs using duplicate-guarded helper",
-    "First job is held until both are submitted; second has afterok dependency. Do not launch duplicate attempts",
-    "On completion download entire root preserving internal relative links, plus Slurm receipts, into a new ignored directory",
-    "Run scripts/audit_visual_fullbank_shards.py locally; report scientific results only after independent all-128 audit passes",
-    "Preserve all prior outputs and do not alter frozen models/source choices or relax replay/gates; update progress and both private remotes"
+    "Check both jobs 7386071 and 7386072, their Slurm logs, per-shard workflow/supervisor/engineering/throughput/collection status, and root workflow status",
+    "First half is not scientific completion; require all128 and unchanged independent combined audit. Do not submit duplicates or alter frozen checkout",
+    "Preserve any failed/incomplete records and diagnose actual cause without reducing cohort or weakening exact checks",
+    "On complete download entire root to new ignored local directory preserving portable relative symlinks and both original shards; save Slurm receipts separately",
+    "Independently run scripts/audit_visual_fullbank_shards.py locally, then report findings and update progress/private remotes"
+  ],
+  "fixed_revision": "65a4be43ff5a17eb753389287a02ee81034bbfc9",
+  "submitted_eastern": "2026-11-27T12:42:26.342206-05:00",
+  "project_free_bytes_at_submission": 22282489856,
+  "project_free_inodes_at_submission": 10152,
+  "submission_receipt": "submission.json",
+  "status_receipt": "status-after-submission.json",
+  "actual_start_estimates_at_submission": [
+    null,
+    null
+  ],
+  "test_only_start_estimate": "2026-11-29T21:33:55-05:00",
+  "test_only_is_not_reservation": true,
+  "first_job_released": true,
+  "second_job_dependency": "afterok:7386071",
+  "remote_frozen_inputs_verified": true,
+  "latest_status_receipt": "status-latest.json",
+  "latest_status": [
+    "PENDING",
+    "PENDING"
+  ],
+  "latest_reasons": [
+    "Priority",
+    "Dependency"
+  ],
+  "submission_checksum_verified": true,
+  "actual_start_estimates": [
+    null,
+    null
   ]
 }

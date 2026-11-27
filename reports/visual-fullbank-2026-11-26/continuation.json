@@ -88,5 +88,17 @@
   "previous_scheduler_allocation_end_estimate": "2026-11-27T16:13:20-05:00",
   "start_notified": true,
   "failure_notified": true,
-  "terminal_execution_blocker": "Verified complete-cohort runtime bound exceeds remaining original allocation by 1353.42 seconds; revised execution/resource plan required"
+  "terminal_execution_blocker": "Verified complete-cohort runtime bound exceeds remaining original allocation by 1353.42 seconds; revised execution/resource plan required",
+  "authorized_continuation": {
+    "date": "2026-11-27",
+    "report": "reports/visual-fullbank-2026-11-27",
+    "state": "submitted_pending",
+    "job_ids": [
+      7386071,
+      7386072
+    ],
+    "scientific_protocol_unchanged": true,
+    "resource_budget_explicitly_extended": true,
+    "previous_outputs_preserved": true
+  }
 }

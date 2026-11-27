@@ -40,3 +40,11 @@ PYTHONPATH=src:scripts <reference-python> scripts/audit_visual_fullbank_shards.p
 ```
 
 Only after that passes, report primary/secondary source-level intervals, all frozen arms, uniform and hindsight diagnostics, rescues/losses, conditional concordance/ties and split repeatability. Preserve all prior findings and interpret headroom carefully: privileged cross-evaluation is finite-label selection, not a true oracle. No follow-up scientific experiment is authorized by this execution plan.
+
+## Submitted November 27 at 12:42 Eastern
+
+**Jobs 7386071 and 7386072** are submitted from fixed revision `65a4be43ff5a17eb753389287a02ee81034bbfc9`; protocol SHA256 `8ad7212dac7e33eb9c2f39490a66c447528a0760393bdd82c7ddac1e102b22d0`. Job 7386071 was released after both were accepted. Job 7386072 has an `afterok:7386071` dependency and automatic cancellation if that dependency fails. Both are pending with zero allocation time; initial actual job records have no start estimate. A test-only probe suggested November 29 at 21:33 Eastern, which is not a reservation. Plan roughly 17 hours of allocated runtime plus queue gaps and local verification; actual node throughput will refine this.
+
+All 489 bundle files, all 128 frozen source locks and parent receipts, and twelve old engineering files passed remote checks. Storage at submission: **20.75 GiB / 10,152 free inodes**; no cleanup. [Submission receipt](submission.json), [scheduler confirmation](status-after-submission.json), [continuation](continuation.json). Neither earlier fixed checkout was modified.
+
+At **12:44 Eastern**, actual job records still show **7386071 pending for priority** and **7386072 pending for dependency**, without start estimates. The local submission receipt matches the remote receipt byte-for-byte, and the compute checkout remains fixed at the submitted revision. [Latest status](status-latest.json).
