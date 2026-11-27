@@ -22,7 +22,7 @@
   "scheduler_test_only_estimate": "2026-11-28T17:23:32-05:00",
   "not_a_reservation": true,
   "submitted_eastern": "2026-11-26T12:11:51.562107-05:00",
-  "updated_eastern": "2026-11-26T21:22:03.191588-05:00",
+  "updated_eastern": "2026-11-26T23:23:29.300596-05:00",
   "scheduler_start_estimate_at_submission": null,
   "latest_status": "PENDING",
   "submission_receipt": "submission.json",
@@ -30,10 +30,10 @@
   "project_free_bytes_at_submission": 38897717248,
   "project_free_inodes_at_submission": 13433,
   "scheduler_reason": "Priority",
-  "scheduler_start_estimate": "2026-11-27T02:38:15-05:00",
-  "scheduler_estimated_allocation_end": "2026-11-27T18:33:15-05:00",
+  "scheduler_start_estimate": "2026-11-27T00:18:20-05:00",
+  "scheduler_estimated_allocation_end": "2026-11-27T16:13:20-05:00",
   "scheduler_estimates_not_guaranteed": true,
-  "latest_status_receipt": "status-2026-11-26-2122.json",
+  "latest_status_receipt": "status-2026-11-26-2323.json",
   "scientific_collection_started": false,
   "completed_sources": 0
 }

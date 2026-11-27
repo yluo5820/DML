@@ -1,6 +1,6 @@
 {
   "state": "submitted_pending",
-  "updated_eastern": "2026-11-26T21:22:03.191588-05:00",
+  "updated_eastern": "2026-11-26T23:23:29.300596-05:00",
   "prior_job_id": 7244941,
   "prior_gpu_seconds": 207,
   "new_wall_seconds": 57300,
@@ -42,9 +42,21 @@
   "cleanup_performed": false,
   "previous_connection_failure": "Default shared socket disappeared after successful earlier reads/uploads; all prior fallback sockets absent. Final ICE Git push timed out. Submission command never executed.",
   "scheduler_reason": "Priority",
-  "scheduler_start_estimate": "2026-11-27T02:38:15-05:00",
-  "scheduler_estimated_allocation_end": "2026-11-27T18:33:15-05:00",
+  "scheduler_start_estimate": "2026-11-27T00:18:20-05:00",
+  "scheduler_estimated_allocation_end": "2026-11-27T16:13:20-05:00",
   "scheduler_estimates_not_guaranteed": true,
-  "latest_status_receipt": "status-2026-11-26-2122.json",
-  "completed_sources": 0
+  "latest_status_receipt": "status-2026-11-26-2323.json",
+  "completed_sources": 0,
+  "monitor": {
+    "mode": "active_chat_only",
+    "background_automation_created": false,
+    "interval_seconds": 3600,
+    "next_check_eastern": "2026-11-27T00:23:29.300596-05:00",
+    "requested_by_user": true,
+    "notify_on": "meaningful progress, failure, required user action or verified completion",
+    "limitation": "Requires this chat to remain active; no scheduled background task was created",
+    "last_check_eastern": "2026-11-26T23:23:29.300596-05:00",
+    "last_check_state": "PENDING",
+    "last_check_completed_sources": 0
+  }
 }

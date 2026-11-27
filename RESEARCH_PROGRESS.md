@@ -884,3 +884,8 @@ At submission, project storage has **36.23 GiB and 13,433 inodes free**. No clea
 ### Full-bank retry queue estimate moved earlier — November 26, 2026, 21:22 Eastern
 
 Job **7353925** remains **pending for priority**, with zero elapsed allocation time, no output directory/logs and **0/128 completed sources**. The actual job now has a scheduler start estimate of **Friday November 27 at 02:38 Eastern**, superseding the earlier Saturday test-only forecast. This is tentative, not a reservation. If it starts then, the 15h55m allocation cutoff would be **18:33 Eastern Friday**; that is a time limit, not a predicted scientific completion time. A result ETA still requires the repaired pipeline's actual CUDA engineering/throughput gate. No job, fixed checkout, source/model/protocol or unrelated work was changed. [Scheduler status receipt](reports/visual-fullbank-2026-11-26/status-2026-11-26-2122.json).
+
+
+### Hourly active-chat check: earlier tentative allocation — November 26, 2026, 23:23 Eastern
+
+At the user's request, hourly progress checks are being performed in the active chat; no background automation was created. The 22:23 check remained pending, with a small estimate change to 02:50. The 23:23 check now shows job **7353925** tentatively starting **November 27 at 00:18 Eastern**, about 55 minutes later. It is still pending for priority, with zero allocated runtime, no output directory and 0/128 scientific sources. This remains a scheduler estimate, not an actual start or reservation. If it holds, the allocation cutoff is 16:13 Friday; actual results timing still depends on the fixed CUDA engineering and full-cohort gate. No job or scientific settings were changed. [Status receipt](reports/visual-fullbank-2026-11-26/status-2026-11-26-2323.json).
