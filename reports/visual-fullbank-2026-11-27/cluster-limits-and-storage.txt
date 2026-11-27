@@ -1,0 +1,23 @@
+PartitionName=ice-gpu
+   AllowGroups=ALL AllowAccounts=ALL AllowQos=ALL
+   AllocNodes=ALL Default=NO QoS=N/A
+   DefaultTime=01:00:00 DisableRootJobs=NO Exclusive=NO GraceTime=0 Hidden=NO
+   MaxNodes=UNLIMITED MaxTime=16:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED
+   NodeSets=gpu-v100,gpu-rtx6000,gpu-a40,gpu-a100,gpu-mi210,gpu-l40s,gpu-r9700
+   Nodes=atl1-1-01-005-5-0,atl1-1-01-005-7-0,atl1-1-01-005-9-0,atl1-1-01-005-11-0,atl1-1-01-005-13-0,atl1-1-01-005-15-0,atl1-1-01-005-17-0,atl1-1-01-005-19-0,atl1-1-02-009-31-0,atl1-1-02-009-32-0,atl1-1-02-009-33-0,atl1-1-02-010-31-0,atl1-1-02-010-32-0,atl1-1-02-010-33-0,atl1-1-02-010-34-0,atl1-1-02-010-35-0,atl1-1-02-010-36-0,atl1-1-02-011-31-0,atl1-1-02-011-32-0,atl1-1-03-004-21-0,atl1-1-03-004-23-0,atl1-1-03-004-25-0,atl1-1-03-004-27-0,atl1-1-03-007-33-0,atl1-1-03-007-35-0,atl1-1-03-012-18-0,atl1-1-03-012-23-0,atl1-1-03-012-28-0,atl1-1-03-013-3-0,atl1-1-03-013-8-0,atl1-1-03-013-13-0,atl1-1-03-017-2-0,atl1-1-03-017-9-0,atl1-1-03-017-16-0,atl1-1-03-017-23-0,atl1-1-03-017-30-0,atl1-1-03-018-2-0,atl1-2-03-021-36-0
+   PriorityJobFactor=1 PriorityTier=2 RootOnly=NO ReqResv=NO OverSubscribe=NO
+   OverTimeLimit=NONE PreemptMode=REQUEUE
+   State=UP TotalCPUs=1912 TotalNodes=38 SelectTypeParameters=NONE
+   JobDefaults=(null)
+   DefMemPerCPU=4096 MaxMemPerNode=UNLIMITED
+   TRES=cpu=1912,mem=37100000M,node=38,billing=1912,gres/gpu=178,gres/gpu:a100=8,gres/gpu:a40=4,gres/gpu:h100=48,gres/gpu:h200=48,gres/gpu:l40s=32,gres/gpu:mi210=4,gres/gpu:r9700=4,gres/gpu:rtx_6000=8,gres/gpu:v100=22
+
+coc-ice|||50||cpu=30720,gres/gpu=960
+Disk quotas for usr yluo432 (uid 3184198):
+      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace
+   /storage/ice1 292809544  314572800 314572800       -  989511  1000000 1000000       -
+JOBID NAME STATE TIME_LIMIT START_TIME NODELIST(REASON)
+7369708 ivlf-train-03 PENDING 4:00:00 N/A (Priority)
+7369711 ivlf-train-06 PENDING 4:00:00 N/A (Dependency)
+7369710 ivlf-train-05 PENDING 4:00:00 N/A (Dependency)
+7369709 ivlf-train-04 PENDING 4:00:00 N/A (Dependency)
