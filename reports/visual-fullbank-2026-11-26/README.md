@@ -35,7 +35,7 @@ On completion preserve all run files, Slurm/source/model/input receipts and prev
 
 ## Submitted retry
 
-**ICE job 7353925**, submitted **November 26 at 12:11:51 Eastern**, fixed revision `bab9f974dabdf1b651576cb5a58f5ff5ab30669c`. The actual job is pending with no assigned start time in the initial scheduler check. The earlier test-only November 28 at 17:23 Eastern estimate is provisional and is not a reservation. See `submission.json`, `launch.json`, and `status-after-submission.json`.
+**ICE job 7353925**, submitted **November 26 at 12:11:51 Eastern**, fixed revision `bab9f974dabdf1b651576cb5a58f5ff5ab30669c`. As of November 26 at 21:22 Eastern, the actual job is pending for priority with a tentative start estimate of **Friday November 27 at 02:38 Eastern**, superseding the earlier Saturday test-only estimate. No execution or scientific collection has started. If that start holds, the allocation cutoff would be 18:33 Friday; this is not a completion forecast. See `submission.json`, `launch.json`, and `status-2026-11-26-2122.json`.
 
 All 128 states remain allocated. The job requests one H200, 32 CPUs, 96 GiB and 15h55m, including setup and independent node audit. Exact CUDA replay and the repaired complete-cohort timing/storage gate must pass before scientific collection. A reliable completion estimate requires the actual start and measured pipeline throughput. Storage at submission is 36.23 GiB and 13,433 inodes free; no cleanup occurred. Earlier artifacts and unrelated jobs are unchanged.
 

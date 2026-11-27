@@ -1,6 +1,6 @@
 {
   "state": "submitted_pending",
-  "updated_eastern": "2026-11-26T12:12:08.727841-05:00",
+  "updated_eastern": "2026-11-26T21:22:03.191588-05:00",
   "prior_job_id": 7244941,
   "prior_gpu_seconds": 207,
   "new_wall_seconds": 57300,
@@ -40,5 +40,11 @@
   "previous_output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
   "protocol_sha256": "9c5024f080e035140ae0adef5213745c2b0410e9183e0895a4e3cd956c27f613",
   "cleanup_performed": false,
-  "previous_connection_failure": "Default shared socket disappeared after successful earlier reads/uploads; all prior fallback sockets absent. Final ICE Git push timed out. Submission command never executed."
+  "previous_connection_failure": "Default shared socket disappeared after successful earlier reads/uploads; all prior fallback sockets absent. Final ICE Git push timed out. Submission command never executed.",
+  "scheduler_reason": "Priority",
+  "scheduler_start_estimate": "2026-11-27T02:38:15-05:00",
+  "scheduler_estimated_allocation_end": "2026-11-27T18:33:15-05:00",
+  "scheduler_estimates_not_guaranteed": true,
+  "latest_status_receipt": "status-2026-11-26-2122.json",
+  "completed_sources": 0
 }
