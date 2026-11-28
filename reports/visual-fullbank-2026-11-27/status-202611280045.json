@@ -1,0 +1,59 @@
+{
+  "checked_eastern": "2026-11-28T00:45:58.884436-05:00",
+  "records": [
+    {
+      "command": [
+        "squeue",
+        "-j",
+        "7386071,7386072",
+        "-o",
+        "%.12i %.20j %.12T %.12M %.12l %.24S %R"
+      ],
+      "returncode": 0,
+      "stdout": "       JOBID                 NAME        STATE         TIME   TIME_LIMIT               START_TIME NODELIST(REASON)\n     7386071  dml-visual-fullbank      PENDING         0:00     12:00:00      2026-11-28T12:20:00 (Priority)\n     7386072  dml-visual-fullbank      PENDING         0:00     12:00:00                      N/A (Dependency)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sacct",
+        "-n",
+        "-X",
+        "-j",
+        "7386071,7386072",
+        "--format=JobID,State,ElapsedRaw,Start,End,ExitCode,AllocTRES%100",
+        "-P"
+      ],
+      "returncode": 0,
+      "stdout": "7386071|PENDING|0|Unknown|Unknown|0:0|\n7386072|PENDING|0|Unknown|Unknown|0:0|\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7386071"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7386071 JobName=dml-visual-fullbank\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583335 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=Priority Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-11-27T12:42:26 EligibleTime=2026-11-27T12:42:28\n   AccrueTime=2026-11-27T21:27:45\n   StartTime=2026-11-28T12:20:00 EndTime=2026-11-29T00:20:00 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-28T00:45:53 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2756479\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList= SchedNodeList=atl1-1-03-017-9-0\n   NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=32,mem=96G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=32 MinMemoryNode=96G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/cluster/visual_fullbank_shards.sbatch\n   SubmitLine=sbatch --parsable --hold cluster/visual_fullbank_shards.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27\n   StdErr=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386071.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386071.out\n   KillOnInvalidDependent=Yes\n   TresPerNode=gres/gpu:h200:1\n   TresPerTask=cpu=32\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7386072"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7386072 JobName=dml-visual-fullbank\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583333 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=Dependency Dependency=afterok:7386071(unfulfilled)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-11-27T12:42:26 EligibleTime=Unknown\n   AccrueTime=Unknown\n   StartTime=Unknown EndTime=Unknown Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-27T12:42:26 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2756479\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=\n   NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=32,mem=96G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=32 MinMemoryNode=96G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/cluster/visual_fullbank_shards.sbatch\n   SubmitLine=sbatch --parsable --dependency=afterok:7386071 cluster/visual_fullbank_shards.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27\n   StdErr=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386072.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386072.out\n   KillOnInvalidDependent=Yes\n   TresPerNode=gres/gpu:h200:1\n   TresPerTask=cpu=32\n\n",
+      "stderr": ""
+    }
+  ],
+  "output_exists": false,
+  "completed_source_ids": {
+    "0": [],
+    "1": []
+  },
+  "files": {}
+}

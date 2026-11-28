@@ -1,6 +1,6 @@
 {
   "state": "submitted_pending",
-  "updated_eastern": "2026-11-27T12:44:05.718927-05:00",
+  "updated_eastern": "2026-11-28T00:45:58.884436-05:00",
   "job_ids": [
     7386071,
     7386072
@@ -193,7 +193,7 @@
   "first_job_released": true,
   "second_job_dependency": "afterok:7386071",
   "remote_frozen_inputs_verified": true,
-  "latest_status_receipt": "status-latest.json",
+  "latest_status_receipt": "status-202611280045.json",
   "latest_status": [
     "PENDING",
     "PENDING"
@@ -204,7 +204,9 @@
   ],
   "submission_checksum_verified": true,
   "actual_start_estimates": [
-    null,
+    "2026-11-28T12:20:00-05:00",
     null
-  ]
+  ],
+  "scheduler_estimates_not_guaranteed": true,
+  "scientific_collection_started": false
 }
