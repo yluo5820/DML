@@ -1,0 +1,12 @@
+
+sent 110 bytes  received 8162 bytes  82720000 bytes/sec
+total size is 7784  speedup is 0.94
+Number of files: 5
+Number of files transferred: 4
+Total file size: 7784 B
+Total transferred file size: 7784 B
+Unmatched data: 7784 B
+Matched data: 0 B
+File list size: 156 B
+Total sent: 114 B
+Total received: 8174 B
