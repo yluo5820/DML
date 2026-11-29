@@ -239,5 +239,9 @@
   "shard0_local_run": "runs/visual-fullbank-2026-11-27-cluster",
   "shard0_local_verification": "shard0-local-verification.json",
   "shard0_remote_checksum_comparison_passed": true,
-  "latest_queue_status_receipt": "remaining-job-20261128.json"
+  "latest_queue_status_receipt": "remaining-job-20261128.json",
+  "access_state": "unavailable_reconnection_requested",
+  "latest_access_attempt_eastern": "2026-11-28T22:51:55.930826-05:00",
+  "latest_access_receipt": "access-202611282251.json",
+  "job_status_currently_unverified": true
 }
