@@ -1,0 +1,114 @@
+{
+  "checked_eastern": "2026-11-29T23:43:19.734181-05:00",
+  "action": "Lower pending DML priority to favor urgent eligible VLM jobs",
+  "job_id": 7386072,
+  "nice": 1000,
+  "before": [
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7386072"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7386072 JobName=dml-visual-fullbank\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583339 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=Priority Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-11-27T12:42:26 EligibleTime=2026-11-28T13:17:52\n   AccrueTime=2026-11-29T13:40:22\n   StartTime=2026-11-30T06:40:00 EndTime=2026-11-30T18:40:00 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-29T23:43:02 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2756479\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList= SchedNodeList=atl1-1-03-017-30-0\n   NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=32,mem=96G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=32 MinMemoryNode=96G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/cluster/visual_fullbank_shards.sbatch\n   SubmitLine=sbatch --parsable --dependency=afterok:7386071 cluster/visual_fullbank_shards.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27\n   StdErr=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386072.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386072.out\n   KillOnInvalidDependent=Yes\n   TresPerNode=gres/gpu:h200:1\n   TresPerTask=cpu=32\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7369710"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7369710 JobName=ivlf-train-05\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583333 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=Priority Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A\n   SubmitTime=2026-11-26T22:12:27 EligibleTime=2026-11-29T17:26:28\n   AccrueTime=Unknown\n   StartTime=2026-11-30T18:40:00 EndTime=2026-11-30T22:40:00 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-29T23:43:02 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2169023\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList= SchedNodeList=atl1-1-03-017-30-0\n   NumNodes=1-1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=8,mem=48G,node=1,billing=8,gres/gpu=2,gres/gpu:h200=2\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=8 MinMemoryNode=48G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train.sbatch\n   SubmitLine=sbatch --parsable --job-name=ivlf-train-05 --dependency=afterok:7369709 train.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26\n   StdErr=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369710.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369710.out\n   TresPerNode=gres/gpu:h200:2\n   TresPerTask=cpu=8\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7369711"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7369711 JobName=ivlf-train-06\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583333 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=Dependency Dependency=afterok:7369710(unfulfilled)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A\n   SubmitTime=2026-11-26T22:12:27 EligibleTime=Unknown\n   AccrueTime=Unknown\n   StartTime=Unknown EndTime=Unknown Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-26T22:12:27 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2169023\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=\n   NumNodes=1-1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=8,mem=48G,node=1,billing=8,gres/gpu=2,gres/gpu:h200=2\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=8 MinMemoryNode=48G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train.sbatch\n   SubmitLine=sbatch --parsable --job-name=ivlf-train-06 --dependency=afterok:7369710 train.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26\n   StdErr=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369711.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369711.out\n   TresPerNode=gres/gpu:h200:2\n   TresPerTask=cpu=8\n\n",
+      "stderr": ""
+    }
+  ],
+  "change": {
+    "command": [
+      "scontrol",
+      "update",
+      "JobId=7386072",
+      "Nice=1000"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "after": [
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7386072"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7386072 JobName=dml-visual-fullbank\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=582339 Nice=1000 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-11-27T12:42:26 EligibleTime=2026-11-28T13:17:52\n   AccrueTime=2026-11-29T13:40:22\n   StartTime=2026-11-30T06:40:00 EndTime=2026-11-30T18:40:00 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-29T23:43:02 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2756479\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList= SchedNodeList=atl1-1-03-017-30-0\n   NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=32,mem=96G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=32 MinMemoryNode=96G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/cluster/visual_fullbank_shards.sbatch\n   SubmitLine=sbatch --parsable --dependency=afterok:7386071 cluster/visual_fullbank_shards.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27\n   StdErr=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386072.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-27/runs/slurm/visual-fullbank-7386072.out\n   KillOnInvalidDependent=Yes\n   TresPerNode=gres/gpu:h200:1\n   TresPerTask=cpu=32\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7369710"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7369710 JobName=ivlf-train-05\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583333 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=Priority Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A\n   SubmitTime=2026-11-26T22:12:27 EligibleTime=2026-11-29T17:26:28\n   AccrueTime=Unknown\n   StartTime=2026-11-30T18:40:00 EndTime=2026-11-30T22:40:00 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-29T23:43:02 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2169023\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList= SchedNodeList=atl1-1-03-017-30-0\n   NumNodes=1-1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=8,mem=48G,node=1,billing=8,gres/gpu=2,gres/gpu:h200=2\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=8 MinMemoryNode=48G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train.sbatch\n   SubmitLine=sbatch --parsable --job-name=ivlf-train-05 --dependency=afterok:7369709 train.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26\n   StdErr=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369710.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369710.out\n   TresPerNode=gres/gpu:h200:2\n   TresPerTask=cpu=8\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "7369711"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7369711 JobName=ivlf-train-06\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583333 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=Dependency Dependency=afterok:7369710(unfulfilled)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A\n   SubmitTime=2026-11-26T22:12:27 EligibleTime=Unknown\n   AccrueTime=Unknown\n   StartTime=Unknown EndTime=Unknown Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-26T22:12:27 Scheduler=Main\n   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:2169023\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=\n   NumNodes=1-1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=8,mem=48G,node=1,billing=8,gres/gpu=2,gres/gpu:h200=2\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=8 MinMemoryNode=48G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train.sbatch\n   SubmitLine=sbatch --parsable --job-name=ivlf-train-06 --dependency=afterok:7369710 train.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26\n   StdErr=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369711.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/vlm-benchmark/runs/internvl-fusion-20pct-2026-11-26/train-7369711.out\n   TresPerNode=gres/gpu:h200:2\n   TresPerTask=cpu=8\n\n",
+      "stderr": ""
+    }
+  ],
+  "priority": {
+    "command": [
+      "sprio",
+      "-u",
+      "yluo432",
+      "-l"
+    ],
+    "returncode": 0,
+    "stdout": "          JOBID PARTITION     USER  ACCOUNT   PRIORITY       SITE        AGE      ASSOC  FAIRSHARE    JOBSIZE  PARTITION    QOSNAME        QOS        NICE                 TRES\n        7369710 ice-gpu    yluo432      coc     583333          0          0          0          0          0          0    coc-ice     583333           0                     \n        7386072 ice-gpu    yluo432      coc     582339          0          6          0          0          0          0    coc-ice     583333        1000                     \n",
+    "stderr": ""
+  },
+  "queue": {
+    "command": [
+      "squeue",
+      "-u",
+      "yluo432",
+      "-o",
+      "%.12i %.25j %.12T %.24S %.12Q %R"
+    ],
+    "returncode": 0,
+    "stdout": "       JOBID                      NAME        STATE               START_TIME     PRIORITY NODELIST(REASON)\n     7369710             ivlf-train-05      PENDING      2026-11-30T18:40:00       583333 (Priority)\n     7369711             ivlf-train-06      PENDING                      N/A       583333 (Dependency)\n     7386072       dml-visual-fullbank      PENDING      2026-11-30T06:40:00       582339 (None)\n",
+    "stderr": ""
+  },
+  "no_jobs_cancelled": true,
+  "no_dependency_changes": true,
+  "no_resource_or_scientific_changes": true,
+  "completed_64_sources_preserved": true
+}

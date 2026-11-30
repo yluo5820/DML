@@ -1,0 +1,6 @@
+{
+  "checked_eastern": "2026-11-29T23:45:23.319024-05:00",
+  "returncode": 0,
+  "stdout": "       JOBID                      NAME        STATE               START_TIME     PRIORITY NODELIST(REASON)\n     7369710             ivlf-train-05      PENDING      2026-11-30T14:10:00       583333 (Priority)\n     7369711             ivlf-train-06      PENDING                      N/A       583333 (Dependency)\n     7386072       dml-visual-fullbank      PENDING                      N/A       582339 (Priority)\n          JOBID PARTITION     USER  ACCOUNT   PRIORITY       SITE        AGE      ASSOC  FAIRSHARE    JOBSIZE  PARTITION    QOSNAME        QOS        NICE                 TRES\n        7369710 ice-gpu    yluo432      coc     583333          0          0          0          0          0          0    coc-ice     583333           0                     \n        7386072 ice-gpu    yluo432      coc     582339          0          6          0          0          0          0    coc-ice     583333        1000                     \n",
+  "stderr": "Master running (pid=4123)\n"
+}
