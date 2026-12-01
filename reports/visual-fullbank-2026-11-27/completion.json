@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "completed_eastern": "2026-12-01T10:34:33.744624-05:00",
+  "download_checksum_no_differences": true,
+  "all_128_source_ids_verified": true,
+  "all_relative_links_valid_inside_local_root": 137,
+  "cluster_and_local_outputs_identical": {
+    "results.json": "472ca2f31156aecac6574e9eaed8a3b95843616c67d61072d8c32be4c7d93879",
+    "raw_predictions.json": "eb04be2915e091805b5fd47f3b7abd2fd760238aa4dc7ea4c0621e9b28783c16",
+    "RESULTS.md": "17bdc9549802ff340c9f27927e2f1de072e09dcfe87fb08e85764675cc797556"
+  },
+  "local_run": "runs/visual-fullbank-2026-11-27-cluster",
+  "scientific_verification": "verified/verification.json",
+  "execution_verification": "verified/shard-verification.json",
+  "secondary_verification": "secondary-verification.json",
+  "new_experiments_launched": false
+}

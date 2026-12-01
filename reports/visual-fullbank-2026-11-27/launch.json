@@ -1,6 +1,6 @@
 {
-  "state": "awaiting_second_allocation",
-  "updated_eastern": "2026-11-29T23:45:23.319024-05:00",
+  "state": "complete_verified",
+  "updated_eastern": "2026-12-01T10:33:40.294223-05:00",
   "job_ids": [
     7386071,
     7386072
@@ -184,14 +184,14 @@
   "first_job_released": true,
   "second_job_dependency": "afterok:7386071",
   "remote_frozen_inputs_verified": true,
-  "latest_status_receipt": "status-202611292338.json",
+  "latest_status_receipt": "status-20261201102730.json",
   "latest_status": [
     "COMPLETED",
-    "PENDING"
+    "COMPLETED"
   ],
   "latest_reasons": [
     null,
-    "Priority"
+    null
   ],
   "submission_checksum_verified": true,
   "actual_start_estimates": [
@@ -199,48 +199,48 @@
     null
   ],
   "scheduler_estimates_not_guaranteed": true,
-  "completed_sources": 64,
+  "completed_sources": 128,
   "scientific_collection_started": true,
   "completed_sources_by_shard": [
     64,
-    0
+    64
   ],
   "actual_start_times": [
     "2026-11-28T10:31:57-05:00",
-    null
+    "2026-12-01T05:42:27-05:00"
   ],
   "actual_end_times": [
     "2026-11-28T13:17:52-05:00",
-    null
+    "2026-12-01T08:29:40-05:00"
   ],
   "elapsed_seconds_by_shard": [
     9955,
-    0
+    10033
   ],
   "shard0_node_audit_passed": true,
-  "full_scientific_audit_pending": true,
+  "full_scientific_audit_pending": false,
   "connection_used": "default shared connection",
   "fallback_ssh_command": "ssh -S /Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock -o BatchMode=yes -o ConnectTimeout=15 ice-login",
   "second_job_dependency_satisfied": true,
   "remaining_job_start_estimate": null,
   "observed_first_shard_runtime_seconds": 9955,
-  "cumulative_gpu_seconds_so_far": 10374,
+  "cumulative_gpu_seconds_so_far": 20407,
   "current_project_free_bytes": 20490125312,
   "current_project_free_inodes": 7049,
   "shard0_local_audit_passed": true,
   "shard0_local_run": "runs/visual-fullbank-2026-11-27-cluster",
   "shard0_local_verification": "shard0-local-verification.json",
   "shard0_remote_checksum_comparison_passed": true,
-  "latest_queue_status_receipt": "status-202611292338.json",
+  "latest_queue_status_receipt": "status-20261201102730.json",
   "remaining_job_estimated_allocation_end": null,
   "access_state": "available",
-  "latest_access_attempt_eastern": "2026-11-29T23:38:13.327786-05:00",
+  "latest_access_attempt_eastern": "2026-12-01T10:27:30.779119-05:00",
   "job_status_currently_unverified": false,
   "queue_preference": "Favor urgent eligible VLM jobs over remaining DML allocation",
   "remaining_job_nice": 1000,
   "queue_priority_receipt": "vlm-priority-adjustment-20261129.json",
   "previous_remaining_job_start_estimate": "2026-11-30T06:10:00-05:00",
-  "start_estimate_status": "Scheduler recheck: DML start unknown; VLM05 tentative November 30 at 14:10 Eastern",
+  "start_estimate_status": "Both DML allocations completed; local full audit pending",
   "vlm_priority_jobs": [
     7369710,
     7369711
@@ -256,5 +256,27 @@
     "no_resources_or_scientific_settings_changed": true
   },
   "queue_priority_recheck_receipt": "vlm-priority-recheck-20261129.json",
-  "vlm05_tentative_start_estimate": "2026-11-30T14:10:00-05:00"
+  "vlm05_tentative_start_estimate": null,
+  "full_scientific_node_audit_passed": true,
+  "local_full_scientific_audit_pending": false,
+  "vlm_latest_status": [
+    "PENDING",
+    "PENDING"
+  ],
+  "vlm_latest_reasons": [
+    "Priority",
+    "Dependency"
+  ],
+  "local_full_scientific_audit_passed": true,
+  "full_scientific_verification": "verified/verification.json",
+  "full_execution_verification": "verified/shard-verification.json",
+  "secondary_verification": "secondary-verification.json",
+  "interpretation": "INTERPRETATION.md",
+  "local_run": "runs/visual-fullbank-2026-11-27-cluster",
+  "full_download_checksum_passed": true,
+  "portable_internal_links_verified": 137,
+  "monitor_should_stop": true,
+  "next": [
+    "Deliver verified findings and links; no automatic follow-up experiment"
+  ]
 }

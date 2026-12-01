@@ -1,0 +1,46 @@
+[robosuite WARNING] No private macro file found! (macros.py:57)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)
+[robosuite WARNING] To setup, run: python /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+objc[39866]: Class AVFFrameReceiver is implemented in both /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1076a43a8) and /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x7028e583a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[39866]: Class AVFAudioReceiver is implemented in both /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1076a43f8) and /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x7028e583f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+{
+  "passed": true,
+  "created_unix": 1796139125.165695,
+  "sources": 128,
+  "eligible_sources": 128,
+  "checked_continuations": 65536,
+  "checked_trace_steps": 10600351,
+  "exact_old_future_traces": 2288,
+  "full_reverse_order_sources": [
+    67000,
+    67064
+  ],
+  "numpy_critic_max_abs_error": 5.55226976117762e-07,
+  "numpy_critic_tolerance": {
+    "atol": 5e-05,
+    "rtol": 2e-05
+  },
+  "independent_primary": {
+    "mean": 0.0087890625,
+    "interval_95": [
+      -0.001953125,
+      0.02197265625
+    ],
+    "rescues": 42,
+    "lost_successes": 24,
+    "sources_improved": 8,
+    "sources_worsened": 7,
+    "sources_tied": 113
+  },
+  "fixed_revision": "65a4be43ff5a17eb753389287a02ee81034bbfc9",
+  "protocol_sha256": "8ad7212dac7e33eb9c2f39490a66c447528a0760393bdd82c7ddac1e102b22d0",
+  "input_manifest_sha256": "d904cf53a43f1bfad8518e47cf2f4725f74139cdc487c5c0f1ba9922356aab43",
+  "collection_sha256": "6cabb47811af240405a87b3c2a36616d701a11af857954bde0b73475737ebe9e",
+  "outputs": {
+    "raw_predictions.json": "eb04be2915e091805b5fd47f3b7abd2fd760238aa4dc7ea4c0621e9b28783c16",
+    "results.json": "472ca2f31156aecac6574e9eaed8a3b95843616c67d61072d8c32be4c7d93879",
+    "RESULTS.md": "17bdc9549802ff340c9f27927e2f1de072e09dcfe87fb08e85764675cc797556"
+  }
+}
