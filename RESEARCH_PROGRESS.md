@@ -1,5 +1,34 @@
 # Research progress and current direction
 
+## Current project position — December 1, 2026
+
+The agreed three-method implementation milestone and first common-interface evaluation are complete. **The project is now moving from baseline observations to explanations of the prediction-to-decision gap.** The latest full-bank diagnostic begins that analysis; it does not complete it or establish a general ranking of published systems.
+
+| Workstream | Current status | What it establishes |
+|---|---|---|
+| Seven-score Can study | Completed original 256-source pilot and independent 1,024-episode replication | Monitoring discrimination and same-state action selection are distinct. Auxiliary prediction has no established advantage over the matched temporal GRU. This is separate from the later Square-Narrow study. |
+| Three paper-based methods | Released Mulligan actor/critic verified; Foresight visual reconstruction and FIERCE-inspired adaptation fitted and independently tested locally | All three agreed implementations run. This is not three complete paper reproductions: Foresight has declared reconstruction choices; FIERCE-inspired omits its original foundation/evaluator and policy-learning pipeline. |
+| Fresh shared-interface comparison | Completed November 22 on 128 fresh Square-Narrow sources; four futures per selected candidate | Neither visual selector showed an advantage over native Mulligan in the frozen one-step ranking experiment. Different inputs and training histories prevent a causal paradigm ranking. |
+| Full-bank mechanism diagnostic | Completed and independently verified December 1 on the same 128 sources, all 32 candidates and 16 futures | Quantifies unselected alternatives and within-state ordering. It reuses frozen models/choices and is not another independent baseline replication. |
+| Structural explanation and prospective validation | Planned; not yet established | Identify which information, representation/target or decision-use mechanism accounts for the observations, then test its prediction on fresh data. |
+
+Latest success rates are native Mulligan **80.86%**, Foresight reconstruction **80.47%**, and FIERCE-inspired adaptation **79.39%**. They differ from the earlier selected-only rates because the continuation bank expanded from four to sixteen futures; the models did not change. The privileged opposite-half selector reaches **81.74%**, a **+0.88 pp [−0.20, +2.20]** primary gap. Of all states, 89 always succeed and 12 always fail throughout the sampled bank; 27 show candidate-dependent outcomes. This supports limited observed average selection benefit in this particular intervention, not equal methods, zero true headroom or a general failure of failure prediction.
+
+The overarching question remains **what failure-related information supports better decisions, and how it should be used**. Organize the structural analysis along the following chain:
+
+1. **Available information:** present observation/history, proposed action, predicted consequences and remaining horizon. Separate state difficulty from within-state action effects.
+2. **Representation and target:** whether predicted features preserve consequences relevant to success; whether the readout learns rollout risk, progress, discounted value, or improvement relative to nominal. These targets are not interchangeable.
+3. **Decision use:** ranking a fixed bank, gating a recovery response, adaptive search or evaluator-guided policy learning. Our common three-method test currently covers only fixed-bank ranking followed by a frozen continuation controller.
+4. **Opportunity and measurement:** candidate coverage, intervention timing/duration, controller recovery and repeated-future noise can conceal or limit useful selection even with an informative score.
+
+The existing mechanism cards remain the organizing plan: M1, state difficulty versus identifiable action effects; M2, score error near selected actions versus limited opportunity/search effects; M3, the learning mechanism behind the custom geometry result. Geometry and continuous optimization remain secondary case studies, with their positive and inconclusive results preserved. A universal winning custom method is not the project objective.
+
+The next proposed gate is the earlier/current-time × original/broader-candidate comparison, with a common default action, frozen scorers and paired evaluation. It asks where reproducible beneficial alternatives exist. A more diverse bank that merely introduces failures does not satisfy that gate. Once a useful condition is identified prospectively, hold its bank/continuation fixed and test a specific representation, target or decision-use explanation with matched data and fitting budgets. A new readout succeeding on frozen features would implicate the existing readout/target more than an absence of usable features; failure of one probe would not prove information is absent. These are proposed tests, not approved launches or existing findings.
+
+Primary records: [mechanism plan](reports/contribution-decision-2026-11-01/MECHANISM_PLAN.md), [implementation scope](reports/paper-baselines-local-2026-11-06/README.md), [fresh baseline comparison](reports/visual-baselines-fresh-2026-11-21/INTERPRETATION.md), [latest full-bank findings](reports/visual-fullbank-2026-11-27/INTERPRETATION.md).
+
+## Historical opening overview — November 1, 2026
+
 Updated: November 1, 2026, after planning the comparative mechanism study and retaining the custom method as a secondary comparison. This is the living record of the project's scientific direction; the proposal and individual experiment reports remain historical records.
 
 **Latest verified result: continuous-correction pilot completed.** ICE job 6760425 finished at 16:50:23 Eastern after 22 minutes 14 seconds. All 64 fresh sources and 1,344 main continuations were included. Success was nominal 56.05%, Grid-5 67.97%, Uniform-37 70.12%, and CEM-37 70.31%. The primary CEM-minus-Grid-5 gain was +2.34 pp [95% paired interval −1.17, +6.64]; CEM minus equal-budget Uniform-37 was +0.20 pp [−1.95, +2.15]. This supports useful corrections relative to nominal in this setting, but does not establish extra benefit from continuous adaptive search. See the [verified interpretation](reports/continuous-geometry-2026-11-01/INTERPRETATION.md). No follow-up was launched. The earlier [128-source geometry result](reports/geometry-fresh-2026-11-01/RESULTS.md), +5.76 pp for object-centered versus absolute inputs, remains separate and unchanged.
