@@ -1,0 +1,80 @@
+{
+  "schema": "dml-policy-refinement-engineering-v1",
+  "scope": "Excluded-state command conversion checks; no scientific continuations or task-result selection",
+  "sources": [
+    66990,
+    66991
+  ],
+  "parent_run": "runs/visual-fullbank-2026-11-27-cluster/shared",
+  "horizon_commands": 6,
+  "control_period_seconds": 0.05,
+  "logical_slots": 18,
+  "radii_rms_m": [
+    0.0025,
+    0.005
+  ],
+  "translation_scale_m": [
+    0.05,
+    0.05,
+    0.05
+  ],
+  "controller_input_type": "delta",
+  "controller_reference_frame": "base",
+  "controller_goal_update_mode": "achieved",
+  "thresholds": {
+    "relative_tracking_rms_error_max": 0.5,
+    "projection_gain_min": 0.5,
+    "projection_gain_max": 1.5,
+    "off_axis_rms_fraction_max": 0.5,
+    "endpoint_relative_error_max": 0.5,
+    "bend_final_offset_fraction_of_peak_max": 0.25,
+    "position_numerical_allowance_m": 0.0001,
+    "orientation_change_from_nominal_max_rad": 0.01,
+    "joint_limit_tolerance_rad": 0.001
+  },
+  "all_nonzero_slots_on_both_sources_required": true,
+  "exact_nominal_replay_required": true,
+  "exact_reverse_order_required": true,
+  "rotation_gripper_bytes_unchanged_required": true,
+  "command_clipping_allowed": false,
+  "threshold_policy": "Frozen before controller-screen outcomes. Failures are retained; do not weaken gates or select favorable slots/sources. A different bridge needs an explicit new engineering attempt and verification.",
+  "raw_screen_note": "An initial direct-template screen tests the feedforward conversion independently of the GTDynamics backend. It is not the final planned-motion gate and cannot authorize scientific submission.",
+  "bridge": "causal_constrained_native_dynamics_inverse",
+  "response_model": {
+    "fitted": false,
+    "assumption": "Native robot, frozen OSC, and known static table mechanics including native fluid drag; no dynamic object state, observed force/contact, actual future trajectory, detector or outcome input."
+  },
+  "prior_attempt": "Position-only inverse may violate protected orientation. New conversion is a bounded first-feasible major-iterate search using the same requested motions, native controller and original physical criteria. Earlier failed attempts preserved; no task success or detector scores used.",
+  "planner": "gtdynamics",
+  "geometry_receipt": "runs/policy-refinement-2026-12-01-engineering/panda-model.json",
+  "planner_weights": {
+    "position_sigma_m": 0.001,
+    "orientation_sigma_rad": 0.02,
+    "joint_reference_sigma_rad": 0.2,
+    "deviation_second_difference_sigma_rad": 0.05,
+    "joint_limit_sigma_rad": 0.0001,
+    "max_iterations": 80,
+    "relative_absolute_error_tolerance": 1e-09
+  },
+  "planner_position_error_max_m": 0.0001,
+  "controller_model": {
+    "input_scope": "current robot q/qvel and frozen controller + static robot/table model and native fluid properties",
+    "inverse_budget": {
+      "algorithm": "SLSQP_with_first_model_feasible_major_iterate",
+      "max_iterations": 80,
+      "max_predictor_calls": 4800,
+      "max_wall_seconds": 120.0,
+      "finite_difference_step": 0.0001,
+      "ftol": 1e-09,
+      "emitted_constraint_tolerance": 1e-06,
+      "orientation_constraint_fraction_of_physical_limit": 0.9,
+      "joint_tolerance_fraction_of_physical_limit": 0.9,
+      "finite_difference_scheme": "central_second_order_one_sided_at_bounds"
+    },
+    "construction_tolerance_note": "Original physical gates are unchanged. Search has fixed90% orientation and joint-tolerance reserves for float32/model roundoff. Stops only at a major iterate after the emitted float32 commands pass ALL original predicted motion gates and internal constraints; no optimality claim. Actual physics must independently pass.",
+    "source_outputs": "Archived per attempt before any actual physics.",
+    "dynamic_object_state_used": false,
+    "actual_future_trajectory_used": false,
+    "observed_contact_forces_used": false
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "exit_code": 139,
+  "scope": "Local engineering-only smoke process; no simulator/new data/task outcomes",
+  "diagnostic": "Process terminated after duplicate AVFoundation registrations from cv2/av, while additionally constructing ReferencePolicy; root cause not proven. Asset-only loader had passed. No numerical check relaxed."
+}
