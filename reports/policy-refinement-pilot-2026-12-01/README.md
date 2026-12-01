@@ -1,0 +1,72 @@
+# Policy-centered refinement: implementation and controller gate
+
+Updated December 1, 2026. **Both refinement families and the real GTDynamics kinematic backend are implemented. The physical controller gate failed, so the scientific pilot has not been queued.** This is an engineering result, not a task-success or detector comparison.
+
+## What was implemented
+
+The learned policy remains the released Square-Narrow/Panda N32 controller. Its selected six-command chunk at step 60 is the anchor. Each command lasts 0.05 s; only translation changes during the 0.3 s intervention. Rotation/gripper command bytes, timing, original controller, and later N32 continuation are preserved.
+
+- **Endpoint shift:** smoothly move the short motion's endpoint.
+- **Path bend:** move the middle of the short motion and return to the original planned endpoint.
+
+Both use base-frame ±x/±y probes at 2.5 mm and 5 mm RMS displacement: eight nonzero candidates each. The logical bank contains 18 slots: exact original, zero-edit replan, eight endpoint shifts, eight bends. Zero-edit GT replanning was exactly nominal in these engineering cases; it remains a separately recorded logical control. No slots or sources were removed to pass a check.
+
+GTDynamics revision `6e8347469d7619c963e9c6adfa597bd3c29f2482` and GTSAM revision `43ed4c07232375d5ac8ac9399e7f0f6cc09df453` are built in an isolated ignored directory. The backend uses unmodified GTDynamics revolute-joint kinematics and joint-limit factors with project-specific tracking, proximity and smoothing factors in GTSAM. It does not claim contact, collision or dynamic feasibility. Geometry comes from the actual pinned MuJoCo Panda, not a different URDF or browser demo.
+
+The planner sees current robot joints, static robot geometry and the nominal commands. Its initial reference cumulatively applies the native position/rotation deltas as an explicit quasistatic approximation; it does not read the actual future nominal rollout. Seven joint-configuration knots are optimized, with the measured start fixed. Nominal reconstruction is retained separately from the subsequent neutral and nonzero refinements. No detector score, continuation success or future image is used in motion construction.
+
+Common objective: position sigma 1 mm, orientation sigma 0.02 rad, joint-reference sigma 0.2 rad, second-difference-of-deviation sigma 0.05 rad, joint-limit penalty sigma 0.0001 rad; LM 80-iteration cap and 1e-9 stopping tolerances. These settings were fixed before the engineering bank was solved. Planned and actual motion are audited separately: the Cartesian OSC controller need not realize the optimizer's joint trajectory.
+
+## Verification results
+
+All simulator checks use only the two previously excluded engineering states 66990–66991, restored at step 60. No development/fresh scientific state or terminal-success estimate was collected. All forward and reversed executions are retained.
+
+| Check | Result |
+|---|---|
+| Template, exact-command, analytic-response and statistics tests | 26 tests plus 19 subtests pass |
+| GTDynamics FK against independent model-tree calculation | 70 configurations pass; maximum matrix discrepancy 1.85e-14 |
+| Analytic tracking Jacobian versus finite differences |Maximum discrepancy 3.58e-10 |
+| GTDynamics neutral + 16 nonzero refinements on each engineering state | All 34 solves converge within 3 iterations; maximum target-position residual 19.8 µm; no joint-limit violation |
+| Original command bytes, protected channels, replay and reversed order |Pass on both states |
+| Initial residual-difference bridge | 0/32 nonzero proposals pass physical tracking |
+| Analytic controller-response inverse, direct templates | 20/32 nonzero proposals pass; all 16 on 66990, 4/16 on 66991 |
+| Same response inverse, actual GTDynamics refinements | 20/32 nonzero proposals pass; same failing conditions on 66991 |
+
+The first bridge simply differences successive desired offsets and divides by the native 0.05 m/unit scale. It achieved only 8–19% projection gain onto the requested motion. A separately recorded repair analytically inverts the critically damped response implied by the existing controller's kp 150, damping ratio 1 and 20 Hz period. It does not fit a gain to the observed tracks or change the controller. This repair works on the first state but remains inadequate on the second.
+
+For example, on 66991 the 5 mm RMS +x endpoint refinement requests about 7.41 mm final displacement but achieves about 3.01 mm total displacement. The5mm-RMS +x bend should rejoin the nominal endpoint but retains about 5.00 mm displacement after six commands. Both signs, axes and radii are included in the recorded failure rates. The state dependence could involve contact, coupling, actuator limits or model approximation; these tests do not isolate the cause.
+
+The gate was fixed before measurements: ≤50% relative RMS tracking error plus 0.1 mm numerical allowance, projection gain 0.5–1.5, bounded off-profile error, endpoint accuracy, and bend terminal residual ≤ 25% of requested peak plus 0.1 mm. Orientation change ≤ 0.01 rad, joint limits, no command clipping, exact original replay and exact reversed-order execution are also required. **All nonzero proposals on both engineering states must pass. The thresholds were not weakened.**
+
+Attempt 01 stopped when serializing a NumPy boolean after the first source had been recorded. Its outputs/log remain untouched. Attempt 02 fixes only serialization. Later attempts strengthen receipts, archive the source/config, enforce byte comparisons and prohibit execution of rejected commands. The original screen's commands were all in bounds, and independent byte checks confirm its replay/order results.
+
+## Why no pilot is queued
+
+A planned bend that does not return cannot cleanly test “change the path while keeping the endpoint.” Running detector comparisons now would confound motion construction with the research hypothesis. GTDynamics numerical convergence alone is insufficient. No full-horizon throughput claim is made from the short engineering runs.
+
+ICE access and an initial storage check passed. Project quota had approximately 17.49 GiB free but only 4,393 inodes; future staging should use archives and job-owned temporary builds. No old research artifacts were deleted and no unrelated job was changed. The user's VLM priority preference remains intact. There is **no Slurm submission or results ETA** for this pilot.
+
+The next engineering decision is how to obtain a sufficiently state-dependent controller-response model while keeping the command chunk fixed before scoring. A model-based inverse that accounts for current motion/contact is a possible direction, but must declare its available inputs and validate on excluded states. Simply amplifying offsets, relaxing the return criterion, dropping the difficult state, or switching controllers would not validate the present protocol. This report stops before those changes.
+
+## Scientific pilot retained for after the gate
+
+The authorized proposed scope remains eight development states × 18 slots × four futures, followed by 32 disjoint fresh states × 18 slots × eight futures. Cohort IDs and a complete runtime/storage allocation are not frozen or submitted because engineering failed. No task result has been used for selection. The primary comparison remains frozen Foresight-reconstruction choice minus uniform expected choice over the same 18 logical slots, with nominal, native min-Q, FIERCE-inspired, per-family, opposite-half and optimistic-hindsight diagnostics. Eight futures remain nested within each source. The statistics helper checks estimates, not scientific provenance or controller fidelity.
+
+## Records
+
+- Full ignored engineering records: `runs/policy-refinement-2026-12-01-engineering/` (direct-screen-01/02, response-screen-01, gtdynamics-screen-01, dependency sources/build receipts).
+- Independent verification: [initial bridge](direct-screen-02-independent.json), [response inverse](response-screen-01-independent.json), [GTDynamics execution](gtdynamics-screen-01-independent.json).
+- Backend checks: [verification](backend-verification-reproducible.json), [build identities](backend-build-receipt.json).
+- [Controller tracking illustration](controller-tracking.png), [continuation record](continuation.json).
+- [Original scientific design and literature](../contribution-decision-2026-11-01/MECHANISM_PLAN.md#concrete-small-pilot-proposal--december-1-2026).
+
+
+## Reproducing the local checks
+
+Use the pinned simulator Python at `runs/mulligan-reference-2026-11-01/source/.venv/bin/python`, with `PYTHONPATH=src:scripts`, `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`. This is Python 3.12 / NumPy 2.2.6. A separate Python 3.10 / NumPy 1.26.4 audit attempt produced approximately 1e-16 geometry rounding differences, which changed exact request hashes; the discrepancy was investigated and retained, and all 36 solver request hashes reproduce exactly in the original environment. Hash checks were not relaxed.
+
+- Software checks: `-m pytest -q tests/test_policy_refinement.py tests/test_policy_refinement_audit.py`.
+- Backend: build with `bash scripts/build_refinement_backend.sh`; then run `scripts/check_gtdynamics_refinement.py --geometry-receipt runs/policy-refinement-2026-12-01-engineering/panda-model.json --cached-screen runs/policy-refinement-2026-12-01-engineering/direct-screen-02 --cached-sources 66990 66991 --output <new-receipt.json>`. This uses cached initial joints and commands, not future outcomes.
+- Physical screen: `scripts/check_policy_refinement_controller.py --config configs/policy_refinement_engineering_gtdynamics_2026-12-01.json --output <new-empty-directory>`. A failed physical screen returns exit 2 and preserves its records. Existing attempts must not be overwritten.
+
+- Independent archived-record audit: `scripts/audit_policy_refinement_engineering.py --run <completed-screen-directory> --report <new-receipt.json>`. It verifies raw records and causal identities; an internally consistent failed screen remains failed.

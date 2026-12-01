@@ -1,0 +1,30 @@
+{
+  "status": "blocked_controller_tracking",
+  "updated_at": "2026-12-01T18:39:15.155576+00:00",
+  "submitted": false,
+  "slurm_job_id": null,
+  "scientific_sources_collected": 0,
+  "authorized_scope": "Two refinement families; verify controller conversion; queue pilot only after checks pass",
+  "implemented_families": [
+    "endpoint_shift",
+    "path_bend"
+  ],
+  "gtdynamics_kinematic_backend": "built_and_verified",
+  "engineering_sources": [
+    66990,
+    66991
+  ],
+  "final_engineering_run": "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01",
+  "nonzero_motion_checks_passed": 20,
+  "nonzero_motion_checks_required": 32,
+  "blocker": "Unchanged OSC controller does not reproduce all planned motions; state66991 fails endpoint-x and bend-return checks. Full-cohort gate not passed; no scientific submission.",
+  "thresholds_relaxed": false,
+  "raw_records_preserved": true,
+  "next_required": "Explicit controller-response engineering design and verification before scientific cohort/runtime freeze",
+  "unrelated_jobs_modified": false,
+  "independent_record_verification": "passed; physical gates independently confirmed failed",
+  "runtime": {
+    "python": "3.12",
+    "numpy": "2.2.6"
+  }
+}

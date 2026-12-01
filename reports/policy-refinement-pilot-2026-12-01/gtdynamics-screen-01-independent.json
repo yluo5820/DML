@@ -1,0 +1,3034 @@
+{
+  "schema": "dml-policy-refinement-engineering-independent-v2",
+  "run": "gtdynamics-screen-01",
+  "verified_at_utc": "2026-12-01T18:41:38.288739+00:00",
+  "independent_record_consistency_verified": true,
+  "frozen_controller_screen_passed": false,
+  "scientific_submission_authorized": false,
+  "scientific_verification_complete": false,
+  "gtdynamics_planning_executed": true,
+  "scope": "Read-only independent equations, recorded trajectory checks and serial-chain FK; no simulation, task outcomes, new optimization, or frozen-gate changes.",
+  "archive_hashes_verified": {
+    "check_policy_refinement_controller.py": "1aa9dcb3467402fd4eff9894cc6a015eb4be7e4486fb420d52c6bcff1012caee",
+    "policy_refinement.py": "7606b948f1d8ed26cc7dcbf4b4dcf3e7f90202b8d53de1bc7b70eb9ce771b845",
+    "policy_refinement_engineering_gtdynamics_2026-12-01.json": "92a44c32f9bd24bc4b1b8ea8e9be967aa07a971eae52d590e86b40488e01ea57",
+    "protocol.json": "8ad7212dac7e33eb9c2f39490a66c447528a0760393bdd82c7ddac1e102b22d0",
+    "mulligan_runtime.py": "fbe15361bc40e734297d5ed85fd63e823609fd170b365adf5d6e22085cfb825e",
+    "visual_fullbank_runtime.py": "9df4d1ddb48c1be3c45669ebc88124db3edb10c6c71e6d10c3b2e84a6fb3ed1e"
+  },
+  "planner_archive_hashes_verified": {
+    "runs/policy-refinement-2026-12-01-engineering/panda-model.json": "ff6214418be41de1148f6b240c2fde05e1ec325f5a67ea43ab31bb7576c13ffa",
+    "/Users/yluo/Downloads/Projects/DML/runs/policy-refinement-2026-12-01-engineering/dependencies/install/bin/gtdynamics_refinement": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+    "scripts/gtdynamics_refinement_backend.py": "921ddb67201b287e5180b2c3b7e1aab4879fa9d22bf73f51e6943c2ee8942a88",
+    "cpp/gtdynamics_refinement/main.cpp": "d221c97d95e9227a3952373586ee9eef5ca0669b4eaf9560ef2117eee232de52",
+    "cpp/gtdynamics_refinement/CMakeLists.txt": "401d4e5eb0d816f690c6809fea76fea7bb85db8a0393b6bf4d1d28466bf3b367"
+  },
+  "thresholds": {
+    "relative_tracking_rms_error_max": 0.5,
+    "projection_gain_min": 0.5,
+    "projection_gain_max": 1.5,
+    "off_axis_rms_fraction_max": 0.5,
+    "endpoint_relative_error_max": 0.5,
+    "bend_final_offset_fraction_of_peak_max": 0.25,
+    "position_numerical_allowance_m": 0.0001,
+    "orientation_change_from_nominal_max_rad": 0.01,
+    "joint_limit_tolerance_rad": 0.001
+  },
+  "response_parameters_verified_from_locked_config_and_original_snapshot": {
+    "stiffness": 150.0,
+    "critical_damping": true,
+    "control_period_seconds": 0.05,
+    "initial_residual_velocity": 0.0,
+    "fitted_from_tracking": false
+  },
+  "exact_checks": "dtype, shape, and C-order bytes; no tolerance for commands, source start, nominal replay, reverse order or locked-bank comparison",
+  "independent_metric_comparison_atol": 5e-12,
+  "independent_metric_max_abs_error": 4.440892098500626e-16,
+  "independent_recorded_FK_matrix_atol": 5e-12,
+  "independent_recorded_FK_matrix_max_abs_error": 3.552713678800501e-15,
+  "planner_summary": {
+    "proposal_count": 34,
+    "all_proposal_gates_passed": true,
+    "max_fk_matrix_error": 1.5210055437364645e-14,
+    "max_position_error_m": 1.973516111116431e-05,
+    "max_orientation_error_rad": 0.002275352069034543,
+    "request_hashes_reconstructed": true
+  },
+  "sources": [
+    {
+      "source": 66990,
+      "nominal_native_index": 16,
+      "exact_nominal_replay_all_array_bytes": true,
+      "exact_reverse_order_all_18_slots_all_array_bytes": true,
+      "command_bridge_bytes_reconstructed": true,
+      "pre_action_lock_time_before_all_recorded_continuations": true,
+      "source_snapshot_and_parent_inputs_hashes_verified": true,
+      "rows": [
+        {
+          "source": 66990,
+          "slot": 0,
+          "name": "nominal",
+          "family": "nominal",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0536712127723512e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 1,
+          "name": "neutral_replan",
+          "family": "neutral",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0536712127723512e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 2,
+          "name": "endpoint_minus_x_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.002498619156620414,
+            "achieved_rms_m": 0.002009798285815614,
+            "error_rms_m": 0.0006053773667232528,
+            "relative_error_rms": 0.2422847696173414,
+            "gain": 0.7941494411908131,
+            "orthogonal_error_rms_m": 0.0003192709025933692,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.003707070060994662,
+            "achieved_peak_m": 0.003007106149374589,
+            "requested_endpoint_m": [
+              -0.003707069978163391,
+              -2.235846152665033e-08,
+              7.833407580370988e-07
+            ],
+            "achieved_endpoint_m": [
+              -0.0029749631829508183,
+              8.50697417826285e-05,
+              0.00043016809822049584
+            ],
+            "endpoint_error_m": 0.0008529902080689319,
+            "endpoint_residual_m": 0.003007106149374589,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0022728648257318157,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 3,
+          "name": "endpoint_plus_x_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.002498611050186376,
+            "achieved_rms_m": 0.002007063680969645,
+            "error_rms_m": 0.0006084900496561683,
+            "relative_error_rms": 0.24353132097561964,
+            "gain": 0.7929690032784845,
+            "orthogonal_error_rms_m": 0.0003204235673282806,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.003707094500013945,
+            "achieved_peak_m": 0.0030010809302483256,
+            "requested_endpoint_m": [
+              0.0037070944188600796,
+              3.410328680564234e-08,
+              -7.749368067938578e-07
+            ],
+            "achieved_endpoint_m": [
+              0.0029686604509459036,
+              -8.361505744972075e-05,
+              -0.00043191480532334126
+            ],
+            "endpoint_error_m": 0.0008591644157469893,
+            "endpoint_residual_m": 0.0030010809302483256,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.002286894947658066,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 4,
+          "name": "endpoint_minus_y_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.002499428552586082,
+            "achieved_rms_m": 0.002132924429800587,
+            "error_rms_m": 0.00037521209421884815,
+            "relative_error_rms": 0.1501191517679622,
+            "gain": 0.8528478893827629,
+            "orthogonal_error_rms_m": 7.422991705958524e-05,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.0037072562240197467,
+            "achieved_peak_m": 0.0032345458840200457,
+            "requested_endpoint_m": [
+              -1.0441980508035797e-07,
+              -0.003707256208528853,
+              3.2241887119865975e-07
+            ],
+            "achieved_endpoint_m": [
+              2.2101093550386253e-05,
+              -0.0032334678295951047,
+              8.052584969076015e-05
+            ],
+            "endpoint_error_m": 0.00048104168546112203,
+            "endpoint_residual_m": 0.0032345458840200457,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0016244743021497782,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 5,
+          "name": "endpoint_plus_y_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.002499419104215982,
+            "achieved_rms_m": 0.002131661870760932,
+            "error_rms_m": 0.00037657629590678166,
+            "relative_error_rms": 0.15066552675042713,
+            "gain": 0.8523375280542094,
+            "orthogonal_error_rms_m": 7.481138953879082e-05,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.0037072600517713424,
+            "achieved_peak_m": 0.003232605596099532,
+            "requested_endpoint_m": [
+              1.1094904917019477e-07,
+              0.0037072600355894103,
+              -3.2813346463600457e-07
+            ],
+            "achieved_endpoint_m": [
+              -2.8225613766197366e-05,
+              0.0032314583376608086,
+              -8.135887550830834e-05
+            ],
+            "endpoint_error_m": 0.0004834833996116907,
+            "endpoint_residual_m": 0.003232605596099532,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0016312658962206587,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 6,
+          "name": "endpoint_minus_x_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004997245595294636,
+            "achieved_rms_m": 0.004020878315589922,
+            "error_rms_m": 0.0012090962605654215,
+            "relative_error_rms": 0.24195253915554926,
+            "gain": 0.7944352814469972,
+            "orthogonal_error_rms_m": 0.0006376958786431367,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.007414115184435996,
+            "achieved_peak_m": 0.006017247740993626,
+            "requested_endpoint_m": [
+              -0.007414115016944667,
+              -3.226034619996376e-08,
+              1.5756139269546e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.005953175719951298,
+              0.00016954407692568174,
+              0.0008591996449339723
+            ],
+            "endpoint_error_m": 0.0017025330370429679,
+            "endpoint_residual_m": 0.006017247740993626,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.004530391315509409,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 7,
+          "name": "endpoint_plus_x_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004997213148066897,
+            "achieved_rms_m": 0.004011148852820062,
+            "error_rms_m": 0.0012205331894787202,
+            "relative_error_rms": 0.244242771583771,
+            "gain": 0.7923180450887917,
+            "orthogonal_error_rms_m": 0.0006423457721402881,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.007414212935601024,
+            "achieved_peak_m": 0.005995879465559199,
+            "requested_endpoint_m": [
+              0.007414212774828011,
+              7.926221767817765e-08,
+              -1.5419883838407866e-06
+            ],
+            "achieved_endpoint_m": [
+              0.005930620514220553,
+              -0.00016719592690006557,
+              -0.0008662311492025898
+            ],
+            "endpoint_error_m": 0.0017253157187790754,
+            "endpoint_residual_m": 0.005995879465559199,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.004585876472343305,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 8,
+          "name": "endpoint_minus_y_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004998866320659553,
+            "achieved_rms_m": 0.004266902465462244,
+            "error_rms_m": 0.0007493301957012756,
+            "relative_error_rms": 0.14990002685297024,
+            "gain": 0.8530593024159221,
+            "orthogonal_error_rms_m": 0.0001481596383290267,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.007414508710946191,
+            "achieved_peak_m": 0.006470478616589981,
+            "requested_endpoint_m": [
+              -2.0225933516915262e-07,
+              -0.007414508680647441,
+              6.390554305041318e-07
+            ],
+            "achieved_endpoint_m": [
+              3.842689173938485e-05,
+              -0.006468371176515941,
+              0.0001605964649586955
+            ],
+            "endpoint_error_m": 0.0009603409607529477,
+            "endpoint_residual_m": 0.006470478616589981,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.003241783594460775,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 9,
+          "name": "endpoint_plus_y_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004998828519984264,
+            "achieved_rms_m": 0.004262363613746277,
+            "error_rms_m": 0.0007544018051016975,
+            "relative_error_rms": 0.15091571997034062,
+            "gain": 0.8521374192942999,
+            "orthogonal_error_rms_m": 0.00015097883594669494,
+            "sign_agreements": 13,
+            "sign_denominator": 18,
+            "sign_agreement": 0.7222222222222222,
+            "requested_peak_m": 0.007414524015523746,
+            "achieved_peak_m": 0.006465055598323308,
+            "requested_endpoint_m": [
+              2.2836651952795606e-07,
+              0.007414523982461285,
+              -6.619165750509914e-07
+            ],
+            "achieved_endpoint_m": [
+              -6.411459617217119e-05,
+              0.006462665517458582,
+              -0.00016366923174815362
+            ],
+            "endpoint_error_m": 0.0009678563628169164,
+            "endpoint_residual_m": 0.006465055598323308,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.003268861405493338,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 10,
+          "name": "bend_minus_x_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024967487478467004,
+            "achieved_rms_m": 0.0019784837561632037,
+            "error_rms_m": 0.0006834226365192476,
+            "relative_error_rms": 0.27372503425050665,
+            "gain": 0.7765052408172616,
+            "orthogonal_error_rms_m": 0.0003945770516459742,
+            "sign_agreements": 12,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6666666666666666,
+            "requested_peak_m": 0.003912965775626887,
+            "achieved_peak_m": 0.0030334356596771125,
+            "requested_endpoint_m": [
+              7.486749791785208e-07,
+              5.150432877965017e-07,
+              -2.129424449409667e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.0003474357188635313,
+              -0.00013628026503462176,
+              -0.00019359106549987626
+            ],
+            "endpoint_error_m": 0.00042024146450389505,
+            "endpoint_residual_m": 0.0004204300060907914,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0030666056177401117,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 11,
+          "name": "bend_plus_x_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024967025341785416,
+            "achieved_rms_m": 0.0019745887761178802,
+            "error_rms_m": 0.0006851635701469003,
+            "relative_error_rms": 0.27442739403968724,
+            "gain": 0.7750893369224414,
+            "orthogonal_error_rms_m": 0.0003925908001935427,
+            "sign_agreements": 12,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6666666666666666,
+            "requested_peak_m": 0.003912771212104711,
+            "achieved_peak_m": 0.0030280419915862267,
+            "requested_endpoint_m": [
+              -7.85622196075586e-07,
+              -5.424366337769548e-07,
+              2.182897205521561e-06
+            ],
+            "achieved_endpoint_m": [
+              0.0003365263300300625,
+              0.00011692633632917615,
+              0.00019075655844646988
+            ],
+            "endpoint_error_m": 0.0004039038146017517,
+            "endpoint_residual_m": 0.0004041160767913195,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0030873344105296096,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 12,
+          "name": "bend_minus_y_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024985746878240745,
+            "achieved_rms_m": 0.0021094139974283336,
+            "error_rms_m": 0.0004890207574487972,
+            "relative_error_rms": 0.19571988775515417,
+            "gain": 0.837223298072803,
+            "orthogonal_error_rms_m": 0.00027152989291429205,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.0039172755318478995,
+            "achieved_peak_m": 0.003178814611329221,
+            "requested_endpoint_m": [
+              1.0296353597505359e-07,
+              6.507976755831812e-07,
+              -1.0222331844889077e-06
+            ],
+            "achieved_endpoint_m": [
+              6.806359457756095e-05,
+              -0.0005420450104875185,
+              -2.6063316415081417e-05
+            ],
+            "endpoint_error_m": 0.0005475074825230557,
+            "endpoint_residual_m": 0.0005469229769938225,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0025259127559511306,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 13,
+          "name": "bend_plus_y_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024985468337207955,
+            "achieved_rms_m": 0.002107882516420922,
+            "error_rms_m": 0.0004883801078793005,
+            "relative_error_rms": 0.19546566079452382,
+            "gain": 0.8367636709668357,
+            "orthogonal_error_rms_m": 0.00026864578926716874,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.0039171795907664625,
+            "achieved_peak_m": 0.0031759729618280634,
+            "requested_endpoint_m": [
+              -1.44617888719889e-07,
+              -6.656122999160186e-07,
+              1.0715607148270578e-06
+            ],
+            "achieved_endpoint_m": [
+              -7.551777963454853e-05,
+              0.0005328956627122239,
+              3.6247122789268005e-05
+            ],
+            "endpoint_error_m": 0.000540005618370213,
+            "endpoint_residual_m": 0.0005394391312177239,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0025403325865934415,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 14,
+          "name": "bend_minus_x_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.00499354087067732,
+            "achieved_rms_m": 0.003958139917430876,
+            "error_rms_m": 0.0013679878296748976,
+            "relative_error_rms": 0.2739514635211837,
+            "gain": 0.7766238561468761,
+            "orthogonal_error_rms_m": 0.0007919526404780665,
+            "sign_agreements": 12,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6666666666666666,
+            "requested_peak_m": 0.007826116608818285,
+            "achieved_peak_m": 0.0060673986525098126,
+            "requested_endpoint_m": [
+              1.4605137966805515e-06,
+              1.002607579791981e-06,
+              -4.20587681179696e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.0007053359917547075,
+              -0.00029060913034958946,
+              -0.00038914523175714866
+            ],
+            "endpoint_error_m": 0.0008560239558234285,
+            "endpoint_residual_m": 0.0008563799036096459,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.00610687750010675,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 15,
+          "name": "bend_plus_x_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004993355922663147,
+            "achieved_rms_m": 0.003944291867170916,
+            "error_rms_m": 0.0013770285653810087,
+            "relative_error_rms": 0.2757721633923878,
+            "gain": 0.7739521933635952,
+            "orthogonal_error_rms_m": 0.0007887712639863832,
+            "sign_agreements": 12,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6666666666666666,
+            "requested_peak_m": 0.007825337985671591,
+            "achieved_peak_m": 0.0060469135393062794,
+            "requested_endpoint_m": [
+              -1.608312827305891e-06,
+              -1.1121892614651685e-06,
+              4.419784244105718e-06
+            ],
+            "achieved_endpoint_m": [
+              0.0006921980328006838,
+              0.00022066261757996974,
+              0.00036910163140535523
+            ],
+            "endpoint_error_m": 0.0008145821995551844,
+            "endpoint_residual_m": 0.00081490252283109,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.006179660336244834,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 16,
+          "name": "bend_minus_y_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0049971761006785105,
+            "achieved_rms_m": 0.004219219213746234,
+            "error_rms_m": 0.0009777389539980192,
+            "relative_error_rms": 0.19565829466471332,
+            "gain": 0.8372976364663576,
+            "orthogonal_error_rms_m": 0.0005430647455668728,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.007834642741413963,
+            "achieved_peak_m": 0.006358482439100412,
+            "requested_endpoint_m": [
+              1.6416694642584773e-07,
+              1.2866460995519802e-06,
+              -1.9952702505349196e-06
+            ],
+            "achieved_endpoint_m": [
+              0.00012650924149865128,
+              -0.0010805233393347546,
+              -3.787769684904241e-05
+            ],
+            "endpoint_error_m": 0.001089753857982425,
+            "endpoint_residual_m": 0.001088563270990842,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.005036382022710731,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66990,
+          "slot": 17,
+          "name": "bend_plus_y_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004997064662224847,
+            "achieved_rms_m": 0.004180996156806433,
+            "error_rms_m": 0.0009946708274299228,
+            "relative_error_rms": 0.1990510218827276,
+            "gain": 0.8302147791238643,
+            "orthogonal_error_rms_m": 0.0005191728481971307,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.007834258894652151,
+            "achieved_peak_m": 0.006308921722957925,
+            "requested_endpoint_m": [
+              -3.307830647170107e-07,
+              -1.3459071459831495e-06,
+              2.192580801918531e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.0001655013672902661,
+              0.001019427589540961,
+              6.285948681106213e-05
+            ],
+            "endpoint_error_m": 0.0010358283288830357,
+            "endpoint_residual_m": 0.0010346857629127753,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.005078694397194797,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        }
+      ],
+      "planner": [
+        {
+          "slot": 1,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4432899320127035e-14,
+          "max_position_error_m": 0.0,
+          "max_orientation_error_rad": 0.0,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 0,
+          "request_sha256_reconstructed": "2e4f2d175914dc62a01966a319373707cbe0093158479cb2fee25d1dc6884713",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 2,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.454392162258955e-14,
+          "max_position_error_m": 5.013644427259187e-06,
+          "max_orientation_error_rad": 0.0005048188528501515,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "e1d4b314f8ff508255884b51214e662d34394a69dd593ef4d810462b351a1574",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 3,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.454392162258955e-14,
+          "max_position_error_m": 5.098598348318215e-06,
+          "max_orientation_error_rad": 0.0005027169940298662,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "9c918a4adafc1a659b59aa0919c901b9ee41b9c74b960ee9e11716b846b251a7",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 4,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4432899320127035e-14,
+          "max_position_error_m": 2.8603371658832957e-06,
+          "max_orientation_error_rad": 0.0002724659636263335,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "ffd9044c01c8e8af29aeafd0b8e4a429a88ade0ac5574bd8126c2066aea195b5",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 5,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.432187701766452e-14,
+          "max_position_error_m": 2.9266314902944695e-06,
+          "max_orientation_error_rad": 0.00027527019177036916,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "db52c36a4b6a4ea5e60289b39bba742a3527f524612fdd72faefc03876fd6fc4",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 6,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4099832412739488e-14,
+          "max_position_error_m": 9.945314413044191e-06,
+          "max_orientation_error_rad": 0.0010119752887698956,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "613880f6c736b5daa64831be9d6746807f73b742fc6209dc53fffc4cafd949b1",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 7,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4432899320127035e-14,
+          "max_position_error_m": 1.0285228223525818e-05,
+          "max_orientation_error_rad": 0.0010035715027668867,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "c697bc3b32a9d57b1976486ca491af93af80aacea8dce1c6d947bb83bf506b5f",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 8,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4765966227514582e-14,
+          "max_position_error_m": 5.65545644590384e-06,
+          "max_orientation_error_rad": 0.0005421831680355064,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "ebb93f0737a00b3a9630d177ce535c4336c0e11ad16268690855b4bb674d95cb",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 9,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4210854715202004e-14,
+          "max_position_error_m": 5.9206591446117085e-06,
+          "max_orientation_error_rad": 0.0005534021497644228,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "cf03c2b1a1d7dd254459b3c910b33eaf906f4742ea6060a2f6b500d77cf19f74",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 10,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4432899320127035e-14,
+          "max_position_error_m": 9.594173085686854e-06,
+          "max_orientation_error_rad": 0.001135446291542182,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "d545f4fe82eb4d6b7620f0823868ee5c3d8eb1e8d9352d6f75c4f16b10d74c4b",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 11,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.454392162258955e-14,
+          "max_position_error_m": 9.775883404053116e-06,
+          "max_orientation_error_rad": 0.0011317964100326155,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "b016ca0c77b362a2a4c802bb2bcc49f15bf5e8f34bc5af2b62539d2a66c3a5e6",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 12,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.432187701766452e-14,
+          "max_position_error_m": 5.837254255578809e-06,
+          "max_orientation_error_rad": 0.0005647082081725058,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "0d0171fdf6f1391f343710aa5f31341d8e2fc02375f8c84604950490ce628125",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 13,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.432187701766452e-14,
+          "max_position_error_m": 5.983011368494466e-06,
+          "max_orientation_error_rad": 0.000572040227420736,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "175151ad6cb164db2ce57025512104ce61fec09185e3134257fa6f3e691ecf5f",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 14,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.454392162258955e-14,
+          "max_position_error_m": 1.9008267972759737e-05,
+          "max_orientation_error_rad": 0.002275352069034543,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "02e22fdec4942bfcb3914b51fbe43543d778b359c050896567a392c14ae3519d",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 15,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4432899320127035e-14,
+          "max_position_error_m": 1.973516111116431e-05,
+          "max_orientation_error_rad": 0.0022607745329265524,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "d07f40d74fc0e8816f3a22512e4a2aa44cae59b6e6f264f21ee41145f7fb8adc",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 16,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.454392162258955e-14,
+          "max_position_error_m": 1.152991025518038e-05,
+          "max_orientation_error_rad": 0.001122345828296106,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "44b2dbca8fa276386e003333d23b8c8a03c6ca040d3d473076066c409fbe2c78",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 17,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4210854715202004e-14,
+          "max_position_error_m": 1.211290650829044e-05,
+          "max_orientation_error_rad": 0.0011516775247385972,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "48d89fa9508edf69fb6ecae708465a7fc100c6aa98c1c484c6f250d93836667a",
+          "q0_bytes_exact": true
+        }
+      ],
+      "nominal_reconstruction": {
+        "fk_matrix_max_abs_error": 1.4432899320127035e-14,
+        "max_position_error_m": 0.00014377309604420827,
+        "max_orientation_error_rad": 0.012311306380444184,
+        "joint_limit_violation_rad": 0.0,
+        "iterations": 5,
+        "request_sha256_reconstructed": "6a267038d6314d3d7d87f655223921a8b198333929427dca16bbac2e31036669",
+        "q0_bytes_exact": true
+      }
+    },
+    {
+      "source": 66991,
+      "nominal_native_index": 17,
+      "exact_nominal_replay_all_array_bytes": true,
+      "exact_reverse_order_all_18_slots_all_array_bytes": true,
+      "command_bridge_bytes_reconstructed": true,
+      "pre_action_lock_time_before_all_recorded_continuations": true,
+      "source_snapshot_and_parent_inputs_hashes_verified": true,
+      "rows": [
+        {
+          "source": 66991,
+          "slot": 0,
+          "name": "nominal",
+          "family": "nominal",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0106459234841571e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66991,
+          "slot": 1,
+          "name": "neutral_replan",
+          "family": "neutral",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0106459234841571e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66991,
+          "slot": 2,
+          "name": "endpoint_minus_x_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.002498892086868128,
+            "achieved_rms_m": 0.001213312885042916,
+            "error_rms_m": 0.0014671213540573824,
+            "relative_error_rms": 0.5871087278107042,
+            "gain": 0.44552637622227187,
+            "orthogonal_error_rms_m": 0.00048232927871059473,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.0037069333890284843,
+            "achieved_peak_m": 0.0015448597334842798,
+            "requested_endpoint_m": [
+              -0.0037069333479669564,
+              -2.0863890318190137e-07,
+              5.107783301039337e-07
+            ],
+            "achieved_endpoint_m": [
+              -0.0014121918884565932,
+              -0.0006228271161383969,
+              6.627254123126036e-05
+            ],
+            "endpoint_error_m": 0.002378616560871112,
+            "endpoint_residual_m": 0.0015448597334842798,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.001918078825614254,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 3,
+          "name": "endpoint_plus_x_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024988872981343935,
+            "achieved_rms_m": 0.0011794796957502619,
+            "error_rms_m": 0.0015122420256132502,
+            "relative_error_rms": 0.605166158050526,
+            "gain": 0.42827988441490117,
+            "orthogonal_error_rms_m": 0.0004957768990322821,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.0037069460178409917,
+            "achieved_peak_m": 0.0015055253137888852,
+            "requested_endpoint_m": [
+              0.003706945975574638,
+              2.1315232465179967e-07,
+              -5.176140137896912e-07
+            ],
+            "achieved_endpoint_m": [
+              0.0013570294198853583,
+              0.000648807192979689,
+              -6.424056633114184e-05
+            ],
+            "endpoint_error_m": 0.0024386149066484104,
+            "endpoint_residual_m": 0.0015055253137888852,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0019320758104346945,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 4,
+          "name": "endpoint_minus_y_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024994642146777364,
+            "achieved_rms_m": 0.0016572760540391432,
+            "error_rms_m": 0.0009224923177657609,
+            "relative_error_rms": 0.36907602531316924,
+            "gain": 0.6517107679903932,
+            "orthogonal_error_rms_m": 0.0003052184916788941,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.0037072156180460673,
+            "achieved_peak_m": 0.002312541789466223,
+            "requested_endpoint_m": [
+              -6.98603384030605e-08,
+              -0.003707215612863912,
+              1.8314547625686295e-07
+            ],
+            "achieved_endpoint_m": [
+              -0.00041013884874208095,
+              -0.002275256361282063,
+              5.333050933253869e-05
+            ],
+            "endpoint_error_m": 0.0014904658720434148,
+            "endpoint_residual_m": 0.002312541789466223,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.001195230777014906,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66991,
+          "slot": 5,
+          "name": "endpoint_plus_y_2.5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024994622448922255,
+            "achieved_rms_m": 0.0016880029239999235,
+            "error_rms_m": 0.0008817137169022127,
+            "relative_error_rms": 0.35276136645153905,
+            "gain": 0.665826114828313,
+            "orthogonal_error_rms_m": 0.0002824325550530503,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.003707218265729268,
+            "achieved_peak_m": 0.0023786671972041234,
+            "requested_endpoint_m": [
+              6.975239214002116e-08,
+              0.0037072182600698667,
+              -1.9260289818578968e-07
+            ],
+            "achieved_endpoint_m": [
+              0.00039261457746875283,
+              0.0023455388040071745,
+              -4.857105630462488e-05
+            ],
+            "endpoint_error_m": 0.0014179572826822453,
+            "endpoint_residual_m": 0.0023786671972041234,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.001233342498148147,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66991,
+          "slot": 6,
+          "name": "endpoint_minus_x_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004997788981791135,
+            "achieved_rms_m": 0.0023205863869155768,
+            "error_rms_m": 0.003005423839790122,
+            "relative_error_rms": 0.6013506874219852,
+            "gain": 0.4269864149781635,
+            "orthogonal_error_rms_m": 0.0009117106966267365,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.007413854955870957,
+            "achieved_peak_m": 0.0029412533488959855,
+            "requested_endpoint_m": [
+              -0.007413854875014947,
+              -4.125775095453754e-07,
+              1.0142431961790432e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.0027013083971538787,
+              -0.0011545413110229108,
+              0.00014470164822588671
+            ],
+            "endpoint_error_m": 0.004853942058768944,
+            "endpoint_residual_m": 0.0029412533488959855,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.003950549654567045,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 7,
+          "name": "endpoint_plus_x_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004997769802713227,
+            "achieved_rms_m": 0.002359520577554398,
+            "error_rms_m": 0.003025845840785711,
+            "relative_error_rms": 0.6054392179373722,
+            "gain": 0.42816782039232154,
+            "orthogonal_error_rms_m": 0.0009940990657789246,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.007413905426779853,
+            "achieved_peak_m": 0.0030115168528606355,
+            "requested_endpoint_m": [
+              0.007413905341106142,
+              4.306165004852591e-07,
+              -1.0415963736798428e-06
+            ],
+            "achieved_endpoint_m": [
+              0.0027126069171907186,
+              0.001301918421464071,
+              -0.0001265143933518731
+            ],
+            "endpoint_error_m": 0.004879735730545263,
+            "endpoint_residual_m": 0.0030115168528606355,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0038523787848151374,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 8,
+          "name": "endpoint_minus_y_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004998930243837855,
+            "achieved_rms_m": 0.003310653689158258,
+            "error_rms_m": 0.0018463997962054762,
+            "relative_error_rms": 0.3693589840509417,
+            "gain": 0.6510893574345162,
+            "orthogonal_error_rms_m": 0.0006058287400674631,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.007414428631483673,
+            "achieved_peak_m": 0.004633374729344293,
+            "requested_endpoint_m": [
+              -1.4000763798316385e-07,
+              -0.007414428621580371,
+              3.567247072178148e-07
+            ],
+            "achieved_endpoint_m": [
+              -0.0008210950102913728,
+              -0.004558756374981238,
+              0.00010818817018898308
+            ],
+            "endpoint_error_m": 0.00297329089007666,
+            "endpoint_residual_m": 0.004633374729344293,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0023990234486959837,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66991,
+          "slot": 9,
+          "name": "endpoint_plus_y_5mm_rms",
+          "family": "endpoint",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "endpoint_tracking": true,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004998922363010986,
+            "achieved_rms_m": 0.003375245988857093,
+            "error_rms_m": 0.0017751719499388163,
+            "relative_error_rms": 0.35511092612160156,
+            "gain": 0.6648920705271082,
+            "orthogonal_error_rms_m": 0.0005873775353668829,
+            "sign_agreements": 11,
+            "sign_denominator": 18,
+            "sign_agreement": 0.6111111111111112,
+            "requested_peak_m": 0.007414439227619121,
+            "achieved_peak_m": 0.00475373489357766,
+            "requested_endpoint_m": [
+              1.3957000416509047e-07,
+              0.007414439215807422,
+              -3.9455602332538753e-07
+            ],
+            "achieved_endpoint_m": [
+              0.0008196904397781424,
+              0.0046815731947172645,
+              -9.473881917620997e-05
+            ],
+            "endpoint_error_m": 0.0028546665580004775,
+            "endpoint_residual_m": 0.00475373489357766,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0024472867499989574,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": true
+        },
+        {
+          "source": 66991,
+          "slot": 10,
+          "name": "bend_minus_x_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.002497410695422182,
+            "achieved_rms_m": 0.002425004529577634,
+            "error_rms_m": 0.001319115616545403,
+            "relative_error_rms": 0.5281933079582689,
+            "gain": 0.8319337025853298,
+            "orthogonal_error_rms_m": 0.0012505567798024515,
+            "sign_agreements": 10,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5555555555555556,
+            "requested_peak_m": 0.003914476094885652,
+            "achieved_peak_m": 0.002877945989790401,
+            "requested_endpoint_m": [
+              4.87822528372206e-07,
+              4.455545657700011e-07,
+              -2.0200692794902775e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.00240145621965715,
+              0.0008062092177516522,
+              -5.179163473423287e-05
+            ],
+            "endpoint_error_m": 0.00253398253179241,
+            "endpoint_residual_m": 0.0025337023604097984,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.003355895796931672,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 11,
+          "name": "bend_plus_x_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024973820470426704,
+            "achieved_rms_m": 0.002439952288247257,
+            "error_rms_m": 0.0013076863900302596,
+            "relative_error_rms": 0.5236228840432264,
+            "gain": 0.840177960823842,
+            "orthogonal_error_rms_m": 0.0012452845443031624,
+            "sign_agreements": 9,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5,
+            "requested_peak_m": 0.003914354687261568,
+            "achieved_peak_m": 0.0028902074263552815,
+            "requested_endpoint_m": [
+              -5.114129849048688e-07,
+              -4.686266849573961e-07,
+              2.089839598290455e-06
+            ],
+            "achieved_endpoint_m": [
+              0.002423452521179703,
+              -0.0007023047673033744,
+              6.803177962277918e-05
+            ],
+            "endpoint_error_m": 0.002524385759321089,
+            "endpoint_residual_m": 0.002524080512112866,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0031277847347117135,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 12,
+          "name": "bend_minus_y_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024985954474750368,
+            "achieved_rms_m": 0.0021513457134737283,
+            "error_rms_m": 0.0007946728574386886,
+            "relative_error_rms": 0.31804782892794736,
+            "gain": 0.8201022535873925,
+            "orthogonal_error_rms_m": 0.0006553336331923697,
+            "sign_agreements": 9,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5,
+            "requested_peak_m": 0.0039173316292303705,
+            "achieved_peak_m": 0.0030038746555234594,
+            "requested_endpoint_m": [
+              4.6453637325694075e-07,
+              6.656040715813383e-07,
+              -9.977322137089129e-07
+            ],
+            "achieved_endpoint_m": [
+              0.0004283452307601854,
+              -0.0012977991788687693,
+              -7.830477179660011e-05
+            ],
+            "endpoint_error_m": 0.0013693316105072733,
+            "endpoint_residual_m": 0.0013689024737626732,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.002501335397891016,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 13,
+          "name": "bend_plus_y_2.5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0024985857884709827,
+            "achieved_rms_m": 0.002185415706605866,
+            "error_rms_m": 0.0008268853182790668,
+            "relative_error_rms": 0.33094133573259527,
+            "gain": 0.8277549054190118,
+            "orthogonal_error_rms_m": 0.0007060607114312163,
+            "sign_agreements": 9,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5,
+            "requested_peak_m": 0.00391729332637375,
+            "achieved_peak_m": 0.0030087992224229858,
+            "requested_endpoint_m": [
+              -4.991579307667138e-07,
+              -6.718044428533076e-07,
+              1.049488467935733e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.0004014920484047835,
+              0.0014186400514462905,
+              8.79112349182476e-05
+            ],
+            "endpoint_error_m": 0.0014774256006562872,
+            "endpoint_residual_m": 0.0014769779435471113,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.002491767817832719,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 14,
+          "name": "bend_minus_x_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004994848850530482,
+            "achieved_rms_m": 0.004925714928649986,
+            "error_rms_m": 0.002659533402913953,
+            "relative_error_rms": 0.5324552318798387,
+            "gain": 0.8445004564358715,
+            "orthogonal_error_rms_m": 0.002543591974335312,
+            "sign_agreements": 10,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5555555555555556,
+            "requested_peak_m": 0.007829068337168146,
+            "achieved_peak_m": 0.005848701789614377,
+            "requested_endpoint_m": [
+              9.524713108222116e-07,
+              8.675631416044105e-07,
+              -3.970124887231474e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.004915859906490794,
+              0.001537448840885386,
+              -0.00010422976246049487
+            ],
+            "endpoint_error_m": 0.00515229831983186,
+            "endpoint_residual_m": 0.00515172703100291,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.006717129565001964,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 15,
+          "name": "bend_plus_x_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004994734205138316,
+            "achieved_rms_m": 0.004850999055815159,
+            "error_rms_m": 0.0026000592132201764,
+            "relative_error_rms": 0.5205600751578281,
+            "gain": 0.8361453346622655,
+            "orthogonal_error_rms_m": 0.002467896303142924,
+            "sign_agreements": 9,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5,
+            "requested_peak_m": 0.007828582586780446,
+            "achieved_peak_m": 0.005755634679292915,
+            "requested_endpoint_m": [
+              -1.0468214291514677e-06,
+              -9.598664092724807e-07,
+              4.2492191596188444e-06
+            ],
+            "achieved_endpoint_m": [
+              0.004803708963959152,
+              -0.0013904229378202126,
+              0.00014152698633229654
+            ],
+            "endpoint_error_m": 0.005003511863621093,
+            "endpoint_residual_m": 0.00500289172822063,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0062642710595427606,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 16,
+          "name": "bend_minus_y_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004997199693160943,
+            "achieved_rms_m": 0.004299170239094414,
+            "error_rms_m": 0.001595769844009715,
+            "relative_error_rms": 0.31933281477497294,
+            "gain": 0.819084981248396,
+            "orthogonal_error_rms_m": 0.001314968283040908,
+            "sign_agreements": 9,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5,
+            "requested_peak_m": 0.007834698301455443,
+            "achieved_peak_m": 0.005992944782946836,
+            "requested_endpoint_m": [
+              8.943286183282773e-07,
+              1.3247979175901037e-06,
+              -1.9439120037267887e-06
+            ],
+            "achieved_endpoint_m": [
+              0.0008780340202934056,
+              -0.002593912545910265,
+              -0.00014832725638236344
+            ],
+            "endpoint_error_m": 0.002743366361429327,
+            "endpoint_residual_m": 0.00274250378515859,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.005006117843950343,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        },
+        {
+          "source": 66991,
+          "slot": 17,
+          "name": "bend_plus_y_5mm_rms",
+          "family": "bend",
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": true,
+            "projection_gain": true,
+            "off_axis": true,
+            "bend_returns": false,
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.004997161040854858,
+            "achieved_rms_m": 0.004374328395316229,
+            "error_rms_m": 0.0016680309080841333,
+            "relative_error_rms": 0.33379570809244635,
+            "gain": 0.8274201434029029,
+            "orthogonal_error_rms_m": 0.0014277875359480973,
+            "sign_agreements": 9,
+            "sign_denominator": 18,
+            "sign_agreement": 0.5,
+            "requested_peak_m": 0.007834545010803473,
+            "achieved_peak_m": 0.006024880931613005,
+            "requested_endpoint_m": [
+              -1.0328091955558172e-06,
+              -1.349605309730606e-06,
+              2.150935168421242e-06
+            ],
+            "achieved_endpoint_m": [
+              -0.0007541994425170895,
+              0.00287703007666007,
+              0.00017345865681295258
+            ],
+            "endpoint_error_m": 0.002980214070603067,
+            "endpoint_residual_m": 0.0029792963542962774,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.004962050393711223,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "passed": false
+        }
+      ],
+      "planner": [
+        {
+          "slot": 1,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4876988529977098e-14,
+          "max_position_error_m": 0.0,
+          "max_orientation_error_rad": 0.0,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 0,
+          "request_sha256_reconstructed": "0010c9826b0f5d3077d77ecdc12e97a2738c9a9274f235540a263d44fb416ca6",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 2,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4654943925052066e-14,
+          "max_position_error_m": 3.37128440781979e-06,
+          "max_orientation_error_rad": 0.0004546051160970929,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "2e5a0851591a1d628d235699e869bf1afaf64b628af7e57ab9f35402602cdb69",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 3,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4988010832439613e-14,
+          "max_position_error_m": 3.425014621058281e-06,
+          "max_orientation_error_rad": 0.00045370480261834725,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "054dfab4e883976a34e41572ad4283e036442e183d8efc5c7a38ba93d97c419a",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 4,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4876988529977098e-14,
+          "max_position_error_m": 1.8553936603911708e-06,
+          "max_orientation_error_rad": 0.00024981742899116393,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "26c9de075f1f3affd29e5caad3014a5355b9c95f70bb9df127a64fd05e94b4ac",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 5,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.454392162258955e-14,
+          "max_position_error_m": 1.8826231155503034e-06,
+          "max_orientation_error_rad": 0.00024952623136727036,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "d9faac5757720dc5cae0d1186e49d2bb2d9c0bcebbf29a0ee946afe510f348e3",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 6,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4765966227514582e-14,
+          "max_position_error_m": 6.690018023660022e-06,
+          "max_orientation_error_rad": 0.0009100140299329761,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "b789c113b457f547003a11e11aead6dcf7ef906a295b9901132375af31375600",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 7,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4654943925052066e-14,
+          "max_position_error_m": 6.90498052217767e-06,
+          "max_orientation_error_rad": 0.0009064222553893347,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "2a002a0b72e7db2eb904bba91b20267477cef6b993b9476b41a75d508d38645d",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 8,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.454392162258955e-14,
+          "max_position_error_m": 3.684757859851671e-06,
+          "max_orientation_error_rad": 0.0004999774296799799,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "339d7c6685cda5b45e45eeaec27b1cf90faf0c38ee43c4204d0542e94f490acc",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 9,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4765966227514582e-14,
+          "max_position_error_m": 3.7936759979614322e-06,
+          "max_orientation_error_rad": 0.0004988126558390537,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "1416978a70a9d9648f17552f220e7e2fed82c885716929e37d2b206e3f688165",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 10,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4988010832439613e-14,
+          "max_position_error_m": 7.911176263837413e-06,
+          "max_orientation_error_rad": 0.001008836791553933,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "7a03faca024c6c0b5b410044b17f0860102d8fbdc710dcb5ff3d708cdc8defd7",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 11,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4988010832439613e-14,
+          "max_position_error_m": 8.095427491697972e-06,
+          "max_orientation_error_rad": 0.0010062947060762517,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "0ebe6f64028cb6a3bdf82de74435d0f43df1b7f7bc1aafdb84055832b626281e",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 12,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4876988529977098e-14,
+          "max_position_error_m": 4.93013526633579e-06,
+          "max_orientation_error_rad": 0.0006064683737887346,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "b89f7e40baf2eeaddc515f1509ce61496b38d7f99ee4db9fc0f50490d516d016",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 13,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4654943925052066e-14,
+          "max_position_error_m": 5.039202215966952e-06,
+          "max_orientation_error_rad": 0.0006067122665699777,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "f09f1a8c04287e9e3218942b774068cee5302d467a5918f256adcc8fb35615bf",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 14,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4654943925052066e-14,
+          "max_position_error_m": 1.5639404323567178e-05,
+          "max_orientation_error_rad": 0.0020201760116668028,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "35f455abfef2b28aa5a1a6e80b67fa9b60a7c1f674beed3e19f31e35b1c0d74b",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 15,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.5210055437364645e-14,
+          "max_position_error_m": 1.637637629031519e-05,
+          "max_orientation_error_rad": 0.0020100449846182254,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "b4e0a729e2880ca3726d8af8857a00fc27a3634c85e564ddd0167d59a45815d0",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 16,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.4876988529977098e-14,
+          "max_position_error_m": 9.75342105985653e-06,
+          "max_orientation_error_rad": 0.0012128950274945473,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "599e6b0532d07edc503d760e03ea8cae022f459783f1c87c697599b90f7fdbd8",
+          "q0_bytes_exact": true
+        },
+        {
+          "slot": 17,
+          "checks": {
+            "planner_iteration_budget": true,
+            "planner_joint_limits": true,
+            "planner_position": true,
+            "planner_orientation": true,
+            "planner_start_exact": true
+          },
+          "fk_matrix_max_abs_error": 1.509903313490213e-14,
+          "max_position_error_m": 1.0189634049876195e-05,
+          "max_orientation_error_rad": 0.0012138717003118953,
+          "joint_limit_violation_rad": 0.0,
+          "iterations": 3,
+          "request_sha256_reconstructed": "8a5c0d6fe7f99c56a32550f53652e685393939b0c8190c9b39de5c5da98497d4",
+          "q0_bytes_exact": true
+        }
+      ],
+      "nominal_reconstruction": {
+        "fk_matrix_max_abs_error": 1.4876988529977098e-14,
+        "max_position_error_m": 8.003278298323568e-05,
+        "max_orientation_error_rad": 0.006488561111212046,
+        "joint_limit_violation_rad": 0.0,
+        "iterations": 5,
+        "request_sha256_reconstructed": "2df615936e96b8ee4ace3bf299c7dc0bdb155c08314084ec5d3438b626e5682f",
+        "q0_bytes_exact": true
+      }
+    }
+  ],
+  "family_summary": {
+    "endpoint": {
+      "passed_source_slots": 12,
+      "source_slots": 16,
+      "projection_gain_min_max": [
+        0.4269864149781635,
+        0.8530593024159221
+      ],
+      "relative_error_rms_min_max": [
+        0.14990002685297024,
+        0.6054392179373722
+      ],
+      "failed_gate_counts": {
+        "command_bounds": 0,
+        "rotation_gripper_bytes": 0,
+        "six_commands_executed": 0,
+        "joint_limits": 0,
+        "orientation_preserved": 0,
+        "tracking_rms": 4,
+        "projection_gain": 4,
+        "off_axis": 0,
+        "endpoint_tracking": 4,
+        "planner_iteration_budget": 0,
+        "planner_joint_limits": 0,
+        "planner_position": 0,
+        "planner_orientation": 0,
+        "planner_start_exact": 0
+      }
+    },
+    "bend": {
+      "passed_source_slots": 8,
+      "source_slots": 16,
+      "projection_gain_min_max": [
+        0.7739521933635952,
+        0.8445004564358715
+      ],
+      "relative_error_rms_min_max": [
+        0.19546566079452382,
+        0.5324552318798387
+      ],
+      "failed_gate_counts": {
+        "command_bounds": 0,
+        "rotation_gripper_bytes": 0,
+        "six_commands_executed": 0,
+        "joint_limits": 0,
+        "orientation_preserved": 0,
+        "tracking_rms": 2,
+        "projection_gain": 0,
+        "off_axis": 0,
+        "bend_returns": 8,
+        "planner_iteration_budget": 0,
+        "planner_joint_limits": 0,
+        "planner_position": 0,
+        "planner_orientation": 0,
+        "planner_start_exact": 0
+      }
+    }
+  },
+  "raw_records_and_prior_failed_attempts_unchanged": true,
+  "input_file_inventory": {
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/choice-lock.json": {
+      "sha256": "eecd7e823986b2df19a9d1754502df51f2e09dddd890c2ec822b1e61b308de96",
+      "bytes": 54703
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/controller.json": {
+      "sha256": "85e0b5ea4bd51716ed52a5fe417b1de26154e22126e6b4952bb4814fbc4839b7",
+      "bytes": 1235
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-00.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-01.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-02.npz": {
+      "sha256": "63afb7a05786b4ad08a5548218380eabca81e8cc97b0c6483ad3468046131155",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-03.npz": {
+      "sha256": "bf3430938916c4fc70f71ff25fc0e886bda6bce3d2fa0c94155ab2d578d7b67a",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-04.npz": {
+      "sha256": "af09cab06a42b56ec8bb69869a6cfdff9dcd5fae1990fd947f7355e938a4d542",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-05.npz": {
+      "sha256": "ca1b1e3212ed76dff00a0d07ebed5cee9b1357c6b2de61ec8a29ab2f2d958bd5",
+      "bytes": 6434
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-06.npz": {
+      "sha256": "8a214ca7f93502fb0d684697d82f941fc549671b37e6dfbc42b27056c0e97175",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-07.npz": {
+      "sha256": "2d1189d888e79b6c3bde5a18399079a6890e735c91b0fcc5d5cc9517d733406b",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-08.npz": {
+      "sha256": "03646c50742bedec720bbc4294491d28d76e27879523e3ead675afd423d89038",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-09.npz": {
+      "sha256": "3f1e4a437be550b926bb2007f63d887aa98bd7c3fa955639b1314876bff8aa07",
+      "bytes": 6432
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-10.npz": {
+      "sha256": "5c8533e1b19d5fc32690b667b57d9250deb528f874db820e12fea4167a3d9e7e",
+      "bytes": 6432
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-11.npz": {
+      "sha256": "e31539af359057117e7fb56c55e0605abd7f7e349c93290d30bbcf8532d9b804",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-12.npz": {
+      "sha256": "cc1efb2ffa49bb17bfd54a64770378d890352ba271ecc8bfefa8f09950f94ddb",
+      "bytes": 6434
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-13.npz": {
+      "sha256": "1c8db06d4543d15a39f8f2d32dc7354ff440cd0857f9360b7730ffec7a01960c",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-14.npz": {
+      "sha256": "9a73f99c5c95da50d221c841ad548a0b0f56ea4380436110561c181c2b7cfdc7",
+      "bytes": 6429
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-15.npz": {
+      "sha256": "c614a6b850e25d7562bf8eceeb236071d0278eebf7ae1ef73177443d276f9739",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-16.npz": {
+      "sha256": "19017bdcb8814e4be425915019c077c38f2a141147c77ddb6c1f88f3878d83b9",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/forward-17.npz": {
+      "sha256": "a4ca6b54cc3437893d9ea1b7330f767f45f6015fcc5e4c1fb8569498a88d1282",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/locked-bank.npz": {
+      "sha256": "df1092d33c431d69075fb0d1c1cd94fa044d4238345d2a9d209850d38562eda4",
+      "bytes": 4282
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/nominal-repeat.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/planner.json": {
+      "sha256": "c97711981da2ef38c3cbd2c5d5f8fcd2f05b0cf87307f0c5e50451a84aa2843c",
+      "bytes": 228589
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-00.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-01.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-02.npz": {
+      "sha256": "63afb7a05786b4ad08a5548218380eabca81e8cc97b0c6483ad3468046131155",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-03.npz": {
+      "sha256": "bf3430938916c4fc70f71ff25fc0e886bda6bce3d2fa0c94155ab2d578d7b67a",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-04.npz": {
+      "sha256": "af09cab06a42b56ec8bb69869a6cfdff9dcd5fae1990fd947f7355e938a4d542",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-05.npz": {
+      "sha256": "ca1b1e3212ed76dff00a0d07ebed5cee9b1357c6b2de61ec8a29ab2f2d958bd5",
+      "bytes": 6434
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-06.npz": {
+      "sha256": "8a214ca7f93502fb0d684697d82f941fc549671b37e6dfbc42b27056c0e97175",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-07.npz": {
+      "sha256": "2d1189d888e79b6c3bde5a18399079a6890e735c91b0fcc5d5cc9517d733406b",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-08.npz": {
+      "sha256": "03646c50742bedec720bbc4294491d28d76e27879523e3ead675afd423d89038",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-09.npz": {
+      "sha256": "3f1e4a437be550b926bb2007f63d887aa98bd7c3fa955639b1314876bff8aa07",
+      "bytes": 6432
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-10.npz": {
+      "sha256": "5c8533e1b19d5fc32690b667b57d9250deb528f874db820e12fea4167a3d9e7e",
+      "bytes": 6432
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-11.npz": {
+      "sha256": "e31539af359057117e7fb56c55e0605abd7f7e349c93290d30bbcf8532d9b804",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-12.npz": {
+      "sha256": "cc1efb2ffa49bb17bfd54a64770378d890352ba271ecc8bfefa8f09950f94ddb",
+      "bytes": 6434
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-13.npz": {
+      "sha256": "1c8db06d4543d15a39f8f2d32dc7354ff440cd0857f9360b7730ffec7a01960c",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-14.npz": {
+      "sha256": "9a73f99c5c95da50d221c841ad548a0b0f56ea4380436110561c181c2b7cfdc7",
+      "bytes": 6429
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-15.npz": {
+      "sha256": "c614a6b850e25d7562bf8eceeb236071d0278eebf7ae1ef73177443d276f9739",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-16.npz": {
+      "sha256": "19017bdcb8814e4be425915019c077c38f2a141147c77ddb6c1f88f3878d83b9",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/reverse-17.npz": {
+      "sha256": "a4ca6b54cc3437893d9ea1b7330f767f45f6015fcc5e4c1fb8569498a88d1282",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66990/verification.json": {
+      "sha256": "b29c8612c0b27c5b13dfa9fbd0e433ca6009653140ab246ca002e5ca3c98055c",
+      "bytes": 118879
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/choice-lock.json": {
+      "sha256": "54e2cd5691071a421741b0c5816108b5d3f040dd05ac4f7a86800a2f19bfffab",
+      "bytes": 54718
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/controller.json": {
+      "sha256": "85e0b5ea4bd51716ed52a5fe417b1de26154e22126e6b4952bb4814fbc4839b7",
+      "bytes": 1235
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-00.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-01.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-02.npz": {
+      "sha256": "c611e508f30d2ddae8a2c211f71bebca0db1a95b257ed7c99b6de0c7d2be3e30",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-03.npz": {
+      "sha256": "671beb797e0666f72128ea31a3374a224ea0408e96875743deda62a83fdbede7",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-04.npz": {
+      "sha256": "d697f363b06222a3372d2778f13008e8a558b6703bc3324219f3dbc69b038b60",
+      "bytes": 6220
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-05.npz": {
+      "sha256": "f041a2915c1473322ba4d87e22747786545c21d382583a7b02c0ad939619df43",
+      "bytes": 6220
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-06.npz": {
+      "sha256": "7145147252a910dd4cfe46cab5bcf6ba735879474768413e27056d9744409f46",
+      "bytes": 6221
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-07.npz": {
+      "sha256": "894cbd304c8b0df21c92afdc13fc0f0d5bcd0bc6247ac17ffe1681e5e3cbf8e4",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-08.npz": {
+      "sha256": "e6781a891770a9f5af0098ad3c15380f8c49d88bff7200942e2c6045d3a82be1",
+      "bytes": 6223
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-09.npz": {
+      "sha256": "efb8763a03161d95d5247b8b625a04c27fcf2392697ed997402abb27529b9542",
+      "bytes": 6223
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-10.npz": {
+      "sha256": "64ed8a5735d4507ec567b4e3509b1fd136b295ef735ebd643b4b85f2922eaabd",
+      "bytes": 6220
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-11.npz": {
+      "sha256": "7497f73c46a4dc38cb6872fbe5681cf9ebde46baffbf6392f6d7bec66aeb1ed7",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-12.npz": {
+      "sha256": "103f23586bc11f1adbfefeeb8fde2f1d0ca2b4524ef3b21ef625d524d3d7ad52",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-13.npz": {
+      "sha256": "28a4912fc2f71310db9cb448f46eed1304f1e524a223f274f4d55124dc234f87",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-14.npz": {
+      "sha256": "1d45a10b7e9c63061b66e1df2415f7909dd5ca8f014cf5cc7aa1143783f3987c",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-15.npz": {
+      "sha256": "4c2d3d32024fbaa3f1bc8b84a5f82208205acc5cab39a72988010a4ef5431007",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-16.npz": {
+      "sha256": "5eab5a360ecf5c043e8e49852345ddb0a7e4fb440e1037329fb2f5459a26f784",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/forward-17.npz": {
+      "sha256": "e8050b73eec5519f07e6273660f7d7c1e117d051a1536cf2bb40291c5a049a80",
+      "bytes": 6219
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/locked-bank.npz": {
+      "sha256": "6ae9ff72de3daf4a80d48811d26447ac623251a9e8dfa460276f4b222229c8de",
+      "bytes": 4246
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/nominal-repeat.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/planner.json": {
+      "sha256": "1c962c6ff93de965e7ef9536abee4f3c0af68b3f8e4728b119a24d5d54100a50",
+      "bytes": 227994
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-00.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-01.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-02.npz": {
+      "sha256": "c611e508f30d2ddae8a2c211f71bebca0db1a95b257ed7c99b6de0c7d2be3e30",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-03.npz": {
+      "sha256": "671beb797e0666f72128ea31a3374a224ea0408e96875743deda62a83fdbede7",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-04.npz": {
+      "sha256": "d697f363b06222a3372d2778f13008e8a558b6703bc3324219f3dbc69b038b60",
+      "bytes": 6220
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-05.npz": {
+      "sha256": "f041a2915c1473322ba4d87e22747786545c21d382583a7b02c0ad939619df43",
+      "bytes": 6220
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-06.npz": {
+      "sha256": "7145147252a910dd4cfe46cab5bcf6ba735879474768413e27056d9744409f46",
+      "bytes": 6221
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-07.npz": {
+      "sha256": "894cbd304c8b0df21c92afdc13fc0f0d5bcd0bc6247ac17ffe1681e5e3cbf8e4",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-08.npz": {
+      "sha256": "e6781a891770a9f5af0098ad3c15380f8c49d88bff7200942e2c6045d3a82be1",
+      "bytes": 6223
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-09.npz": {
+      "sha256": "efb8763a03161d95d5247b8b625a04c27fcf2392697ed997402abb27529b9542",
+      "bytes": 6223
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-10.npz": {
+      "sha256": "64ed8a5735d4507ec567b4e3509b1fd136b295ef735ebd643b4b85f2922eaabd",
+      "bytes": 6220
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-11.npz": {
+      "sha256": "7497f73c46a4dc38cb6872fbe5681cf9ebde46baffbf6392f6d7bec66aeb1ed7",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-12.npz": {
+      "sha256": "103f23586bc11f1adbfefeeb8fde2f1d0ca2b4524ef3b21ef625d524d3d7ad52",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-13.npz": {
+      "sha256": "28a4912fc2f71310db9cb448f46eed1304f1e524a223f274f4d55124dc234f87",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-14.npz": {
+      "sha256": "1d45a10b7e9c63061b66e1df2415f7909dd5ca8f014cf5cc7aa1143783f3987c",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-15.npz": {
+      "sha256": "4c2d3d32024fbaa3f1bc8b84a5f82208205acc5cab39a72988010a4ef5431007",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-16.npz": {
+      "sha256": "5eab5a360ecf5c043e8e49852345ddb0a7e4fb440e1037329fb2f5459a26f784",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/reverse-17.npz": {
+      "sha256": "e8050b73eec5519f07e6273660f7d7c1e117d051a1536cf2bb40291c5a049a80",
+      "bytes": 6219
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/66991/verification.json": {
+      "sha256": "6fe24d2112174a5fef8868c3808ce30f67c7fc600041305210b8a8b3ea0a3ccd",
+      "bytes": 118778
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/lock.json": {
+      "sha256": "a4150c6b8bc36ab38e38725a9d29890c299d94c9e07f54a5a45eb57265a4516c",
+      "bytes": 7001
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/planner-lock.json": {
+      "sha256": "41261bc759658250dd326f10f8354dbf76c9b0761f715df9ce5f697a87805c39",
+      "bytes": 1026
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/CMakeLists.txt": {
+      "sha256": "401d4e5eb0d816f690c6809fea76fea7bb85db8a0393b6bf4d1d28466bf3b367",
+      "bytes": 1442
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/__pycache__/gtdynamics_refinement_backend.cpython-310.pyc": {
+      "sha256": "f57d39d3dafcd342452502b7f6867edb7e18c7761918cad34950aba041cfcd8a",
+      "bytes": 15888
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/check_policy_refinement_controller.py": {
+      "sha256": "1aa9dcb3467402fd4eff9894cc6a015eb4be7e4486fb420d52c6bcff1012caee",
+      "bytes": 14799
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/gtdynamics_refinement": {
+      "sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "bytes": 687488
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/gtdynamics_refinement_backend.py": {
+      "sha256": "921ddb67201b287e5180b2c3b7e1aab4879fa9d22bf73f51e6943c2ee8942a88",
+      "bytes": 16392
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/main.cpp": {
+      "sha256": "d221c97d95e9227a3952373586ee9eef5ca0669b4eaf9560ef2117eee232de52",
+      "bytes": 7674
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/mulligan_runtime.py": {
+      "sha256": "fbe15361bc40e734297d5ed85fd63e823609fd170b365adf5d6e22085cfb825e",
+      "bytes": 11895
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/panda-model.json": {
+      "sha256": "ff6214418be41de1148f6b240c2fde05e1ec325f5a67ea43ab31bb7576c13ffa",
+      "bytes": 29855
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/policy_refinement.py": {
+      "sha256": "7606b948f1d8ed26cc7dcbf4b4dcf3e7f90202b8d53de1bc7b70eb9ce771b845",
+      "bytes": 16466
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/policy_refinement_engineering_gtdynamics_2026-12-01.json": {
+      "sha256": "92a44c32f9bd24bc4b1b8ea8e9be967aa07a971eae52d590e86b40488e01ea57",
+      "bytes": 2753
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/protocol.json": {
+      "sha256": "8ad7212dac7e33eb9c2f39490a66c447528a0760393bdd82c7ddac1e102b22d0",
+      "bytes": 18164
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/source/visual_fullbank_runtime.py": {
+      "sha256": "9df4d1ddb48c1be3c45669ebc88124db3edb10c6c71e6d10c3b2e84a6fb3ed1e",
+      "bytes": 3883
+    },
+    "runs/policy-refinement-2026-12-01-engineering/gtdynamics-screen-01/verification.json": {
+      "sha256": "07e3b52f07287a75754609bb16ad79a42110bb58b998b6634ca89e76c64f0e7c",
+      "bytes": 268661
+    }
+  },
+  "model_export_sha256": "ff6214418be41de1148f6b240c2fde05e1ec325f5a67ea43ab31bb7576c13ffa",
+  "verifier_source_sha256": "bee242ec2be2341f6891df1951491771e815a127338d4f474cc2c025f89f25b5",
+  "limitations": [
+    "Engineering states only. No detector selection or terminal task-success comparison was performed.",
+    "The run purpose/warning text contains legacy direct-template wording. Locked config and gtdynamics_enabled identify whether actual GTDynamics was used.",
+    "Recorded replay/order arrays are verified exactly; the verifier does not rerun physical simulation.",
+    "GTDynamics request hashes, inputs, output FK, limits and residuals can be independently checked; optimizer iterations/Jacobian and revision receipt fields are archived solver reports, not an independent new optimizer run.",
+    "Filesystem ordering supports pre-action locking but is not tamper-proof attestation.",
+    "Response-only screen uses the separate contemporaneous robot export for independent FK; GTDynamics screen archives and hashes that geometry explicitly.",
+    "The nominal reconstruction is a quasistatic causal reference, not a measured or predicted future execution. Passing a kinematic plan is distinct from passing the controller screen."
+  ],
+  "independent_verifier_runtime": {
+    "executable": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/bin/python",
+    "python_version": "3.12.2 | packaged by conda-forge | (main, Feb 16 2024, 20:54:21) [Clang 16.0.6 ]",
+    "numpy_version": "2.2.6"
+  },
+  "independent_verifier_source": "from pathlib import Path\nfrom datetime import datetime, timezone\nimport hashlib,json,pickle,sys\nimport numpy as np\n\nROOT=Path('/Users/yluo/Downloads/Projects/DML')\nBASE=ROOT/'runs/policy-refinement-2026-12-01-engineering'\nsha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()\nread=lambda p:json.loads(Path(p).read_text())\ndef same(a,b):return a.dtype.str==b.dtype.str and a.shape==b.shape and a.tobytes()==b.tobytes()\ndef load(p):\n    with np.load(p,allow_pickle=False) as z:return {k:z[k].copy() for k in z.files}\ndef inventory(p):return {str(f.relative_to(ROOT)):{'sha256':sha(f),'bytes':f.stat().st_size} for f in sorted(p.rglob('*')) if f.is_file()}\ndef rotation(axis,angle):\n    x,y,z=axis; K=np.array([[0,-z,y],[z,0,-x],[-y,x,0]])\n    return np.eye(3)+np.sin(angle)*K+(1-np.cos(angle))*(K@K)\ndef transform(pos,quat):\n    w,x,y,z=np.asarray(quat)/np.linalg.norm(quat)\n    R=np.array([[1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w)],\n        [2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w)],\n        [2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)]])\n    T=np.eye(4);T[:3,:3]=R;T[:3,3]=pos;return T\ndef model_functions(m):\n    bodies={b['id']:b for b in m['bodies']}; js={j['name']:j for j in m['joints']}\n    joints=[js[n] for n in m['robot_joint_names']]\n    chain=[bodies[joints[0]['bodyid']]['parent']]+[j['bodyid'] for j in joints]\n    base=np.eye(4);base[:3,:3]=m['controller']['origin_ori'];base[:3,3]=m['controller']['origin_pos'];inv=np.linalg.inv(base)\n    site=next(s for s in m['sites'] if s['name']=='gripper0_right_grip_site')\n    def poses(q):\n        cache={0:np.eye(4)}\n        def body(i):\n            if i not in cache:\n                b=bodies[i];T=transform(b['pos'],b['quat_wxyz'])\n                for index,j in enumerate(joints):\n                    if j['bodyid']==i:\n                        joint=np.eye(4);joint[:3,:3]=rotation(np.asarray(j['axis']),q[index]-j['qpos0']);joint[:3,3]=np.asarray(j['pos'])-joint[:3,:3]@j['pos'];T=T@joint\n                cache[i]=body(b['parent'])@T\n            return cache[i]\n        return body,inv@body(site['bodyid'])@transform(site['pos'],site['quat_wxyz'])\n    zero=np.array([j['qpos0'] for j in joints]);world,_=poses(zero)\n    jointframes=[]\n    for j in joints:\n        T=np.eye(4);T[:3,3]=j['pos'];jointframes.append(inv@world(j['bodyid'])@T)\n    geometry={'link_poses_zero':np.array([inv@world(i) for i in chain]),'joint_poses_zero':np.array(jointframes),\n        'joint_axes':np.array([j['axis'] for j in joints]),\n        'tool_in_last_link':np.linalg.inv(world(chain[-1]))@world(site['bodyid'])@transform(site['pos'],site['quat_wxyz']),\n        'qpos_reference':zero,'joint_lower':np.array([j['range'][0] for j in joints]),'joint_upper':np.array([j['range'][1] for j in joints])}\n    return geometry,lambda q:poses(q)[1]\ndef metrics(measured,nominal,requested,limits):\n    actual=measured['positions']-nominal['positions'];a=actual[1:];r=requested[1:];e=a-r\n    rms=lambda x:float(np.sqrt(np.mean(np.linalg.norm(x,axis=1)**2)))\n    energy=float(np.vdot(r,r));gain=float(np.vdot(r,a)/energy) if energy else None\n    orthogonal=a-gain*r if gain is not None else a\n    active=r!=0;correct=int(np.sum((np.sign(a)==np.sign(r))&active));denom=int(active.sum());req=rms(r);err=rms(e)\n    rel=measured['orientations']@nominal['orientations'].transpose(0,2,1)\n    angles=np.arccos(np.clip((np.trace(rel,axis1=1,axis2=2)-1)/2,-1,1))\n    violation=max(0.,float(np.max(limits[:,0]-measured['joints'])),float(np.max(measured['joints']-limits[:,1])))\n    return {'command_knots':6,'requested_rms_m':req,'achieved_rms_m':rms(a),'error_rms_m':err,'relative_error_rms':err/req if req else None,\n        'gain':gain,'orthogonal_error_rms_m':rms(orthogonal),'sign_agreements':correct,'sign_denominator':denom,\n        'sign_agreement':correct/denom if denom else None,'requested_peak_m':float(np.linalg.norm(r,axis=1).max()),\n        'achieved_peak_m':float(np.linalg.norm(a,axis=1).max()),'requested_endpoint_m':requested[-1].tolist(),'achieved_endpoint_m':actual[-1].tolist(),\n        'endpoint_error_m':float(np.linalg.norm(e[-1])),'endpoint_residual_m':float(np.linalg.norm(actual[-1])),\n        'initial_pair_discrepancy_m':float(np.linalg.norm(actual[0])),'orientation_change_max_rad':float(angles.max()),'joint_limit_violation_max_rad':violation}\ndef close(value,expected,tol=5e-12):\n    a,b=np.asarray(value),np.asarray(expected);assert a.shape==b.shape\n    error=float(np.max(np.abs(a-b)));assert error<=tol,(error,tol);return error\ndef requested_template(slot):\n    d=np.zeros((7,3))\n    if slot>=2:\n        local=(slot-2)%8;s=np.arange(7)/6\n        v=s*s*(3-2*s) if slot<10 else 16*s*s*(1-s)**2\n        v/=np.sqrt(np.mean(v[1:]**2));d[:,local%4//2]=(-1 if local%2==0 else 1)*[.0025,.005][local//4]*v\n    return d\ndef planner_check(plans,geometry,fk,q0,nominal,cfg,binaryhash):\n    assert np.array_equal(np.asarray(plans['nominal_commands'],dtype=nominal.dtype),nominal)\n    assert not plans['causal_contract']['future_observations_or_outcomes_used']\n    assert plans['causal_contract']['candidate_count_including_original_nominal']==18\n    assert plans['causal_contract']['objective']==cfg['planner_weights'] and not plans['causal_contract']['silent_fallback']\n    desired=np.asarray(plans['desired_nominal_poses']);first=fk(q0)\n    close(desired[0],first)\n    close(desired[1:,:3,3]-desired[0,:3,3],np.cumsum(nominal[:,:3].astype(float)*.05,axis=0))\n    for i,c in enumerate(nominal):\n        v=.5*c[3:6].astype(float);angle=np.linalg.norm(v);R=np.eye(3) if angle==0 else rotation(v/angle,angle)\n        close(desired[i+1,:3,:3],R@desired[i,:3,:3])\n    def receipt_check(q,poses,target,reference,receipt):\n        q,poses=np.asarray(q),np.asarray(poses);assert q.shape==(7,7) and poses.shape==(7,4,4)\n        assert np.isfinite(q).all() and np.isfinite(poses).all()\n        assert same(q[0],q0) and same(q[0],reference[0]) and receipt['q0_exact']\n        independent=np.array([fk(v) for v in q]);fkerr=close(independent,poses)\n        pos=np.linalg.norm(poses[:,:3,3]-target[:,:3,3],axis=1)\n        rel=target[:,:3,:3].swapaxes(-1,-2)@poses[:,:3,:3]\n        ori=np.arccos(np.clip((np.trace(rel,axis1=1,axis2=2)-1)/2,-1,1))\n        viol=float(np.maximum(np.maximum(geometry['joint_lower']-q,q-geometry['joint_upper']),0).max())\n        close(pos,receipt['position_error_m']);close(ori,receipt['orientation_error_rad']);close(viol,receipt['max_joint_limit_violation_rad'])\n        assert receipt['weights']==cfg['planner_weights'] and receipt['binary_sha256']==binaryhash\n        cap=receipt['iterations']>=cfg['planner_weights']['max_iterations'];assert cap==receipt['iteration_cap_reached']\n        blocks=['DML_GTD_REFINEMENT_V1']\n        for arr in [*geometry.values(),reference,target,list(cfg['planner_weights'].values())]:blocks.append(' '.join(format(float(v),'.17g') for v in np.asarray(arr).flat))\n        blocks.append('solve');request=hashlib.sha256(('\\n'.join(blocks)+'\\n').encode()).hexdigest()\n        assert request==receipt['request_sha256'],('request hash',request,receipt['request_sha256'])\n        return {'planner_iteration_budget':not cap,'planner_joint_limits':viol<=cfg['thresholds']['joint_limit_tolerance_rad'],\n            'planner_position':float(pos.max())<=cfg['planner_position_error_max_m'],'planner_orientation':float(ori.max())<=cfg['thresholds']['orientation_change_from_nominal_max_rad'],\n            'planner_start_exact':True}, {'fk_matrix_max_abs_error':fkerr,'max_position_error_m':float(pos.max()),'max_orientation_error_rad':float(ori.max()),\n            'joint_limit_violation_rad':viol,'iterations':receipt['iterations'],'request_sha256_reconstructed':request,'q0_bytes_exact':True}\n    qref=np.asarray(plans['reconstructed_nominal_q_path']);refposes=np.asarray(plans['reconstructed_nominal_tool_poses'])\n    _,reconstruction=receipt_check(qref,refposes,desired,np.tile(q0,(7,1)),plans['nominal_reconstruction_receipt'])\n    rows=[]\n    for slot,proposal in enumerate(plans['proposals'],1):\n        assert proposal['spec']['slot']==slot\n        requested=np.asarray(proposal['requested_offsets']);assert same(requested,requested_template(slot))\n        target=np.tile(np.eye(4),(7,1,1));target[:,:3,3]=proposal['target_positions'];target[:,:3,:3]=proposal['target_rotations']\n        assert same(target[:,:3,3],refposes[:,:3,3]+requested);assert same(target[:,:3,:3],refposes[:,:3,:3])\n        assert same(np.asarray(proposal['optimized_offsets']),np.asarray(proposal['tool_poses'])[:,:3,3]-refposes[:,:3,3])\n        assert not np.any(np.asarray(proposal['optimized_offsets'])[0])\n        checks,evidence=receipt_check(proposal['q_path'],proposal['tool_poses'],target,qref,proposal['receipt'])\n        rows.append({'slot':slot,'checks':checks,**evidence})\n    assert len(rows)==17\n    return rows,reconstruction\n\ndef main(name):\n    run=BASE/name;archive=run/'source';out=ROOT/f'reports/policy-refinement-pilot-2026-12-01/{name}-independent.json'\n    before=inventory(run);previous={n:inventory(BASE/n) for n in ['direct-screen-01','direct-screen-02']}\n    lock=read(run/'lock.json');cfg=lock['config'];t=cfg['thresholds'];overall=read(run/'verification.json');parent=ROOT/cfg['parent_run']\n    gt=cfg.get('planner')=='gtdynamics';assert cfg['sources']==[66990,66991] and len(lock['specs'])==18\n    assert not lock['scientific_submission_authorized_by_this_screen']\n    assert cfg['bridge']=='critical_response_inverse' and cfg['response_model']['fitted']==False\n    assert cfg['response_model']['stiffness']==150. and cfg['response_model']['damping_ratio']==1. and cfg['control_period_seconds']==.05\n    configpath=next(archive.glob('policy_refinement_engineering*.json'))\n    expected={'check_policy_refinement_controller.py':lock['script_sha256'],'policy_refinement.py':lock['core_sha256'],configpath.name:lock['config_sha256'],'protocol.json':lock['parent_protocol_sha256']}\n    expected.update({Path(p).name:h for p,h in lock['runtime_hashes'].items()})\n    for n,h in expected.items():assert sha(archive/n)==h,(n,'source identity')\n    assert read(configpath)==cfg and sha(parent/'protocol.json')==lock['parent_protocol_sha256']\n    modelpath=archive/'panda-model.json' if gt else BASE/'panda-model.json'\n    model=read(modelpath);geometry,fk=model_functions(model)\n    plannerhashes={}\n    if gt:\n        plock=read(run/'planner-lock.json');assert plock['weights']==cfg['planner_weights']\n        for p,h in plock['hashes'].items():assert sha(archive/Path(p).name)==h\n        plannerhashes=plock['hashes'];assert overall['gtdynamics_enabled']\n    records=[];allrows=[];maxerr=0.;maxfk=0.;allplanner=[]\n    for sid in cfg['sources']:\n        sd=run/str(sid);inp=parent/'inputs'/str(sid)\n        for n,h in lock['input_hashes'][str(sid)].items():assert sha(inp/n)==h\n        snap=pickle.loads((inp/'snapshot.pkl').read_bytes());native=load(inp/'bank.npz');choice=read(inp/'choice.json')\n        assert snap['source']==sid and snap['env']['timestep']==60 and choice['eligible'] and not choice['early_success']\n        selected=int(np.argmax(native['q_members'][0].min(axis=1)));nominal=native['commands'][0,selected]\n        assert selected==choice['choices']['mulligan_min_q32']==int(native['choices'][0])==int(np.argmax(native['scores'][0]))\n        cl=read(sd/'choice-lock.json');bank=load(sd/'locked-bank.npz');stored=read(sd/'verification.json');controller=read(sd/'controller.json')\n        assert sha(sd/'locked-bank.npz')==cl['bank_sha256'] and cl['nominal_native_index']==selected\n        assert same(bank['commands'][0],nominal)\n        ctr=snap['robots'][0]['parts']['right'];assert ctr['input_type']=='delta' and ctr['input_ref_frame']=='base' and ctr['_goal_update_mode']=='achieved'\n        for k in ['kp','kd','input_min','input_max','output_min','output_max']:assert np.array_equal(controller[k],ctr[k])\n        assert np.array_equal(ctr['kp'][:3],[150.]*3);close(ctr['kd'][:3],2*np.sqrt(ctr['kp'][:3]),1e-12)\n        limits=np.asarray(controller['joint_limits']);assert np.array_equal(limits,np.stack([geometry['joint_lower'],geometry['joint_upper']],1))\n        first=load(sd/'forward-00.npz');repeat=load(sd/'nominal-repeat.npz');assert all(same(first[k],repeat[k]) for k in first)\n        q0=first['joints'][0];assert same(q0,snap['integration'][1+np.asarray(model['qpos_indexes'])])\n        planrows=[];reconstruction=None\n        if gt:\n            plans=read(sd/'planner.json');planrows,reconstruction=planner_check(plans,geometry,fk,q0,nominal,cfg,sha(archive/'gtdynamics_refinement'))\n            allplanner+=planrows\n        for slot,spec in enumerate(lock['specs']):\n            template=requested_template(slot);assert spec['slot']==slot\n            assert same(template,bank['template_offsets' if 'template_offsets' in bank else 'requested_offsets'][slot])\n            d=bank['requested_offsets'][slot]\n            expected_offset=np.asarray(plans['proposals'][slot-1]['optimized_offsets']) if gt and slot else template\n            assert same(d,expected_offset)\n            kp=np.full(3,150.);dt=.05;w=np.sqrt(kp);decay=np.exp(-w*dt)\n            A=-np.expm1(-w*dt)-w*dt*decay;B=dt*decay;C=kp*dt*decay;D=(1-w*dt)*decay\n            close(A,1-(1+w*dt)*decay,1e-15)\n            vel=np.zeros((7,3));goals=np.empty((6,3))\n            for k in range(6):goals[k]=(d[k+1]-d[k]-B*vel[k])/A;vel[k+1]=C*goals[k]+D*vel[k]\n            cmd=nominal.copy();u=nominal.astype(float)\n            if np.any(d!=0):u[:,:3]+=goals/.05;cmd[:,:3]=u[:,:3].astype(nominal.dtype)\n            assert same(cmd,bank['commands'][slot]) and same(cmd[:,3:],nominal[:,3:])\n            rm=cl['conversion'][slot]['response_model'];assert not rm['fitted_from_tracking'] and rm['stiffness']==[150.]*3 and rm['control_period_seconds']==.05 and rm['damping_ratio']==1.\n            assert same(goals,np.asarray(rm['extra_goal_displacement_m'])) and same(vel,np.asarray(rm['model_predicted_residual_velocity_m_s']))\n            for key,v in zip('ABCD',[A,B,C,D]):assert same(v,np.asarray(rm['coefficients'][key]))\n            bounds=bool(((cmd>=-1)&(cmd<=1)).all() and ((u>=-1)&(u<=1)).all());assert bounds==cl['conversion'][slot]['passed'] and not cl['conversion'][slot]['clipped']\n            assert bounds,'This completed attempt is expected to have all finite in-bounds commands'\n            f=load(sd/f'forward-{slot:02d}.npz');r=load(sd/f'reverse-{slot:02d}.npz')\n            assert f.keys()==r.keys()==first.keys() and all(same(f[k],r[k]) for k in f)\n            assert same(f['commands'],cmd) and same(f['integration'][0],snap['integration'])\n            assert f['positions'].shape==(7,3) and f['joints'].shape==(7,7) and f['orientations'].shape==(7,3,3)\n            for data in [f,r]:\n                assert all(np.isfinite(v).all() for v in data.values())\n                assert same(data['joints'],data['integration'][:,1+np.asarray(model['qpos_indexes'])])\n            poses=np.array([fk(q) for q in f['joints']]);maxfk=max(maxfk,close(poses[:,:3,3],f['positions']),close(poses[:,:3,:3],f['orientations']))\n            m=metrics(f,first,d,limits);old=stored['rows'][slot]\n            for k,v in m.items():\n                if v is None:assert old['metrics'][k] is None\n                else:maxerr=max(maxerr,close(v,old['metrics'][k]))\n            checks={'command_bounds':bounds,'rotation_gripper_bytes':True,'six_commands_executed':int(f['terminal_step'])==66,\n                'joint_limits':m['joint_limit_violation_max_rad']<=t['joint_limit_tolerance_rad'],'orientation_preserved':m['orientation_change_max_rad']<=t['orientation_change_from_nominal_max_rad']}\n            if slot>=2:\n                allowance=t['position_numerical_allowance_m'];req=m['requested_rms_m']\n                checks.update(tracking_rms=m['error_rms_m']<=t['relative_tracking_rms_error_max']*req+allowance,\n                    projection_gain=t['projection_gain_min']<=m['gain']<=t['projection_gain_max'],\n                    off_axis=m['orthogonal_error_rms_m']<=t['off_axis_rms_fraction_max']*req+allowance)\n                if spec['family']=='endpoint':checks['endpoint_tracking']=m['endpoint_error_m']<=t['endpoint_relative_error_max']*np.linalg.norm(d[-1])+allowance\n                else:checks['bend_returns']=m['endpoint_residual_m']<=t['bend_final_offset_fraction_of_peak_max']*m['requested_peak_m']+allowance\n            if gt and slot:checks.update(planrows[slot-1]['checks'])\n            checks={k:bool(v) for k,v in checks.items()};assert checks==old['checks'] and all(checks.values())==old['passed']\n            row={'source':sid,'slot':slot,'name':spec['name'],'family':spec['family'],'checks':checks,'metrics':m,'passed':all(checks.values())};allrows.append(row)\n        minmtime=min((sd/f'forward-{slot:02d}.npz').stat().st_mtime for slot in range(18));assert cl['created_unix']<minmtime\n        if gt:assert (sd/'planner.json').stat().st_mtime<cl['created_unix']\n        assert stored==next(s for s in overall['sources'] if s['source']==sid)\n        assert stored['nominal_replay_exact'] and stored['reverse_order_exact']\n        records.append({'source':sid,'nominal_native_index':selected,'exact_nominal_replay_all_array_bytes':True,\n            'exact_reverse_order_all_18_slots_all_array_bytes':True,'command_bridge_bytes_reconstructed':True,'pre_action_lock_time_before_all_recorded_continuations':True,\n            'source_snapshot_and_parent_inputs_hashes_verified':True,'rows':[r for r in allrows if r['source']==sid],\n            'planner':planrows if gt else None,'nominal_reconstruction':reconstruction})\n    passed=all(r['passed'] for r in allrows);assert passed==overall['screen_passed'] and not passed\n    assert inventory(run)==before and all(inventory(BASE/n)==v for n,v in previous.items())\n    summary={}\n    for family in ['endpoint','bend']:\n        rows=[r for r in allrows if r['family']==family];summary[family]={'passed_source_slots':sum(r['passed'] for r in rows),'source_slots':len(rows),\n            'projection_gain_min_max':[min(r['metrics']['gain'] for r in rows),max(r['metrics']['gain'] for r in rows)],\n            'relative_error_rms_min_max':[min(r['metrics']['relative_error_rms'] for r in rows),max(r['metrics']['relative_error_rms'] for r in rows)],\n            'failed_gate_counts':{k:sum(not r['checks'][k] for r in rows) for k in rows[0]['checks']}}\n    result={'schema':'dml-policy-refinement-engineering-independent-v2','run':name,'verified_at_utc':datetime.now(timezone.utc).isoformat(),\n        'independent_record_consistency_verified':True,'frozen_controller_screen_passed':passed,'scientific_submission_authorized':False,'scientific_verification_complete':False,\n        'gtdynamics_planning_executed':gt,'scope':'Read-only independent equations, recorded trajectory checks and serial-chain FK; no simulation, task outcomes, new optimization, or frozen-gate changes.',\n        'archive_hashes_verified':expected,'planner_archive_hashes_verified':plannerhashes,'thresholds':t,\n        'response_parameters_verified_from_locked_config_and_original_snapshot':{'stiffness':150.,'critical_damping':True,'control_period_seconds':.05,'initial_residual_velocity':0.,'fitted_from_tracking':False},\n        'exact_checks':'dtype, shape, and C-order bytes; no tolerance for commands, source start, nominal replay, reverse order or locked-bank comparison',\n        'independent_metric_comparison_atol':5e-12,'independent_metric_max_abs_error':maxerr,'independent_recorded_FK_matrix_atol':5e-12,'independent_recorded_FK_matrix_max_abs_error':maxfk,\n        'planner_summary':{'proposal_count':len(allplanner),'all_proposal_gates_passed':all(all(p['checks'].values()) for p in allplanner),\n            'max_fk_matrix_error':max((p['fk_matrix_max_abs_error'] for p in allplanner),default=None),\n            'max_position_error_m':max((p['max_position_error_m'] for p in allplanner),default=None),\n            'max_orientation_error_rad':max((p['max_orientation_error_rad'] for p in allplanner),default=None),\n            'request_hashes_reconstructed':gt} if gt else None,\n        'sources':records,'family_summary':summary,'raw_records_and_prior_failed_attempts_unchanged':True,'input_file_inventory':before,\n        'model_export_sha256':sha(modelpath),'verifier_source_sha256':sha(__file__),\n        'limitations':['Engineering states only. No detector selection or terminal task-success comparison was performed.',\n            'The run purpose/warning text contains legacy direct-template wording. Locked config and gtdynamics_enabled identify whether actual GTDynamics was used.',\n            'Recorded replay/order arrays are verified exactly; the verifier does not rerun physical simulation.',\n            'GTDynamics request hashes, inputs, output FK, limits and residuals can be independently checked; optimizer iterations/Jacobian and revision receipt fields are archived solver reports, not an independent new optimizer run.',\n            'Filesystem ordering supports pre-action locking but is not tamper-proof attestation.',\n            'Response-only screen uses the separate contemporaneous robot export for independent FK; GTDynamics screen archives and hashes that geometry explicitly.',\n            'The nominal reconstruction is a quasistatic causal reference, not a measured or predicted future execution. Passing a kinematic plan is distinct from passing the controller screen.']}\n    with out.open('x') as f:json.dump(result,f,indent=2,allow_nan=False);f.write('\\n')\n    print(json.dumps({'output':str(out),'screen_passed':passed,'record_consistency_verified':True,'family_summary':summary,'max_metric_difference':maxerr,'max_fk_matrix_difference':maxfk,'planner_summary':result['planner_summary']},indent=2))\nfor name in sys.argv[1:]:main(name)\n",
+  "cross_environment_serialization_diagnostic": {
+    "initial_verifier_runtime": {
+      "executable": "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+      "python_version": "3.10.13 | packaged by conda-forge | (main, Dec 23 2023, 15:35:25) [Clang 16.0.6 ]",
+      "numpy_version": "1.26.4"
+    },
+    "recorded_original_runtime": {
+      "executable": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/bin/python",
+      "python_version": "3.12.2 | packaged by conda-forge | (main, Feb 16 2024, 20:54:21) [Clang 16.0.6 ]",
+      "numpy_version": "2.2.6"
+    },
+    "source": 66990,
+    "initial_nominal_request_hash": "4d95dbccba1895baff0884af2bf5d30ddc0e15f58ad9cd0f17abf2a74547d302",
+    "recorded_nominal_request_hash": "6a267038d6314d3d7d87f655223921a8b198333929427dca16bbac2e31036669",
+    "original_runtime_reproduces_all_36_solver_request_hashes_exactly": true,
+    "independent_geometry_max_abs_differences_by_array": {
+      "link_poses_zero": 2.1895288505075267e-47,
+      "joint_poses_zero": 2.1895288505075267e-47,
+      "joint_axes": 0.0,
+      "tool_in_last_link": 1.1102230246251565e-16,
+      "qpos_reference": 0.0,
+      "joint_lower": 0.0,
+      "joint_upper": 0.0
+    },
+    "interpretation": "A different NumPy runtime changed floating-point geometry reconstruction at machine precision, which changed the exact serialized-request hash. Recomputing with the original pinned runtime reproduced every recorded request hash. Exact hash requirements and physical gates were preserved."
+  },
+  "reusable_verifier": {
+    "path": "/Users/yluo/Downloads/Projects/DML/scripts/audit_policy_refinement_engineering.py",
+    "sha256": "b890489cb1d686ed904ac2a91b7f1bc9395ed29f44d32de0123a36052505b1e3",
+    "cli": "--run <screen-directory> --report <new-json-path>",
+    "validated_on_both_completed_screens_using_original_pinned_python": true,
+    "refuses_overwrite": true
+  }
+}

@@ -1,0 +1,2788 @@
+{
+  "passed": true,
+  "model_sha256": "ff6214418be41de1148f6b240c2fde05e1ec325f5a67ea43ab31bb7576c13ffa",
+  "scope": "engineering kinematics/optimization only, no rollout or continuation outcomes",
+  "fk_configurations": 70,
+  "fk_max_matrix_abs_error": 1.8540724511240114e-14,
+  "analytic_jacobian_max_abs_error": 3.5711433810092785e-10,
+  "measured_site_max_position_abs_error_m": 4.718447854656915e-15,
+  "measured_site_max_rotation_abs_error": 1.7208456881689926e-14,
+  "neutral_exact": true,
+  "fixed_objective": {
+    "position_sigma_m": 0.001,
+    "orientation_sigma_rad": 0.02,
+    "joint_reference_sigma_rad": 0.2,
+    "deviation_second_difference_sigma_rad": 0.05,
+    "joint_limit_sigma_rad": 0.0001,
+    "max_iterations": 80,
+    "relative_absolute_error_tolerance": 1e-09
+  },
+  "refinements": [
+    {
+      "family": "endpoint",
+      "rms_m": 0.0025,
+      "axis": 0,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "7c3ab5fa5d546d9c1e16bae995310d63a6c9a56abe32ab48d900fafe81e5c629",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.75000000000009,
+      "final_objective": 0.009483634823689326,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        2.9830326855603787e-06,
+        2.92612281880509e-07,
+        8.954159894045072e-07,
+        1.8902022551808548e-06,
+        4.409822544156867e-06,
+        7.895537026528502e-07
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.00020687630256788325,
+        6.652294269146226e-05,
+        0.00013915806957135729,
+        0.0003299931613017464,
+        0.0004163194822831428,
+        0.0001187744368408397
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008242250012699515
+    },
+    {
+      "family": "endpoint",
+      "rms_m": 0.0025,
+      "axis": 0,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "f6a863a40d976002f44d58656df572194a074b356c3059e068fe3007de406827",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.75000000000009,
+      "final_objective": 0.00953563088431633,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        2.9850623223030725e-06,
+        2.9059432334046004e-07,
+        8.889620239970403e-07,
+        1.90289874615617e-06,
+        4.477922072877414e-06,
+        7.771561152925276e-07
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.00020687189439302892,
+        6.671253362521721e-05,
+        0.00013872743238178167,
+        0.00032924536603989553,
+        0.0004156394189195784,
+        0.00011374702018025218
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.009119750000536442
+    },
+    {
+      "family": "endpoint",
+      "rms_m": 0.0025,
+      "axis": 1,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "d3a2964c344bfb39239925dfa7bb5bf14d94d04a811d87ddd159e116e48fb5d8",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.75000000000001,
+      "final_objective": 0.00411725543800398,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        1.6319309816815892e-06,
+        1.1343328157845427e-07,
+        4.698273496423991e-07,
+        9.869898338316876e-07,
+        2.3920392771290423e-06,
+        2.9034712807433875e-07
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.00014160104091361626,
+        4.409547934825997e-05,
+        7.36700750728224e-05,
+        0.00018375359686647856,
+        0.0002477261411825249,
+        4.364614978617605e-05
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.009392875013872981
+    },
+    {
+      "family": "endpoint",
+      "rms_m": 0.0025,
+      "axis": 1,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "918e5e56d3df71003840ed4332398aef31ea29b2d40b289ffe2bb9d524ecd2bc",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.75000000000001,
+      "final_objective": 0.004141102866343928,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        1.631950671887362e-06,
+        1.1740897609514738e-07,
+        4.601938457239078e-07,
+        9.891276364264416e-07,
+        2.4374191278494705e-06,
+        2.999184473376592e-07
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0001416580486937547,
+        4.4451829766508e-05,
+        7.324301054381937e-05,
+        0.00018337313532185297,
+        0.00024778967124826844,
+        4.171434695181613e-05
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008803832984995097
+    },
+    {
+      "family": "endpoint",
+      "rms_m": 0.005,
+      "axis": 0,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "46ee535cc9dd17d503ba53ef26e162e2ba25afb2ebe5c130b9f85b87b497f68a",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 75.00000000000004,
+      "final_objective": 0.037836309599550366,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        5.964000138035025e-06,
+        5.87734544723151e-07,
+        1.797193979484575e-06,
+        3.7684049251682044e-06,
+        8.753483703222945e-06,
+        1.592577409277181e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0004137658406447102,
+        0.0001328903518389182,
+        0.00027873968034847235,
+        0.0006608415726438563,
+        0.0008335969511295237,
+        0.0002428660623826007
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008570333011448383
+    },
+    {
+      "family": "endpoint",
+      "rms_m": 0.005,
+      "axis": 0,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "5c1a80900815ca53c981d7f77f9869863560c078c18d317c63fa33635f678549",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 75.00000000000004,
+      "final_objective": 0.03825230655141821,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        5.972114633164635e-06,
+        5.796715818714895e-07,
+        1.7713715760241929e-06,
+        3.819184714681585e-06,
+        9.025937999977325e-06,
+        1.5429210171326013e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.000413747879881365,
+        0.00013364807041992067,
+        0.00027701687744156406,
+        0.0006578497469293997,
+        0.0008308737956788339,
+        0.0002227486318112186
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.00866074999794364
+    },
+    {
+      "family": "endpoint",
+      "rms_m": 0.005,
+      "axis": 1,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "fbd1a5476eaf9c4c8c25f66bf2be2f3dccd2b22a8fde64c44f0e07d780550605",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 74.99999999999983,
+      "final_objective": 0.01642270858372239,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        3.2638564253257685e-06,
+        2.2370363069113522e-07,
+        9.493954379499723e-07,
+        1.9720599359013305e-06,
+        4.739402530351133e-06,
+        5.712791450848722e-07
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0002831497345173918,
+        8.785532815974202e-05,
+        0.00014776921018448618,
+        0.0003679131941366496,
+        0.0004954586953388224,
+        8.925749784777352e-05
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.00833325000712648
+    },
+    {
+      "family": "endpoint",
+      "rms_m": 0.005,
+      "axis": 1,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "facb656af36706630bf28951b6b5a21927f239b90367310918f1df3665ccfc33",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 74.99999999999983,
+      "final_objective": 0.016613501480218035,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        3.263934617782005e-06,
+        2.395561179500702e-07,
+        9.108645109424449e-07,
+        1.9806122637514638e-06,
+        4.920923407084911e-06,
+        6.095376218640028e-07
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0002833777180104136,
+        8.928030701170908e-05,
+        0.0001460611274241292,
+        0.0003663919982263641,
+        0.0004957136657589733,
+        8.153152340875193e-05
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008324209018610418
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.0025,
+      "axis": 0,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "e9ea0a2624a60cef166812ce3766b2e16bdc09c1d15c7278011b2b18c8e94f5d",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.74999999999983,
+      "final_objective": 0.023624626581517188,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        1.0493969815100222e-05,
+        6.561599124821368e-06,
+        8.669935393047264e-06,
+        6.525358229431385e-06,
+        1.0510728307517105e-05,
+        2.6517259032971985e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.000405584267309429,
+        0.0005358630705519505,
+        0.0009647581247008542,
+        0.000521341962889454,
+        0.00044794145755911135,
+        0.00016970033163923556
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008672582975123078
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.0025,
+      "axis": 0,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "d769fae3b8530e6f823731205d6034dafe2f42d4938b957c12a545095f861bd3",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.74999999999983,
+      "final_objective": 0.023878164650680097,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        1.0656268834789529e-05,
+        6.609935432590746e-06,
+        8.908186698905825e-06,
+        6.572166124851691e-06,
+        1.067055948920062e-05,
+        2.706632023390225e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.00041096784929057194,
+        0.0005346270598864146,
+        0.0009665417915576657,
+        0.0005202630401559943,
+        0.0004526765748115117,
+        0.00016969930842729669
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.00868562498362735
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.0025,
+      "axis": 1,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "f16bfdc7b732d692883dc073babc15e57dc615f8c51a482ec8502024075d1465",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.75,
+      "final_objective": 0.010524820282209727,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        5.556676545695605e-06,
+        3.525367147660672e-06,
+        4.768382013673494e-06,
+        3.515182927669984e-06,
+        5.563601669944115e-06,
+        1.180365049777586e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.00034384836812560693,
+        0.00030960733663323094,
+        0.0005930001739367851,
+        0.0003063007613081087,
+        0.0003519651629879494,
+        6.744504906972161e-05
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008919999992940575
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.0025,
+      "axis": 1,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "20acba79e04208f8f73f87693dc49c0293ff61c217cc9d52595783a1d33dc553",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 18.75,
+      "final_objective": 0.01062432087067936,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        5.690520363831962e-06,
+        3.5332979771435745e-06,
+        4.931832212778145e-06,
+        3.523081740362032e-06,
+        5.695050639422803e-06,
+        1.237565295235163e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.00034690514260241956,
+        0.0003085762464411653,
+        0.0005945471889912676,
+        0.0003053778023824655,
+        0.0003545565942637428,
+        6.634894923161164e-05
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008453499991446733
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.005,
+      "axis": 0,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "8f8cc57ec170fefe8b8bbd5a0c77530f177b6f4023ba5144f335909641a80302",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 75.0,
+      "final_objective": 0.09400946466914754,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        2.0826932464160943e-05,
+        1.3076090362353311e-05,
+        1.7109462301980377e-05,
+        1.3005101807767923e-05,
+        2.0862974353662394e-05,
+        5.248850962235024e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0008059105367885007,
+        0.0010732789778462853,
+        0.001928560040137798,
+        0.0010440726858669492,
+        0.0008912994471165533,
+        0.00033944884937610353
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008006874995771796
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.005,
+      "axis": 0,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "8a16c193f81a4a04da60831862caea00ffb54f209c67dddd42a571b80983cb97",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 75.0,
+      "final_objective": 0.0960381692745831,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        2.1476186876170225e-05,
+        1.3269430885158357e-05,
+        1.8062741852915176e-05,
+        1.319232637801094e-05,
+        2.1502354233868877e-05,
+        5.468495831293065e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0008274472224856086,
+        0.0010683321330631436,
+        0.001935698907847687,
+        0.0010397546473902449,
+        0.0009102423775024745,
+        0.00033944405585746877
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.007547000015620142
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.005,
+      "axis": 1,
+      "sign": -1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "5ed332c65ad6d70de0516293832029a3d1f68e4dbb48db96dde96ab9c192a07f",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 75.00000000000023,
+      "final_objective": 0.04190708005866385,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        1.0980572643743312e-05,
+        7.043437832544476e-06,
+        9.377101416075824e-06,
+        7.023110303604057e-06,
+        1.0996853829636274e-05,
+        2.30378187748793e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0006847179714429412,
+        0.0006203140177579728,
+        0.0011847042981177713,
+        0.0006135946452928262,
+        0.0007014188844757399,
+        0.00013598981938036192
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.007769124989863485
+    },
+    {
+      "family": "bend",
+      "rms_m": 0.005,
+      "axis": 1,
+      "sign": 1,
+      "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+      "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+      "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+      "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+      "operation": "solve",
+      "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+      "request_sha256": "99cedcabca0f5e5f3aed62e17f6c4bd317e33c936408cae146b9066d5c9a1bb3",
+      "weights": {
+        "position_sigma_m": 0.001,
+        "orientation_sigma_rad": 0.02,
+        "joint_reference_sigma_rad": 0.2,
+        "deviation_second_difference_sigma_rad": 0.05,
+        "joint_limit_sigma_rad": 0.0001,
+        "max_iterations": 80,
+        "relative_absolute_error_tolerance": 1e-09
+      },
+      "initial_objective": 75.00000000000023,
+      "final_objective": 0.0427031567576295,
+      "iterations": 3,
+      "iteration_cap_reached": false,
+      "analytic_jacobian_max_abs_error": 1.7394574669538088e-10,
+      "position_error_m": [
+        0.0,
+        1.1515913047136223e-05,
+        7.075167698703476e-06,
+        1.0030803570154347e-05,
+        7.054711078858148e-06,
+        1.1522615182677456e-05,
+        2.53255285398008e-06
+      ],
+      "orientation_error_rad": [
+        0.0,
+        0.0006969445008432322,
+        0.0006161919150315489,
+        0.0011908967222074762,
+        0.0006099050344292544,
+        0.0007117844385934491,
+        0.00013160532807683428
+      ],
+      "max_joint_limit_violation_rad": 0.0,
+      "q0_exact": true,
+      "elapsed_seconds": 0.008233583997935057
+    }
+  ],
+  "cached_causal_banks": [
+    {
+      "source": 66990,
+      "nominal_input_file_sha256": "81d72dfc2f8ee35e9ab30ecc047485bd63a71b2d27a3970df628e4e743ebcd99",
+      "initial_q_input_file_sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "read_from_trace": "joints[0] only; later states and outcomes unused",
+      "nominal_bytes_preserved": true,
+      "causal_contract": {
+        "inputs": [
+          "current measured q0",
+          "actual static robot geometry",
+          "frozen nominal six-command chunk"
+        ],
+        "reference": "quasistatic cumulative native base-frame deltas, not predicted or observed execution",
+        "orientation_rule": "Exp(0.5*u_rot) @ previous_base_orientation",
+        "position_rule": "previous_base_position + 0.05*u_xyz",
+        "dt_seconds": 0.05,
+        "future_observations_or_outcomes_used": false,
+        "candidate_count_including_original_nominal": 18,
+        "objective": {
+          "position_sigma_m": 0.001,
+          "orientation_sigma_rad": 0.02,
+          "joint_reference_sigma_rad": 0.2,
+          "deviation_second_difference_sigma_rad": 0.05,
+          "joint_limit_sigma_rad": 0.0001,
+          "max_iterations": 80,
+          "relative_absolute_error_tolerance": 1e-09
+        },
+        "neutral_target": "reconstructed nominal FK with reconstructed nominal q as regularizer",
+        "output_offsets_relative_to": "reconstructed nominal FK",
+        "silent_fallback": false,
+        "execution_tracking_verified": false
+      },
+      "nominal_reconstruction": {
+        "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+        "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+        "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+        "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+        "operation": "solve",
+        "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+        "request_sha256": "6a267038d6314d3d7d87f655223921a8b198333929427dca16bbac2e31036669",
+        "weights": {
+          "position_sigma_m": 0.001,
+          "orientation_sigma_rad": 0.02,
+          "joint_reference_sigma_rad": 0.2,
+          "deviation_second_difference_sigma_rad": 0.05,
+          "joint_limit_sigma_rad": 0.0001,
+          "max_iterations": 80,
+          "relative_absolute_error_tolerance": 1e-09
+        },
+        "initial_objective": 14720.388030838581,
+        "final_objective": 13.321980861169163,
+        "iterations": 5,
+        "iteration_cap_reached": false,
+        "analytic_jacobian_max_abs_error": 1.7838541754855441e-10,
+        "position_error_m": [
+          0.0,
+          2.444292138245431e-05,
+          1.1305546902119387e-05,
+          4.196940548231999e-05,
+          0.00014377309604420827,
+          5.022785511632879e-05,
+          1.685826376398119e-05
+        ],
+        "orientation_error_rad": [
+          0.0,
+          0.002343145959699403,
+          0.0013265842295557158,
+          0.004107708066224666,
+          0.012311306380444184,
+          0.007126069536383478,
+          0.0018145582786269591
+        ],
+        "max_joint_limit_violation_rad": 0.0,
+        "q0_exact": true,
+        "elapsed_seconds": 0.007424541981890798
+      },
+      "neutral_max_offset_m": 0.0,
+      "proposals": [
+        {
+          "spec": {
+            "slot": 1,
+            "name": "neutral_replan",
+            "family": "neutral",
+            "axis": null,
+            "sign": 0,
+            "rms_m": 0.0
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "2e4f2d175914dc62a01966a319373707cbe0093158479cb2fee25d1dc6884713",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 2.007340028831791e-31,
+            "final_objective": 2.007340028831791e-31,
+            "iterations": 0,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007980458030942827
+          }
+        },
+        {
+          "spec": {
+            "slot": 2,
+            "name": "endpoint_minus_x_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "e1d4b314f8ff508255884b51214e662d34394a69dd593ef4d810462b351a1574",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75000000000009,
+            "final_objective": 0.010373113545739308,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              2.9567078966195994e-06,
+              5.113889448322019e-07,
+              1.3673429459805726e-06,
+              1.8471919696563917e-06,
+              5.013644427259187e-06,
+              7.843775913873008e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0002428038567815311,
+              0.0001071318339438247,
+              0.0001677206208981637,
+              0.0004229230065801252,
+              0.0005048188528501515,
+              0.0001469878095684741
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.00757025001803413
+          }
+        },
+        {
+          "spec": {
+            "slot": 3,
+            "name": "endpoint_plus_x_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "9c918a4adafc1a659b59aa0919c901b9ee41b9c74b960ee9e11716b846b251a7",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75000000000009,
+            "final_objective": 0.010413748638741255,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              2.957041099119587e-06,
+              5.022995907080386e-07,
+              1.3519008415811863e-06,
+              1.8410539014615777e-06,
+              5.098598348318215e-06,
+              7.757403283762787e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00024232380824666213,
+              0.00010673276651238814,
+              0.00016616544575643994,
+              0.0004203784598014372,
+              0.0005027169940298662,
+              0.00014173594459532306
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007886582985520363
+          }
+        },
+        {
+          "spec": {
+            "slot": 4,
+            "name": "endpoint_minus_y_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "ffd9044c01c8e8af29aeafd0b8e4a429a88ade0ac5574bd8126c2066aea195b5",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.749999999999936,
+            "final_objective": 0.004300275657726713,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              1.6876240423150896e-06,
+              4.263566093403533e-07,
+              4.118258501306695e-07,
+              1.1881704186526617e-06,
+              2.8603371658832957e-06,
+              3.717107788503913e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0001424056693333573,
+              9.713971096105823e-05,
+              7.88138404257083e-05,
+              0.00018823455320128942,
+              0.0002724659636263335,
+              2.6728579649307308e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.008130917034577578
+          }
+        },
+        {
+          "spec": {
+            "slot": 5,
+            "name": "endpoint_plus_y_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "db52c36a4b6a4ea5e60289b39bba742a3527f524612fdd72faefc03876fd6fc4",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.749999999999936,
+            "final_objective": 0.0043475727322610375,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              1.6872557704718763e-06,
+              4.303381847105782e-07,
+              4.029125850761791e-07,
+              1.1961435920368235e-06,
+              2.9266314902944695e-06,
+              3.8010002114973557e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00014274542158778256,
+              9.778992366714003e-05,
+              7.86085135941184e-05,
+              0.00018981310425449715,
+              0.00027527019177036916,
+              2.641931755803809e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.008362499997019768
+          }
+        },
+        {
+          "spec": {
+            "slot": 6,
+            "name": "endpoint_minus_x_5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "613880f6c736b5daa64831be9d6746807f73b742fc6209dc53fffc4cafd949b1",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000004,
+            "final_objective": 0.041417389924383506,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              5.913012031362312e-06,
+              1.0320695464287235e-06,
+              2.749948537427682e-06,
+              3.701319398961693e-06,
+              9.945314413044191e-06,
+              1.5786294694026141e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004860994181542614,
+              0.00021468187630496966,
+              0.0003370128976985085,
+              0.0008484917145290039,
+              0.0010119752887698956,
+              0.00029944186038897335
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007620875025168061
+          }
+        },
+        {
+          "spec": {
+            "slot": 7,
+            "name": "endpoint_plus_x_5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "c697bc3b32a9d57b1976486ca491af93af80aacea8dce1c6d947bb83bf506b5f",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000004,
+            "final_objective": 0.04174260008453151,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              5.914340898592565e-06,
+              9.957236352071708e-07,
+              2.688169607525601e-06,
+              3.676766482136656e-06,
+              1.0285228223525818e-05,
+              1.5440347762148312e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004841788739540757,
+              0.0002130859073077213,
+              0.0003307910637807398,
+              0.000838313704436422,
+              0.0010035715027668867,
+              0.00027843368729704975
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007021458994131535
+          }
+        },
+        {
+          "spec": {
+            "slot": 8,
+            "name": "endpoint_minus_y_5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "ebb93f0737a00b3a9630d177ce535c4336c0e11ad16268690855b4bb674d95cb",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 74.99999999999983,
+            "final_objective": 0.01710826319075152,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              3.375601881213854e-06,
+              8.489471248770003e-07,
+              8.327537771977727e-07,
+              2.3685752586573225e-06,
+              5.65545644590384e-06,
+              7.350364911718355e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00028447327640586194,
+              0.00019363019561861744,
+              0.00015782534628919608,
+              0.00037491404343692995,
+              0.0005421831680355064,
+              5.377730600598145e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007498999999370426
+          }
+        },
+        {
+          "spec": {
+            "slot": 9,
+            "name": "endpoint_plus_y_5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "cf03c2b1a1d7dd254459b3c910b33eaf906f4742ea6060a2f6b500d77cf19f74",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000003,
+            "final_objective": 0.017486683057421685,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              3.3741281797242118e-06,
+              8.648706884118897e-07,
+              7.971166777133515e-07,
+              2.4004687459089982e-06,
+              5.9206591446117085e-06,
+              7.685881614922807e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00028583223856038534,
+              0.00019623122461273705,
+              0.00015700453771504464,
+              0.0003812284813673197,
+              0.0005534021497644228,
+              5.2543328462642734e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.008086165995337069
+          }
+        },
+        {
+          "spec": {
+            "slot": 10,
+            "name": "bend_minus_x_2.5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "d545f4fe82eb4d6b7620f0823868ee5c3d8eb1e8d9352d6f75c4f16b10d74c4b",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.74999999999983,
+            "final_objective": 0.024513316167256615,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              9.594173085686854e-06,
+              7.351788692228147e-06,
+              8.831376586708409e-06,
+              5.782758950075415e-06,
+              9.509424052199318e-06,
+              2.315217548848456e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004432212453351452,
+              0.0005663660881600333,
+              0.001135446291542182,
+              0.0006832719948954043,
+              0.0004287155373705629,
+              0.0002559688938381315
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007436332991346717
+          }
+        },
+        {
+          "spec": {
+            "slot": 11,
+            "name": "bend_plus_x_2.5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "b016ca0c77b362a2a4c802bb2bcc49f15bf5e8f34bc5af2b62539d2a66c3a5e6",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.74999999999983,
+            "final_objective": 0.024746319112854458,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              9.775883404053116e-06,
+              7.386237574863747e-06,
+              9.087920886593014e-06,
+              5.835489580238418e-06,
+              9.715596235920893e-06,
+              2.382536452292754e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00044632826310741846,
+              0.0005633741091126136,
+              0.0011317964100326155,
+              0.0006797370925156207,
+              0.00043357779780420935,
+              0.00025654462796698217
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007191208016593009
+          }
+        },
+        {
+          "spec": {
+            "slot": 12,
+            "name": "bend_minus_y_2.5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "0d0171fdf6f1391f343710aa5f31341d8e2fc02375f8c84604950490ce628125",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75,
+            "final_objective": 0.01075201860624363,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              5.837254255578809e-06,
+              3.4830653032103765e-06,
+              4.947705980295425e-06,
+              4.2776724348255025e-06,
+              5.7538535575834575e-06,
+              1.2161824648280747e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004086943027610758,
+              0.0003281007487877621,
+              0.0005647082081725058,
+              0.00040729582820612023,
+              0.0003696950947507384,
+              0.00012223456231882533
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.0071733330260030925
+          }
+        },
+        {
+          "spec": {
+            "slot": 13,
+            "name": "bend_plus_y_2.5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "175151ad6cb164db2ce57025512104ce61fec09185e3134257fa6f3e691ecf5f",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75,
+            "final_objective": 0.010892203217507229,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              5.983011368494466e-06,
+              3.4884786304349776e-06,
+              5.145596071264276e-06,
+              4.309643321455136e-06,
+              5.910076404264334e-06,
+              1.269722974942946e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004126918037742258,
+              0.0003270657144373481,
+              0.000572040227420736,
+              0.0004096395539348749,
+              0.0003720242803685897,
+              0.00012251170724202886
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007837165961973369
+          }
+        },
+        {
+          "spec": {
+            "slot": 14,
+            "name": "bend_minus_x_5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "02e22fdec4942bfcb3914b51fbe43543d778b359c050896567a392c14ae3519d",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.0,
+            "final_objective": 0.09760871824943222,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              1.9008267972759737e-05,
+              1.467020319788393e-05,
+              1.74172793644707e-05,
+              1.1514940578445118e-05,
+              1.8815250597602797e-05,
+              4.563739942783981e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0008834827319254756,
+              0.0011361172159664243,
+              0.002275352069034543,
+              0.0013703193610325108,
+              0.0008527577254974464,
+              0.0005114285109815157
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.008074083016254008
+          }
+        },
+        {
+          "spec": {
+            "slot": 15,
+            "name": "bend_plus_x_5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "d07f40d74fc0e8816f3a22512e4a2aa44cae59b6e6f264f21ee41145f7fb8adc",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.0,
+            "final_objective": 0.09947330583547227,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              1.973516111116431e-05,
+              1.480799227972964e-05,
+              1.8443749962303145e-05,
+              1.1725872230183364e-05,
+              1.963999969032013e-05,
+              4.833024712148724e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0008959169206560606,
+              0.0011241483516151668,
+              0.0022607745329265524,
+              0.0013561834083220805,
+              0.0008722110411184631,
+              0.0005137307541783578
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.008199167030397803
+          }
+        },
+        {
+          "spec": {
+            "slot": 16,
+            "name": "bend_minus_y_5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "44b2dbca8fa276386e003333d23b8c8a03c6ca040d3d473076066c409fbe2c78",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000023,
+            "final_objective": 0.04273624026791153,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              1.152991025518038e-05,
+              6.961016282383227e-06,
+              9.702445954556814e-06,
+              8.52456994053716e-06,
+              1.1353289432645475e-05,
+              2.3798135104374863e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0008134344798474186,
+              0.0006572814038296611,
+              0.001122345828296106,
+              0.0008123124505351643,
+              0.0007371805867329069,
+              0.00024423922766314175
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.008599124965257943
+          }
+        },
+        {
+          "spec": {
+            "slot": 17,
+            "name": "bend_plus_y_5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "48d89fa9508edf69fb6ecae708465a7fc100c6aa98c1c484c6f250d93836667a",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000023,
+            "final_objective": 0.04385785001653669,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.832138967789888e-10,
+            "position_error_m": [
+              0.0,
+              1.211290650829044e-05,
+              6.98267217913377e-06,
+              1.0493947736356444e-05,
+              8.652471715368233e-06,
+              1.1978147368830978e-05,
+              2.593895536534537e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0008294262482147721,
+              0.0006531438297542215,
+              0.0011516775247385972,
+              0.000821689489561532,
+              0.0007464976934537476,
+              0.00024534799027765315
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.009446124953683466
+          }
+        }
+      ]
+    },
+    {
+      "source": 66991,
+      "nominal_input_file_sha256": "b21a98033be5ad8b7cd0d5dcaf39924b79aabbe97247fcb40bc7b3c1ca3f85e8",
+      "initial_q_input_file_sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "read_from_trace": "joints[0] only; later states and outcomes unused",
+      "nominal_bytes_preserved": true,
+      "causal_contract": {
+        "inputs": [
+          "current measured q0",
+          "actual static robot geometry",
+          "frozen nominal six-command chunk"
+        ],
+        "reference": "quasistatic cumulative native base-frame deltas, not predicted or observed execution",
+        "orientation_rule": "Exp(0.5*u_rot) @ previous_base_orientation",
+        "position_rule": "previous_base_position + 0.05*u_xyz",
+        "dt_seconds": 0.05,
+        "future_observations_or_outcomes_used": false,
+        "candidate_count_including_original_nominal": 18,
+        "objective": {
+          "position_sigma_m": 0.001,
+          "orientation_sigma_rad": 0.02,
+          "joint_reference_sigma_rad": 0.2,
+          "deviation_second_difference_sigma_rad": 0.05,
+          "joint_limit_sigma_rad": 0.0001,
+          "max_iterations": 80,
+          "relative_absolute_error_tolerance": 1e-09
+        },
+        "neutral_target": "reconstructed nominal FK with reconstructed nominal q as regularizer",
+        "output_offsets_relative_to": "reconstructed nominal FK",
+        "silent_fallback": false,
+        "execution_tracking_verified": false
+      },
+      "nominal_reconstruction": {
+        "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+        "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+        "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+        "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+        "operation": "solve",
+        "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+        "request_sha256": "2df615936e96b8ee4ace3bf299c7dc0bdb155c08314084ec5d3438b626e5682f",
+        "weights": {
+          "position_sigma_m": 0.001,
+          "orientation_sigma_rad": 0.02,
+          "joint_reference_sigma_rad": 0.2,
+          "deviation_second_difference_sigma_rad": 0.05,
+          "joint_limit_sigma_rad": 0.0001,
+          "max_iterations": 80,
+          "relative_absolute_error_tolerance": 1e-09
+        },
+        "initial_objective": 8563.788752770019,
+        "final_objective": 4.078077243008073,
+        "iterations": 5,
+        "iteration_cap_reached": false,
+        "analytic_jacobian_max_abs_error": 1.0246348214337786e-10,
+        "position_error_m": [
+          0.0,
+          2.5402555931486194e-05,
+          1.4543760059141262e-05,
+          2.598728368081061e-05,
+          1.3551870837846615e-05,
+          8.003278298323568e-05,
+          1.3024011930286087e-05
+        ],
+        "orientation_error_rad": [
+          0.0,
+          0.002857464123115109,
+          0.0017407667760746023,
+          0.0021867340867577404,
+          0.0023507301768100975,
+          0.006488561111212046,
+          0.003541573755623032
+        ],
+        "max_joint_limit_violation_rad": 0.0,
+        "q0_exact": true,
+        "elapsed_seconds": 0.008612750039901584
+      },
+      "neutral_max_offset_m": 0.0,
+      "proposals": [
+        {
+          "spec": {
+            "slot": 1,
+            "name": "neutral_replan",
+            "family": "neutral",
+            "axis": null,
+            "sign": 0,
+            "rms_m": 0.0
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "0010c9826b0f5d3077d77ecdc12e97a2738c9a9274f235540a263d44fb416ca6",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 3.5943569541523156e-32,
+            "final_objective": 3.5943569541523156e-32,
+            "iterations": 0,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.011565292021259665
+          }
+        },
+        {
+          "spec": {
+            "slot": 2,
+            "name": "endpoint_minus_x_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "2e5a0851591a1d628d235699e869bf1afaf64b628af7e57ab9f35402602cdb69",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75000000000009,
+            "final_objective": 0.008318705928613184,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              2.271984070513911e-06,
+              3.790581569739604e-07,
+              8.751975037402245e-07,
+              1.7343224776539035e-06,
+              3.37128440781979e-06,
+              5.773956941052294e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00021621879463951568,
+              8.568926448530857e-05,
+              0.00013196005974540158,
+              0.0003501375141664315,
+              0.0004546051160970929,
+              0.00014055555042771678
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.008017583983018994
+          }
+        },
+        {
+          "spec": {
+            "slot": 3,
+            "name": "endpoint_plus_x_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "054dfab4e883976a34e41572ad4283e036442e183d8efc5c7a38ba93d97c419a",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75000000000009,
+            "final_objective": 0.008342693554374276,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              2.2709175336736645e-06,
+              3.73875539119787e-07,
+              8.647355541226065e-07,
+              1.7359241791178813e-06,
+              3.425014621058281e-06,
+              5.815331531224393e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00021614737737059232,
+              8.550810858588911e-05,
+              0.00013177607675312036,
+              0.0003492937220144986,
+              0.00045370480261834725,
+              0.00013949496012799682
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007251666975207627
+          }
+        },
+        {
+          "spec": {
+            "slot": 4,
+            "name": "endpoint_minus_y_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "26c9de075f1f3affd29e5caad3014a5355b9c95f70bb9df127a64fd05e94b4ac",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.749999999999936,
+            "final_objective": 0.004022016364394846,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              1.4640184978675442e-06,
+              1.755004324222099e-07,
+              4.818038814716153e-07,
+              9.249309245130905e-07,
+              1.8553936603911708e-06,
+              2.2580046102011965e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0001408782275688816,
+              4.023834477629566e-05,
+              8.205594715196673e-05,
+              0.00019026415226654369,
+              0.00024981742899116393,
+              3.2216710253642315e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007204542052932084
+          }
+        },
+        {
+          "spec": {
+            "slot": 5,
+            "name": "endpoint_plus_y_2.5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "d9faac5757720dc5cae0d1186e49d2bb2d9c0bcebbf29a0ee946afe510f348e3",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.749999999999936,
+            "final_objective": 0.004031879149490516,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              1.463765558428301e-06,
+              1.710471215595248e-07,
+              4.7427203104434575e-07,
+              9.255944514703307e-07,
+              1.8826231155503034e-06,
+              2.3478675839860817e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00014097615256319893,
+              4.064824831099718e-05,
+              8.192395253516047e-05,
+              0.00018996853714576704,
+              0.00024952623136727036,
+              3.127512708553384e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007130167039576918
+          }
+        },
+        {
+          "spec": {
+            "slot": 6,
+            "name": "endpoint_minus_x_5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "b789c113b457f547003a11e11aead6dcf7ef906a295b9901132375af31375600",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000004,
+            "final_objective": 0.033226717234220805,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              4.5450063595551865e-06,
+              7.635221624271506e-07,
+              1.7608958385611823e-06,
+              3.46703128973373e-06,
+              6.690018023660022e-06,
+              1.1501914126364112e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004324888163370886,
+              0.00017153781474316013,
+              0.0002641055258767371,
+              0.0007010665253617318,
+              0.0009100140299329761,
+              0.00028192153474207725
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.006976666976697743
+          }
+        },
+        {
+          "spec": {
+            "slot": 7,
+            "name": "endpoint_plus_x_5mm_rms",
+            "family": "endpoint",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "2a002a0b72e7db2eb904bba91b20267477cef6b993b9476b41a75d508d38645d",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000004,
+            "final_objective": 0.033418775675642165,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              4.5407402346840465e-06,
+              7.428007050370938e-07,
+              1.7190427432892708e-06,
+              3.473453288878446e-06,
+              6.90498052217767e-06,
+              1.166784007295628e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004322038218212748,
+              0.00017081468296936247,
+              0.000263369250524754,
+              0.00069769546207001,
+              0.0009064222553893347,
+              0.0002776890245763568
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.006858707987703383
+          }
+        },
+        {
+          "spec": {
+            "slot": 8,
+            "name": "endpoint_minus_y_5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "339d7c6685cda5b45e45eeaec27b1cf90faf0c38ee43c4204d0542e94f490acc",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 74.99999999999983,
+            "final_objective": 0.016069507513521916,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              2.9282919151659896e-06,
+              3.5589998403251966e-07,
+              9.712346574084837e-07,
+              1.8493033550867447e-06,
+              3.684757859851671e-06,
+              4.426582809872886e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0002816624388235629,
+              8.008663153617908e-05,
+              0.00016424040418268646,
+              0.00038083497649051777,
+              0.0004999774296799799,
+              6.541372157013075e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.00697625003522262
+          }
+        },
+        {
+          "spec": {
+            "slot": 9,
+            "name": "endpoint_plus_y_5mm_rms",
+            "family": "endpoint",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "1416978a70a9d9648f17552f220e7e2fed82c885716929e37d2b206e3f688165",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 74.99999999999983,
+            "final_objective": 0.01614841930392186,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              2.9272797236131495e-06,
+              3.381076277102506e-07,
+              9.411103974137834e-07,
+              1.851956855976963e-06,
+              3.7936759979614322e-06,
+              4.785946389312529e-07
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0002820540145031453,
+              8.172548617472635e-05,
+              0.00016371243346360149,
+              0.0003796527124304058,
+              0.0004988126558390537,
+              6.1646289367536e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.0070651250425726175
+          }
+        },
+        {
+          "spec": {
+            "slot": 10,
+            "name": "bend_minus_x_2.5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "7a03faca024c6c0b5b410044b17f0860102d8fbdc710dcb5ff3d708cdc8defd7",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.74999999999983,
+            "final_objective": 0.019500330601981943,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              7.314349704407357e-06,
+              5.332499445744623e-06,
+              7.055326141482297e-06,
+              4.696692441927104e-06,
+              7.911176263837413e-06,
+              2.125363400505032e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00044566784777384994,
+              0.0004995532270667173,
+              0.001008836791553933,
+              0.0006001001705437573,
+              0.0004220786700872325,
+              0.00020865788678313258
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.006728958978783339
+          }
+        },
+        {
+          "spec": {
+            "slot": 11,
+            "name": "bend_plus_x_2.5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "0ebe6f64028cb6a3bdf82de74435d0f43df1b7f7bc1aafdb84055832b626281e",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.74999999999983,
+            "final_objective": 0.019644900248099825,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              7.48050515319399e-06,
+              5.348769176322475e-06,
+              7.24469808616165e-06,
+              4.7270770920356604e-06,
+              8.095427491697972e-06,
+              2.201949989796834e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0004468095750695352,
+              0.0004976660294691701,
+              0.0010062947060762517,
+              0.0005994290653261035,
+              0.00042230279175505615,
+              0.00020918230590683155
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.006654999975580722
+          }
+        },
+        {
+          "spec": {
+            "slot": 12,
+            "name": "bend_minus_y_2.5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "b89f7e40baf2eeaddc515f1509ce61496b38d7f99ee4db9fc0f50490d516d016",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75,
+            "final_objective": 0.010564134015334965,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              4.751995148351546e-06,
+              3.485234732998305e-06,
+              4.150120412886012e-06,
+              2.6961717956417346e-06,
+              4.93013526633579e-06,
+              1.2861929841422922e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0003390303028810687,
+              0.0003392700781888212,
+              0.0006064683737887346,
+              0.0003057480521884703,
+              0.0003586247670469351,
+              6.37352748186864e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007058957999106497
+          }
+        },
+        {
+          "spec": {
+            "slot": 13,
+            "name": "bend_plus_y_2.5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.0025
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "f09f1a8c04287e9e3218942b774068cee5302d467a5918f256adcc8fb35615bf",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 18.75,
+            "final_objective": 0.010612925592969023,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              4.850902269712608e-06,
+              3.4872402620979267e-06,
+              4.262448480497326e-06,
+              2.6990372914755986e-06,
+              5.039202215966952e-06,
+              1.3423508831951662e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.00034107815165991166,
+              0.00033818679073597597,
+              0.0006067122665699777,
+              0.0003051011801974043,
+              0.000359562858306813,
+              6.251480588818215e-05
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007725499977823347
+          }
+        },
+        {
+          "spec": {
+            "slot": 14,
+            "name": "bend_minus_x_5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "35f455abfef2b28aa5a1a6e80b67fa9b60a7c1f674beed3e19f31e35b1c0d74b",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.0,
+            "final_objective": 0.0777211851175043,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              1.4463616147840047e-05,
+              1.0649370355920523e-05,
+              1.3928057555050242e-05,
+              9.363704796319554e-06,
+              1.5639404323567178e-05,
+              4.173938071273293e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.000890239573454582,
+              0.0010010116858438936,
+              0.0020201760116668028,
+              0.001200664279117299,
+              0.0008440830214394725,
+              0.00041670338714288224
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007057208975311369
+          }
+        },
+        {
+          "spec": {
+            "slot": 15,
+            "name": "bend_plus_x_5mm_rms",
+            "family": "bend",
+            "axis": 0,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "b4e0a729e2880ca3726d8af8857a00fc27a3634c85e564ddd0167d59a45815d0",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.0,
+            "final_objective": 0.07887808056181404,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              1.512820208702244e-05,
+              1.071445413832715e-05,
+              1.4685487508340636e-05,
+              9.4852816411512e-06,
+              1.637637629031519e-05,
+              4.480294866931444e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0008948114716040424,
+              0.0009934745241394157,
+              0.0020100449846182254,
+              0.0011979949917005535,
+              0.0008449839447601747,
+              0.0004188030280556557
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007149374985601753
+          }
+        },
+        {
+          "spec": {
+            "slot": 16,
+            "name": "bend_minus_y_5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": -1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "599e6b0532d07edc503d760e03ea8cae022f459783f1c87c697599b90f7fdbd8",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000023,
+            "final_objective": 0.042165457583835185,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              9.40744622083038e-06,
+              6.968812557385985e-06,
+              8.194387527087707e-06,
+              5.390011388257902e-06,
+              9.75342105985653e-06,
+              2.5166857329124627e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0006760938991472712,
+              0.0006796554255764903,
+              0.0012128950274945473,
+              0.0006121924994287386,
+              0.0007163913099941011,
+              0.00012868937867919466
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.007760582957416773
+          }
+        },
+        {
+          "spec": {
+            "slot": 17,
+            "name": "bend_plus_y_5mm_rms",
+            "family": "bend",
+            "axis": 1,
+            "sign": 1,
+            "rms_m": 0.005
+          },
+          "receipt": {
+            "backend": "pinned_gtdynamics_joint_kinematics_with_gtsam_lm",
+            "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+            "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+            "scope": "kinematics only; project tracking/smoothing graph; no collision/contact/dynamics guarantee",
+            "operation": "solve",
+            "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+            "request_sha256": "8a5c0d6fe7f99c56a32550f53652e685393939b0c8190c9b39de5c5da98497d4",
+            "weights": {
+              "position_sigma_m": 0.001,
+              "orientation_sigma_rad": 0.02,
+              "joint_reference_sigma_rad": 0.2,
+              "deviation_second_difference_sigma_rad": 0.05,
+              "joint_limit_sigma_rad": 0.0001,
+              "max_iterations": 80,
+              "relative_absolute_error_tolerance": 1e-09
+            },
+            "initial_objective": 75.00000000000023,
+            "final_objective": 0.0425558879542035,
+            "iterations": 3,
+            "iteration_cap_reached": false,
+            "analytic_jacobian_max_abs_error": 2.347743111030809e-10,
+            "position_error_m": [
+              0.0,
+              9.8030019944874e-06,
+              6.976834595681153e-06,
+              8.643551548701518e-06,
+              5.401471184023017e-06,
+              1.0189634049876195e-05,
+              2.741286454427741e-06
+            ],
+            "orientation_error_rad": [
+              0.0,
+              0.0006842843552020294,
+              0.0006753229492607757,
+              0.0012138717003118953,
+              0.0006096059951979762,
+              0.0007201431357871491,
+              0.00012380768040235837
+            ],
+            "max_joint_limit_violation_rad": 0.0,
+            "q0_exact": true,
+            "elapsed_seconds": 0.0075316670117899776
+          }
+        }
+      ]
+    }
+  ]
+}

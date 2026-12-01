@@ -1,0 +1,26 @@
+{
+  "built_at": "2026-12-01T18:42:20.280726+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "gtdynamics_revision": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+  "gtsam_revision": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+  "upstream_sources_sha256": {
+    "universal_robot/Joint.cpp": "7b922f458e9e78d443e961af196461768609458ca23c6f93f79e6e72e8635aa3",
+    "universal_robot/Joint.h": "750db040eee2111e00607eaef2f292a50d731760957d3f29ccfb8f56ad61e70d",
+    "universal_robot/Link.h": "8992152771cdcfc66eb11054e912b2ff4a1e52ce9fb8d357ac5f54144fcf0799",
+    "universal_robot/RevoluteJoint.h": "3aecd46cf931704f702e4cfbd8088f17d351f9a988373098ad17c86a37e0598e",
+    "utils/DynamicsSymbol.cpp": "4149af8832ab98389e36bc94e9d490c75236d90b67d3580401c7e6d039f96932",
+    "utils/values.cpp": "73adaa934e05c6f5bd969117abef8baae81e17ff84d52ae2660d32d4bff6a83f",
+    "utils/utils.cpp": "7a0a5d932557bef4c9e1787d0cc0f13028dee67bfb98b7ae3b0d32861dc21148",
+    "factors/JointLimitFactorVector.h": "d195e5558ce407ff1151f54b430357d4b4142329e94cd39b2decbaadef7ad06c",
+    "gpmp2/JointLimitCost.h": "0b437e6f3beab321c40f928c9eeb56fbdf63bc3b29b5a99d86ab820093e05361"
+  },
+  "project_sources_sha256": {
+    "cpp/gtdynamics_refinement/CMakeLists.txt": "401d4e5eb0d816f690c6809fea76fea7bb85db8a0393b6bf4d1d28466bf3b367",
+    "cpp/gtdynamics_refinement/main.cpp": "d221c97d95e9227a3952373586ee9eef5ca0669b4eaf9560ef2117eee232de52",
+    "scripts/gtdynamics_refinement_backend.py": "921ddb67201b287e5180b2c3b7e1aab4879fa9d22bf73f51e6943c2ee8942a88",
+    "scripts/check_gtdynamics_refinement.py": "1b0e709de35981dbb5643a2d837473daa476a0bff6a62006839d72ec06bbd6c9",
+    "scripts/build_refinement_backend.sh": "c3858d13297d867d60dd4ba8ba0d2802fd2a014c9ca40a3a828462725676f659"
+  },
+  "binary_sha256": "0ae3b470a2562b4c2d00630f1f7ed0695ece2a33f397556187d8c1c9366172b4",
+  "scope": "Unmodified GTDynamics kinematic joint implementation and joint-limit factors; custom GTSAM tracking/smoothing objective. Parser, dynamics and collision modules not built."
+}
