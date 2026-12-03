@@ -1,0 +1,12 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/scripts/audit_mulligan_reference.py", line 98, in <module>
+    if __name__=='__main__':main()
+  File "/Users/yluo/Downloads/Projects/DML/scripts/audit_mulligan_reference.py", line 90, in main
+    'input_sha256':inputs,'script_sha256':sha(__file__),
+  File "/Users/yluo/Downloads/Projects/DML/scripts/audit_mulligan_reference.py", line 19, in sha
+    def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+AttributeError: 'str' object has no attribute 'read_bytes'

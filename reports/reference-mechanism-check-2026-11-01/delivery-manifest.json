@@ -1,0 +1,32 @@
+{
+  "completed_at": "2026-11-01T23:18:01.220014+00:00",
+  "status": "verified_complete",
+  "source_revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
+  "reference_source_clean": true,
+  "new_training": false,
+  "new_scientific_simulation": false,
+  "next_experiment": "proposal_only",
+  "sha256": {
+    "reports/reference-mechanism-check-2026-11-01/NEXT_EXPERIMENT.md": "892d8c6ca039ff08634f090423d6e9e3ce5128bbe078bd19414c1778aa662435",
+    "reports/reference-mechanism-check-2026-11-01/PROTOCOL.md": "df1f0557400314d6fd6910319e99bce71a3af8df4750e6d4f8e76be71ad3de35",
+    "reports/reference-mechanism-check-2026-11-01/RESULTS.md": "950d87a50924afe7c6aa5c22631cb64f851826021a3dcfbe2a82e40170081635",
+    "reports/reference-mechanism-check-2026-11-01/diagnostics-independent-verification.json": "ad93f00ba54aa18006cd0afb804df77b415a4b9fbf89fbc3fa622531e79358c0",
+    "reports/reference-mechanism-check-2026-11-01/diagnostics-independent-verification.log": "ad93f00ba54aa18006cd0afb804df77b415a4b9fbf89fbc3fa622531e79358c0",
+    "reports/reference-mechanism-check-2026-11-01/diagnostics.json": "f083bdd6f09474820837f1031147d83902077524a77a42726b27813015545d5e",
+    "reports/reference-mechanism-check-2026-11-01/diagnostics.pdf": "c26f3f1186ae06bdf9a6f9e95090fa4b487a5c69376cb6b844bc4762d2f65dd1",
+    "reports/reference-mechanism-check-2026-11-01/diagnostics.png": "aba87bcbdba1efb3b6c82802072894b47f42633ca119ff4928422d35a2481c05",
+    "reports/reference-mechanism-check-2026-11-01/mulligan-execution.json": "1bef5e1cae30239d5b9d1383ce6298ec90d97d64a13612b9068fe37b8f2253f5",
+    "reports/reference-mechanism-check-2026-11-01/mulligan-independent-audit-attempt-001.log": "218417defc388c45b69c5e3f1b25182ea2127cf798844d9b750503915c2e6b7c",
+    "reports/reference-mechanism-check-2026-11-01/mulligan-independent-audit-retry-002.log": "255b6858aefd894ffec5a1d1dd4c39bebec4a6ce8b774567a555f36b2b3c5936",
+    "reports/reference-mechanism-check-2026-11-01/mulligan-independent-verification.json": "39aaaf002da13fef24d740b32807856768f8c10ec2b0c985dc482284b7d02ae9",
+    "reports/reference-mechanism-check-2026-11-01/mulligan-launch.json": "aab90ec77dac8bbadc3768c364091ea6d87d7955c2b63e589c9ceda42e60d67e",
+    "reports/reference-mechanism-check-2026-11-01/mulligan-official-verification.json": "b1deb0ca7d6b6263a2c7b2086a0adc1bab62897c7c6b6d76c16bad631e566b3a",
+    "reports/reference-mechanism-check-2026-11-01/mulligan-official-verification.log": "1bece48be25e7d9fe0c2750611f456bead21816e5799993d6d1f00b41dabc861",
+    "reports/reference-mechanism-check-2026-11-01/statistical-checks.log": "72dc33f4d6c0fb501f039a428880f5aa672ade54709bdc1dc8a504b18fb5422c",
+    "RESEARCH_PROGRESS.md": "a1d1cd68a1ef5362c05c8996bc9afab1404378b846cc4d0f1f0c8981e9d1c45b",
+    "scripts/diagnose_existing_mechanisms.py": "470838ea0f837b846e535170cb6d0096a791961c644028b93824e73cdd56d86d",
+    "scripts/audit_existing_mechanism_diagnostics.py": "6fa1fad2f8df6607859ab4f02f85e25014cdd5a74f7fe907f33a859346e792d3",
+    "scripts/audit_mulligan_reference.py": "88315bb52fdcfba92c7cfa293467b66cd43104530fa2673f8ba2c2bdeacc428e",
+    "tests/test_existing_mechanism_diagnostics.py": "58732f02cb70b31f2de616a872a6d56d59879bff6234974e154035a5eee60884"
+  }
+}

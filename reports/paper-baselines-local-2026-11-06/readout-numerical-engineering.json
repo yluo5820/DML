@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "device": "mps",
+  "torch": "2.11.0",
+  "engineering_synthetic_features_only": true,
+  "includes_shared_progress_risk_adapter": true,
+  "methods": {
+    "foresight": {
+      "batch_shape_max_difference": 2.384185791015625e-07,
+      "canonical_batch_one_reverse_order_exact": true
+    },
+    "fierce_inspired": {
+      "batch_shape_max_difference": 2.5331974029541016e-07,
+      "canonical_batch_one_reverse_order_exact": true
+    }
+  }
+}

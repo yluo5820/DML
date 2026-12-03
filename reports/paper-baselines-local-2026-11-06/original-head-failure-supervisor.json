@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/fit-source-2726ee8/scripts/fit_visual_local.py",
+    "--config",
+    "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/fit-source-2726ee8/configs/visual_baselines_local_2026-11-06.json",
+    "--data",
+    "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/completion-attempt2/data",
+    "--output",
+    "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/completion-attempt2/fit",
+    "--source",
+    "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-03/sources/vjepa2",
+    "--checkpoint",
+    "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-03/weights/vjepa2-ac-vitg.pt",
+    "--device",
+    "mps",
+    "--stage",
+    "heads"
+  ],
+  "cwd": "/Users/yluo/Downloads/Projects/DML",
+  "start_utc": "2026-11-07T05:27:49Z",
+  "deadline_utc": "2026-11-07T06:42:16Z",
+  "end_utc": "2026-11-07T05:28:05Z",
+  "budget_seconds": 4466.95964884758,
+  "supervisor_pid": 38478,
+  "child_pid": 38480,
+  "child_pgid": 38480,
+  "exit_code": 1,
+  "stop_reason": "child_exited",
+  "log": "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/completion-attempt2/postfit-heads.log",
+  "caffeinate_pid": 38479,
+  "updated_utc": "2026-11-07T05:28:05Z",
+  "elapsed_seconds": 15.324261903762817,
+  "monotonic_elapsed_seconds": 15.323888582992367,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 1
+}

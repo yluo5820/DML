@@ -1,0 +1,33 @@
+{
+  "recovery_revision": "c17f4580e9085a3ab92eabe574bd14ae5a09caf0",
+  "recovery_source": "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/recovery-source-001",
+  "source_archive": "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/recovery-source-001.tar",
+  "source_archive_sha256": "3a7f8a4424de8346b4e5bdfa177b1a5a638f231119f6145ab339d45ae613219b",
+  "manifest": "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/recovery_inputs.json",
+  "supervisor_pid": 50330,
+  "started_utc": "2026-10-29T21:10:30.461768+00:00",
+  "remaining_seconds": 7013,
+  "original_launch": "launch.json",
+  "changes": "Compare custom controller buffers by type and recursive stored fields; verify recovery source hashes in addition to original frozen inputs. No protocol, model, action or seed changes.",
+  "preserved": "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/launch-attempt-001",
+  "reused_completed_trajectories": 4,
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/recovery-source-001/scripts/local_job_supervisor.py",
+    "--seconds",
+    "7013",
+    "--cwd",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/recovery-source-001",
+    "--status",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/supervisor_status.json",
+    "--log",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/workflow-recovery-001.log",
+    "--",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29/recovery-source-001/scripts/run_mechanism_pilot.py",
+    "--output",
+    "/Users/yluo/Downloads/Projects/DML/runs/mechanism-pilot-2026-10-29",
+    "--workers",
+    "4"
+  ]
+}

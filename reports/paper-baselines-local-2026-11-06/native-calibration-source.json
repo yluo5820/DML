@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-06T23:44:25.874484+00:00",
+  "revision": "4ab1ffb8285c65ca9112eb5c2223083c135f89b7",
+  "archive": "runs/paper-baselines-2026-11-06/native-calibration-source-4ab1ffb.tar",
+  "archive_sha256": "ef600606ed2c2f44d3b2dc5ba38f9ecf60191cb99656ed329a252c8c8bc8b673",
+  "source": "runs/paper-baselines-2026-11-06/native-calibration-source-4ab1ffb",
+  "entrypoint_sha256": "ae0efc278a3d45346e05228f8b247b8a21f35d97b73eaed57cb8faa1ea9d60c2",
+  "purpose": "Separate real-input original Foresight band-equation verification after heads finish; no changes to frozen fit or continuation runner",
+  "required_before_goal_completion": true
+}

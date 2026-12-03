@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "sources": 72,
+  "frames": 1512,
+  "encoded_shape_per_source": [
+    21,
+    256,
+    1408
+  ],
+  "all_finite": true,
+  "all_cached_frames_are_pre_decision": true,
+  "natural_prefix_rgb_exactly_matches_locked_prefix": true,
+  "cache_bytes": 2038429123,
+  "manifest_sha256": "d11847b656b3567a2f71bc311776240d299a568bc2879fe3e8a0404381efd4a1"
+}

@@ -1,0 +1,29 @@
+JobId=7235351 JobName=dml-three-baselines
+   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A
+   Priority=583333 Nice=0 Account=coc QOS=coc-ice
+   JobState=PENDING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A
+   SubmitTime=2026-11-21T23:31:41 EligibleTime=2026-11-21T23:31:41
+   AccrueTime=Unknown
+   StartTime=Unknown EndTime=Unknown Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-21T23:31:41 Scheduler=Main
+   Partition=ice-gpu AllocNode:Sid=login-ice-gnr-2.pace.gatech.edu:2235959
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=
+   NumNodes=1-1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=8,mem=64G,node=1,billing=8,gres/gpu=1,gres/gpu:h200=1
+   AllocTRES=(null)
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21/cluster/visual_frozen_evaluation.sbatch
+   SubmitLine=sbatch --parsable --export=ALL cluster/visual_frozen_evaluation.sbatch
+   WorkDir=/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21
+   StdErr=/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21/runs/slurm/three-baselines-7235351.err
+   StdIn=/dev/null
+   StdOut=/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21/runs/slurm/three-baselines-7235351.out
+   TresPerNode=gres/gpu:h200:1
+   TresPerTask=cpu=8
+

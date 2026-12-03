@@ -1,0 +1,32 @@
+{
+  "schema": "dml-policy-refinement-engineering-v1",
+  "scope": "Excluded-state command conversion checks; no scientific continuations or task-result selection",
+  "sources": [66990, 66991],
+  "parent_run": "runs/visual-fullbank-2026-11-27-cluster/shared",
+  "horizon_commands": 6,
+  "control_period_seconds": 0.05,
+  "logical_slots": 18,
+  "radii_rms_m": [0.0025, 0.005],
+  "translation_scale_m": [0.05, 0.05, 0.05],
+  "controller_input_type": "delta",
+  "controller_reference_frame": "base",
+  "controller_goal_update_mode": "achieved",
+  "thresholds": {
+    "relative_tracking_rms_error_max": 0.5,
+    "projection_gain_min": 0.5,
+    "projection_gain_max": 1.5,
+    "off_axis_rms_fraction_max": 0.5,
+    "endpoint_relative_error_max": 0.5,
+    "bend_final_offset_fraction_of_peak_max": 0.25,
+    "position_numerical_allowance_m": 0.0001,
+    "orientation_change_from_nominal_max_rad": 0.01,
+    "joint_limit_tolerance_rad": 0.001
+  },
+  "all_nonzero_slots_on_both_sources_required": true,
+  "exact_nominal_replay_required": true,
+  "exact_reverse_order_required": true,
+  "rotation_gripper_bytes_unchanged_required": true,
+  "command_clipping_allowed": false,
+  "threshold_policy": "Frozen before controller-screen outcomes. Failures are retained; do not weaken gates or select favorable slots/sources. A different bridge needs an explicit new engineering attempt and verification.",
+  "raw_screen_note": "An initial direct-template screen tests the feedforward conversion independently of the GTDynamics backend. It is not the final planned-motion gate and cannot authorize scientific submission."
+}

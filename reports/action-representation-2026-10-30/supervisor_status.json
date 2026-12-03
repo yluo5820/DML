@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "command": [
+    ".venv/bin/python",
+    "runs/action-representation-2026-10-30/source/action_representation_study.py",
+    "--inputs",
+    "runs/loss-strength-2026-10-30-inputs",
+    "--config",
+    "runs/action-representation-2026-10-30/source/config.json",
+    "--output",
+    "runs/action-representation-2026-10-30/fit"
+  ],
+  "cwd": "/Users/yluo/Downloads/Projects/DML",
+  "start_utc": "2026-10-30T04:32:21Z",
+  "deadline_utc": "2026-10-30T04:42:21Z",
+  "end_utc": "2026-10-30T04:32:27Z",
+  "budget_seconds": 600.0,
+  "supervisor_pid": 71054,
+  "child_pid": 71058,
+  "child_pgid": 71058,
+  "exit_code": 0,
+  "stop_reason": "child_exited",
+  "log": "/Users/yluo/Downloads/Projects/DML/runs/action-representation-2026-10-30/workflow.log",
+  "caffeinate_pid": 71057,
+  "updated_utc": "2026-10-30T04:32:27Z",
+  "elapsed_seconds": 6.483767986297607,
+  "monotonic_elapsed_seconds": 6.483666875021299,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 0
+}

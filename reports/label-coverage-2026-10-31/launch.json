@@ -1,0 +1,35 @@
+{
+  "status": "completed_verified",
+  "revision": "0d607f4d8ee0ac269b0d2c8d84ed1155f10dbd5a",
+  "prepared_utc": "2026-11-01T03:52:43.058676+00:00",
+  "sources": {
+    "label_coverage_diagnostic.py": {
+      "repository_path": "scripts/label_coverage_diagnostic.py",
+      "sha256": "c0f7295a926915fae0394a9a03c4091c945e5801a316dfde078b854da431b43f"
+    },
+    "config.json": {
+      "repository_path": "configs/label_coverage_2026-10-31.json",
+      "sha256": "7dfe02e5ae28fdfd72cbff1212575b62a642a5c796d06eb8a1bf7cc0288f784e"
+    },
+    "PROTOCOL.md": {
+      "repository_path": "reports/label-coverage-2026-10-31/PROTOCOL.md",
+      "sha256": "ecb9abebd86eed1e0f26bc832437b9a49fbbf01207038e4bb186deb6a00266fe"
+    }
+  },
+  "input_manifest_sha256": "c812c52f7cc7b509ac45b327dc6709ac6e508d74d95c534a23a3baf681ed43e8",
+  "auditor_dependencies": {
+    "scripts/audit_label_coverage.py": "bf50e5a4f2cb143beb6139aa0c456d1f4188f4e4234eb73254b488e3960c952b",
+    "scripts/audit_action_representation.py": "90dbe3069cf3fa5283d964e1a501cd305a7afbaf556da5e60ce33a3c310c2c03",
+    "scripts/presentation_detector.py": "70b651a3a752c4320fb693d40742fa24514b5988882df479d9d7fb2e2b717606"
+  },
+  "resource": "one local CPU thread; no training or simulation",
+  "budget_seconds": 600,
+  "output": "/Users/yluo/Downloads/Projects/DML/runs/label-coverage-2026-10-31",
+  "end_utc": "2026-11-01T03:52:44Z",
+  "elapsed_analysis_seconds": 0.8902640342712402,
+  "verification": "independent-verification.json",
+  "private_sync": {
+    "status": "pending_connection",
+    "reason": "Shared ICE socket absent; completed local analysis is unaffected."
+  }
+}

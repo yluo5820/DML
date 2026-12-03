@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "software_tests": 15,
+  "collector_regressions": 11,
+  "syntax_and_compilation_passed": true,
+  "excluded_local_engineering": "passed: source66990, four lanes, step72, exact native/reversed-order execution",
+  "failed_attempt_preserved": "runs/visual-fullbank-2026-11-22-preflight",
+  "retry": "runs/visual-fullbank-2026-11-22-preflight-path-repair",
+  "portability_change": "Rebase only asset-file paths for exact whole-XML identity; pinned 70 asset SHA256; unchanged original restore/state/controller/RNG checks",
+  "node_requirements": [
+    "CUDA native parity",
+    "Full-horizon exact original four-future bridge in 16 lanes",
+    "Reverse-order repeat checks",
+    "Conservative complete-cohort time/storage gate"
+  ],
+  "verification_sha256": "167d67e4fe79b277e1bee41957ac480011cbe0e7cc77e6525e0e88e0beed548b",
+  "batch_layout_test": "Original four-future group/order/noise slices preserved; actual CUDA 4+12 validation on allocated node",
+  "submission_protocol_sha256": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
+  "local_check_protocol_sha256": "1fb75f05dc53c04d79a895444afd670785950629bb0b787060227fb0687e7322",
+  "post_local_protocol_metadata": "Final protocol explicitly records inference batches [4,12]. The local 4-lane path is unchanged; separate batching test passed. CUDA 4+12/full-horizon checks remain required on the node."
+}

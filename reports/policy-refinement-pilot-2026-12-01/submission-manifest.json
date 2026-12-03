@@ -1,0 +1,74 @@
+{
+  "schema": "dml-policy-refinement-submission-bundle-v1",
+  "created_unix": 1796154711.678493,
+  "dml_revision": "ca380e274347a0f0aa0bc71561e05d40b1642d1f",
+  "dependency_revisions": {
+    "gtsam": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+    "GTDynamics": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+    "reference": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
+    "vjepa2": "204698b45b3712590f06245fbfba32d3be539812"
+  },
+  "archives": {
+    "reference-source.tar.gz": {
+      "sha256": "7f9c5081b911da537c902d0d3aafb19aad0bc187c4bf7d4c4b3973f5cbc1905a",
+      "bytes": 10827104,
+      "expanded_file_bytes": 34543812,
+      "expanded_members": 1426
+    },
+    "vjepa2-source.tar.gz": {
+      "sha256": "e1f3e25d7b0dcde77f2dca4f8d833f0c5e39c4c1db9d93c54960c412bdddb337",
+      "bytes": 9240273,
+      "expanded_file_bytes": 10177126,
+      "expanded_members": 246
+    },
+    "gtsam-source.tar.gz": {
+      "sha256": "88e5c5400e3e751befd478b4e71f78189501e3ea4f6c4210942f959414c77498",
+      "bytes": 97500563,
+      "expanded_file_bytes": 191256004,
+      "expanded_members": 5478
+    },
+    "GTDynamics-source.tar.gz": {
+      "sha256": "bf6c81746d1e386adaeec628747f6a84fdc46c3fcbb75e63fcee684c93629fcf",
+      "bytes": 2005614,
+      "expanded_file_bytes": 6471155,
+      "expanded_members": 488
+    },
+    "dml-source.tar.gz": {
+      "sha256": "d1457125703cbd7a7cfa30b669a67f3bc8d4961085c2f43922ee7764a1cc72d9",
+      "bytes": 17511624,
+      "expanded_file_bytes": 43932373,
+      "expanded_members": 1105
+    },
+    "pilot-inputs.tar.gz": {
+      "sha256": "53393fe4a714f71ff82fcf21ad6a10149ea6e38cef4517b8d0fc71c87fa3c9c3",
+      "bytes": 2186716,
+      "expanded_file_bytes": 19025662,
+      "expanded_members": 125
+    }
+  },
+  "files": {
+    "pilot-config.json": "aef995a4d92d7068f610dc02e3250939027a46926f5cee1bf20cb0c1065d5a5a",
+    "prepare_policy_refinement_bundle.py": "3834ded87234598b69a5f05093a38bdd7b09ee9d1776ab27851c8c5e0d550d34"
+  },
+  "frozen_model_bundle_manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49",
+  "local_gate_sha256": "d5b04a327cbf838b7396c01d24a06417cd22879a4a44345b0604ff36e6f34476",
+  "local_audit_sha256": "74e4cd3394b2b4816b4ce6334db9da748bef2e147e2f1fba26ea3d5ecb41010c",
+  "encoder_worktree_changes_excluded_from_pinned_archive": [
+    "configs/eval_2_1/vitG-384/coin.yaml",
+    "configs/eval_2_1/vitG-384/diving48.yaml",
+    "configs/eval_2_1/vitG-384/ek100.yaml",
+    "configs/eval_2_1/vitG-384/in1k.yaml",
+    "configs/eval_2_1/vitG-384/jester.yaml",
+    "configs/eval_2_1/vitG-384/k400.yaml",
+    "configs/eval_2_1/vitG-384/ssv2.yaml",
+    "configs/train_2_1/vitG16/cooldown-256px-64f.yaml",
+    "configs/train_2_1/vitG16/pretrain-256px-16f.yaml"
+  ],
+  "persistent_staging_files": 9,
+  "archive_bytes": 139271894,
+  "expanded_file_bytes": 305406132,
+  "local_gate_passed": true,
+  "local_independent_audit_passed": true,
+  "submitted": false,
+  "scientific_states_run": false
+}

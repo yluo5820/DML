@@ -1,0 +1,37 @@
+{
+  "attempt1": {
+    "cause": "CoreGraphics unavailable in restricted process",
+    "directory": "runs/paper-baselines-2026-11-03/local-rgb-engineering-attempt1"
+  },
+  "attempt2": {
+    "exact_physics_replay": true,
+    "exact_pixels": false,
+    "mismatched_channels": 3,
+    "maximum_level_difference": 1
+  },
+  "attempt3": {
+    "separate_render_data": true,
+    "exact_physics_replay": true,
+    "exact_pixels": false,
+    "mismatched_channels": 3,
+    "maximum_level_difference": 1
+  },
+  "repeat_diagnostic": {
+    "renderings": 10,
+    "all_post_first_nine_identical": true,
+    "all_body_poses_exact": true,
+    "includes_state_restore": true,
+    "interpretation": "first-draw graphics transient, not demonstrated physics or pose error"
+  },
+  "repair": "one unrecorded camera warm-up draw before any recorded RGB; exact checks unchanged",
+  "attempt4": {
+    "state": "passed",
+    "sources": [
+      61990,
+      61991
+    ],
+    "executed_control_steps_per_source": 18,
+    "exact_physics_and_pixel_replay": true,
+    "checks_relaxed": false
+  }
+}

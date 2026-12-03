@@ -1,0 +1,287 @@
+{
+  "passed": true,
+  "verified_utc": "2026-10-30T02:58:47.052500+00:00",
+  "script_sha256": "400aa31a92770dcaaaf41ce96ca95442801ca9eff83b3f130b50994466730fcc",
+  "fixed_revision": "ef6f20d8b87c1ed04202ee6d1e1d95f9b18db564",
+  "unique_files_hashed": 28831,
+  "archived_source_files": 134,
+  "cohorts": {
+    "train": 128,
+    "selection": 32,
+    "test": 64
+  },
+  "early_success_exclusions": {
+    "train": [],
+    "selection": [],
+    "test": []
+  },
+  "terminal_executions": 8983,
+  "exact_reverse_checks": 15,
+  "causal_sources": 224,
+  "maximum_cross_platform_logit_error": 9.5367431640625e-07,
+  "identical_B_P_choices": true,
+  "identical_B_P_parameters": [
+    false,
+    false,
+    false
+  ],
+  "primary": {
+    "difference": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "rescued_futures": 0.0,
+    "lost_futures": 0.0
+  },
+  "methods": {
+    "F": {
+      "success_rate": 0.6171875,
+      "success_interval_95": [
+        0.517578125,
+        0.712890625
+      ],
+      "versus_nominal": {
+        "difference": 0.005859375,
+        "interval_95": [
+          -0.078125,
+          0.091796875
+        ],
+        "rescued_futures": 75.0,
+        "lost_futures": 72.0
+      }
+    },
+    "N": {
+      "success_rate": 0.6015625,
+      "success_interval_95": [
+        0.501904296875,
+        0.69921875
+      ],
+      "versus_nominal": {
+        "difference": -0.009765625,
+        "interval_95": [
+          -0.095703125,
+          0.078125
+        ],
+        "rescued_futures": 72.0,
+        "lost_futures": 77.0
+      }
+    },
+    "B": {
+      "success_rate": 0.6015625,
+      "success_interval_95": [
+        0.501953125,
+        0.69921875
+      ],
+      "versus_nominal": {
+        "difference": -0.009765625,
+        "interval_95": [
+          -0.095703125,
+          0.078125
+        ],
+        "rescued_futures": 75.0,
+        "lost_futures": 80.0
+      }
+    },
+    "P": {
+      "success_rate": 0.6015625,
+      "success_interval_95": [
+        0.501953125,
+        0.69921875
+      ],
+      "versus_nominal": {
+        "difference": -0.009765625,
+        "interval_95": [
+          -0.095703125,
+          0.078125
+        ],
+        "rescued_futures": 75.0,
+        "lost_futures": 80.0
+      }
+    },
+    "nominal": {
+      "success_rate": 0.611328125,
+      "success_interval_95": [
+        0.521484375,
+        0.697265625
+      ],
+      "versus_nominal": {
+        "difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "rescued_futures": 0.0,
+        "lost_futures": 0.0
+      }
+    },
+    "uniform_expected": {
+      "success_rate": 0.580859375,
+      "success_interval_95": [
+        0.5078125,
+        0.64921875
+      ],
+      "versus_nominal": {
+        "difference": -0.030468749999999985,
+        "interval_95": [
+          -0.07304687499999998,
+          0.014062500000000006
+        ],
+        "rescued_futures": 51.2,
+        "lost_futures": 66.8
+      }
+    },
+    "always_minus_full": {
+      "success_rate": 0.6015625,
+      "success_interval_95": [
+        0.501953125,
+        0.69921875
+      ],
+      "versus_nominal": {
+        "difference": -0.009765625,
+        "interval_95": [
+          -0.095703125,
+          0.078125
+        ],
+        "rescued_futures": 75.0,
+        "lost_futures": 80.0
+      }
+    },
+    "development_constant": {
+      "success_rate": 0.611328125,
+      "success_interval_95": [
+        0.521484375,
+        0.697265625
+      ],
+      "versus_nominal": {
+        "difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "rescued_futures": 0.0,
+        "lost_futures": 0.0
+      }
+    },
+    "realized_hindsight": {
+      "success_rate": 0.83984375,
+      "success_interval_95": [
+        0.759765625,
+        0.912109375
+      ],
+      "versus_nominal": {
+        "difference": 0.228515625,
+        "interval_95": [
+          0.171875,
+          0.2890625
+        ],
+        "rescued_futures": 117.0,
+        "lost_futures": 0.0
+      }
+    },
+    "split_half_simulator": {
+      "success_rate": 0.7265625,
+      "success_interval_95": [
+        0.646484375,
+        0.802734375
+      ],
+      "versus_nominal": {
+        "difference": 0.115234375,
+        "interval_95": [
+          0.056640625,
+          0.1796875
+        ],
+        "rescued_futures": 74.0,
+        "lost_futures": 15.0
+      }
+    }
+  },
+  "diagnostics": {
+    "F": {
+      "delta_mse": 0.11634039675772198,
+      "concordance": 0.5896969696969696,
+      "informative_sources": 55,
+      "unequal_empirical_mean_pairs": 436,
+      "score_ties_on_those_pairs": 0,
+      "nominal_failure_auroc": 0.6520060365726396,
+      "choice_counts": {
+        "1": 57,
+        "4": 7
+      },
+      "member_success_rates": [
+        0.65625,
+        0.609375,
+        0.509765625
+      ]
+    },
+    "N": {
+      "delta_mse": 0.1161834102202186,
+      "concordance": 0.5541269841269842,
+      "informative_sources": 55,
+      "unequal_empirical_mean_pairs": 436,
+      "score_ties_on_those_pairs": 0,
+      "nominal_failure_auroc": 0.6572719829177838,
+      "choice_counts": {
+        "1": 59,
+        "4": 5
+      },
+      "member_success_rates": [
+        0.5859375,
+        0.6015625,
+        0.57421875
+      ]
+    },
+    "B": {
+      "delta_mse": 0.11602986347087502,
+      "concordance": 0.5466233766233767,
+      "informative_sources": 55,
+      "unequal_empirical_mean_pairs": 436,
+      "score_ties_on_those_pairs": 0,
+      "nominal_failure_auroc": 0.6493088445421998,
+      "choice_counts": {
+        "1": 63,
+        "4": 1
+      },
+      "member_success_rates": [
+        0.63671875,
+        0.6015625,
+        0.595703125
+      ]
+    },
+    "P": {
+      "delta_mse": 0.11605460868592889,
+      "concordance": 0.5557142857142857,
+      "informative_sources": 55,
+      "unequal_empirical_mean_pairs": 436,
+      "score_ties_on_those_pairs": 0,
+      "nominal_failure_auroc": 0.6495657199736703,
+      "choice_counts": {
+        "1": 63,
+        "4": 1
+      },
+      "member_success_rates": [
+        0.63671875,
+        0.6015625,
+        0.58984375
+      ]
+    }
+  },
+  "checks": [
+    "Raw data and all frozen hashes",
+    "Frozen receipts unchanged since live test collection",
+    "Archived code equals fixed Git revision",
+    "All fixed source IDs and complete 5x8 banks",
+    "Causal feature preservation and correction execution",
+    "Choices precede every execution event",
+    "Both exact natural replays and 15 reverse-order comparisons",
+    "Selected minima, shared schedules and normalization",
+    "Second-platform model predictions and selected choices",
+    "All outcome totals, paired source intervals, losses, rescues and controls",
+    "Independent empirical ranking and pairwise AUROC calculation"
+  ],
+  "limitations": [
+    "Intervals condition on trained models and one training cohort.",
+    "Zero P-minus-B interval reflects identical sampled choices, not population equivalence.",
+    "Eight repeated futures do not create additional independent sources."
+  ]
+}

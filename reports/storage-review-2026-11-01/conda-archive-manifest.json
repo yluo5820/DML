@@ -1,0 +1,4824 @@
+{
+  "root": "/home/hice1/yluo432/anaconda3/pkgs",
+  "exists": true,
+  "time_utc": "2026-11-02T00:26:50.265859+00:00",
+  "files": [
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-3.11.7-h955ad1f_0.conda",
+      "size": 34411336,
+      "allocated": 34553856,
+      "mtime_ns": 1708733023787093400,
+      "inode": 139149725,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/_libgcc_mutex-0.1-main.conda",
+      "size": 3473,
+      "allocated": 4096,
+      "mtime_ns": 1708733024583090066,
+      "inode": 139149740,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/blas-1.0-mkl.conda",
+      "size": 6031,
+      "allocated": 8192,
+      "mtime_ns": 1708733024611089944,
+      "inode": 139149743,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ca-certificates-2023.12.12-h06a4308_0.conda",
+      "size": 128708,
+      "allocated": 135168,
+      "mtime_ns": 1708733024643089771,
+      "inode": 139149746,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ld_impl_linux-64-2.38-h1181459_1.conda",
+      "size": 669201,
+      "allocated": 675840,
+      "mtime_ns": 1708733024679089546,
+      "inode": 139149748,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libgfortran5-11.2.0-h1234567_1.conda",
+      "size": 2134559,
+      "allocated": 2150400,
+      "mtime_ns": 1708733024727089405,
+      "inode": 139149751,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libstdcxx-ng-11.2.0-h1234567_1.conda",
+      "size": 4919942,
+      "allocated": 4943872,
+      "mtime_ns": 1708733024823088884,
+      "inode": 139149755,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pybind11-abi-4-hd3eb1b0_1.conda",
+      "size": 13977,
+      "allocated": 16384,
+      "mtime_ns": 1708733024919088602,
+      "inode": 139149759,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tzdata-2023d-h04d1e81_0.conda",
+      "size": 120263,
+      "allocated": 126976,
+      "mtime_ns": 1708733024951088428,
+      "inode": 139149760,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libgfortran-ng-11.2.0-h00389a5_1.conda",
+      "size": 20217,
+      "allocated": 20480,
+      "mtime_ns": 1708733025103087902,
+      "inode": 139149766,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libgomp-11.2.0-h1234567_1.conda",
+      "size": 485145,
+      "allocated": 491520,
+      "mtime_ns": 1708733025135087728,
+      "inode": 139149768,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/_openmp_mutex-5.1-1_gnu.conda",
+      "size": 21315,
+      "allocated": 28672,
+      "mtime_ns": 1708733025175087451,
+      "inode": 139149772,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libgcc-ng-11.2.0-h1234567_1.conda",
+      "size": 5602184,
+      "allocated": 5632000,
+      "mtime_ns": 1708733025243087291,
+      "inode": 139149917,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/abseil-cpp-20211102.0-hd4dd3e8_0.conda",
+      "size": 1044586,
+      "allocated": 1056768,
+      "mtime_ns": 1708733025363086700,
+      "inode": 139149918,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aom-3.6.0-h6a678d5_0.conda",
+      "size": 2924394,
+      "allocated": 2936832,
+      "mtime_ns": 1708733025511085987,
+      "inode": 139149919,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-common-0.8.5-h5eee18b_0.conda",
+      "size": 212399,
+      "allocated": 217088,
+      "mtime_ns": 1708733025571085691,
+      "inode": 139149920,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/bzip2-1.0.8-h7b6447c_0.conda",
+      "size": 80125,
+      "allocated": 86016,
+      "mtime_ns": 1708733025623085498,
+      "inode": 139149921,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/c-ares-1.19.1-h5eee18b_0.conda",
+      "size": 120666,
+      "allocated": 126976,
+      "mtime_ns": 1708733025659085512,
+      "inode": 139149923,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/charls-2.2.0-h2531618_0.conda",
+      "size": 119911,
+      "allocated": 126976,
+      "mtime_ns": 1708733025707085132,
+      "inode": 139149924,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/dav1d-1.2.1-h5eee18b_0.conda",
+      "size": 842693,
+      "allocated": 847872,
+      "mtime_ns": 1708733025743085145,
+      "inode": 139149925,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/expat-2.5.0-h6a678d5_0.conda",
+      "size": 176456,
+      "allocated": 184320,
+      "mtime_ns": 1708733025791084766,
+      "inode": 139149926,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/fmt-9.1.0-hdb19cb5_0.conda",
+      "size": 198981,
+      "allocated": 204800,
+      "mtime_ns": 1708733025819084644,
+      "inode": 139149928,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gflags-2.2.2-h6a678d5_1.conda",
+      "size": 148194,
+      "allocated": 155648,
+      "mtime_ns": 1708733025847084522,
+      "inode": 139149929,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/giflib-5.2.1-h5eee18b_3.conda",
+      "size": 81965,
+      "allocated": 90112,
+      "mtime_ns": 1708733025891084432,
+      "inode": 139149930,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gmp-6.2.1-h295c915_3.conda",
+      "size": 556717,
+      "allocated": 561152,
+      "mtime_ns": 1708733025919084548,
+      "inode": 139149931,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/icu-73.1-h6a678d5_0.conda",
+      "size": 27195861,
+      "allocated": 27312128,
+      "mtime_ns": 1708733026091084957,
+      "inode": 139149932,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jpeg-9e-h5eee18b_1.conda",
+      "size": 267801,
+      "allocated": 274432,
+      "mtime_ns": 1708733026395085573,
+      "inode": 139149933,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jxrlib-1.1-h7b6447c_2.conda",
+      "size": 228075,
+      "allocated": 233472,
+      "mtime_ns": 1708733026431085824,
+      "inode": 139149934,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lerc-3.0-h295c915_0.conda",
+      "size": 200516,
+      "allocated": 204800,
+      "mtime_ns": 1708733026463085889,
+      "inode": 139149935,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libaec-1.0.4-he6710b0_1.conda",
+      "size": 32947,
+      "allocated": 40960,
+      "mtime_ns": 1708733026491086006,
+      "inode": 139149936,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libbrotlicommon-1.0.9-h5eee18b_7.conda",
+      "size": 71765,
+      "allocated": 77824,
+      "mtime_ns": 1708733026519085884,
+      "inode": 139149938,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libdeflate-1.17-h5eee18b_1.conda",
+      "size": 65723,
+      "allocated": 73728,
+      "mtime_ns": 1708733026543086051,
+      "inode": 139149939,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libev-4.33-h7f8727e_1.conda",
+      "size": 114011,
+      "allocated": 118784,
+      "mtime_ns": 1708733026575086116,
+      "inode": 139149940,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libffi-3.4.4-h6a678d5_0.conda",
+      "size": 145364,
+      "allocated": 151552,
+      "mtime_ns": 1708733026603086233,
+      "inode": 139149941,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libiconv-1.16-h7f8727e_2.conda",
+      "size": 753730,
+      "allocated": 761856,
+      "mtime_ns": 1708733026683086395,
+      "inode": 139149942,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/liblief-0.12.3-h6a678d5_0.conda",
+      "size": 2024451,
+      "allocated": 2035712,
+      "mtime_ns": 1708733026743086576,
+      "inode": 139149943,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libsodium-1.0.18-h7b6447c_0.conda",
+      "size": 250267,
+      "allocated": 258048,
+      "mtime_ns": 1708733026843086719,
+      "inode": 139149944,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libspatialindex-1.9.3-h2531618_0.conda",
+      "size": 2241930,
+      "allocated": 2256896,
+      "mtime_ns": 1708733026891086816,
+      "inode": 139149945,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libuuid-1.41.5-h5eee18b_0.conda",
+      "size": 28110,
+      "allocated": 32768,
+      "mtime_ns": 1708733026959086894,
+      "inode": 139149947,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libwebp-base-1.3.2-h5eee18b_0.conda",
+      "size": 396368,
+      "allocated": 401408,
+      "mtime_ns": 1708733026987087011,
+      "inode": 139149948,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libxcb-1.15-h7f8727e_0.conda",
+      "size": 517527,
+      "allocated": 524288,
+      "mtime_ns": 1708733027119087457,
+      "inode": 139149950,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libzopfli-1.0.3-he6710b0_0.conda",
+      "size": 174889,
+      "allocated": 180224,
+      "mtime_ns": 1708733027175087451,
+      "inode": 139149951,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lz4-c-1.9.4-h6a678d5_0.conda",
+      "size": 158001,
+      "allocated": 163840,
+      "mtime_ns": 1708733027211087703,
+      "inode": 139149956,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lzo-2.10-h7b6447c_2.conda",
+      "size": 188158,
+      "allocated": 192512,
+      "mtime_ns": 1708733027255087614,
+      "inode": 139149957,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ncurses-6.4-h6a678d5_0.conda",
+      "size": 935878,
+      "allocated": 942080,
+      "mtime_ns": 1708733027287087678,
+      "inode": 139149959,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/nspr-4.35-h6a678d5_0.conda",
+      "size": 249952,
+      "allocated": 258048,
+      "mtime_ns": 1708733027779088973,
+      "inode": 139149960,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/oniguruma-6.9.7.1-h27cfd23_0.conda",
+      "size": 249393,
+      "allocated": 253952,
+      "mtime_ns": 1708733027831089019,
+      "inode": 139149963,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/openssl-3.0.13-h7f8727e_0.conda",
+      "size": 5464113,
+      "allocated": 5496832,
+      "mtime_ns": 1708733027915089130,
+      "inode": 139149964,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/patch-2.7.6-h7b6447c_1001.conda",
+      "size": 122130,
+      "allocated": 126976,
+      "mtime_ns": 1708733028019089460,
+      "inode": 139149968,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/patchelf-0.17.2-h6a678d5_0.conda",
+      "size": 100532,
+      "allocated": 106496,
+      "mtime_ns": 1708733028047089576,
+      "inode": 139149969,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/re2-2022.04.01-h295c915_0.conda",
+      "size": 214979,
+      "allocated": 221184,
+      "mtime_ns": 1708733028091089725,
+      "inode": 139149970,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/reproc-14.2.4-h295c915_1.conda",
+      "size": 31119,
+      "allocated": 36864,
+      "mtime_ns": 1708733028127089738,
+      "inode": 139149971,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/snappy-1.1.10-h6a678d5_1.conda",
+      "size": 43677,
+      "allocated": 49152,
+      "mtime_ns": 1708733028163089752,
+      "inode": 139149976,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tbb-2021.8.0-hdb19cb5_0.conda",
+      "size": 1728218,
+      "allocated": 1736704,
+      "mtime_ns": 1708733028203089952,
+      "inode": 139149977,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/utf8proc-2.6.1-h5eee18b_1.conda",
+      "size": 94982,
+      "allocated": 102400,
+      "mtime_ns": 1708733028251090049,
+      "inode": 139149978,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xz-5.4.5-h5eee18b_0.conda",
+      "size": 661138,
+      "allocated": 667648,
+      "mtime_ns": 1708733028291090250,
+      "inode": 139149979,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/yaml-0.2.5-h7b6447c_0.conda",
+      "size": 76992,
+      "allocated": 81920,
+      "mtime_ns": 1708733028383090257,
+      "inode": 139149980,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/yaml-cpp-0.8.0-h6a678d5_0.conda",
+      "size": 621638,
+      "allocated": 626688,
+      "mtime_ns": 1708733028415090322,
+      "inode": 139149982,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zfp-1.0.0-h6a678d5_0.conda",
+      "size": 295560,
+      "allocated": 303104,
+      "mtime_ns": 1708733028471090555,
+      "inode": 139149983,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zlib-1.2.13-h5eee18b_0.conda",
+      "size": 105851,
+      "allocated": 110592,
+      "mtime_ns": 1708733028527090787,
+      "inode": 139149988,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zlib-ng-2.0.7-h5eee18b_0.conda",
+      "size": 102037,
+      "allocated": 106496,
+      "mtime_ns": 1708733028555090665,
+      "inode": 139149989,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-cal-0.5.20-hdbd6064_0.conda",
+      "size": 42559,
+      "allocated": 49152,
+      "mtime_ns": 1708733028607090950,
+      "inode": 139149996,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-compression-0.2.16-h5eee18b_0.conda",
+      "size": 18147,
+      "allocated": 20480,
+      "mtime_ns": 1708733028635090827,
+      "inode": 139149997,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-sdkutils-0.1.6-h5eee18b_0.conda",
+      "size": 51312,
+      "allocated": 57344,
+      "mtime_ns": 1708733028675091028,
+      "inode": 139149998,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-checksums-0.1.13-h5eee18b_0.conda",
+      "size": 49144,
+      "allocated": 53248,
+      "mtime_ns": 1708733028703091144,
+      "inode": 139149999,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/glog-0.5.0-h6a678d5_1.conda",
+      "size": 109448,
+      "allocated": 114688,
+      "mtime_ns": 1708733028739091157,
+      "inode": 139150000,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/intel-openmp-2023.1.0-hdb19cb5_46306.conda",
+      "size": 18012149,
+      "allocated": 18092032,
+      "mtime_ns": 1708733028847091436,
+      "inode": 139150001,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jq-1.6-h27cfd23_1000.conda",
+      "size": 263415,
+      "allocated": 270336,
+      "mtime_ns": 1708733029119091987,
+      "inode": 139150002,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libavif-0.11.1-h5eee18b_0.conda",
+      "size": 113424,
+      "allocated": 118784,
+      "mtime_ns": 1708733029155092000,
+      "inode": 139150005,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libbrotlidec-1.0.9-h5eee18b_7.conda",
+      "size": 31998,
+      "allocated": 36864,
+      "mtime_ns": 1708733029179092168,
+      "inode": 139150006,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libbrotlienc-1.0.9-h5eee18b_7.conda",
+      "size": 270249,
+      "allocated": 274432,
+      "mtime_ns": 1708733029211092233,
+      "inode": 139150008,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libcups-2.4.2-h2d74bed_1.conda",
+      "size": 4688080,
+      "allocated": 4710400,
+      "mtime_ns": 1708733029255092144,
+      "inode": 139150009,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libedit-3.1.20230828-h5eee18b_0.conda",
+      "size": 183510,
+      "allocated": 188416,
+      "mtime_ns": 1708733029319092273,
+      "inode": 139150010,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libevent-2.1.12-hdbd6064_1.conda",
+      "size": 464298,
+      "allocated": 471040,
+      "mtime_ns": 1708733029351092338,
+      "inode": 139150011,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libllvm14-14.0.6-hdb19cb5_3.conda",
+      "size": 34976102,
+      "allocated": 35123200,
+      "mtime_ns": 1708733029515092849,
+      "inode": 139150012,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libnghttp2-1.57.0-h2d74bed_0.conda",
+      "size": 690359,
+      "allocated": 696320,
+      "mtime_ns": 1708733029875093460,
+      "inode": 139150013,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libpng-1.6.39-h5eee18b_0.conda",
+      "size": 311229,
+      "allocated": 315392,
+      "mtime_ns": 1708733029967093706,
+      "inode": 139150015,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libprotobuf-3.20.3-he621ea3_0.conda",
+      "size": 2470454,
+      "allocated": 2486272,
+      "mtime_ns": 1708733030015093803,
+      "inode": 139150016,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libssh2-1.10.0-hdbd6064_2.conda",
+      "size": 298952,
+      "allocated": 303104,
+      "mtime_ns": 1708733030159094095,
+      "inode": 139150017,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libxml2-2.10.4-hf1b16e4_1.conda",
+      "size": 770783,
+      "allocated": 778240,
+      "mtime_ns": 1708733030267094373,
+      "inode": 139150018,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mpfr-4.0.2-hb69a4c5_1.conda",
+      "size": 498414,
+      "allocated": 503808,
+      "mtime_ns": 1708733030311094284,
+      "inode": 139150019,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pcre2-10.42-hebb0a14_0.conda",
+      "size": 1623774,
+      "allocated": 1634304,
+      "mtime_ns": 1708733030355094432,
+      "inode": 139150020,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/readline-8.2-h5eee18b_0.conda",
+      "size": 365188,
+      "allocated": 372736,
+      "mtime_ns": 1708733030447094678,
+      "inode": 139150021,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/reproc-cpp-14.2.4-h295c915_1.conda",
+      "size": 22682,
+      "allocated": 28672,
+      "mtime_ns": 1708733030483094692,
+      "inode": 139150022,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/s2n-1.3.27-hdbd6064_0.conda",
+      "size": 391237,
+      "allocated": 397312,
+      "mtime_ns": 1708733030511094808,
+      "inode": 139150023,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tk-8.6.12-h1ccaba5_0.conda",
+      "size": 3173079,
+      "allocated": 3190784,
+      "mtime_ns": 1708733030547094821,
+      "inode": 139150024,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zeromq-4.3.5-h6a678d5_0.conda",
+      "size": 375103,
+      "allocated": 380928,
+      "mtime_ns": 1708733030687095165,
+      "inode": 139150025,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zstd-1.5.5-hc292b87_0.conda",
+      "size": 662604,
+      "allocated": 667648,
+      "mtime_ns": 1708733030739095211,
+      "inode": 139150026,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-io-0.13.10-h5eee18b_0.conda",
+      "size": 153736,
+      "allocated": 159744,
+      "mtime_ns": 1708733030791095256,
+      "inode": 139150027,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/blosc-1.21.3-h6a678d5_0.conda",
+      "size": 64418,
+      "allocated": 69632,
+      "mtime_ns": 1708733030819095373,
+      "inode": 139150028,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/brotli-bin-1.0.9-h5eee18b_7.conda",
+      "size": 19069,
+      "allocated": 20480,
+      "mtime_ns": 1708733030847095489,
+      "inode": 139150030,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/c-blosc2-2.12.0-h80c7b02_0.conda",
+      "size": 349337,
+      "allocated": 356352,
+      "mtime_ns": 1708733030867095470,
+      "inode": 139150031,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/freetype-2.12.1-h4a9f257_0.conda",
+      "size": 640793,
+      "allocated": 647168,
+      "mtime_ns": 1708733030903095483,
+      "inode": 139150032,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/grpc-cpp-1.48.2-he1ff14a_1.conda",
+      "size": 4992621,
+      "allocated": 5013504,
+      "mtime_ns": 1708733030967095613,
+      "inode": 139150033,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/krb5-1.20.1-h143b758_1.conda",
+      "size": 1399854,
+      "allocated": 1409024,
+      "mtime_ns": 1708733031107095956,
+      "inode": 139150034,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libarchive-3.6.2-h6ac8c49_2.conda",
+      "size": 921262,
+      "allocated": 925696,
+      "mtime_ns": 1708733031183096170,
+      "inode": 139150035,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libboost-1.82.0-h109eef0_2.conda",
+      "size": 20455998,
+      "allocated": 20545536,
+      "mtime_ns": 1708733031391096591,
+      "inode": 139150036,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libclang13-14.0.6-default_he11475f_1.conda",
+      "size": 10223893,
+      "allocated": 10272768,
+      "mtime_ns": 1708733035543105125,
+      "inode": 139150037,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libglib-2.78.4-hdc74915_0.conda",
+      "size": 1573764,
+      "allocated": 1585152,
+      "mtime_ns": 1708733035715105533,
+      "inode": 139150039,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libsolv-0.7.24-he621ea3_0.conda",
+      "size": 504124,
+      "allocated": 512000,
+      "mtime_ns": 1708733035763105630,
+      "inode": 139150040,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libtiff-4.5.1-h6a678d5_0.conda",
+      "size": 545809,
+      "allocated": 552960,
+      "mtime_ns": 1708733035859105825,
+      "inode": 139150041,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libxkbcommon-1.0.1-h5eee18b_1.conda",
+      "size": 604308,
+      "allocated": 610304,
+      "mtime_ns": 1708733035927105903,
+      "inode": 139150042,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libxslt-1.1.37-h5eee18b_1.conda",
+      "size": 272717,
+      "allocated": 278528,
+      "mtime_ns": 1708733035979105949,
+      "inode": 139150043,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mkl-2023.1.0-h213fc3f_46344.conda",
+      "size": 179871206,
+      "allocated": 180584448,
+      "mtime_ns": 1708733036755107641,
+      "inode": 139150044,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mpc-1.1.0-h10f8cd9_1.conda",
+      "size": 91993,
+      "allocated": 98304,
+      "mtime_ns": 1708733038875111818,
+      "inode": 139150046,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/orc-1.7.4-hb3bc3d3_1.conda",
+      "size": 995194,
+      "allocated": 999424,
+      "mtime_ns": 1708733038951111793,
+      "inode": 139150047,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sqlite-3.41.2-h5eee18b_0.conda",
+      "size": 1229749,
+      "allocated": 1241088,
+      "mtime_ns": 1708733039223112344,
+      "inode": 139150049,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/unixodbc-2.3.11-h5eee18b_0.conda",
+      "size": 281970,
+      "allocated": 286720,
+      "mtime_ns": 1708733039471112966,
+      "inode": 139150051,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-event-stream-0.2.15-h6a678d5_0.conda",
+      "size": 50927,
+      "allocated": 57344,
+      "mtime_ns": 1708733039707113265,
+      "inode": 139150053,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-http-0.6.25-h5eee18b_0.conda",
+      "size": 204879,
+      "allocated": 212992,
+      "mtime_ns": 1708733039923113822,
+      "inode": 139150057,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/boost-cpp-1.82.0-hdb19cb5_2.conda",
+      "size": 11092,
+      "allocated": 12288,
+      "mtime_ns": 1708733039951113939,
+      "inode": 139150060,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/brotli-1.0.9-h5eee18b_7.conda",
+      "size": 18852,
+      "allocated": 20480,
+      "mtime_ns": 1708733039975113868,
+      "inode": 139150061,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cyrus-sasl-2.1.28-h52b45da_1.conda",
+      "size": 242528,
+      "allocated": 249856,
+      "mtime_ns": 1708733040003113985,
+      "inode": 139150063,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/fontconfig-2.14.1-h4c34cd2_2.conda",
+      "size": 288248,
+      "allocated": 294912,
+      "mtime_ns": 1708733040047114133,
+      "inode": 139150064,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/glib-tools-2.78.4-h6a678d5_0.conda",
+      "size": 117997,
+      "allocated": 122880,
+      "mtime_ns": 1708733040099114179,
+      "inode": 139150065,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lcms2-2.12-h3be6417_0.conda",
+      "size": 319025,
+      "allocated": 323584,
+      "mtime_ns": 1708733040131114244,
+      "inode": 139150067,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libclang-14.0.6-default_hc6dbbc7_1.conda",
+      "size": 140638,
+      "allocated": 147456,
+      "mtime_ns": 1708733040163114309,
+      "inode": 139150069,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libcurl-8.5.0-h251f7ec_0.conda",
+      "size": 426373,
+      "allocated": 434176,
+      "mtime_ns": 1708733040195114374,
+      "inode": 139150070,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libpq-12.17-hdbd6064_0.conda",
+      "size": 2543501,
+      "allocated": 2555904,
+      "mtime_ns": 1708733040231114387,
+      "inode": 139150071,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/nss-3.89.1-h6a678d5_0.conda",
+      "size": 2155848,
+      "allocated": 2170880,
+      "mtime_ns": 1708733040831115484,
+      "inode": 139150073,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/openjpeg-2.4.0-h3ad879b_0.conda",
+      "size": 338774,
+      "allocated": 344064,
+      "mtime_ns": 1708733040931115865,
+      "inode": 139150074,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-auth-0.6.19-h5eee18b_0.conda",
+      "size": 101718,
+      "allocated": 106496,
+      "mtime_ns": 1708733040963115930,
+      "inode": 139150076,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-mqtt-0.7.13-h5eee18b_0.conda",
+      "size": 68127,
+      "allocated": 73728,
+      "mtime_ns": 1708733040991115808,
+      "inode": 139150078,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/brunsli-0.1-h2531618_0.conda",
+      "size": 168297,
+      "allocated": 176128,
+      "mtime_ns": 1708733041019115924,
+      "inode": 139150079,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cfitsio-3.470-h5893167_7.conda",
+      "size": 852825,
+      "allocated": 860160,
+      "mtime_ns": 1708733041047116041,
+      "inode": 139150080,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/curl-8.5.0-hdbd6064_0.conda",
+      "size": 87950,
+      "allocated": 94208,
+      "mtime_ns": 1708733041087116003,
+      "inode": 139150085,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/hdf5-1.12.1-h2b7332f_3.conda",
+      "size": 5660219,
+      "allocated": 5689344,
+      "mtime_ns": 1708733041135116100,
+      "inode": 139150086,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libmamba-1.5.6-haf1ee3a_0.conda",
+      "size": 1919810,
+      "allocated": 1929216,
+      "mtime_ns": 1708733041311116456,
+      "inode": 139150087,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libthrift-0.15.0-h1795dd8_2.conda",
+      "size": 4181059,
+      "allocated": 4202496,
+      "mtime_ns": 1708733041531116962,
+      "inode": 139150088,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/menuinst-2.0.2-py311h06a4308_0.conda",
+      "size": 170864,
+      "allocated": 176128,
+      "mtime_ns": 1708733041775117397,
+      "inode": 139150089,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mysql-5.7.24-h721c034_2.conda",
+      "size": 62966301,
+      "allocated": 63221760,
+      "mtime_ns": 1708733042391118526,
+      "inode": 139150090,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/alabaster-0.7.12-pyhd3eb1b0_0.tar.bz2",
+      "size": 15931,
+      "allocated": 16384,
+      "mtime_ns": 1708733046555126667,
+      "inode": 139150091,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/anaconda-anon-usage-0.4.3-py311hfc0e8ea_100.conda",
+      "size": 28473,
+      "allocated": 32768,
+      "mtime_ns": 1708733046663126707,
+      "inode": 139150092,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/appdirs-1.4.4-pyhd3eb1b0_0.conda",
+      "size": 12155,
+      "allocated": 12288,
+      "mtime_ns": 1708733046727126836,
+      "inode": 139150093,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/archspec-0.2.1-pyhd3eb1b0_0.conda",
+      "size": 39827,
+      "allocated": 45056,
+      "mtime_ns": 1708733046755126953,
+      "inode": 139150094,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/async-lru-2.0.4-py311h06a4308_0.conda",
+      "size": 20819,
+      "allocated": 28672,
+      "mtime_ns": 1708733046815127134,
+      "inode": 139150096,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/atomicwrites-1.4.0-py_0.conda",
+      "size": 11675,
+      "allocated": 12288,
+      "mtime_ns": 1708733046859127283,
+      "inode": 139150097,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/attrs-23.1.0-py311h06a4308_0.conda",
+      "size": 165187,
+      "allocated": 172032,
+      "mtime_ns": 1708733046903127193,
+      "inode": 139150098,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-c-s3-0.1.51-hdbd6064_0.conda",
+      "size": 73077,
+      "allocated": 77824,
+      "mtime_ns": 1708733047011127471,
+      "inode": 139150118,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/backports-1.1-pyhd3eb1b0_0.conda",
+      "size": 4119,
+      "allocated": 8192,
+      "mtime_ns": 1708733047111127614,
+      "inode": 139150146,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/blinker-1.6.2-py311h06a4308_0.conda",
+      "size": 33616,
+      "allocated": 40960,
+      "mtime_ns": 1708733047171127796,
+      "inode": 139150152,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/boltons-23.0.0-py311h06a4308_0.conda",
+      "size": 488776,
+      "allocated": 495616,
+      "mtime_ns": 1708733047207127809,
+      "inode": 139150153,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/brotli-python-1.0.9-py311h6a678d5_7.conda",
+      "size": 325409,
+      "allocated": 331776,
+      "mtime_ns": 1708733047267127990,
+      "inode": 139150155,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cachetools-4.2.2-pyhd3eb1b0_0.conda",
+      "size": 13164,
+      "allocated": 16384,
+      "mtime_ns": 1708733047315128087,
+      "inode": 139150161,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/certifi-2024.2.2-py311h06a4308_0.conda",
+      "size": 163944,
+      "allocated": 172032,
+      "mtime_ns": 1708733047371128082,
+      "inode": 139150180,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/chardet-4.0.0-py311h06a4308_1003.conda",
+      "size": 222732,
+      "allocated": 229376,
+      "mtime_ns": 1708733047411128282,
+      "inode": 139150193,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/charset-normalizer-2.0.4-pyhd3eb1b0_0.conda",
+      "size": 35372,
+      "allocated": 40960,
+      "mtime_ns": 1708733047471128225,
+      "inode": 139150196,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/click-8.1.7-py311h06a4308_0.conda",
+      "size": 226805,
+      "allocated": 233472,
+      "mtime_ns": 1708733047507128477,
+      "inode": 139150209,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cloudpickle-2.2.1-py311h06a4308_0.conda",
+      "size": 52528,
+      "allocated": 57344,
+      "mtime_ns": 1708733047567128419,
+      "inode": 139150211,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/colorama-0.4.6-py311h06a4308_0.conda",
+      "size": 36496,
+      "allocated": 40960,
+      "mtime_ns": 1708733047619128704,
+      "inode": 139150219,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/constantly-23.10.4-py311h06a4308_0.conda",
+      "size": 32258,
+      "allocated": 36864,
+      "mtime_ns": 1708733047667128801,
+      "inode": 139150229,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cssselect-1.2.0-py311h06a4308_0.conda",
+      "size": 49467,
+      "allocated": 57344,
+      "mtime_ns": 1708733047811128854,
+      "inode": 139150236,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cycler-0.11.0-pyhd3eb1b0_0.conda",
+      "size": 12570,
+      "allocated": 16384,
+      "mtime_ns": 1708733048023129463,
+      "inode": 139150240,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/debugpy-1.6.7-py311h6a678d5_0.conda",
+      "size": 2528322,
+      "allocated": 2543616,
+      "mtime_ns": 1708733048059129476,
+      "inode": 139150241,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/decorator-5.1.1-pyhd3eb1b0_0.conda",
+      "size": 12194,
+      "allocated": 12288,
+      "mtime_ns": 1708733048251129865,
+      "inode": 139150245,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/defusedxml-0.7.1-pyhd3eb1b0_0.conda",
+      "size": 23826,
+      "allocated": 28672,
+      "mtime_ns": 1708733048275129795,
+      "inode": 139150248,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/diff-match-patch-20200713-pyhd3eb1b0_0.conda",
+      "size": 35614,
+      "allocated": 40960,
+      "mtime_ns": 1708733048307129859,
+      "inode": 139150250,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/dill-0.3.7-py311h06a4308_0.conda",
+      "size": 236003,
+      "allocated": 241664,
+      "mtime_ns": 1708733048335129976,
+      "inode": 139150251,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/distro-1.8.0-py311h06a4308_0.conda",
+      "size": 37392,
+      "allocated": 45056,
+      "mtime_ns": 1708733048383130073,
+      "inode": 139150252,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/docstring-to-markdown-0.11-py311h06a4308_0.conda",
+      "size": 35367,
+      "allocated": 40960,
+      "mtime_ns": 1708733048411130189,
+      "inode": 139150253,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/docutils-0.18.1-py311h06a4308_3.conda",
+      "size": 899835,
+      "allocated": 905216,
+      "mtime_ns": 1708733048439130067,
+      "inode": 139150254,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/entrypoints-0.4-py311h06a4308_0.conda",
+      "size": 17822,
+      "allocated": 20480,
+      "mtime_ns": 1708733048555130243,
+      "inode": 139150256,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/et_xmlfile-1.1.0-py311h06a4308_0.conda",
+      "size": 11355,
+      "allocated": 12288,
+      "mtime_ns": 1708733048583130359,
+      "inode": 139150259,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/executing-0.8.3-pyhd3eb1b0_0.conda",
+      "size": 18683,
+      "allocated": 20480,
+      "mtime_ns": 1708733048611130475,
+      "inode": 139150266,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/filelock-3.13.1-py311h06a4308_0.conda",
+      "size": 24781,
+      "allocated": 32768,
+      "mtime_ns": 1708733048635130405,
+      "inode": 139150267,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/frozenlist-1.4.0-py311h5eee18b_0.conda",
+      "size": 53460,
+      "allocated": 61440,
+      "mtime_ns": 1708733048667130470,
+      "inode": 139150268,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/fsspec-2023.10.0-py311h06a4308_0.conda",
+      "size": 372761,
+      "allocated": 380928,
+      "mtime_ns": 1708733048695130586,
+      "inode": 139150269,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/future-0.18.3-py311h06a4308_0.conda",
+      "size": 843521,
+      "allocated": 847872,
+      "mtime_ns": 1708733048767130851,
+      "inode": 139150270,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/glib-2.78.4-h6a678d5_0.conda",
+      "size": 519758,
+      "allocated": 524288,
+      "mtime_ns": 1708733048903131008,
+      "inode": 139150272,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gmpy2-2.1.2-py311hc9b5ff0_0.conda",
+      "size": 195547,
+      "allocated": 200704,
+      "mtime_ns": 1708733049003131151,
+      "inode": 139150278,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/greenlet-3.0.1-py311h6a678d5_0.conda",
+      "size": 240857,
+      "allocated": 245760,
+      "mtime_ns": 1708733049035131216,
+      "inode": 139150281,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/heapdict-1.0.1-pyhd3eb1b0_0.conda",
+      "size": 8167,
+      "allocated": 8192,
+      "mtime_ns": 1708733049087131261,
+      "inode": 139150318,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/idna-3.4-py311h06a4308_0.conda",
+      "size": 98558,
+      "allocated": 106496,
+      "mtime_ns": 1708733049159131526,
+      "inode": 139150321,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/imagesize-1.4.1-py311h06a4308_0.conda",
+      "size": 17357,
+      "allocated": 20480,
+      "mtime_ns": 1708733049203131675,
+      "inode": 139150325,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/incremental-22.10.0-pyhd3eb1b0_0.conda",
+      "size": 18423,
+      "allocated": 20480,
+      "mtime_ns": 1708733049231131553,
+      "inode": 139150332,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/inflection-0.5.1-py311h06a4308_0.conda",
+      "size": 13366,
+      "allocated": 16384,
+      "mtime_ns": 1708733049259131669,
+      "inode": 139150336,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/iniconfig-1.1.1-pyhd3eb1b0_0.tar.bz2",
+      "size": 7815,
+      "allocated": 8192,
+      "mtime_ns": 1708733049283131599,
+      "inode": 139150339,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ipython_genutils-0.2.0-pyhd3eb1b0_1.conda",
+      "size": 27534,
+      "allocated": 32768,
+      "mtime_ns": 1708733049307131767,
+      "inode": 139150340,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/isort-5.9.3-pyhd3eb1b0_0.conda",
+      "size": 84814,
+      "allocated": 90112,
+      "mtime_ns": 1708733049343131780,
+      "inode": 139150342,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/itemadapter-0.3.0-pyhd3eb1b0_0.conda",
+      "size": 13023,
+      "allocated": 16384,
+      "mtime_ns": 1708733049379131793,
+      "inode": 139150356,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/itsdangerous-2.0.1-pyhd3eb1b0_0.conda",
+      "size": 18562,
+      "allocated": 20480,
+      "mtime_ns": 1708733049407131910,
+      "inode": 139150357,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jeepney-0.7.1-pyhd3eb1b0_0.conda",
+      "size": 39004,
+      "allocated": 45056,
+      "mtime_ns": 1708733049435132026,
+      "inode": 139150361,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jellyfish-1.0.1-py311hb02cf49_0.conda",
+      "size": 1040849,
+      "allocated": 1048576,
+      "mtime_ns": 1708733049463132143,
+      "inode": 139150367,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jmespath-1.0.1-py311h06a4308_0.conda",
+      "size": 49622,
+      "allocated": 57344,
+      "mtime_ns": 1708733049499132156,
+      "inode": 139150368,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/joblib-1.2.0-py311h06a4308_0.conda",
+      "size": 539720,
+      "allocated": 544768,
+      "mtime_ns": 1708733049539132118,
+      "inode": 139150371,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/json5-0.9.6-pyhd3eb1b0_0.conda",
+      "size": 21787,
+      "allocated": 28672,
+      "mtime_ns": 1708733049623132228,
+      "inode": 139150382,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jsonpointer-2.1-pyhd3eb1b0_0.conda",
+      "size": 9495,
+      "allocated": 12288,
+      "mtime_ns": 1708733049647132396,
+      "inode": 139150397,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyterlab_widgets-3.0.9-py311h06a4308_0.conda",
+      "size": 198987,
+      "allocated": 204800,
+      "mtime_ns": 1708733049687132358,
+      "inode": 139150402,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/kiwisolver-1.4.4-py311h6a678d5_0.conda",
+      "size": 71564,
+      "allocated": 77824,
+      "mtime_ns": 1708733049719132423,
+      "inode": 139150410,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lazy-object-proxy-1.6.0-py311h5eee18b_0.conda",
+      "size": 35040,
+      "allocated": 40960,
+      "mtime_ns": 1708733049751132488,
+      "inode": 139150414,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lazy_loader-0.3-py311h06a4308_0.conda",
+      "size": 20567,
+      "allocated": 28672,
+      "mtime_ns": 1708733049787132740,
+      "inode": 139150415,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libmambapy-1.5.6-py311h2dafd23_0.conda",
+      "size": 322240,
+      "allocated": 327680,
+      "mtime_ns": 1708733049815132617,
+      "inode": 139150416,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/llvmlite-0.42.0-py311h6a678d5_0.conda",
+      "size": 3973781,
+      "allocated": 3993600,
+      "mtime_ns": 1708733049859132766,
+      "inode": 139150420,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/locket-1.0.0-py311h06a4308_0.conda",
+      "size": 13498,
+      "allocated": 16384,
+      "mtime_ns": 1708733049935132980,
+      "inode": 139150424,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lxml-4.9.3-py311hdbbb534_0.conda",
+      "size": 1579832,
+      "allocated": 1589248,
+      "mtime_ns": 1708733049971132993,
+      "inode": 139150438,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/lz4-4.3.2-py311h5eee18b_0.conda",
+      "size": 38531,
+      "allocated": 45056,
+      "mtime_ns": 1708733050043133020,
+      "inode": 139150451,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/markdown-3.4.1-py311h06a4308_0.conda",
+      "size": 168182,
+      "allocated": 176128,
+      "mtime_ns": 1708733050075133085,
+      "inode": 139150453,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/markupsafe-2.1.3-py311h5eee18b_0.conda",
+      "size": 25692,
+      "allocated": 32768,
+      "mtime_ns": 1708733050119133234,
+      "inode": 139150459,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mccabe-0.7.0-pyhd3eb1b0_0.conda",
+      "size": 11005,
+      "allocated": 12288,
+      "mtime_ns": 1708733050147133350,
+      "inode": 139150469,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mdurl-0.1.0-py311h06a4308_0.conda",
+      "size": 22743,
+      "allocated": 28672,
+      "mtime_ns": 1708733050179133415,
+      "inode": 139150472,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mistune-2.0.4-py311h06a4308_0.conda",
+      "size": 109883,
+      "allocated": 114688,
+      "mtime_ns": 1708733050207133531,
+      "inode": 139150474,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mkl-service-2.4.0-py311h5eee18b_1.conda",
+      "size": 55764,
+      "allocated": 61440,
+      "mtime_ns": 1708733050251133441,
+      "inode": 139150475,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/more-itertools-10.1.0-py311h06a4308_0.conda",
+      "size": 105856,
+      "allocated": 110592,
+      "mtime_ns": 1708733050283133506,
+      "inode": 139150478,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mpmath-1.3.0-py311h06a4308_0.conda",
+      "size": 1088434,
+      "allocated": 1097728,
+      "mtime_ns": 1708733050319133520,
+      "inode": 139150480,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/msgpack-python-1.0.3-py311hdb19cb5_0.conda",
+      "size": 36694,
+      "allocated": 40960,
+      "mtime_ns": 1708733050423133850,
+      "inode": 139150484,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/multidict-6.0.4-py311h5eee18b_0.conda",
+      "size": 60169,
+      "allocated": 65536,
+      "mtime_ns": 1708733050487133979,
+      "inode": 139150487,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/munkres-1.1.4-py_0.conda",
+      "size": 13573,
+      "allocated": 16384,
+      "mtime_ns": 1708733050523133993,
+      "inode": 139150488,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mypy_extensions-1.0.0-py311h06a4308_0.conda",
+      "size": 12866,
+      "allocated": 16384,
+      "mtime_ns": 1708733050551134109,
+      "inode": 139150489,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/nest-asyncio-1.6.0-py311h06a4308_0.conda",
+      "size": 16860,
+      "allocated": 20480,
+      "mtime_ns": 1708733050575134038,
+      "inode": 139150492,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/networkx-3.1-py311h06a4308_0.conda",
+      "size": 3459044,
+      "allocated": 3477504,
+      "mtime_ns": 1708733050623134136,
+      "inode": 139150500,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/overrides-7.4.0-py311h06a4308_0.conda",
+      "size": 37189,
+      "allocated": 45056,
+      "mtime_ns": 1708733050987134933,
+      "inode": 139150511,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/packaging-23.1-py311h06a4308_0.conda",
+      "size": 102272,
+      "allocated": 106496,
+      "mtime_ns": 1708733051015135049,
+      "inode": 139150512,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pandocfilters-1.5.0-pyhd3eb1b0_0.conda",
+      "size": 11729,
+      "allocated": 12288,
+      "mtime_ns": 1708733051047135114,
+      "inode": 139150522,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/param-2.0.2-py311h06a4308_0.conda",
+      "size": 265057,
+      "allocated": 270336,
+      "mtime_ns": 1708733051071135044,
+      "inode": 139150529,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/parso-0.8.3-pyhd3eb1b0_0.conda",
+      "size": 71964,
+      "allocated": 77824,
+      "mtime_ns": 1708733051103135108,
+      "inode": 139150537,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pathlib-1.0.1-pyhd3eb1b0_1.conda",
+      "size": 17633,
+      "allocated": 20480,
+      "mtime_ns": 1708733051139135122,
+      "inode": 139150564,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pathspec-0.10.3-py311h06a4308_0.conda",
+      "size": 53355,
+      "allocated": 61440,
+      "mtime_ns": 1708733051163135290,
+      "inode": 139150586,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pickleshare-0.7.5-pyhd3eb1b0_1003.conda",
+      "size": 13463,
+      "allocated": 16384,
+      "mtime_ns": 1708733051207135200,
+      "inode": 139150594,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pillow-10.2.0-py311h5eee18b_0.conda",
+      "size": 947360,
+      "allocated": 954368,
+      "mtime_ns": 1708733051235135316,
+      "inode": 139150595,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pkce-1.0.3-py311h06a4308_0.conda",
+      "size": 9066,
+      "allocated": 12288,
+      "mtime_ns": 1708733051339135646,
+      "inode": 139150600,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pkginfo-1.9.6-py311h06a4308_0.conda",
+      "size": 66302,
+      "allocated": 73728,
+      "mtime_ns": 1708733051367135524,
+      "inode": 139150603,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/platformdirs-3.10.0-py311h06a4308_0.conda",
+      "size": 38383,
+      "allocated": 45056,
+      "mtime_ns": 1708733051403135776,
+      "inode": 139150604,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pluggy-1.0.0-py311h06a4308_1.conda",
+      "size": 33138,
+      "allocated": 40960,
+      "mtime_ns": 1708733051435135602,
+      "inode": 139150618,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ply-3.11-py311h06a4308_0.conda",
+      "size": 113843,
+      "allocated": 118784,
+      "mtime_ns": 1708733051475135803,
+      "inode": 139150620,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/prometheus_client-0.14.1-py311h06a4308_0.conda",
+      "size": 122854,
+      "allocated": 126976,
+      "mtime_ns": 1708733051499135732,
+      "inode": 139150626,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/protobuf-3.20.3-py311h6a678d5_0.conda",
+      "size": 372910,
+      "allocated": 380928,
+      "mtime_ns": 1708733051547135829,
+      "inode": 139150627,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/psutil-5.9.0-py311h5eee18b_0.conda",
+      "size": 474445,
+      "allocated": 479232,
+      "mtime_ns": 1708733051599136114,
+      "inode": 139150628,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ptyprocess-0.7.0-pyhd3eb1b0_2.conda",
+      "size": 17499,
+      "allocated": 20480,
+      "mtime_ns": 1708733051643136024,
+      "inode": 139150633,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pure_eval-0.2.2-pyhd3eb1b0_0.conda",
+      "size": 14407,
+      "allocated": 16384,
+      "mtime_ns": 1708733051671136140,
+      "inode": 139150634,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/py-cpuinfo-9.0.0-py311h06a4308_0.conda",
+      "size": 65360,
+      "allocated": 69632,
+      "mtime_ns": 1708733051707136154,
+      "inode": 139150637,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/py-lief-0.12.3-py311h6a678d5_0.conda",
+      "size": 1332632,
+      "allocated": 1343488,
+      "mtime_ns": 1708733051735136270,
+      "inode": 139150638,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyasn1-0.4.8-pyhd3eb1b0_0.conda",
+      "size": 55287,
+      "allocated": 61440,
+      "mtime_ns": 1708733051779136419,
+      "inode": 139150657,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pycodestyle-2.10.0-py311h06a4308_0.conda",
+      "size": 82981,
+      "allocated": 90112,
+      "mtime_ns": 1708733051811136484,
+      "inode": 139150693,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pycosat-0.6.6-py311h5eee18b_0.conda",
+      "size": 92563,
+      "allocated": 98304,
+      "mtime_ns": 1708733051847136497,
+      "inode": 139150700,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pycparser-2.21-pyhd3eb1b0_0.conda",
+      "size": 96617,
+      "allocated": 102400,
+      "mtime_ns": 1708733051875136613,
+      "inode": 139150744,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pycurl-7.45.2-py311hdbd6064_1.conda",
+      "size": 86576,
+      "allocated": 94208,
+      "mtime_ns": 1708733051907136678,
+      "inode": 139150821,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pydispatcher-2.0.5-py311h06a4308_2.conda",
+      "size": 24423,
+      "allocated": 28672,
+      "mtime_ns": 1708733051943136692,
+      "inode": 139150847,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyflakes-3.0.1-py311h06a4308_0.conda",
+      "size": 144003,
+      "allocated": 151552,
+      "mtime_ns": 1708733051983136653,
+      "inode": 139152675,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pygments-2.15.1-py311h06a4308_1.conda",
+      "size": 2167512,
+      "allocated": 2183168,
+      "mtime_ns": 1708733052023136854,
+      "inode": 139152680,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyjwt-2.4.0-py311h06a4308_0.conda",
+      "size": 45083,
+      "allocated": 53248,
+      "mtime_ns": 1708733052211137056,
+      "inode": 139152688,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pylint-venv-2.3.0-py311h06a4308_0.conda",
+      "size": 11692,
+      "allocated": 12288,
+      "mtime_ns": 1708733052239137172,
+      "inode": 139152691,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyodbc-5.0.1-py311h6a678d5_0.conda",
+      "size": 77933,
+      "allocated": 86016,
+      "mtime_ns": 1708733052271137237,
+      "inode": 139152914,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyparsing-3.0.9-py311h06a4308_0.conda",
+      "size": 208735,
+      "allocated": 212992,
+      "mtime_ns": 1708733052299137353,
+      "inode": 139152942,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyqt5-sip-12.13.0-py311h5eee18b_0.conda",
+      "size": 97459,
+      "allocated": 102400,
+      "mtime_ns": 1708733052331137418,
+      "inode": 139152943,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pysocks-1.7.1-py311h06a4308_0.conda",
+      "size": 36232,
+      "allocated": 40960,
+      "mtime_ns": 1708733052363137483,
+      "inode": 139152972,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-fastjsonschema-2.16.2-py311h06a4308_0.conda",
+      "size": 252647,
+      "allocated": 258048,
+      "mtime_ns": 1708733052391137599,
+      "inode": 139152998,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-json-logger-2.0.7-py311h06a4308_0.conda",
+      "size": 18456,
+      "allocated": 20480,
+      "mtime_ns": 1708733052435137510,
+      "inode": 139153001,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-libarchive-c-2.9-pyhd3eb1b0_1.conda",
+      "size": 47905,
+      "allocated": 53248,
+      "mtime_ns": 1708733052467137575,
+      "inode": 139153005,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-lmdb-1.4.1-py311h6a678d5_0.conda",
+      "size": 160531,
+      "allocated": 167936,
+      "mtime_ns": 1708733052499137639,
+      "inode": 139153006,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-snappy-0.6.1-py311h6a678d5_0.conda",
+      "size": 33947,
+      "allocated": 40960,
+      "mtime_ns": 1708733052543137788,
+      "inode": 139153011,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-tzdata-2023.3-pyhd3eb1b0_0.conda",
+      "size": 143832,
+      "allocated": 151552,
+      "mtime_ns": 1708733052583137750,
+      "inode": 139153012,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pytz-2023.3.post1-py311h06a4308_0.conda",
+      "size": 221276,
+      "allocated": 229376,
+      "mtime_ns": 1708733052751138210,
+      "inode": 139153013,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyxdg-0.27-pyhd3eb1b0_0.conda",
+      "size": 46221,
+      "allocated": 53248,
+      "mtime_ns": 1708733052927138328,
+      "inode": 139153022,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyyaml-6.0.1-py311h5eee18b_0.conda",
+      "size": 214580,
+      "allocated": 221184,
+      "mtime_ns": 1708733052955138444,
+      "inode": 139153026,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyzmq-25.1.2-py311h6a678d5_0.conda",
+      "size": 552839,
+      "allocated": 557056,
+      "mtime_ns": 1708733052991138458,
+      "inode": 139153027,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/qdarkstyle-3.0.2-pyhd3eb1b0_0.conda",
+      "size": 344639,
+      "allocated": 352256,
+      "mtime_ns": 1708733053079138517,
+      "inode": 139153029,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/queuelib-1.6.2-py311h06a4308_0.conda",
+      "size": 35159,
+      "allocated": 40960,
+      "mtime_ns": 1708733053119138717,
+      "inode": 139153031,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/regex-2023.10.3-py311h5eee18b_0.conda",
+      "size": 437683,
+      "allocated": 442368,
+      "mtime_ns": 1708733053159138679,
+      "inode": 139153033,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/rfc3986-validator-0.1.1-py311h06a4308_0.conda",
+      "size": 10057,
+      "allocated": 12288,
+      "mtime_ns": 1708733053195138692,
+      "inode": 139153035,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/rpds-py-0.10.6-py311hb02cf49_0.conda",
+      "size": 1031102,
+      "allocated": 1036288,
+      "mtime_ns": 1708733053227138757,
+      "inode": 139153036,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/rtree-1.0.1-py311h06a4308_0.conda",
+      "size": 61533,
+      "allocated": 69632,
+      "mtime_ns": 1708733053267138957,
+      "inode": 139153040,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ruamel.yaml-0.17.21-py311h5eee18b_0.conda",
+      "size": 254982,
+      "allocated": 262144,
+      "mtime_ns": 1708733053299138784,
+      "inode": 139153042,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ruamel_yaml-0.17.21-py311h5eee18b_0.conda",
+      "size": 251928,
+      "allocated": 258048,
+      "mtime_ns": 1708733053343138933,
+      "inode": 139153045,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/semver-2.13.0-pyhd3eb1b0_0.conda",
+      "size": 16383,
+      "allocated": 16384,
+      "mtime_ns": 1708733053383138895,
+      "inode": 139153046,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/send2trash-1.8.2-py311h06a4308_0.conda",
+      "size": 32288,
+      "allocated": 36864,
+      "mtime_ns": 1708733053415138959,
+      "inode": 139153049,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/setuptools-68.2.2-py311h06a4308_0.conda",
+      "size": 1303308,
+      "allocated": 1314816,
+      "mtime_ns": 1708733053451138973,
+      "inode": 139153050,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/six-1.16.0-pyhd3eb1b0_1.conda",
+      "size": 18894,
+      "allocated": 20480,
+      "mtime_ns": 1708733053595139265,
+      "inode": 139153052,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/smart_open-5.2.1-py311h06a4308_0.conda",
+      "size": 97794,
+      "allocated": 102400,
+      "mtime_ns": 1708733053627139329,
+      "inode": 139153053,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/smmap-4.0.0-pyhd3eb1b0_0.conda",
+      "size": 23891,
+      "allocated": 28672,
+      "mtime_ns": 1708733053655139446,
+      "inode": 139153055,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sniffio-1.3.0-py311h06a4308_0.conda",
+      "size": 16921,
+      "allocated": 20480,
+      "mtime_ns": 1708733053687139511,
+      "inode": 139153056,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/snowballstemmer-2.2.0-pyhd3eb1b0_0.conda",
+      "size": 62692,
+      "allocated": 69632,
+      "mtime_ns": 1708733053711139440,
+      "inode": 139153058,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sortedcontainers-2.4.0-pyhd3eb1b0_0.conda",
+      "size": 26444,
+      "allocated": 32768,
+      "mtime_ns": 1708733053747139453,
+      "inode": 139153064,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/soupsieve-2.5-py311h06a4308_0.conda",
+      "size": 94402,
+      "allocated": 102400,
+      "mtime_ns": 1708733053767139434,
+      "inode": 139153066,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sphinxcontrib-applehelp-1.0.2-pyhd3eb1b0_0.tar.bz2",
+      "size": 29488,
+      "allocated": 36864,
+      "mtime_ns": 1708733053795139551,
+      "inode": 139153068,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sphinxcontrib-devhelp-1.0.2-pyhd3eb1b0_0.tar.bz2",
+      "size": 23620,
+      "allocated": 28672,
+      "mtime_ns": 1708733053855139732,
+      "inode": 139153069,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sphinxcontrib-htmlhelp-2.0.0-pyhd3eb1b0_0.conda",
+      "size": 32536,
+      "allocated": 36864,
+      "mtime_ns": 1708733053907139778,
+      "inode": 139153073,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sphinxcontrib-jsmath-1.0.1-pyhd3eb1b0_0.tar.bz2",
+      "size": 8217,
+      "allocated": 12288,
+      "mtime_ns": 1708733053963139772,
+      "inode": 139153074,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sphinxcontrib-qthelp-1.0.3-pyhd3eb1b0_0.tar.bz2",
+      "size": 26262,
+      "allocated": 32768,
+      "mtime_ns": 1708733053983139753,
+      "inode": 139153076,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sphinxcontrib-serializinghtml-1.1.5-pyhd3eb1b0_0.conda",
+      "size": 25910,
+      "allocated": 32768,
+      "mtime_ns": 1708733054035139799,
+      "inode": 139153078,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tabulate-0.9.0-py311h06a4308_0.conda",
+      "size": 71824,
+      "allocated": 77824,
+      "mtime_ns": 1708733054087139844,
+      "inode": 139153083,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tblib-1.7.0-pyhd3eb1b0_0.conda",
+      "size": 15686,
+      "allocated": 16384,
+      "mtime_ns": 1708733054119139909,
+      "inode": 139153088,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tenacity-8.2.2-py311h06a4308_0.conda",
+      "size": 48434,
+      "allocated": 53248,
+      "mtime_ns": 1708733054139139890,
+      "inode": 139153092,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/text-unidecode-1.3-pyhd3eb1b0_0.conda",
+      "size": 66500,
+      "allocated": 73728,
+      "mtime_ns": 1708733054175140142,
+      "inode": 139153095,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/textdistance-4.2.1-pyhd3eb1b0_0.conda",
+      "size": 29303,
+      "allocated": 36864,
+      "mtime_ns": 1708733054203140020,
+      "inode": 139153104,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/threadpoolctl-2.2.0-pyh0d69192_0.conda",
+      "size": 16731,
+      "allocated": 20480,
+      "mtime_ns": 1708733054231140136,
+      "inode": 139153110,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/toml-0.10.2-pyhd3eb1b0_0.conda",
+      "size": 20302,
+      "allocated": 20480,
+      "mtime_ns": 1708733054263140201,
+      "inode": 139153112,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tomlkit-0.11.1-py311h06a4308_0.conda",
+      "size": 102514,
+      "allocated": 110592,
+      "mtime_ns": 1708733054291140079,
+      "inode": 139153115,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/toolz-0.12.0-py311h06a4308_0.conda",
+      "size": 138509,
+      "allocated": 143360,
+      "mtime_ns": 1708733054319140195,
+      "inode": 139153120,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tornado-6.3.3-py311h5eee18b_0.conda",
+      "size": 872720,
+      "allocated": 880640,
+      "mtime_ns": 1708733054363140344,
+      "inode": 139153121,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tqdm-4.65.0-py311h92b7b1e_0.conda",
+      "size": 164098,
+      "allocated": 172032,
+      "mtime_ns": 1708733054439140319,
+      "inode": 139153125,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/traitlets-5.7.1-py311h06a4308_0.conda",
+      "size": 265493,
+      "allocated": 270336,
+      "mtime_ns": 1708733054487140417,
+      "inode": 139153134,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/truststore-0.8.0-py311h06a4308_0.conda",
+      "size": 44511,
+      "allocated": 49152,
+      "mtime_ns": 1708733054527140617,
+      "inode": 139153140,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/typing_extensions-4.9.0-py311h06a4308_1.conda",
+      "size": 73792,
+      "allocated": 81920,
+      "mtime_ns": 1708733054555140495,
+      "inode": 139153141,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/uc-micro-py-1.0.1-py311h06a4308_0.conda",
+      "size": 10948,
+      "allocated": 12288,
+      "mtime_ns": 1708733054583140611,
+      "inode": 139153142,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ujson-5.4.0-py311h6a678d5_0.conda",
+      "size": 44817,
+      "allocated": 49152,
+      "mtime_ns": 1708733054623140573,
+      "inode": 139153149,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/unidecode-1.2.0-pyhd3eb1b0_0.conda",
+      "size": 159191,
+      "allocated": 163840,
+      "mtime_ns": 1708733054647140741,
+      "inode": 139153163,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/w3lib-2.1.2-py311h06a4308_0.conda",
+      "size": 45445,
+      "allocated": 53248,
+      "mtime_ns": 1708733054711140632,
+      "inode": 139153164,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/wcwidth-0.2.5-pyhd3eb1b0_0.conda",
+      "size": 26717,
+      "allocated": 32768,
+      "mtime_ns": 1708733054747140884,
+      "inode": 139153165,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/webencodings-0.5.1-py311h06a4308_1.conda",
+      "size": 25208,
+      "allocated": 32768,
+      "mtime_ns": 1708733054779140949,
+      "inode": 139153169,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/whatthepatch-1.0.2-py311h06a4308_0.conda",
+      "size": 28947,
+      "allocated": 36864,
+      "mtime_ns": 1708733054807140827,
+      "inode": 139153171,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/wheel-0.41.2-py311h06a4308_0.conda",
+      "size": 148297,
+      "allocated": 155648,
+      "mtime_ns": 1708733054835140943,
+      "inode": 139153173,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/wrapt-1.14.1-py311h5eee18b_0.conda",
+      "size": 59622,
+      "allocated": 65536,
+      "mtime_ns": 1708733054875140905,
+      "inode": 139153175,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/wurlitzer-3.0.2-py311h06a4308_0.conda",
+      "size": 19458,
+      "allocated": 20480,
+      "mtime_ns": 1708733054907140970,
+      "inode": 139153181,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xyzservices-2022.9.0-py311h06a4308_1.conda",
+      "size": 49110,
+      "allocated": 53248,
+      "mtime_ns": 1708733054939141035,
+      "inode": 139153185,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/yapf-0.31.0-pyhd3eb1b0_0.conda",
+      "size": 128805,
+      "allocated": 135168,
+      "mtime_ns": 1708733054971141099,
+      "inode": 139153187,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zipp-3.17.0-py311h06a4308_0.conda",
+      "size": 24576,
+      "allocated": 28672,
+      "mtime_ns": 1708733055007141113,
+      "inode": 139153188,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zope-1.0-py311h06a4308_1.conda",
+      "size": 4638,
+      "allocated": 8192,
+      "mtime_ns": 1708733055047141075,
+      "inode": 139153192,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aioitertools-0.7.1-pyhd3eb1b0_0.conda",
+      "size": 19990,
+      "allocated": 20480,
+      "mtime_ns": 1708733055067141294,
+      "inode": 139153193,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aiosignal-1.2.0-pyhd3eb1b0_0.conda",
+      "size": 11953,
+      "allocated": 12288,
+      "mtime_ns": 1708733055095141172,
+      "inode": 139153195,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/anyio-4.2.0-py311h06a4308_0.conda",
+      "size": 242369,
+      "allocated": 249856,
+      "mtime_ns": 1708733055119141340,
+      "inode": 139153205,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/astroid-2.14.2-py311h06a4308_0.conda",
+      "size": 498069,
+      "allocated": 503808,
+      "mtime_ns": 1708733055175141334,
+      "inode": 139153210,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/asttokens-2.0.5-pyhd3eb1b0_0.conda",
+      "size": 20915,
+      "allocated": 28672,
+      "mtime_ns": 1708733055251141548,
+      "inode": 139153215,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/automat-20.2.0-py_0.conda",
+      "size": 32017,
+      "allocated": 36864,
+      "mtime_ns": 1708733055275141477,
+      "inode": 139153217,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/autopep8-1.6.0-pyhd3eb1b0_1.conda",
+      "size": 43591,
+      "allocated": 49152,
+      "mtime_ns": 1708733055299141407,
+      "inode": 139153218,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-crt-cpp-0.18.16-h6a678d5_0.conda",
+      "size": 217693,
+      "allocated": 225280,
+      "mtime_ns": 1708733055331141471,
+      "inode": 139153221,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/babel-2.11.0-py311h06a4308_0.conda",
+      "size": 6447775,
+      "allocated": 6483968,
+      "mtime_ns": 1708733055387141704,
+      "inode": 139153222,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/backports.functools_lru_cache-1.6.4-pyhd3eb1b0_0.conda",
+      "size": 9618,
+      "allocated": 12288,
+      "mtime_ns": 1708733055695142030,
+      "inode": 139153223,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/backports.weakref-1.0.post1-py_1.conda",
+      "size": 7777,
+      "allocated": 8192,
+      "mtime_ns": 1708733055727142095,
+      "inode": 139153224,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/beautifulsoup4-4.12.2-py311h06a4308_0.conda",
+      "size": 274194,
+      "allocated": 278528,
+      "mtime_ns": 1708733055755142211,
+      "inode": 139153225,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/binaryornot-0.4.4-pyhd3eb1b0_1.conda",
+      "size": 359191,
+      "allocated": 364544,
+      "mtime_ns": 1708733055803142309,
+      "inode": 139153227,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/black-23.11.0-py311h06a4308_0.conda",
+      "size": 364601,
+      "allocated": 372736,
+      "mtime_ns": 1708733055851142168,
+      "inode": 139153235,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/bleach-4.1.0-pyhd3eb1b0_0.conda",
+      "size": 125533,
+      "allocated": 131072,
+      "mtime_ns": 1708733055895142316,
+      "inode": 139153236,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cffi-1.16.0-py311h5eee18b_0.conda",
+      "size": 321319,
+      "allocated": 327680,
+      "mtime_ns": 1708733055951142311,
+      "inode": 139153240,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/clyent-1.2.2-py311h06a4308_1.conda",
+      "size": 26281,
+      "allocated": 32768,
+      "mtime_ns": 1708733055991142511,
+      "inode": 139153241,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/comm-0.1.2-py311h06a4308_0.conda",
+      "size": 14461,
+      "allocated": 16384,
+      "mtime_ns": 1708733056019142389,
+      "inode": 139153245,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-pack-0.6.0-pyhd3eb1b0_0.conda",
+      "size": 29786,
+      "allocated": 36864,
+      "mtime_ns": 1708733056043142557,
+      "inode": 139153255,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cytoolz-0.12.2-py311h5eee18b_0.conda",
+      "size": 427104,
+      "allocated": 434176,
+      "mtime_ns": 1708733056075142621,
+      "inode": 139153256,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/dbus-1.13.18-hb2f20db_0.conda",
+      "size": 515959,
+      "allocated": 520192,
+      "mtime_ns": 1708733056127142667,
+      "inode": 139153259,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/flake8-6.0.0-py311h06a4308_0.conda",
+      "size": 173399,
+      "allocated": 180224,
+      "mtime_ns": 1708733056171142578,
+      "inode": 139153265,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/fonttools-4.25.0-pyhd3eb1b0_0.conda",
+      "size": 647555,
+      "allocated": 655360,
+      "mtime_ns": 1708733056223142862,
+      "inode": 139153271,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gitdb-4.0.7-pyhd3eb1b0_0.conda",
+      "size": 51023,
+      "allocated": 57344,
+      "mtime_ns": 1708733056295142889,
+      "inode": 139153276,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gstreamer-1.14.1-h5eee18b_1.conda",
+      "size": 1742741,
+      "allocated": 1753088,
+      "mtime_ns": 1708733056327142953,
+      "inode": 139153277,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/hyperlink-21.0.0-pyhd3eb1b0_0.conda",
+      "size": 71627,
+      "allocated": 77824,
+      "mtime_ns": 1708733056399142980,
+      "inode": 139153284,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/importlib-metadata-7.0.1-py311h06a4308_0.conda",
+      "size": 50285,
+      "allocated": 57344,
+      "mtime_ns": 1708733056427143096,
+      "inode": 139153287,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/intervaltree-3.1.0-pyhd3eb1b0_0.conda",
+      "size": 25694,
+      "allocated": 32768,
+      "mtime_ns": 1708733056463143110,
+      "inode": 139153288,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jaraco.classes-3.2.1-pyhd3eb1b0_0.conda",
+      "size": 9197,
+      "allocated": 12288,
+      "mtime_ns": 1708733056487143039,
+      "inode": 139153293,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jedi-0.18.1-py311h06a4308_1.conda",
+      "size": 1160030,
+      "allocated": 1171456,
+      "mtime_ns": 1708733056527143239,
+      "inode": 139153294,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jinja2-3.1.3-py311h06a4308_0.conda",
+      "size": 361826,
+      "allocated": 368640,
+      "mtime_ns": 1708733057067143917,
+      "inode": 139153298,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jsonpatch-1.32-pyhd3eb1b0_0.conda",
+      "size": 14901,
+      "allocated": 16384,
+      "mtime_ns": 1708733057135143995,
+      "inode": 139153299,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter_core-5.5.0-py311h06a4308_0.conda",
+      "size": 93541,
+      "allocated": 98304,
+      "mtime_ns": 1708733057163143873,
+      "inode": 139153301,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyterlab_pygments-0.1.2-py_0.conda",
+      "size": 8254,
+      "allocated": 12288,
+      "mtime_ns": 1708733057199144124,
+      "inode": 139153306,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/linkify-it-py-2.0.0-py311h06a4308_0.conda",
+      "size": 39927,
+      "allocated": 45056,
+      "mtime_ns": 1708733057223144054,
+      "inode": 139153308,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/markdown-it-py-2.2.0-py311h06a4308_1.conda",
+      "size": 148475,
+      "allocated": 155648,
+      "mtime_ns": 1708733057251144170,
+      "inode": 139153309,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/matplotlib-inline-0.1.6-py311h06a4308_0.conda",
+      "size": 18904,
+      "allocated": 20480,
+      "mtime_ns": 1708733057307144165,
+      "inode": 139153310,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/multipledispatch-0.6.0-py311h06a4308_0.conda",
+      "size": 30047,
+      "allocated": 36864,
+      "mtime_ns": 1708733057335144281,
+      "inode": 139153315,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/nltk-3.8.1-py311h06a4308_0.conda",
+      "size": 2892308,
+      "allocated": 2908160,
+      "mtime_ns": 1708733057375144243,
+      "inode": 139153320,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/numpy-base-1.26.4-py311hf175353_0.conda",
+      "size": 8658406,
+      "allocated": 8699904,
+      "mtime_ns": 1708733057651144742,
+      "inode": 139153321,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/openpyxl-3.0.10-py311h5eee18b_0.conda",
+      "size": 647773,
+      "allocated": 655360,
+      "mtime_ns": 1708733058127145290,
+      "inode": 139153322,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/parsel-1.8.1-py311h06a4308_0.conda",
+      "size": 52430,
+      "allocated": 57344,
+      "mtime_ns": 1708733058247145414,
+      "inode": 139153324,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/partd-1.4.1-py311h06a4308_0.conda",
+      "size": 48954,
+      "allocated": 53248,
+      "mtime_ns": 1708733058283145427,
+      "inode": 139153329,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pexpect-4.8.0-pyhd3eb1b0_3.conda",
+      "size": 53770,
+      "allocated": 61440,
+      "mtime_ns": 1708733058315145492,
+      "inode": 139153330,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pip-23.3.1-py311h06a4308_0.conda",
+      "size": 3479805,
+      "allocated": 3497984,
+      "mtime_ns": 1708733058351145505,
+      "inode": 139153337,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/plotly-5.9.0-py311h06a4308_0.conda",
+      "size": 5187701,
+      "allocated": 5210112,
+      "mtime_ns": 1708733058663146018,
+      "inode": 139153344,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/prompt-toolkit-3.0.43-py311h06a4308_0.conda",
+      "size": 762453,
+      "allocated": 770048,
+      "mtime_ns": 1708733064987145900,
+      "inode": 139153345,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/protego-0.1.16-py_0.conda",
+      "size": 2312936,
+      "allocated": 2326528,
+      "mtime_ns": 1708733065095146179,
+      "inode": 139153347,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyasn1-modules-0.2.8-py_0.conda",
+      "size": 73368,
+      "allocated": 77824,
+      "mtime_ns": 1708733065875147342,
+      "inode": 139153348,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pydocstyle-6.3.0-py311h06a4308_0.conda",
+      "size": 89874,
+      "allocated": 94208,
+      "mtime_ns": 1708733065915147542,
+      "inode": 139153350,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pytest-7.4.0-py311h06a4308_0.conda",
+      "size": 728512,
+      "allocated": 733184,
+      "mtime_ns": 1708733065947147607,
+      "inode": 139153351,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-dateutil-2.8.2-pyhd3eb1b0_0.conda",
+      "size": 238135,
+      "allocated": 245760,
+      "mtime_ns": 1708733066023147583,
+      "inode": 139153355,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-dotenv-0.21.0-py311h06a4308_0.conda",
+      "size": 40028,
+      "allocated": 45056,
+      "mtime_ns": 1708733066051147699,
+      "inode": 139153356,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-lsp-jsonrpc-1.0.0-pyhd3eb1b0_0.conda",
+      "size": 10689,
+      "allocated": 12288,
+      "mtime_ns": 1708733066087147712,
+      "inode": 139153361,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-slugify-5.0.2-pyhd3eb1b0_0.conda",
+      "size": 13101,
+      "allocated": 16384,
+      "mtime_ns": 1708733066111147880,
+      "inode": 139153363,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pytoolconfig-1.2.6-py311h06a4308_0.conda",
+      "size": 36011,
+      "allocated": 40960,
+      "mtime_ns": 1708733066139147996,
+      "inode": 139153366,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyviz_comms-3.0.0-py311h06a4308_0.conda",
+      "size": 57174,
+      "allocated": 61440,
+      "mtime_ns": 1708733066399148225,
+      "inode": 139153367,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/qtpy-2.4.1-py311h06a4308_0.conda",
+      "size": 132524,
+      "allocated": 139264,
+      "mtime_ns": 1708733066439148426,
+      "inode": 139153375,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/referencing-0.30.2-py311h06a4308_0.conda",
+      "size": 78628,
+      "allocated": 86016,
+      "mtime_ns": 1708733066531148672,
+      "inode": 139153378,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/rfc3339-validator-0.1.4-py311h06a4308_0.conda",
+      "size": 9919,
+      "allocated": 12288,
+      "mtime_ns": 1708733066627148628,
+      "inode": 139153384,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sip-6.7.12-py311h6a678d5_0.conda",
+      "size": 617650,
+      "allocated": 622592,
+      "mtime_ns": 1708733066659148693,
+      "inode": 139156104,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sympy-1.12-py311h06a4308_0.conda",
+      "size": 15086301,
+      "allocated": 15155200,
+      "mtime_ns": 1708733066779149055,
+      "inode": 139156224,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/terminado-0.17.1-py311h06a4308_0.conda",
+      "size": 37714,
+      "allocated": 45056,
+      "mtime_ns": 1708733067711150646,
+      "inode": 139156226,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/three-merge-0.1.1-pyhd3eb1b0_0.conda",
+      "size": 9907,
+      "allocated": 12288,
+      "mtime_ns": 1708733067743150711,
+      "inode": 139156230,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tinycss2-1.2.1-py311h06a4308_0.conda",
+      "size": 47598,
+      "allocated": 53248,
+      "mtime_ns": 1708733067767150640,
+      "inode": 139156232,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/typing-extensions-4.9.0-py311h06a4308_1.conda",
+      "size": 9015,
+      "allocated": 12288,
+      "mtime_ns": 1708733067799150705,
+      "inode": 139156234,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tzlocal-2.1-py311h06a4308_1.conda",
+      "size": 35381,
+      "allocated": 40960,
+      "mtime_ns": 1708733067819150686,
+      "inode": 139156236,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/urllib3-2.0.7-py311h06a4308_0.conda",
+      "size": 237432,
+      "allocated": 241664,
+      "mtime_ns": 1708733067847150802,
+      "inode": 139156239,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/validators-0.18.2-pyhd3eb1b0_0.conda",
+      "size": 18592,
+      "allocated": 20480,
+      "mtime_ns": 1708733067891150951,
+      "inode": 139156242,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/watchdog-2.1.6-py311h06a4308_0.conda",
+      "size": 125359,
+      "allocated": 131072,
+      "mtime_ns": 1708733067923151016,
+      "inode": 139156243,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/websocket-client-0.58.0-py311h06a4308_4.conda",
+      "size": 88657,
+      "allocated": 94208,
+      "mtime_ns": 1708733067963150978,
+      "inode": 139156245,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/werkzeug-2.2.3-py311h06a4308_0.conda",
+      "size": 464556,
+      "allocated": 471040,
+      "mtime_ns": 1708733067999150991,
+      "inode": 139156250,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/yarl-1.9.3-py311h5eee18b_0.conda",
+      "size": 130163,
+      "allocated": 135168,
+      "mtime_ns": 1708733068059151172,
+      "inode": 139156252,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zict-3.0.0-py311h06a4308_0.conda",
+      "size": 122263,
+      "allocated": 126976,
+      "mtime_ns": 1708733068091151237,
+      "inode": 139156256,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zope.interface-5.4.0-py311h5eee18b_0.conda",
+      "size": 403156,
+      "allocated": 409600,
+      "mtime_ns": 1708733068135151386,
+      "inode": 139156259,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aiohttp-3.9.3-py311h5eee18b_0.conda",
+      "size": 844531,
+      "allocated": 851968,
+      "mtime_ns": 1708733068191151380,
+      "inode": 139156260,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/argon2-cffi-bindings-21.2.0-py311h5eee18b_0.conda",
+      "size": 33565,
+      "allocated": 40960,
+      "mtime_ns": 1708733068263151645,
+      "inode": 139156264,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/arrow-1.2.3-py311h06a4308_1.conda",
+      "size": 172215,
+      "allocated": 180224,
+      "mtime_ns": 1708733068295151710,
+      "inode": 139156267,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aws-sdk-cpp-1.10.55-h721c034_0.conda",
+      "size": 2577593,
+      "allocated": 2592768,
+      "mtime_ns": 1708733068367151737,
+      "inode": 139156268,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/backports.tempfile-1.0-pyhd3eb1b0_1.tar.bz2",
+      "size": 11068,
+      "allocated": 12288,
+      "mtime_ns": 1708733068655152320,
+      "inode": 139156269,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/bcrypt-3.2.0-py311h5eee18b_1.conda",
+      "size": 42222,
+      "allocated": 49152,
+      "mtime_ns": 1708733068679152250,
+      "inode": 139156272,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/botocore-1.31.64-py311h06a4308_0.conda",
+      "size": 7241077,
+      "allocated": 7274496,
+      "mtime_ns": 1708733068731152296,
+      "inode": 139156273,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cryptography-42.0.2-py311hdda0065_0.conda",
+      "size": 2240706,
+      "allocated": 2256896,
+      "mtime_ns": 1708733069355153322,
+      "inode": 139156275,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/dask-core-2023.11.0-py311h06a4308_0.conda",
+      "size": 3057890,
+      "allocated": 3072000,
+      "mtime_ns": 1708733069491153478,
+      "inode": 139156276,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/flask-2.2.5-py311h06a4308_0.conda",
+      "size": 193715,
+      "allocated": 200704,
+      "mtime_ns": 1708733069695153713,
+      "inode": 139156278,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gitpython-3.1.37-py311h06a4308_0.conda",
+      "size": 367695,
+      "allocated": 372736,
+      "mtime_ns": 1708733069739153861,
+      "inode": 139156280,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gst-plugins-base-1.14.1-h6a678d5_1.conda",
+      "size": 2255815,
+      "allocated": 2269184,
+      "mtime_ns": 1708733069799153804,
+      "inode": 139156281,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/importlib_metadata-7.0.1-hd3eb1b0_0.conda",
+      "size": 8593,
+      "allocated": 12288,
+      "mtime_ns": 1708733069891154050,
+      "inode": 139156283,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/itemloaders-1.1.0-py311h06a4308_0.conda",
+      "size": 31064,
+      "allocated": 36864,
+      "mtime_ns": 1708733069915153980,
+      "inode": 139156286,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jsonschema-specifications-2023.7.1-py311h06a4308_0.conda",
+      "size": 15742,
+      "allocated": 16384,
+      "mtime_ns": 1708733069943154096,
+      "inode": 139156288,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter_client-8.6.0-py311h06a4308_0.conda",
+      "size": 238643,
+      "allocated": 245760,
+      "mtime_ns": 1708733069975154161,
+      "inode": 139156296,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter_server_terminals-0.4.4-py311h06a4308_1.conda",
+      "size": 27491,
+      "allocated": 32768,
+      "mtime_ns": 1708733070027154207,
+      "inode": 139156298,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mdit-py-plugins-0.3.0-py311h06a4308_0.conda",
+      "size": 67989,
+      "allocated": 73728,
+      "mtime_ns": 1708733070059154272,
+      "inode": 139156301,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mypy-1.8.0-py311h5eee18b_0.conda",
+      "size": 17646093,
+      "allocated": 17723392,
+      "mtime_ns": 1708733070147154331,
+      "inode": 139156302,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/prompt_toolkit-3.0.43-hd3eb1b0_0.conda",
+      "size": 5510,
+      "allocated": 8192,
+      "mtime_ns": 1708733070711155176,
+      "inode": 139156310,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pydantic-1.10.12-py311h5eee18b_1.conda",
+      "size": 2468260,
+      "allocated": 2482176,
+      "mtime_ns": 1708733070739155292,
+      "inode": 139156314,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pylint-2.16.2-py311h06a4308_0.conda",
+      "size": 932953,
+      "allocated": 937984,
+      "mtime_ns": 1708733070811155319,
+      "inode": 139156322,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/qstylizer-0.2.2-py311h06a4308_0.conda",
+      "size": 34287,
+      "allocated": 40960,
+      "mtime_ns": 1708733070935155630,
+      "inode": 139156325,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/qtawesome-1.2.2-py311h06a4308_0.conda",
+      "size": 1533328,
+      "allocated": 1544192,
+      "mtime_ns": 1708733070967155694,
+      "inode": 139156331,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/requests-2.31.0-py311h06a4308_1.conda",
+      "size": 125766,
+      "allocated": 131072,
+      "mtime_ns": 1708733071019155740,
+      "inode": 139156332,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/rich-13.3.5-py311h06a4308_0.conda",
+      "size": 573518,
+      "allocated": 581632,
+      "mtime_ns": 1708733071083155870,
+      "inode": 139156336,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/rope-1.7.0-py311h06a4308_0.conda",
+      "size": 558751,
+      "allocated": 565248,
+      "mtime_ns": 1708733071159155845,
+      "inode": 139156339,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sqlalchemy-2.0.25-py311h5eee18b_0.conda",
+      "size": 4041325,
+      "allocated": 4059136,
+      "mtime_ns": 1708733071251156091,
+      "inode": 139156374,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/stack_data-0.2.0-pyhd3eb1b0_0.conda",
+      "size": 22631,
+      "allocated": 28672,
+      "mtime_ns": 1708733071455156326,
+      "inode": 139156412,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zstandard-0.19.0-py311h5eee18b_0.conda",
+      "size": 448879,
+      "allocated": 454656,
+      "mtime_ns": 1708733071483156442,
+      "inode": 139156456,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/aiobotocore-2.7.0-py311h06a4308_0.conda",
+      "size": 152924,
+      "allocated": 159744,
+      "mtime_ns": 1708733071515156507,
+      "inode": 139156469,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/argon2-cffi-21.3.0-pyhd3eb1b0_0.conda",
+      "size": 15834,
+      "allocated": 16384,
+      "mtime_ns": 1708733071555156469,
+      "inode": 139156483,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/arrow-cpp-14.0.2-h374c478_1.conda",
+      "size": 12218406,
+      "allocated": 12275712,
+      "mtime_ns": 1708733071631156682,
+      "inode": 139156493,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-content-trust-0.2.0-py311h06a4308_0.conda",
+      "size": 62842,
+      "allocated": 69632,
+      "mtime_ns": 1708733071891156911,
+      "inode": 139156549,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-package-streaming-0.9.0-py311h06a4308_0.conda",
+      "size": 33983,
+      "allocated": 40960,
+      "mtime_ns": 1708733071927157163,
+      "inode": 139156553,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/cookiecutter-2.5.0-py311h06a4308_0.conda",
+      "size": 143258,
+      "allocated": 147456,
+      "mtime_ns": 1708733071955157041,
+      "inode": 139156557,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/distributed-2023.11.0-py311h06a4308_0.conda",
+      "size": 1711392,
+      "allocated": 1720320,
+      "mtime_ns": 1708733072055157184,
+      "inode": 139156591,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ipython-8.20.0-py311h06a4308_0.conda",
+      "size": 1512026,
+      "allocated": 1523712,
+      "mtime_ns": 1708733072195157527,
+      "inode": 139156606,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jsonschema-4.19.2-py311h06a4308_0.conda",
+      "size": 194563,
+      "allocated": 200704,
+      "mtime_ns": 1708733072371157646,
+      "inode": 139156608,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyct-0.5.0-py311h06a4308_0.conda",
+      "size": 37808,
+      "allocated": 45056,
+      "mtime_ns": 1708733072411157846,
+      "inode": 139156645,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyopenssl-24.0.0-py311h06a4308_0.conda",
+      "size": 126679,
+      "allocated": 131072,
+      "mtime_ns": 1708733072447157859,
+      "inode": 139156679,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-lsp-server-1.7.2-py311h06a4308_0.conda",
+      "size": 147907,
+      "allocated": 155648,
+      "mtime_ns": 1708733072479157924,
+      "inode": 139156681,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/qt-main-5.15.2-h53bd1ea_10.conda",
+      "size": 56265311,
+      "allocated": 56492032,
+      "mtime_ns": 1708733072711158275,
+      "inode": 139156987,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/requests-file-1.5.1-pyhd3eb1b0_0.conda",
+      "size": 7763,
+      "allocated": 8192,
+      "mtime_ns": 1708733076143163204,
+      "inode": 139156992,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/requests-toolbelt-1.0.0-py311h06a4308_0.conda",
+      "size": 91766,
+      "allocated": 98304,
+      "mtime_ns": 1708733076171163320,
+      "inode": 139157112,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/secretstorage-3.3.1-py311h06a4308_1.conda",
+      "size": 29370,
+      "allocated": 36864,
+      "mtime_ns": 1708733076211163282,
+      "inode": 139157115,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/service_identity-18.1.0-pyhd3eb1b0_1.conda",
+      "size": 13563,
+      "allocated": 16384,
+      "mtime_ns": 1708733076255163431,
+      "inode": 139157132,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sphinx-5.0.2-py311h06a4308_0.conda",
+      "size": 2389955,
+      "allocated": 2404352,
+      "mtime_ns": 1708733076299163579,
+      "inode": 139157198,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/colorcet-3.0.1-py311h06a4308_0.conda",
+      "size": 1924424,
+      "allocated": 1933312,
+      "mtime_ns": 1708733076547163963,
+      "inode": 139157203,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-package-handling-2.2.0-py311h06a4308_0.conda",
+      "size": 284727,
+      "allocated": 290816,
+      "mtime_ns": 1708733076595163822,
+      "inode": 139157204,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ipykernel-6.28.0-py311h06a4308_0.conda",
+      "size": 251339,
+      "allocated": 258048,
+      "mtime_ns": 1708733076631164073,
+      "inode": 139157205,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter_events-0.8.0-py311h06a4308_0.conda",
+      "size": 42238,
+      "allocated": 49152,
+      "mtime_ns": 1708733076703164100,
+      "inode": 139157207,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/keyring-23.13.1-py311h06a4308_0.conda",
+      "size": 82167,
+      "allocated": 90112,
+      "mtime_ns": 1708733076747164249,
+      "inode": 139157208,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/nbformat-5.9.2-py311h06a4308_0.conda",
+      "size": 161616,
+      "allocated": 167936,
+      "mtime_ns": 1708733076791164159,
+      "inode": 139157218,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/numpydoc-1.5.0-py311h06a4308_0.conda",
+      "size": 116148,
+      "allocated": 122880,
+      "mtime_ns": 1708733076851164340,
+      "inode": 139157407,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyls-spyder-0.4.0-pyhd3eb1b0_0.conda",
+      "size": 10771,
+      "allocated": 12288,
+      "mtime_ns": 1708733076891164302,
+      "inode": 139157963,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyqt-5.15.10-py311h6a678d5_0.conda",
+      "size": 5992523,
+      "allocated": 6025216,
+      "mtime_ns": 1708733076947164535,
+      "inode": 139157964,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-lsp-black-1.2.1-py311h06a4308_0.conda",
+      "size": 15643,
+      "allocated": 16384,
+      "mtime_ns": 1708733077267164945,
+      "inode": 139157967,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/qt-webengine-5.15.9-h9ab4d14_7.conda",
+      "size": 56364044,
+      "allocated": 56590336,
+      "mtime_ns": 1708733077655165672,
+      "inode": 139157968,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/s3fs-2023.10.0-py311h06a4308_0.conda",
+      "size": 80178,
+      "allocated": 86016,
+      "mtime_ns": 1708733078211166620,
+      "inode": 139157969,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tldextract-3.2.0-pyhd3eb1b0_0.conda",
+      "size": 83236,
+      "allocated": 90112,
+      "mtime_ns": 1708733078239166498,
+      "inode": 139157971,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/twisted-23.10.0-py311h06a4308_0.conda",
+      "size": 7079763,
+      "allocated": 7114752,
+      "mtime_ns": 1708733078283166646,
+      "inode": 139157972,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/anaconda-client-1.12.3-py311h06a4308_0.conda",
+      "size": 212728,
+      "allocated": 217088,
+      "mtime_ns": 1708733078827167510,
+      "inode": 139157974,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/anaconda-cloud-auth-0.1.4-py311h06a4308_0.conda",
+      "size": 39072,
+      "allocated": 45056,
+      "mtime_ns": 1708733078883167743,
+      "inode": 139157975,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-verify-3.4.2-py_1.conda",
+      "size": 27229,
+      "allocated": 32768,
+      "mtime_ns": 1708733078915167570,
+      "inode": 139157976,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter_console-6.6.3-py311h06a4308_0.conda",
+      "size": 58088,
+      "allocated": 65536,
+      "mtime_ns": 1708733078939167737,
+      "inode": 139157977,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/nbclient-0.8.0-py311h06a4308_0.conda",
+      "size": 122537,
+      "allocated": 126976,
+      "mtime_ns": 1708733078983167886,
+      "inode": 139158204,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyqtwebengine-5.15.10-py311h6a678d5_0.conda",
+      "size": 174699,
+      "allocated": 180224,
+      "mtime_ns": 1708733079019167900,
+      "inode": 139158223,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/qtconsole-5.4.2-py311h06a4308_0.conda",
+      "size": 259802,
+      "allocated": 266240,
+      "mtime_ns": 1708733079063167810,
+      "inode": 139158606,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/scrapy-2.8.0-py311h06a4308_0.conda",
+      "size": 516283,
+      "allocated": 524288,
+      "mtime_ns": 1708733079135168075,
+      "inode": 139158817,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/spyder-kernels-2.4.4-py311h06a4308_0.conda",
+      "size": 210280,
+      "allocated": 217088,
+      "mtime_ns": 1708733079239168167,
+      "inode": 139159692,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/anaconda-project-0.11.1-py311h06a4308_0.conda",
+      "size": 685316,
+      "allocated": 692224,
+      "mtime_ns": 1708733079287168264,
+      "inode": 139160005,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-repo-cli-1.0.75-py311h06a4308_0.conda",
+      "size": 184854,
+      "allocated": 192512,
+      "mtime_ns": 1708733079411168575,
+      "inode": 139160975,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/nbconvert-7.10.0-py311h06a4308_0.conda",
+      "size": 525528,
+      "allocated": 532480,
+      "mtime_ns": 1708733079467168569,
+      "inode": 139162846,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter_server-2.10.0-py311h06a4308_0.conda",
+      "size": 590818,
+      "allocated": 598016,
+      "mtime_ns": 1708733079567168712,
+      "inode": 139163056,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/spyder-5.4.3-py311h06a4308_1.conda",
+      "size": 11582833,
+      "allocated": 11636736,
+      "mtime_ns": 1708733079735168933,
+      "inode": 139163062,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter-lsp-2.2.0-py311h06a4308_0.conda",
+      "size": 109223,
+      "allocated": 114688,
+      "mtime_ns": 1708733080515170335,
+      "inode": 139163273,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyterlab_server-2.25.1-py311h06a4308_0.conda",
+      "size": 115798,
+      "allocated": 122880,
+      "mtime_ns": 1708733080571170330,
+      "inode": 139163297,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/notebook-shim-0.2.3-py311h06a4308_0.conda",
+      "size": 26652,
+      "allocated": 32768,
+      "mtime_ns": 1708733080611170530,
+      "inode": 139163298,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyterlab-4.0.11-py311h06a4308_0.conda",
+      "size": 4738716,
+      "allocated": 4759552,
+      "mtime_ns": 1708733080663170576,
+      "inode": 139164111,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyterlab-variableinspector-3.1.0-py311h06a4308_0.conda",
+      "size": 24767,
+      "allocated": 32768,
+      "mtime_ns": 1708733080939171075,
+      "inode": 139164119,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/notebook-7.0.8-py311h06a4308_0.conda",
+      "size": 3295117,
+      "allocated": 3313664,
+      "mtime_ns": 1708733080975171089,
+      "inode": 139164120,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/widgetsnbextension-3.5.2-py311h06a4308_1.conda",
+      "size": 702704,
+      "allocated": 708608,
+      "mtime_ns": 1708733081131171226,
+      "inode": 139164122,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ipywidgets-7.6.5-pyhd3eb1b0_2.conda",
+      "size": 105908,
+      "allocated": 110592,
+      "mtime_ns": 1708733081183171272,
+      "inode": 139164125,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/jupyter-1.0.0-py311h06a4308_9.conda",
+      "size": 7523,
+      "allocated": 8192,
+      "mtime_ns": 1708733081223171472,
+      "inode": 139164126,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/anaconda-catalogs-0.2.0-py311h06a4308_0.conda",
+      "size": 14793,
+      "allocated": 16384,
+      "mtime_ns": 1708733081283171415,
+      "inode": 139164142,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/h5py-3.9.0-py311hdd6beaf_0.conda",
+      "size": 1374416,
+      "allocated": 1384448,
+      "mtime_ns": 1708733082083172798,
+      "inode": 139166290,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/bottleneck-1.3.7-py311hf4808d0_0.conda",
+      "size": 148044,
+      "allocated": 155648,
+      "mtime_ns": 1708733081311171531,
+      "inode": 139165454,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-24.1.2-py311h06a4308_0.conda",
+      "size": 1318222,
+      "allocated": 1327104,
+      "mtime_ns": 1708733081399171829,
+      "inode": 139165455,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-index-0.4.0-pyhd3eb1b0_0.conda",
+      "size": 177554,
+      "allocated": 184320,
+      "mtime_ns": 1708733081555171966,
+      "inode": 139166194,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-libmamba-solver-24.1.0-pyhd3eb1b0_0.conda",
+      "size": 40190,
+      "allocated": 45056,
+      "mtime_ns": 1708733081607172012,
+      "inode": 139166281,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-token-0.4.0-pyhd3eb1b0_0.conda",
+      "size": 13011,
+      "allocated": 16384,
+      "mtime_ns": 1708733081639172077,
+      "inode": 139166282,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/navigator-updater-0.4.0-py311h06a4308_1.conda",
+      "size": 2456392,
+      "allocated": 2469888,
+      "mtime_ns": 1708733081675172090,
+      "inode": 139166283,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/anaconda-navigator-2.5.2-py311h06a4308_0.conda",
+      "size": 5915647,
+      "allocated": 5947392,
+      "mtime_ns": 1708733081771172285,
+      "inode": 139166285,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/conda-build-24.1.2-py311h06a4308_0.conda",
+      "size": 835911,
+      "allocated": 843776,
+      "mtime_ns": 1708733081963172674,
+      "inode": 139166286,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/contourpy-1.2.0-py311hdb19cb5_0.conda",
+      "size": 269092,
+      "allocated": 274432,
+      "mtime_ns": 1708733082035172700,
+      "inode": 139166288,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/imagecodecs-2023.1.23-py311h8105a5c_0.conda",
+      "size": 9867092,
+      "allocated": 9912320,
+      "mtime_ns": 1708733082203172922,
+      "inode": 139166292,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/imageio-2.33.1-py311h06a4308_0.conda",
+      "size": 629854,
+      "allocated": 634880,
+      "mtime_ns": 1708733082415173292,
+      "inode": 139166294,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/intake-0.6.8-py311h06a4308_0.conda",
+      "size": 270816,
+      "allocated": 278528,
+      "mtime_ns": 1708733082475173473,
+      "inode": 139166336,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/matplotlib-3.8.0-py311h06a4308_0.conda",
+      "size": 8035,
+      "allocated": 8192,
+      "mtime_ns": 1708733082543173551,
+      "inode": 139167088,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/matplotlib-base-3.8.0-py311ha02d727_0.conda",
+      "size": 8063235,
+      "allocated": 8101888,
+      "mtime_ns": 1708733082615173816,
+      "inode": 139167089,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mkl_fft-1.3.8-py311h5eee18b_0.conda",
+      "size": 230324,
+      "allocated": 237568,
+      "mtime_ns": 1708733082935174226,
+      "inode": 139167095,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/mkl_random-1.2.4-py311hdb19cb5_0.conda",
+      "size": 324007,
+      "allocated": 331776,
+      "mtime_ns": 1708733082967174291,
+      "inode": 139167098,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/numpy-1.26.4-py311h08b1b3b_0.conda",
+      "size": 10745,
+      "allocated": 12288,
+      "mtime_ns": 1708733082995174407,
+      "inode": 139167113,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/numba-0.59.0-py311ha02d727_0.conda",
+      "size": 6116161,
+      "allocated": 6148096,
+      "mtime_ns": 1708733083043174505,
+      "inode": 139167115,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/numexpr-2.8.7-py311h65dcdc2_0.conda",
+      "size": 170819,
+      "allocated": 176128,
+      "mtime_ns": 1708733083499175071,
+      "inode": 139167135,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/patsy-0.5.3-py311h06a4308_0.conda",
+      "size": 357155,
+      "allocated": 364544,
+      "mtime_ns": 1708733083543175220,
+      "inode": 139167137,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyarrow-14.0.2-py311hb6e97c4_0.conda",
+      "size": 4891994,
+      "allocated": 4915200,
+      "mtime_ns": 1708733083607175350,
+      "inode": 139167144,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pydeck-0.8.0-py311h06a4308_2.conda",
+      "size": 3691289,
+      "allocated": 3710976,
+      "mtime_ns": 1708733083859175682,
+      "inode": 139167147,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pyerfa-2.0.0-py311h5eee18b_0.conda",
+      "size": 374906,
+      "allocated": 380928,
+      "mtime_ns": 1708733083947175979,
+      "inode": 139167148,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pywavelets-1.5.0-py311hf4808d0_0.conda",
+      "size": 3900411,
+      "allocated": 3919872,
+      "mtime_ns": 1708733084003175973,
+      "inode": 139167150,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/scipy-1.11.4-py311h08b1b3b_0.conda",
+      "size": 23017054,
+      "allocated": 23117824,
+      "mtime_ns": 1708733084151176214,
+      "inode": 139167154,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tifffile-2023.4.12-py311h06a4308_0.conda",
+      "size": 522707,
+      "allocated": 528384,
+      "mtime_ns": 1708733085215177774,
+      "inode": 139167156,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/astropy-5.3.4-py311hf4808d0_0.conda",
+      "size": 10385948,
+      "allocated": 10432512,
+      "mtime_ns": 1708733085307178020,
+      "inode": 139167157,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/gensim-4.3.0-py311hba01205_1.conda",
+      "size": 21211595,
+      "allocated": 21303296,
+      "mtime_ns": 1708733086155179262,
+      "inode": 139167162,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pandas-2.1.4-py311ha02d727_0.conda",
+      "size": 15677590,
+      "allocated": 15749120,
+      "mtime_ns": 1708733086475179672,
+      "inode": 139167165,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pytables-3.9.2-py311h9d13977_0.conda",
+      "size": 1767434,
+      "allocated": 1777664,
+      "mtime_ns": 1708733087419181108,
+      "inode": 139167168,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/scikit-image-0.22.0-py311ha02d727_0.conda",
+      "size": 11183274,
+      "allocated": 11235328,
+      "mtime_ns": 1708733087579181432,
+      "inode": 139167171,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/scikit-learn-1.2.2-py311h6a678d5_1.conda",
+      "size": 9198371,
+      "allocated": 9240576,
+      "mtime_ns": 1708733087903182029,
+      "inode": 139167172,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/altair-5.0.1-py311h06a4308_0.conda",
+      "size": 647365,
+      "allocated": 655360,
+      "mtime_ns": 1708733088351182699,
+      "inode": 139167180,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/bokeh-3.3.4-py311h92b7b1e_0.conda",
+      "size": 5872670,
+      "allocated": 5902336,
+      "mtime_ns": 1708733088483182907,
+      "inode": 139167184,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/imbalanced-learn-0.11.0-py311h06a4308_1.conda",
+      "size": 384699,
+      "allocated": 389120,
+      "mtime_ns": 1708733088963183641,
+      "inode": 139167186,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/seaborn-0.12.2-py311h06a4308_0.conda",
+      "size": 583576,
+      "allocated": 589824,
+      "mtime_ns": 1708733089079183816,
+      "inode": 139167193,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/statsmodels-0.14.0-py311hf4808d0_0.conda",
+      "size": 12563827,
+      "allocated": 12623872,
+      "mtime_ns": 1708733089175183773,
+      "inode": 139167196,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xarray-2023.6.0-py311h06a4308_0.conda",
+      "size": 2415853,
+      "allocated": 2428928,
+      "mtime_ns": 1708733089935184955,
+      "inode": 139167209,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/dask-2023.11.0-py311h06a4308_0.conda",
+      "size": 5570,
+      "allocated": 8192,
+      "mtime_ns": 1708733090059185266,
+      "inode": 139167210,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/datashader-0.16.0-py311h06a4308_0.conda",
+      "size": 17924382,
+      "allocated": 18006016,
+      "mtime_ns": 1708733090179185390,
+      "inode": 139167213,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/panel-1.3.8-py311h06a4308_0.conda",
+      "size": 16096780,
+      "allocated": 16166912,
+      "mtime_ns": 1708733090423185825,
+      "inode": 139167214,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/streamlit-1.30.0-py311h06a4308_0.conda",
+      "size": 7649424,
+      "allocated": 7688192,
+      "mtime_ns": 1708733091055186748,
+      "inode": 139167223,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/holoviews-1.18.3-py311h06a4308_0.conda",
+      "size": 5396833,
+      "allocated": 5427200,
+      "mtime_ns": 1708733091359187126,
+      "inode": 139167229,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/hvplot-0.9.2-py311h06a4308_0.conda",
+      "size": 1960958,
+      "allocated": 1970176,
+      "mtime_ns": 1708733091683187723,
+      "inode": 139167230,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/_anaconda_depends-2024.02-py311_mkl_1.conda",
+      "size": 67935,
+      "allocated": 73728,
+      "mtime_ns": 1708733091771187782,
+      "inode": 139167236,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pip-25.1-pyhc872135_2.conda",
+      "size": 1332980,
+      "allocated": 1343488,
+      "mtime_ns": 1750033067593835000,
+      "inode": 342418748,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xorg-libxdmcp-1.1.5-h9b100fa_0.conda",
+      "size": 19260,
+      "allocated": 20480,
+      "mtime_ns": 1750033067777824000,
+      "inode": 342419041,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/setuptools-78.1.1-py311h06a4308_0.conda",
+      "size": 2363930,
+      "allocated": 2379776,
+      "mtime_ns": 1750033067580836000,
+      "inode": 342418749,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libxcb-1.17.0-h9b100fa_0.conda",
+      "size": 440690,
+      "allocated": 446464,
+      "mtime_ns": 1750033067699871000,
+      "inode": 342418807,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/sqlite-3.45.3-h5eee18b_0.conda",
+      "size": 1285571,
+      "allocated": 1294336,
+      "mtime_ns": 1750033067646857000,
+      "inode": 342418752,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tk-8.6.14-h993c535_1.conda",
+      "size": 3591038,
+      "allocated": 3608576,
+      "mtime_ns": 1750033067598840000,
+      "inode": 342418750,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ca-certificates-2025.2.25-h06a4308_0.conda",
+      "size": 132323,
+      "allocated": 139264,
+      "mtime_ns": 1750033067751839000,
+      "inode": 342418917,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/openssl-3.0.16-h5eee18b_0.conda",
+      "size": 5493205,
+      "allocated": 5525504,
+      "mtime_ns": 1750033067623849000,
+      "inode": 342418747,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xorg-libx11-1.8.12-h9b100fa_1.conda",
+      "size": 916212,
+      "allocated": 921600,
+      "mtime_ns": 1750033067645852000,
+      "inode": 342418757,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/ld_impl_linux-64-2.40-h12ee557_0.conda",
+      "size": 726762,
+      "allocated": 733184,
+      "mtime_ns": 1750033067656831000,
+      "inode": 342418765,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/pthread-stubs-0.3-h0ce48e5_1.conda",
+      "size": 5360,
+      "allocated": 8192,
+      "mtime_ns": 1750033067788817000,
+      "inode": 342419126,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xorg-xorgproto-2024.1-h5eee18b_1.conda",
+      "size": 594175,
+      "allocated": 602112,
+      "mtime_ns": 1750033067674829000,
+      "inode": 342418778,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xz-5.6.4-h5eee18b_1.conda",
+      "size": 580311,
+      "allocated": 585728,
+      "mtime_ns": 1750033067697811000,
+      "inode": 342418804,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/bzip2-1.0.8-h5eee18b_6.conda",
+      "size": 268384,
+      "allocated": 274432,
+      "mtime_ns": 1750033067702862000,
+      "inode": 342418810,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/tzdata-2025b-h04d1e81_0.conda",
+      "size": 119222,
+      "allocated": 126976,
+      "mtime_ns": 1750033067751857000,
+      "inode": 342418944,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/expat-2.7.1-h6a678d5_0.conda",
+      "size": 185917,
+      "allocated": 192512,
+      "mtime_ns": 1750033067714825000,
+      "inode": 342418842,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/python-3.11.13-h1a3bd86_0.conda",
+      "size": 34217985,
+      "allocated": 34361344,
+      "mtime_ns": 1750033067680847000,
+      "inode": 342418746,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/libffi-3.4.4-h6a678d5_1.conda",
+      "size": 144691,
+      "allocated": 151552,
+      "mtime_ns": 1750033067739816000,
+      "inode": 342418910,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/wheel-0.45.1-py311h06a4308_0.conda",
+      "size": 154981,
+      "allocated": 159744,
+      "mtime_ns": 1750033067751810000,
+      "inode": 342418904,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/xorg-libxau-1.0.12-h9b100fa_0.conda",
+      "size": 13582,
+      "allocated": 16384,
+      "mtime_ns": 1750033067791817000,
+      "inode": 342419122,
+      "nlink": 1,
+      "uid": 3184198
+    },
+    {
+      "path": "/home/hice1/yluo432/anaconda3/pkgs/zlib-1.2.13-h5eee18b_1.conda",
+      "size": 113492,
+      "allocated": 118784,
+      "mtime_ns": 1750033067770823000,
+      "inode": 342419002,
+      "nlink": 1,
+      "uid": 3184198
+    }
+  ],
+  "file_count": 535,
+  "allocated_bytes": 1071022080
+}

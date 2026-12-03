@@ -1,0 +1,10 @@
+F-11 complete
+F-22 complete
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/scripts/diagnose_paired_fit.py", line 112, in <module>
+    if __name__=='__main__':main()
+  File "/Users/yluo/Downloads/Projects/DML/scripts/diagnose_paired_fit.py", line 99, in main
+    out['gradients'][key]={'full_train':gradient(model,x,y),'first_epoch_batches':[gradient(model,x[i],y[i]) for i in order.split(16)],'finite_difference':finite_difference(model,x[:16],y[:16])}
+  File "/Users/yluo/Downloads/Projects/DML/scripts/diagnose_paired_fit.py", line 43, in finite_difference
+    assert passed,(analytical,numerical)
+AssertionError: (-0.004260205697583559, -0.0027398457089905515)

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "source": 65068,
+  "selection": "first remaining source in pre-outcome execution amendment",
+  "all_32_candidates_reverse_replay_exact": true,
+  "predictor_sha256": "6406ebb6e98f63b9d1582c2b4c3f9d9428e28f8973531037046f90dffbc5bf6c",
+  "features_sha256": "331853ae44c4802e4831fe263005bb7057b6ec90a4637defd41fbde025508d63",
+  "reference_feature_implementation": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py",
+  "reference_implementation_sha256": "f22c21a037c4b26a431112138fa66a5108c5e9cfe4c9169e732c1d15ea7a8406",
+  "no_outcomes_read": true,
+  "no_action_choices_changed": true,
+  "created_unix": 1794030762.579347
+}

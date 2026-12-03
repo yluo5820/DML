@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "created_unix": 1796139125.165695,
+  "sources": 128,
+  "eligible_sources": 128,
+  "checked_continuations": 65536,
+  "checked_trace_steps": 10600351,
+  "exact_old_future_traces": 2288,
+  "full_reverse_order_sources": [
+    67000,
+    67064
+  ],
+  "numpy_critic_max_abs_error": 5.55226976117762e-07,
+  "numpy_critic_tolerance": {
+    "atol": 5e-05,
+    "rtol": 2e-05
+  },
+  "independent_primary": {
+    "mean": 0.0087890625,
+    "interval_95": [
+      -0.001953125,
+      0.02197265625
+    ],
+    "rescues": 42,
+    "lost_successes": 24,
+    "sources_improved": 8,
+    "sources_worsened": 7,
+    "sources_tied": 113
+  },
+  "fixed_revision": "65a4be43ff5a17eb753389287a02ee81034bbfc9",
+  "protocol_sha256": "8ad7212dac7e33eb9c2f39490a66c447528a0760393bdd82c7ddac1e102b22d0",
+  "input_manifest_sha256": "d904cf53a43f1bfad8518e47cf2f4725f74139cdc487c5c0f1ba9922356aab43",
+  "collection_sha256": "6cabb47811af240405a87b3c2a36616d701a11af857954bde0b73475737ebe9e",
+  "outputs": {
+    "raw_predictions.json": "eb04be2915e091805b5fd47f3b7abd2fd760238aa4dc7ea4c0621e9b28783c16",
+    "results.json": "472ca2f31156aecac6574e9eaed8a3b95843616c67d61072d8c32be4c7d93879",
+    "RESULTS.md": "17bdc9549802ff340c9f27927e2f1de072e09dcfe87fb08e85764675cc797556"
+  }
+}

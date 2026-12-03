@@ -1,0 +1,31 @@
+{
+  "checked_eastern": "2026-11-28T16:58:21.519545-05:00",
+  "records": [
+    {
+      "command": [
+        "squeue",
+        "-j",
+        "7386072",
+        "-o",
+        "%.12i %.12T %.24S %R"
+      ],
+      "returncode": 0,
+      "stdout": "       JOBID        STATE               START_TIME NODELIST(REASON)\n     7386072      PENDING                      N/A (Priority)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sacct",
+        "-n",
+        "-X",
+        "-j",
+        "7386071,7386072",
+        "--format=JobID,State,ElapsedRaw,Start,End,ExitCode",
+        "-P"
+      ],
+      "returncode": 0,
+      "stdout": "7386071|COMPLETED|9955|2026-11-28T10:31:57|2026-11-28T13:17:52|0:0\n7386072|PENDING|0|Unknown|Unknown|0:0\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+test_balanced_partition_enumeration (test_label_coverage.ReliabilityCoverageTests) ... ok
+test_common_randomness_cancels_and_ties_are_exposed (test_label_coverage.ReliabilityCoverageTests) ... ok
+test_coverage_excludes_self_and_preserves_constant_drift (test_label_coverage.ReliabilityCoverageTests) ... ok
+test_random_variance_matches_balanced_half_identity (test_label_coverage.ReliabilityCoverageTests) ... ok
+test_stable_action_signal (test_label_coverage.ReliabilityCoverageTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.011s
+
+OK

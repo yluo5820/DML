@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "source": 66990,
+  "lanes": 4,
+  "groups": 2,
+  "end_step": 72,
+  "device": "cpu",
+  "not_scientific": true,
+  "full_cuda_gate_still_required": true,
+  "native_parity": {
+    "normalized_actions": 0.0,
+    "min_q": 0.0
+  },
+  "checks": [
+    {
+      "slot": 0,
+      "serial": {
+        "exact": true,
+        "max_integration_error": 0.0
+      },
+      "reversed": {
+        "exact": true,
+        "max_integration_error": 0.0
+      }
+    },
+    {
+      "slot": 1,
+      "serial": {
+        "exact": true,
+        "max_integration_error": 0.0
+      },
+      "reversed": {
+        "exact": true,
+        "max_integration_error": 0.0
+      }
+    }
+  ],
+  "elapsed_seconds": 787.1858696660001,
+  "pair_timing": {
+    "pair_wall_seconds": 195.6736285829993,
+    "restore_seconds": 0.015556124999420717,
+    "group_chunks": [
+      2,
+      2
+    ],
+    "inference_seconds": [
+      98.52364620800017,
+      97.05755624999983
+    ],
+    "worker_seconds": [
+      0.07534654200026125,
+      0.10083070900054736
+    ],
+    "receive_wait_seconds": [
+      0.039839375000156,
+      0.036078625000300235
+    ]
+  },
+  "source_files": {
+    "scripts/visual_fullbank_pipeline.py": "f060ae7dc20094df551e03e693e17880d02fb641e2d840719d425a1fe9e89429",
+    "scripts/run_visual_fullbank_pipeline.py": "aa41e101d1756a3dfd5d9cdc456004a29e2fd4171e0b0c920786806a9757802a",
+    "scripts/preflight_visual_fullbank_pipeline.py": "d77aee81a1237b98400642c723d85f494d8ff9e97b4ab0c6069b707fd48fd24e"
+  }
+}

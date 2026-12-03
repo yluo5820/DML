@@ -1,0 +1,14 @@
+test_information_scale_and_translation (test_geometry_aware.GeometryTests) ... ok
+test_initial_function_capacity_and_gradient_chain (test_geometry_aware.GeometryTests) ... ok
+test_physical_observation_layout_and_causal_guard (test_geometry_aware.GeometryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.067s
+
+OK
+test_matches_prior_full_batch_trainer_and_archives_fixed_endpoint (test_action_fixed_budget.FixedBudgetTest) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.550s
+
+OK

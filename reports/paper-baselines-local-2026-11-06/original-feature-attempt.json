@@ -1,0 +1,61 @@
+{
+  "checked_utc": "2026-11-07T05:12:09.658469+00:00",
+  "original_supervisor": {
+    "status": "budget_exhausted",
+    "command": [
+      "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/bin/python",
+      "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/fit-source-2726ee8/scripts/fit_visual_local.py",
+      "--config",
+      "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/fit-source-2726ee8/configs/visual_baselines_local_2026-11-06.json",
+      "--data",
+      "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/data",
+      "--output",
+      "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/fit",
+      "--source",
+      "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-03/sources/vjepa2",
+      "--checkpoint",
+      "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-03/weights/vjepa2-ac-vitg.pt",
+      "--device",
+      "mps",
+      "--stage",
+      "features"
+    ],
+    "cwd": "/Users/yluo/Downloads/Projects/DML",
+    "start_utc": "2026-11-07T04:11:15Z",
+    "deadline_utc": "2026-11-07T05:11:15Z",
+    "end_utc": "2026-11-07T05:11:13Z",
+    "budget_seconds": 3599.9999980926514,
+    "supervisor_pid": 35843,
+    "child_pid": 35845,
+    "child_pgid": 35845,
+    "exit_code": -15,
+    "stop_reason": "wall_time_limit",
+    "log": "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/postfit-features.log",
+    "caffeinate_pid": 35844,
+    "updated_utc": "2026-11-07T05:11:13Z",
+    "elapsed_seconds": 3598.0689718723297,
+    "monotonic_elapsed_seconds": 3597.970554624975,
+    "group_cleanup": {
+      "term_sent": true,
+      "kill_sent": false
+    },
+    "supervisor_exit_code": 124
+  },
+  "original_workflow": {
+    "state": "failed",
+    "updated_unix": 1794028273.610502,
+    "pid": 22246,
+    "error": "features failed; preserve artifacts and inspect /Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/postfit-features.log",
+    "type": "RuntimeError",
+    "automatic_retry": false
+  },
+  "last_completed_source": 65067,
+  "logged_completed_sources": 68,
+  "remaining_sources": [
+    65068,
+    65069,
+    65070,
+    65071
+  ],
+  "interpretation": "Execution time guard, not a numerical, model, or scientific failure. All original artifacts preserved; no held-out outcomes collected."
+}

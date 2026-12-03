@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "recorded_at": "2026-12-01T19:51:30.730682+00:00",
+  "tests_passed": 109,
+  "subtests_passed": 40,
+  "warnings": 11,
+  "warning_kind": "Python3.14futuretarfileextractiondefaultdeprecation",
+  "runtime": "pinnedMulliganreference .venv Python3.12; one BLAS/OpenMP/Numba thread",
+  "tests": {
+    "tests/test_collect_policy_refinement.py": "b7bafc6f7b5f4bc7388cdd60c42a76b0d84a30404603858c8e6e8032f743cf16",
+    "tests/test_policy_refinement.py": "d98729e14a7df822645c79f276533848006a3b0aac7f9c3d6870094787225554",
+    "tests/test_policy_refinement_audit.py": "ed8d30acb57c48824693cff98c724672c872435dbb232833d80a299d3c1c4eb3",
+    "tests/test_policy_refinement_bundle.py": "89ff82ff62914edc026616d3dd6c10f90f5723cf7cff2b56793d74e1bc2667d3",
+    "tests/test_policy_refinement_constrained_inverse.py": "5da875b1d55f422551be6919a556c3cf2517278760fd17f20d844d4f43f6e338",
+    "tests/test_policy_refinement_controller_model.py": "a2a9428a3cd77db2b28337ec9046cae7a1fdeb6dc39efcd91dbddb636085ac3b",
+    "tests/test_policy_refinement_pilot_audit.py": "9d73fb8b8ef4631321d54e41c6322e48505c643c58d9ab8747e36bfa044a994e",
+    "tests/test_policy_refinement_scoring.py": "5de0aa79f728fefaf492f6382b2db2597bea5d9876f4710e8eb10248e8d33f93",
+    "tests/test_refinement_controller_model_audit.py": "8e9d66ca230d72b59251ae57fd26bbae7777e78d7673ea8cd51f4a02ef9bbf93",
+    "tests/test_refinement_model_process_isolation.py": "971c80d250574d9abd9bbadb9bcb5fd9ac23b65c8c24643e7d010ed9303af02e",
+    "tests/test_run_policy_refinement_pilot.py": "73f847ca365cde771739522cc25835e484e64da477570415865b6b44760ed4ba"
+  },
+  "scope": "Software/fixtures/statistics/serialization/processisolation; independent fullphysicalgate separately required and passed",
+  "scientific_sources_collected": 0
+}

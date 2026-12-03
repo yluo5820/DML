@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "created_unix": 1795384287.7095602,
+  "bundle_manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49",
+  "input_files_verified": 489,
+  "archives": [
+    {
+      "archive": "dml-source.tar.gz",
+      "revision": "aad77492861ee941991c00d45c901ca52e255123",
+      "sha256": "f442b7a617b529edb839fbf7ff86712bdae1ca524831cbd8d0a717839f3d349e",
+      "exact_entries": 241
+    },
+    {
+      "archive": "mulligan-source.tar.gz",
+      "revision": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
+      "sha256": "8c28869a10f84c37f1f17afe4c3a7de6e04d44cbc28f22c7b545cf5f14abd4b0",
+      "exact_entries": 1425
+    },
+    {
+      "archive": "vjepa2-source.tar.gz",
+      "revision": "204698b45b3712590f06245fbfba32d3be539812",
+      "sha256": "53630196f62950038acf8c9debdc64d7e242b71c68f507b5ad716c795a617d53",
+      "exact_entries": 225
+    }
+  ],
+  "phases": [
+    {
+      "phase": "engineering",
+      "preserved_bundle_files": 459,
+      "encoded_and_feature_sources": 58,
+      "pre_action_frame_steps": [
+        40,
+        60
+      ]
+    },
+    {
+      "phase": "evaluation",
+      "preserved_bundle_files": 459,
+      "encoded_and_feature_sources": 184,
+      "pre_action_frame_steps": [
+        40,
+        60
+      ]
+    }
+  ],
+  "no_remaining_symlinks": true,
+  "node_completion_verification_hash_matches": true,
+  "script_sha256": "9b557048e938f30b520be2be3596b735f7d9144404b8668bf3a0c85f457d9075"
+}

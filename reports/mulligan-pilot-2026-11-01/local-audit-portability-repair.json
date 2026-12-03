@@ -1,0 +1,11 @@
+{
+  "type": "local audit implementation portability repair; no experimental change",
+  "original_auditor_sha256": "5ac1b4076f5fd8b1ed36618ccbb7e6342f8ba39c0a90815b1d9a60fe27f7af59",
+  "repaired_auditor_sha256": "cb0e048a66b3756e5479fbcfeff92bfdab52e54ff2764297afb8d3036a459594",
+  "original_failure": "AssertionError at placements equality for source31002, nut_yaw; recorded0.5468821272080193 versus macOS uniform0.5468821272080194. Both NumPy2.2.6.",
+  "cause": "Mac uniform uses fused multiply/add whereas the Linux recorded coordinates use separately rounded binary64 multiplication and addition. All96recorded coordinates reproduced bit-for-bit from the fixed PCG64 streams with explicit separate arithmetic.",
+  "repair": "Reconstruct uniform coordinates with rng.random and separate Python float multiplication/addition, retain exact dictionary equality. Replace Accelerate matmul with independent explicit NumPy einsum and add finite checks.",
+  "preserved_checks": "Same atol5e-5/rtol2e-5 critic tolerance; exact commands/replay/order/hash checks unchanged. Frozen remote collector/auditor archive untouched.",
+  "results": "Full audit passed on all32sources and16384continuations; maximum NumPy critic error6.161418722172574e-7.",
+  "initial_warnings": "Original audit also emitted Accelerate divide/overflow/invalid matmul warnings and duplicate AVFoundation/robosuite environment warnings. Explicit contraction final audit avoids matmul warnings; optional-library warnings remain in preserved portable-audit.log."
+}

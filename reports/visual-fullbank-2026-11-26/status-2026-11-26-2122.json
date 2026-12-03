@@ -1,0 +1,21 @@
+{
+  "checked_eastern": "2026-11-26T21:22:03.191588-05:00",
+  "job_id": 7353925,
+  "queue": {
+    "returncode": 0,
+    "stdout": "             JOBID PARTITION     NAME     USER ST          START_TIME  NODES SCHEDNODES           NODELIST(REASON)\n           7353925   ice-gpu dml-visu  yluo432 PD 2026-11-27T02:38:15      1 atl1-1-03-017-30-0   (Priority)\n",
+    "stderr": ""
+  },
+  "slurm": {
+    "returncode": 0,
+    "stdout": "JobId=7353925 JobName=dml-visual-fullbank UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583338 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=Priority Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=15:55:00 TimeMin=N/A SubmitTime=2026-11-26T12:11:51 EligibleTime=2026-11-26T12:11:51 AccrueTime=2026-11-26T12:11:53 StartTime=2026-11-27T02:38:15 EndTime=2026-11-27T18:33:15 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-26T21:21:51 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-2.pace.gatech.edu:1165993 ReqNodeList=(null) ExcNodeList=(null) NodeList= SchedNodeList=atl1-1-03-017-30-0 NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=32,mem=96G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=32 MinMemoryNode=96G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/cluster/visual_fullbank_pipeline.sbatch SubmitLine=sbatch --parsable cluster/visual_fullbank_pipeline.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26 StdErr=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/runs/slurm/visual-fullbank-7353925.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/runs/slurm/visual-fullbank-7353925.out TresPerNode=gres/gpu:h200:1 TresPerTask=cpu=32\n",
+    "stderr": ""
+  },
+  "accounting": {
+    "returncode": 0,
+    "stdout": "JobID|State|Start|End|ElapsedRaw|ExitCode\n7353925|PENDING|Unknown|Unknown|0|0:0\n",
+    "stderr": ""
+  },
+  "output_exists": false,
+  "completed_sources": 0
+}

@@ -1,0 +1,59 @@
+239914333 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/spatialevo/segment-02/train/checkpoint-017305-b327c6f1/training.pt
+239914333 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/spatialevo/segment-02/train/checkpoint-017000-ea152528/training.pt
+239914333 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/spatialevo/segment-01/train/checkpoint-011665-d717b75f/training.pt
+239914333 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/spatialevo/segment-01/train/checkpoint-011000-0ee9eda1/training.pt
+239897501 /home/hice1/yluo432/vlm-continuations/pgm-lora-targets-2026-10-22/spatialevo/segment-05/train/checkpoint-060000-2f45812b/training.pt
+239897501 /home/hice1/yluo432/vlm-continuations/pgm-lora-targets-2026-10-22/spatialevo/segment-05/train/checkpoint-059000-0dfb8de6/training.pt
+239897501 /home/hice1/yluo432/vlm-continuations/pgm-lora-targets-2026-10-22/spatialevo/segment-04/train/checkpoint-054000-e734efb1/training.pt
+239897501 /home/hice1/yluo432/vlm-continuations/pgm-lora-six-epochs-2026-10-28/spatialevo/segment-05/train/checkpoint-090000-cbbd9df4/training.pt
+239897501 /home/hice1/yluo432/vlm-continuations/pgm-lora-six-epochs-2026-10-28/spatialevo/segment-05/train/checkpoint-089000-f8789a80/training.pt
+239897501 /home/hice1/yluo432/vlm-continuations/pgm-lora-six-epochs-2026-10-28/spatialevo/segment-03/train/checkpoint-076000-02e9c405/training.pt
+239897501 /home/hice1/yluo432/vlm-continuations/pgm-lora-five-epochs-2026-10-21/spatialevo/segment-02/train/checkpoint-030852-022c1fbd/training.pt
+145007709 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/smolvlm2/segment-03/train/checkpoint-019144-f4b41b30/training.pt
+145007709 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/smolvlm2/segment-03/train/checkpoint-014484-08e16b52/training.pt
+145007709 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/smolvlm2/segment-02/train/checkpoint-014484-95475613/training.pt
+145007709 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/smolvlm2/segment-01/train/checkpoint-009872-4098ce08/training.pt
+145007709 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/smolvlm2/segment-01/train/checkpoint-008000-9d5c7b8e/training.pt
+144990813 /home/hice1/yluo432/vlm-continuations/pgm-lora-targets-2026-10-22/smolvlm2/segment-02/train/checkpoint-030000-de19209a/training.pt
+144990813 /home/hice1/yluo432/vlm-continuations/pgm-lora-targets-2026-10-22/smolvlm2/segment-02/train/checkpoint-029000-6a20b99b/training.pt
+144990813 /home/hice1/yluo432/vlm-continuations/pgm-lora-five-epochs-2026-10-21/smolvlm2/segment-01/train/checkpoint-020000-3e7ce201/training.pt
+144990813 /home/hice1/yluo432/vlm-continuations/pgm-lora-five-epochs-2026-10-21/smolvlm2/segment-01/train/checkpoint-020000-317ebf41/training.pt
+144990685 /home/hice1/yluo432/vlm-continuations/pgm-lora-five-epochs-2026-10-21/smolvlm2/segment-01/parallel-pilot/checkpoint-000008-7e047454/training.pt
+89043989 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/lfm25/segment-01/train/checkpoint-030000-9f01bb93/training.pt
+89043989 /home/hice1/yluo432/vlm-continuations/pgm-lora-convergence-2026-10-19/lfm25/segment-01/train/checkpoint-027000-39f7fe77/training.pt
+89027163 /home/hice1/yluo432/vlm-continuations/pgm-lora-targets-2026-10-22/lfm25/segment-01/train/checkpoint-060000-89e6bc08/training.pt
+89027163 /home/hice1/yluo432/vlm-continuations/pgm-lora-targets-2026-10-22/lfm25/segment-01/train/checkpoint-057000-2b660044/training.pt
+89027163 /home/hice1/yluo432/vlm-continuations/pgm-lora-six-epochs-2026-10-28/lfm25/segment-03/train/checkpoint-090000-d5621243/training.pt
+89027163 /home/hice1/yluo432/vlm-continuations/pgm-lora-six-epochs-2026-10-28/lfm25/segment-03/train/checkpoint-090000-560b719f/training.pt
+89027163 /home/hice1/yluo432/vlm-continuations/pgm-lora-five-epochs-2026-10-21/lfm25/segment-02/train/checkpoint-055387-8677c6b3/training.pt
+89027163 /home/hice1/yluo432/vlm-continuations/pgm-lora-five-epochs-2026-10-21/lfm25/segment-02/train/checkpoint-052000-f5f2d1b1/training.pt
+total 700K
+drwxr-xr-x. 7 yluo432 gtperson 4.0K Sep 26 01:32 clevr-full-seed1
+-rw-r--r--. 1 yluo432 gtperson  21K Sep 23 23:38 clevr-rmts-smoke.jsonl
+-rw-r--r--. 1 yluo432 gtperson 1.5K Sep 23 23:38 clevr-rmts-smoke.jsonl.provenance.json
+drwxr-xr-x. 2 yluo432 gtperson 4.0K Sep 23 23:38 clevr-rmts-smoke_images
+drwxr-xr-x. 4 yluo432 gtperson 4.0K Oct  7 19:04 clevr-train-seed1
+drwxr-xr-x. 4 yluo432 gtperson 4.0K Oct  9 14:50 full-lfm25-2026-09-24
+drwxr-xr-x. 6 yluo432 gtperson 4.0K Sep 23 23:28 ocra
+drwxr-xr-x. 4 yluo432 gtperson 4.0K Oct  7 22:27 pgm-adaptation-2026-10-07
+drwxr-xr-x. 3 yluo432 gtperson 4.0K Oct  8 14:57 pgm-coverage-20pct-2026-10-08
+drwxr-xr-x. 2 yluo432 gtperson 4.0K Sep 23 23:29 pgm-mirror
+drwxr-xr-x. 4 yluo432 gtperson 4.0K Sep 23 23:34 pgm-mirror-full
+-rw-r--r--. 1 yluo432 gtperson 542K Sep 23 23:36 pgm-neutral-hf-pilot512.jsonl
+-rw-r--r--. 1 yluo432 gtperson  19K Sep 23 23:36 pgm-neutral-hf-pilot512.jsonl.provenance.json
+drwxr-xr-x. 2 yluo432 gtperson  44K Sep 23 23:36 pgm-neutral-hf-pilot512_images
+-rw-r--r--. 1 yluo432 gtperson  17K Sep 23 23:29 pgm-neutral-hf-smoke.jsonl
+-rw-r--r--. 1 yluo432 gtperson 2.0K Sep 23 23:29 pgm-neutral-hf-smoke.jsonl.provenance.json
+drwxr-xr-x. 2 yluo432 gtperson 4.0K Sep 23 23:29 pgm-neutral-hf-smoke_images
+104K	/home/hice1/yluo432/.local/lib
+176K	/home/hice1/yluo432/.local/share
+1.1M	/home/hice1/yluo432/.local/bin
+1.4M	/home/hice1/yluo432/.local
+2.1M	/home/hice1/yluo432/dml-inputs
+2.1M	/home/hice1/yluo432/dml-inputs/geometry-fresh-2026-11-01
+74M	/home/hice1/yluo432/dml-runs/constructive-critic-2026-10-28
+104M	/home/hice1/yluo432/dml-runs/continuous-geometry-2026-11-01
+304M	/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01
+514M	/home/hice1/yluo432/dml-runs/paired-supervision-2026-10-29
+6.5G	/home/hice1/yluo432/dml-runs/can-training-2026-10-19
+7.5G	/home/hice1/yluo432/dml-runs

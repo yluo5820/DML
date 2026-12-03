@@ -1,0 +1,14 @@
+{
+  "downloaded_utc": "2026-10-30T02:23:21.043334+00:00",
+  "purpose": "Preserve frozen receipts during ongoing test collection; final audit must verify these exact receipts remain unchanged. This is not a complete-cohort verification.",
+  "files": {
+    "frozen_models.json": {
+      "sha256": "8156ed5218d8b8dfc4784d51675cf58c75cd75b36a8a0d455f9015bd56976e30",
+      "bytes": 3873658
+    },
+    "selection.json": {
+      "sha256": "f613cbaf474ee5db41ab3ce7db94068391b43eb6ad104c353ec3103a9b7fd060",
+      "bytes": 98168
+    }
+  }
+}

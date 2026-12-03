@@ -1,0 +1,36 @@
+{
+  "updated_utc": "2026-11-06T17:42:46.081011+00:00",
+  "phase": "engineering_passed_local_end_to_end_goal_active",
+  "direction": "Independent visual Foresight; explicitly custom FIERCE-inspired adaptation authorized by user.",
+  "components_tested": true,
+  "three_way_comparison_ready": false,
+  "new_training_or_simulation_started": true,
+  "cluster_access": "restored",
+  "resource_checks": "resource-check.json",
+  "native_mulligan_validation": "Already passed released-record recount and fresh native-runtime checks; no full retraining claim.",
+  "next_dependency": "Complete local pipeline and real-input validation; cluster engineering gate passed",
+  "next_local_work_after_resolution": "Validate the full-chunk adapter with the actual visual predictor; freeze data/supervision/splits and implement scientific training/evaluation after measured engineering.",
+  "do_not_modify": [
+    "previous completed experiments",
+    "user-edited presentation",
+    "unrelated cluster jobs"
+  ],
+  "author_artifacts_required_to_start_foresight": false,
+  "clarification": "Original data/splits are required to recover the original experiment exactly, not to run a legitimate independent replication.",
+  "scientific_training_started": false,
+  "author_artifacts_required_to_start_fierce_adaptation": false,
+  "assumptions": "RECONSTRUCTION_ASSUMPTIONS.md",
+  "new_software_tests_passed": 7,
+  "existing_software_tests_passed": 14,
+  "engineering_ids": [
+    61990,
+    61991
+  ],
+  "gpu_engineering_job": 6790987,
+  "gpu_engineering_state": "COMPLETED, node verification passed; local receipt audit passed",
+  "fixed_revision": "c599ddccf6fa9731f21c7598bea0e13ec5ab49ad",
+  "local_rgb_verification": "local-rgb-audit.json",
+  "gpu_engineering_audit": "gpu-engineering-receipt-audit.json",
+  "local_run": "runs/visual-engineering-2026-11-03-cluster",
+  "goal_status": "active: complete all three locally runnable and tested baselines"
+}

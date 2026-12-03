@@ -1,0 +1,32 @@
+{
+  "schema": "dml-mechanism-pilot-v1",
+  "purpose": "Execution contract and optional geometric diagnostic; no optimizer-performance or population-improvement claim",
+  "task": "Can",
+  "source_step": 40,
+  "deadline": 400,
+  "preflight_seeds": [27000, 27001],
+  "pilot_seeds": [27010, 27011, 27012, 27013],
+  "collection": {
+    "checkpoint": "artifacts/checkpoints/can_ph_diffusion_transformer.ckpt",
+    "upstream": "artifacts/upstream/diffusion_policy",
+    "env_metadata": "configs/can_diffusion_env.json",
+    "difficulty": {"grip_friction_scale": 0.07}
+  },
+  "correction_limits_m": [0.01, 0.01, 0.01],
+  "correction_rationale": "A prespecified 1 cm maximum residual study scale in absolute world xyz, not a controller safety limit. No controller position limits are configured. No scale tuning on pilot outcomes.",
+  "probe_axis": 0,
+  "probe_axis_rationale": "A fixed world-x slice tests lateral displacement sensitivity of this continuous map, preserving height, orientation and grasp command. No assertion that it is the most useful direction.",
+  "envelope": "sin(pi*j/9)^2, j=1..8; policy slice [1:9]",
+  "candidate_order": ["nominal", "minus_full", "minus_half", "plus_half", "plus_full"],
+  "discovery_streams": [0, 1, 2, 3, 4, 5, 6, 7],
+  "evaluation_streams": [100, 101, 102, 103, 104, 105, 106, 107],
+  "preflight_future_streams": [200, 201],
+  "rng_root": 2026102901,
+  "randomness": "SHA256-derived independent namespaces for environment Python, environment NumPy and future policy Torch draws, keyed by source episode, stream and absolute time. Current nominal chunk is fixed. No extra physical noise is added. Exact replay preserves original RNG.",
+  "selection": "Highest empirical discovery success; exact ties resolved by declared candidate_order, nominal first. Selected action locked before independent evaluation. This is a privileged diagnostic, not a deployable selector.",
+  "score_models": ["runs/presentation-detector-2026-10-29/models/action_gru-11.pt", "runs/presentation-detector-2026-10-29/models/action_gru-22.pt", "runs/presentation-detector-2026-10-29/models/action_gru-33.pt"],
+  "score_role": "Frozen temporal-GRU negative mean failure logit, diagnostic only. No tuning or checkpoint selection. Scores do not choose the geometric diagnostic winner.",
+  "early_completion": "Record all allocated source IDs. If already terminal before step40, mark ineligible without replacement. Report incomplete diagnostic scope explicitly.",
+  "max_terminal_executions": {"preflight": 8, "pilot": 224},
+  "interpretation": "Four development source episodes; repeated outcomes are nested, not independent source episodes. Preserve ties, harms and uncertainty. No positive result is required. No CEM, training or larger experiment automatically follows."
+}

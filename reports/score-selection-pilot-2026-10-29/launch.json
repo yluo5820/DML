@@ -1,0 +1,32 @@
+{
+  "source_revision": "e5da3c271f0d719b3eb25c6e87d2525b85868b4d",
+  "source_archive_sha256": "0e02a067140e4f5320f7bb50914337cc98e9a7c994d7a0c879755e5fa1d57aa3",
+  "supervisor_pid": 54346,
+  "started_utc": "2026-10-29T21:56:01.227065+00:00",
+  "run_path": "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29",
+  "source_path": "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29/collector-source",
+  "workers": 4,
+  "hard_cutoff_seconds": 3600,
+  "execution": "local CPU after cluster scheduling probes forecast overnight queue",
+  "command": [
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29/collector-source/scripts/local_job_supervisor.py",
+    "--seconds",
+    "3600",
+    "--cwd",
+    "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29/collector-source",
+    "--status",
+    "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29/supervisor_status.json",
+    "--log",
+    "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29/workflow.log",
+    "--",
+    "/Users/yluo/Downloads/Projects/DML/.venv/bin/python",
+    "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29/collector-source/scripts/run_score_selection_pilot.py",
+    "--output",
+    "/Users/yluo/Downloads/Projects/DML/runs/score-selection-pilot-2026-10-29",
+    "--protocol",
+    "configs/score_selection_pilot_2026-10-29.json",
+    "--workers",
+    "4"
+  ]
+}

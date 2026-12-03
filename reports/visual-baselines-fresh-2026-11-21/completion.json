@@ -1,0 +1,38 @@
+{
+  "state": "verified_complete",
+  "job_id": 7235351,
+  "verified_eastern": "2026-11-22T16:53:47.038544-05:00",
+  "started_eastern": "2026-11-22T08:34:14-05:00",
+  "completed_eastern": "2026-11-22T10:09:26-05:00",
+  "slurm_state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed_seconds": 5712,
+  "fixed_revision": "aad77492861ee941991c00d45c901ca52e255123",
+  "local_download": "runs/visual-baselines-fresh-2026-11-21-cluster",
+  "local_audit": "runs/visual-baselines-fresh-2026-11-21-local-audit",
+  "download_checksum_identical": true,
+  "download_logical_bytes": 10804759248,
+  "all_128_allocated_sources_eligible_and_verified": true,
+  "selected_continuations": 2288,
+  "integration_states_verified": 370243,
+  "results_and_raw_predictions_exact_node_local_agreement": true,
+  "node_and_local_execution_contracts_passed": true,
+  "all_native_candidate_scores_verified": 5888,
+  "source_archives_and_frozen_input_files_verified": true,
+  "local_audit_source_matches_frozen_revision": {
+    "scripts/audit_visual_local.py": "cd7c3cb813d67f8c5f4193885c41963362a20707119d0eaca9dbf40395ca914e",
+    "scripts/audit_visual_execution_contract.py": "0d007d0e125919825f796d780f75ace7f48e0a2c5081bcf3445c50c0e2b737d4",
+    "scripts/audit_visual_native_banks.py": "f0f92142e62f512588cae7bce14eec74290ff5046600a40e6163de757f0edff0",
+    "scripts/audit_mulligan_pilot.py": "cb0e048a66b3756e5479fbcfeff92bfdab52e54ff2764297afb8d3036a459594",
+    "src/dml_pilot/paper_baselines/numpy_visual_heads.py": "d31c932c74f5b3b53b3a4a5d097b24e0cb26ee1195ca33a8417df038a8f18775"
+  },
+  "outcome_collection_sha256": "5240cd9e0ec477b80051d22ef43556c75af1790d76b50d8132c23295bb9fb643",
+  "checks": {
+    "verification.json": "d12a2817d0b5a056f196ae8e63c90a4539fbbde5f2c11c333d2d8e22def29f9d",
+    "execution-contract.json": "bc914f819138d7b4155a6bc4673290f77906c226d252bbdb391120413ffbabcf",
+    "native-bank-verification.json": "963b3ab8bc4b7b5f59bbfea8804114a9a7c28a717a7be65d4dd33e41ff898859",
+    "provenance-verification.json": "0d2e0a47790d2ebc28059d0d88eacc3a6682a8158e5f15435f03ff3c6b283929",
+    "numpy-warning-check.json": "7b90ae7cb48c501e4f19562380fbf6e177d3643697470cf7f23f1a7b54615bf3"
+  },
+  "no_new_allocation_training_retuning_or_outcome_selection": true
+}

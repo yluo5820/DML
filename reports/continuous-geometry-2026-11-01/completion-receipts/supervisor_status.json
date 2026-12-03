@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "command": [
+    "/tmp/dml-continuous-6760425.DYhHx9/venv/bin/python",
+    "scripts/run_continuous_geometry.py",
+    "--protocol",
+    "configs/continuous_geometry_2026-11-01.json",
+    "--output",
+    "/home/hice1/yluo432/dml-runs/continuous-geometry-2026-11-01",
+    "--workers",
+    "32",
+    "--budget-seconds",
+    "7006"
+  ],
+  "cwd": "/storage/ice1/9/8/yluo432/dml-continuous-geometry-2026-11-01",
+  "start_utc": "2026-11-01T21:29:26Z",
+  "deadline_utc": "2026-11-01T23:26:12Z",
+  "end_utc": "2026-11-01T21:50:22Z",
+  "budget_seconds": 7006.0,
+  "supervisor_pid": 3033613,
+  "child_pid": 3033614,
+  "child_pgid": 3033614,
+  "exit_code": 0,
+  "stop_reason": "child_exited",
+  "log": "/home/hice1/yluo432/dml-runs/continuous-geometry-2026-11-01/workflow.log",
+  "caffeinate_pid": null,
+  "updated_utc": "2026-11-01T21:50:22Z",
+  "elapsed_seconds": 1256.6728115081787,
+  "monotonic_elapsed_seconds": 1256.6728049078956,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 0
+}

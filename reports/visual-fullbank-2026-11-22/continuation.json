@@ -1,0 +1,71 @@
+{
+  "state": "stopped_runtime_gate",
+  "job_id": 7244941,
+  "updated_eastern": "2026-11-23T20:05:19-05:00",
+  "start_notified": true,
+  "fixed_revision": "7685c8cf01cc46d98051cc206bb21e48c87fc2c1",
+  "protocol_sha256": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
+  "project_remote": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-22",
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
+  "parent_remote": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
+  "bundle_remote": "/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21",
+  "scientific_sources": [
+    67000,
+    67127
+  ],
+  "all_128_sources_required": true,
+  "no_new_goal_or_automation_created": true,
+  "next": [
+    "Read FAILURE.md and independent-failure-audit.json before any new work",
+    "Preserve original fixed checkout, 33 MB failed-attempt artifacts and all parent data",
+    "No automatic retry: original job is finished and all 128 scientific sources remain unrun",
+    "Profile simulator startup separately from sustained stepping and record timing of repeats; assess CPU allocation and real full-horizon throughput before a concrete revised execution/resource plan",
+    "Do not silently shrink the cohort, weaken replay checks, ignore the gate, extend the original 16-GPU-hour allowance or claim scientific results",
+    "Current attempt consumed 207 GPU-seconds; account for that in any later authorized cumulative budget",
+    "Keep raw data ignored; sync compact progress/failure reports to private GitHub and ICE"
+  ],
+  "constraints": [
+    "One H200, 18 CPUs, 64 GiB, 16-hour original total cap",
+    "No retraining, source selection, new variants, silent allocation extension, pooling or weakened replay checks",
+    "Original four-future inference batch preserved; added twelve futures separate; no prior output overwritten"
+  ],
+  "latest_status": {
+    "checked_eastern": "2026-11-23T20:05:19-05:00",
+    "job_id": 7244941,
+    "slurm_state": "FAILED",
+    "actual_started_eastern": "2026-11-23T19:18:15-05:00",
+    "actual_ended_eastern": "2026-11-23T19:21:42-05:00",
+    "elapsed_seconds": 207,
+    "exit_code": "1:0",
+    "failure": "Conservative full-cohort runtime gate exceeded original allocation; storage passed",
+    "engineering_passed": true,
+    "scientific_collection_started": false,
+    "completed_sources": 0,
+    "full_cohort_required": 128,
+    "gate_projected_hours": 34.44587747405174,
+    "gate_remaining_hours": 15.910408752097023,
+    "prior_completion_estimate_withdrawn": true,
+    "new_completion_estimate": null,
+    "local_preservation": "runs/visual-fullbank-2026-11-22-attempt1-failed",
+    "preservation_checksum_verified": true,
+    "independent_engineering_audit": "reports/visual-fullbank-2026-11-22/attempt1-failure/independent-failure-audit.json",
+    "automatic_retry_launched": false,
+    "job_or_frozen_checkout_modified": false
+  },
+  "connection_fallback": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock",
+  "actual_started_eastern": "2026-11-23T19:18:15-05:00",
+  "actual_ended_eastern": "2026-11-23T19:21:42-05:00",
+  "failure_notified": true,
+  "terminal_execution_blocker": "Current verified execution plan does not fit original runtime gate; a reviewed execution/resource plan is required before resubmission",
+  "authorized_retry": {
+    "date": "2026-11-26",
+    "report": "reports/visual-fullbank-2026-11-26",
+    "state": "stopped_runtime_gate",
+    "job_id": 7353925,
+    "original_attempt_and_outputs_preserved": true,
+    "submitted_eastern": "2026-11-26T12:11:51.562107-05:00",
+    "actual_started_eastern": "2026-11-26T23:55:28-05:00",
+    "actual_ended_eastern": "2026-11-26T23:59:00-05:00",
+    "scientific_sources_run": 0
+  }
+}

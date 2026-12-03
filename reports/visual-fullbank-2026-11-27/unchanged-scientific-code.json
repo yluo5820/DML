@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "base_revision": "bab9f974dabdf1b651576cb5a58f5ff5ab30669c",
+  "files": {
+    "scripts/visual_fullbank_pipeline.py": "f060ae7dc20094df551e03e693e17880d02fb641e2d840719d425a1fe9e89429",
+    "scripts/run_visual_fullbank_pipeline.py": "aa41e101d1756a3dfd5d9cdc456004a29e2fd4171e0b0c920786806a9757802a",
+    "scripts/visual_fullbank_runtime.py": "9df4d1ddb48c1be3c45669ebc88124db3edb10c6c71e6d10c3b2e84a6fb3ed1e",
+    "scripts/visual_fullbank_common.py": "b032f4bb611c1001d4fd3db20afb7e435f036b2c6feab1a31a0e6b8537898aa8",
+    "scripts/visual_fullbank_statistics.py": "a2626744a52f21ab5b339a60432fe4e749e975e40ffc42b46c6e08a3ac223ce2",
+    "scripts/audit_visual_fullbank.py": "4525184865b2edbfc15949861fafec529245f698e758e614dff4339551c60891",
+    "scripts/audit_visual_fullbank_pipeline.py": "5ca246fa99f60bb6361552898c3c1dd800925b92bd9924e183764c31d5ac7388",
+    "configs/visual_fullbank_2026-11-22.json": "013805b109c15cb7047ea2e8b2516e9214bbfafb55f21ecadc99d097bbc2ce98",
+    "configs/visual_fullbank_2026-11-26.json": "9c5024f080e035140ae0adef5213745c2b0410e9183e0895a4e3cd956c27f613"
+  }
+}

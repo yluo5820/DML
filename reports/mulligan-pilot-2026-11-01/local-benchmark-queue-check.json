@@ -1,0 +1,7 @@
+{
+  "checked_utc": "2026-11-02T02:35:45.047899+00:00",
+  "active_socket": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock",
+  "exit_code": 0,
+  "stdout": "             JOBID PARTITION     NAME     USER ST          START_TIME  NODES SCHEDNODES           NODELIST(REASON)\n           6768594   ice-gpu dml-mull  yluo432 PD                 N/A      1 (null)               (Priority)\n",
+  "stderr": ""
+}

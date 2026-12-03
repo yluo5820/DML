@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "download_method": "rsync -aL with shared authenticated DML socket; no deletion",
+  "local_run": "runs/mulligan-pilot-2026-11-01-cluster",
+  "remote_output": "/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01",
+  "remote_bank_symlinks_dereferenced": true,
+  "verified_node_input_hashes": 2150,
+  "download_bytes": 399138246,
+  "download_regular_files": 2233,
+  "verified_outputs": {
+    "raw_predictions.json": "b30316d70f1b4f67dcbd987460140cda7c7ec76d6adb8817b538093c63c296d6",
+    "results.json": "d24bd00ba096045ba3cb0951fb0140efbfb84820cd47f77e3ead5efdde14e007",
+    "comparison.png": "aa2e7a22b00943d47ce9ac2197168f6b49d1125be91cdea85e64448a42277250",
+    "RESULTS.md": "387818ef65ade8b140897c86bf889f85647f6968bfde0c6db43dc6628ffb50af",
+    "verification.json": "293a22d7e2cc5c04bd3a03ae0c2e2748813941c97190e22b78b7ce99baf39331"
+  },
+  "checked_utc": "2026-11-03T19:40:29.650775+00:00"
+}

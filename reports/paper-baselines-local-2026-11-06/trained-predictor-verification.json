@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "sources": [
+    {
+      "source": 65056,
+      "early_success": false,
+      "all_32_candidates_reverse_order_exact": true,
+      "trained_predictor_temporal_causality_exact": true,
+      "features_sha256": "05adca33a013223c1900b76cfb28d2749310fd462f4997fe3b5891a1ee63f6ee"
+    },
+    {
+      "source": 65064,
+      "early_success": false,
+      "all_32_candidates_reverse_order_exact": true,
+      "trained_predictor_temporal_causality_exact": true,
+      "features_sha256": "3d994d830bfd13a97e60093d7cd2f5dcef2b1dc9bee7cc0ab86e8c21cd46ffa0"
+    }
+  ],
+  "predictor_sha256": "6406ebb6e98f63b9d1582c2b4c3f9d9428e28f8973531037046f90dffbc5bf6c",
+  "protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "created_unix": 1794031276.339541,
+  "test_outcomes_seen": false,
+  "device": "mps"
+}

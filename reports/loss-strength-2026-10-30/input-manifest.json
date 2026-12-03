@@ -1,0 +1,45 @@
+{
+  "config": {
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "lr": 0.0001,
+    "weight_decay": 0.001,
+    "batch_sources": 16,
+    "maximum_epochs": 50,
+    "patience": 8,
+    "gradient_clip": 5.0,
+    "variants": [
+      {
+        "name": "bce",
+        "bce_weight": 1.0,
+        "difference_weight": 0.0
+      },
+      {
+        "name": "weight1",
+        "bce_weight": 1.0,
+        "difference_weight": 1.0
+      },
+      {
+        "name": "weight32",
+        "bce_weight": 1.0,
+        "difference_weight": 32.0
+      },
+      {
+        "name": "difference_only",
+        "bce_weight": 0.0,
+        "difference_weight": 1.0
+      }
+    ]
+  },
+  "files": {
+    "parent-22.pt": "6ab1ba268e2f30410024593fd0f790d6c075ee99cb34bab7ccad288e3e8791ed",
+    "parent-33.pt": "63acfafffaaa87695487a5b27abeb12ab2f5726e6fdc807d8995b895d2047c9e",
+    "development.npz": "62f6591f64f120ba7576998ba551a1468275f2242bce29259626d15866d02dab",
+    "parent-11.pt": "eb89d7b0830d17e53a3aa36a2a04af81a7d855c393eaa4b137827ef0f6f6a9de"
+  },
+  "diagnosis_sha256": "222683c687533801a41517f8e7c530e8dc01e7aaa5f4cb99ac892f73cf04e944",
+  "test_data_included": false
+}

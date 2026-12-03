@@ -1,0 +1,24 @@
+{
+  "files": {
+    "/Users/yluo/Downloads/Projects/DML/reports/geometry-aware-2026-11-01/independent-verification.json": "ddda127d341778138f8a7734c7d4acd485cf2f3f423e590abaf7efde7d07237c",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/results.json": "21ab912ffd5b70c6c4bc5076d251eba1f3534ee5e6a3645266e3bff0b7699f9e",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/training_complete.json": "ca2dcb493ae4939eec7e806928c9d8273084593b6e4e1d5c0c1de140f0ffbe96",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/predictions-absolute-selection-250.npy": "99761fb20286be7fa40ad42d7559d2ef2d83dba15631162839171f31f92debf8",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/absolute-11/update-250.pt": "711a38289df23b02047215e158a0d76126898882c792129768e044b0237cbc97",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/absolute-11/receipt.json": "e468a200e2ea5b2dba7e30aa73ddc793313e0b80c76c014a97a4cf274269809a",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/absolute-22/update-250.pt": "90993adb8acc73f733520360d963de00311677f1799f6ae679a2ac0aecedf5c2",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/absolute-22/receipt.json": "2ac66474e9977ab293f74d1c9072507876c17d5ece23af140df98530eec607eb",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/absolute-33/update-250.pt": "d3157d86fdfc9ee0be4f108f719d838ebbea80764250892354ddae57cd44405d",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/absolute-33/receipt.json": "9922c39a64ad6ff414641ce0a431ddc35b4d6e25b0874c0efbf1362274432700",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/predictions-object_centered-selection-100.npy": "81777ec48599d8722e508cd1e5c0b06a768b948d53dc4d71e75b0b35c5474c5b",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/object_centered-11/update-100.pt": "0e823e75d85df59bcd7e7f6de3e9864865f84ad5f77b435987ab62c4875ad0a8",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/object_centered-11/receipt.json": "e9b2fa07e5ff47824639ce9a3d8cb9a4a6d03edf7ab6028222f6232faba354a6",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/object_centered-22/update-100.pt": "00656f0f6e45d46262c2f6e37a3fb05586c092ca1d55d4f7801e5d252982f3d9",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/object_centered-22/receipt.json": "3a897b262f91bc4bbc4eac7c585a694197ff65b28c2b50f752c65f64611cdd52",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/object_centered-33/update-100.pt": "981e7cfcdc40d8d453da7e49a0ed25c0f9753f7979d191aa58f60888cffc4d0e",
+    "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/fit/object_centered-33/receipt.json": "4bfbbe7313b17c565f3b4a2b35d481cf00da50657892a8c6240a83ef7487582d"
+  },
+  "original_geometry_revision": "aba1f64fac61aeba8ece68d87bcb4e161317d8d8",
+  "original_manifest_sha256": "4a43818ac0f62d89542c360e5a82955475f13215c7039f331bc7aac2fba31b0b",
+  "test_seen": false
+}

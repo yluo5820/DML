@@ -1,0 +1,31 @@
+{
+  "state": "submitted",
+  "revision": "bab9f974dabdf1b651576cb5a58f5ff5ab30669c",
+  "protocol_sha256": "9c5024f080e035140ae0adef5213745c2b0410e9183e0895a4e3cd956c27f613",
+  "submitted_eastern": "2026-11-26T12:11:51.562107-05:00",
+  "paths": {
+    "DML_PROJECT": "/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26",
+    "DML_REVISION": "bab9f974dabdf1b651576cb5a58f5ff5ab30669c",
+    "DML_RESULTS": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-26",
+    "DML_PARENT": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
+    "DML_PREVIOUS": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-22",
+    "DML_BUNDLE": "/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21"
+  },
+  "project_free_bytes": 38897717248,
+  "project_free_inodes": 13433,
+  "resources": {
+    "gpus": 1,
+    "gpu_type": "H200",
+    "cpus": 32,
+    "memory_GiB": 96,
+    "wall_seconds": 57300
+  },
+  "prior_gpu_seconds": 207,
+  "cumulative_max_gpu_seconds": 57507,
+  "all_128_sources_required": true,
+  "local_parity_passed": true,
+  "cleanup_performed": false,
+  "job_id": 7353925,
+  "sbatch_stdout": "7353925\n",
+  "sbatch_stderr": ""
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "dml-action-fixed-budget-v1",
+  "seeds": [11, 22, 33],
+  "representations": ["absolute", "relative"],
+  "head_width": 64,
+  "parameters": 11457,
+  "train_sources": 128,
+  "selection_sources": 32,
+  "updates": 2000,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "gradient_clip": 5.0,
+  "difference_weight": 1.0,
+  "record_updates": [0, 1, 10, 50, 100, 250, 500, 1000, 2000],
+  "endpoint": "fixed final update 2000; no checkpoint selection",
+  "primary": "final relative-minus-absolute training action-difference MSE; report absolute error and zero-effect comparison",
+  "resource": {"cpu_threads": 1, "seconds_limit": 600}
+}

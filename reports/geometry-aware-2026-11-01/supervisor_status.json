@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "command": [
+    ".venv/bin/python",
+    "runs/geometry-aware-2026-11-01/source/geometry_aware_pilot.py",
+    "--config",
+    "runs/geometry-aware-2026-11-01/source/config.json",
+    "--manifest",
+    "runs/geometry-aware-2026-11-01/input-manifest.json",
+    "--output",
+    "runs/geometry-aware-2026-11-01/fit"
+  ],
+  "cwd": "/Users/yluo/Downloads/Projects/DML",
+  "start_utc": "2026-11-01T04:08:13Z",
+  "deadline_utc": "2026-11-01T04:18:13Z",
+  "end_utc": "2026-11-01T04:08:21Z",
+  "budget_seconds": 600.0,
+  "supervisor_pid": 1607,
+  "child_pid": 1611,
+  "child_pgid": 1611,
+  "exit_code": 0,
+  "stop_reason": "child_exited",
+  "log": "/Users/yluo/Downloads/Projects/DML/runs/geometry-aware-2026-11-01/workflow.log",
+  "caffeinate_pid": 1610,
+  "updated_utc": "2026-11-01T04:08:21Z",
+  "elapsed_seconds": 7.726125240325928,
+  "monotonic_elapsed_seconds": 7.725950624997495,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 0
+}

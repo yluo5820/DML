@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/scripts/audit_geometry_fresh.py", line 198, in <module>
+    main(args.run.resolve(),args.report.resolve(),args.remote_assets,args.remote_bundle)
+  File "/Users/yluo/Downloads/Projects/DML/scripts/audit_geometry_fresh.py", line 161, in main
+    folder=run/'test'/f'episode-{seed}';verify_complete(folder,cfg);complete=read(folder/'complete.json')
+  File "/Users/yluo/Downloads/Projects/DML/scripts/run_paired_supervision.py", line 136, in verify_complete
+    assert np.array_equal(nominal, to_sim_actions(bank[0]['full_prediction'][1:9]))
+AssertionError

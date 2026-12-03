@@ -1,0 +1,2456 @@
+{
+  "schema": "dml-policy-refinement-direct-screen-independent-v1",
+  "verified_at_utc": "2026-12-01T18:35:30.945457+00:00",
+  "independent_record_consistency_verified": true,
+  "frozen_controller_screen_passed": false,
+  "scientific_verification_complete": false,
+  "scientific_submission_authorized": false,
+  "scope": "Read-only recomputation of archived excluded-state direct-template engineering records. No simulator continuation, policy inference, task outcome analysis, GTDynamics planning, source/model edits, or gate relaxation.",
+  "identities_at_final_verification": {
+    "config": {
+      "path": "configs/policy_refinement_engineering_2026-12-01.json",
+      "locked_sha256": "b186313a73d1034783737046fb0a7271791739f2fa603f7f6a1dd16a43b3f8a6",
+      "current_sha256": "b186313a73d1034783737046fb0a7271791739f2fa603f7f6a1dd16a43b3f8a6",
+      "current_matches_lock": true
+    },
+    "script": {
+      "path": "scripts/check_policy_refinement_controller.py",
+      "locked_sha256": "adde627cb58ea75359395614d14284cbb46d084cc71dea2866d0a0f6fc2a8ea9",
+      "current_sha256": "9cba0fbf233059260bb3f94fde83642ca4af7489c484b7020216f16133aa289a",
+      "current_matches_lock": false
+    },
+    "core": {
+      "path": "src/dml_pilot/policy_refinement.py",
+      "locked_sha256": "ffee8102804102ed2f39f92d8a29e541676a7e063dc221c5c8e5a71360f66fb2",
+      "current_sha256": "7606b948f1d8ed26cc7dcbf4b4dcf3e7f90202b8d53de1bc7b70eb9ce771b845",
+      "current_matches_lock": false
+    },
+    "initial_read_only_check": {
+      "all_three_matched": true,
+      "evidence": "Same-session independent verifier SHA256 observation before parent began separate harness hardening; script adde627cb58ea75359395614d14284cbb46d084cc71dea2866d0a0f6fc2a8ea9; core ffee8102804102ed2f39f92d8a29e541676a7e063dc221c5c8e5a71360f66fb2; config b186313a73d1034783737046fb0a7271791739f2fa603f7f6a1dd16a43b3f8a6."
+    }
+  },
+  "thresholds_from_frozen_lock": {
+    "relative_tracking_rms_error_max": 0.5,
+    "projection_gain_min": 0.5,
+    "projection_gain_max": 1.5,
+    "off_axis_rms_fraction_max": 0.5,
+    "endpoint_relative_error_max": 0.5,
+    "bend_final_offset_fraction_of_peak_max": 0.25,
+    "position_numerical_allowance_m": 0.0001,
+    "orientation_change_from_nominal_max_rad": 0.01,
+    "joint_limit_tolerance_rad": 0.001
+  },
+  "metric_recomputation_comparison_atol": 5e-12,
+  "metric_recomputation_max_abs_difference": 4.1605011536632874e-13,
+  "exact_checks_use": "dtype string, shape, and C-order bytes, including signed zeros; no numeric tolerance for command/replay/order comparisons",
+  "formulas": {
+    "requested_profiles": "endpoint=s\u00b2(3\u22122s); bend=16s\u00b2(1\u2212s)\u00b2, normalized to unit RMS over six command knots and scaled by signed2.5/5mm baseX/Y",
+    "commands": "float32(nominal_xyz + (offset[k+1]-offset[k])/0.05); other four channels preserved byte-for-byte",
+    "position_error": "actual=recorded_position(slot)-recorded_position(nominal); RMS of actual-requested over six command knots",
+    "gain": "dot(actual,requested)/dot(requested,requested) over all command-knot coordinates",
+    "orthogonal": "RMS(actual-gain*requested) over six command knots"
+  },
+  "supplemental_joint_limit_metadata": {
+    "path": "runs/policy-refinement-2026-12-01-engineering/panda-model.json",
+    "sha256": "ff6214418be41de1148f6b240c2fde05e1ec325f5a67ea43ab31bb7576c13ffa",
+    "robot_joint_names": [
+      "robot0_joint1",
+      "robot0_joint2",
+      "robot0_joint3",
+      "robot0_joint4",
+      "robot0_joint5",
+      "robot0_joint6",
+      "robot0_joint7"
+    ],
+    "ranges": [
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -1.7628,
+        1.7628
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -3.0718,
+        -0.0698
+      ],
+      [
+        -2.8973,
+        2.8973
+      ],
+      [
+        -0.0175,
+        3.7525
+      ],
+      [
+        -2.8973,
+        2.8973
+      ]
+    ],
+    "limitation": "Separate model export was not hashed in screen02 lock. Joint limits are recomputed against this contemporaneous export; the NPZ records themselves omit compiled-model joint ranges and FK metadata."
+  },
+  "sources": [
+    {
+      "source": 66990,
+      "nominal_native_index": 16,
+      "parent_input_hashes": {
+        "snapshot.pkl": {
+          "expected_sha256": "cbc115be99ed86c019c447a54dc64c24ed52905b39cb834ab5ddc1c13fa9adbf",
+          "actual_sha256": "cbc115be99ed86c019c447a54dc64c24ed52905b39cb834ab5ddc1c13fa9adbf"
+        },
+        "bank.npz": {
+          "expected_sha256": "f58de26ead5ed62e98e35459f964811a08bb7e337708773d03610ccf380d140f",
+          "actual_sha256": "f58de26ead5ed62e98e35459f964811a08bb7e337708773d03610ccf380d140f"
+        },
+        "choice.json": {
+          "expected_sha256": "48963d25cdb191a5673c19ce327ebd026f860cc6f79671f10c190cf42fb082c5",
+          "actual_sha256": "48963d25cdb191a5673c19ce327ebd026f860cc6f79671f10c190cf42fb082c5"
+        }
+      },
+      "choice_lock_bank_sha256_verified": true,
+      "native_choice_recomputed_from_all_q_members": true,
+      "controller_contract_verified_from_snapshot": true,
+      "choice_lock_precedes_recorded_output_mtimes": true,
+      "choice_lock_created_unix": 1796149876.447646,
+      "first_recorded_output_mtime_unix": 1796149876.4784298,
+      "nominal_repeat_exact_all_array_bytes": true,
+      "reverse_order_exact_all_18_slots_all_array_bytes": true,
+      "successful_nonzero_slots": 0,
+      "rows": [
+        {
+          "slot": 0,
+          "name": "nominal",
+          "family": "nominal",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0536712127723512e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true
+          },
+          "passed": true,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 1,
+          "name": "neutral_replan",
+          "family": "neutral",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0536712127723512e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true
+          },
+          "passed": true,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 2,
+          "name": "endpoint_minus_x_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.0004552456201305851,
+            "error_rms_m": 0.0020546360702641806,
+            "relative_error_rms": 0.8218544281056722,
+            "gain": 0.17885753547339583,
+            "orthogonal_error_rms_m": 8.55041646674266e-05,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.0007397146019234673,
+            "requested_endpoint_m": [
+              -0.0037071035275578253,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.0007310417854476392,
+              2.410455761456265e-05,
+              0.00011033843632446416
+            ],
+            "endpoint_error_m": 0.002978204004610873,
+            "endpoint_residual_m": 0.0007397146019234673,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005716993082080545,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 3,
+          "name": "endpoint_plus_x_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.00045507367997350124,
+            "error_rms_m": 0.002054816807751497,
+            "relative_error_rms": 0.8219267231005988,
+            "gain": 0.17878559526292592,
+            "orthogonal_error_rms_m": 8.552922012465893e-05,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.000739318997300353,
+            "requested_endpoint_m": [
+              0.0037071035275578253,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0007306149382935723,
+              -2.4063899190768234e-05,
+              -0.00011052294090918569
+            ],
+            "endpoint_error_m": 0.002978637056395388,
+            "endpoint_residual_m": 0.000739318997300353,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005725598381779193,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 4,
+          "name": "endpoint_minus_y_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.00048004349522108586,
+            "error_rms_m": 0.002023784981355584,
+            "relative_error_rms": 0.8095139925422336,
+            "gain": 0.19077888852349253,
+            "orthogonal_error_rms_m": 5.4434413654936795e-05,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.0007874210714739157,
+            "requested_endpoint_m": [
+              0.0,
+              -0.0037071035275578253,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              3.39359976131437e-06,
+              -0.0007871414776230989,
+              2.0705590721203926e-05
+            ],
+            "endpoint_error_m": 0.0029200374331616818,
+            "endpoint_residual_m": 0.0007874210714739157,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.000421297084812126,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 5,
+          "name": "endpoint_plus_y_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.000480192031706593,
+            "error_rms_m": 0.0020236574557493223,
+            "relative_error_rms": 0.8094629822997289,
+            "gain": 0.19083159112837486,
+            "orthogonal_error_rms_m": 5.45897081493879e-05,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.0007879106298839256,
+            "requested_endpoint_m": [
+              0.0,
+              0.0037071035275578253,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -4.247416367952894e-06,
+              0.0007876220738730066,
+              -2.0894709528151978e-05
+            ],
+            "endpoint_error_m": 0.0029195593139790276,
+            "endpoint_residual_m": 0.0007879106298839257,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.00042056326600054005,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 6,
+          "name": "endpoint_minus_x_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.0009106336731556336,
+            "error_rms_m": 0.004109124107543831,
+            "relative_error_rms": 0.8218248215087662,
+            "gain": 0.1788870551097408,
+            "orthogonal_error_rms_m": 0.00017099480851486551,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.0014797794941560157,
+            "requested_endpoint_m": [
+              -0.007414207055115651,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.001462460508713015,
+              4.8270464843847005e-05,
+              0.00022051433967718026
+            ],
+            "endpoint_error_m": 0.0059560258196548485,
+            "endpoint_residual_m": 0.0014797794941560157,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0011424132275179638,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 7,
+          "name": "endpoint_plus_x_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.0009099564865798281,
+            "error_rms_m": 0.004109831365203213,
+            "relative_error_rms": 0.8219662730406425,
+            "gain": 0.17874613914121204,
+            "orthogonal_error_rms_m": 0.0001710738174633002,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.001478191874435185,
+            "requested_endpoint_m": [
+              0.007414207055115651,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0014607586263880035,
+              -4.798628793012405e-05,
+              -0.0002212075253013035
+            ],
+            "endpoint_error_m": 0.005957749881171493,
+            "endpoint_residual_m": 0.001478191874435185,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0011459081170190502,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 8,
+          "name": "endpoint_minus_y_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.0009603691251161151,
+            "error_rms_m": 0.004047312332415462,
+            "relative_error_rms": 0.8094624664830924,
+            "gain": 0.19083143480708012,
+            "orthogonal_error_rms_m": 0.00010905477391233609,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.0015755990610539432,
+            "requested_endpoint_m": [
+              0.0,
+              -0.007414207055115651,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              6.925636084620379e-06,
+              -0.0015750399706467022,
+              4.139477773978939e-05
+            ],
+            "endpoint_error_m": 0.005839317916709528,
+            "endpoint_residual_m": 0.0015755990610539432,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0008412836821173054,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 9,
+          "name": "endpoint_plus_y_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.0009603960679480597,
+            "error_rms_m": 0.004047311812217175,
+            "relative_error_rms": 0.809462362443435,
+            "gain": 0.19083255404034855,
+            "orthogonal_error_rms_m": 0.00010924291872259012,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.0015759991501759984,
+            "requested_endpoint_m": [
+              0.0,
+              0.007414207055115651,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -8.950461931223064e-06,
+              0.0015754189738775293,
+              -4.18122868707238e-05
+            ],
+            "endpoint_error_m": 0.005838944650851769,
+            "endpoint_residual_m": 0.0015759991501759984,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0008413808464729035,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 10,
+          "name": "bend_minus_x_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0004888583205808609,
+            "error_rms_m": 0.0020545921687089657,
+            "relative_error_rms": 0.8218368674835861,
+            "gain": 0.1814106782304744,
+            "orthogonal_error_rms_m": 0.00018247189920885115,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0006972181526962344,
+            "requested_endpoint_m": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.00022930498020379275,
+              -1.644804855660542e-05,
+              -1.3537856310419372e-06
+            ],
+            "endpoint_error_m": 0.00022989811870286598,
+            "endpoint_residual_m": 0.00022989811870286598,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.00072753727245432,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 11,
+          "name": "bend_plus_x_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0004884729820577748,
+            "error_rms_m": 0.002054762525411516,
+            "relative_error_rms": 0.8219050101646062,
+            "gain": 0.18132454546919247,
+            "orthogonal_error_rms_m": 0.00018197434370085608,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0006968923331419484,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.00022763169940132055,
+              1.7253211363754684e-05,
+              1.1165088651399202e-06
+            ],
+            "endpoint_error_m": 0.00022828734188899192,
+            "endpoint_residual_m": 0.00022828734188899192,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0007286863702580642,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 12,
+          "name": "bend_minus_y_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0005237197642704581,
+            "error_rms_m": 0.002026689460142821,
+            "relative_error_rms": 0.8106757840571283,
+            "gain": 0.19334497789068053,
+            "orthogonal_error_rms_m": 0.00020160143480474205,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0007476763566783774,
+            "requested_endpoint_m": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              1.5134428788254883e-05,
+              -0.0002923642251646541,
+              -5.621589869164723e-07
+            ],
+            "endpoint_error_m": 0.00029275622472221135,
+            "endpoint_residual_m": 0.00029275622472221135,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005629685238851711,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 13,
+          "name": "bend_plus_y_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0005238037919580335,
+            "error_rms_m": 0.002026753805939692,
+            "relative_error_rms": 0.8107015223758768,
+            "gain": 0.19333115380628713,
+            "orthogonal_error_rms_m": 0.00020190237373338563,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0007475379715949665,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -1.6228419230490676e-05,
+              0.0002934538862102154,
+              1.0901003058005898e-06
+            ],
+            "endpoint_error_m": 0.00029390429265540734,
+            "endpoint_residual_m": 0.00029390429265540734,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005637965997661071,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 14,
+          "name": "bend_minus_x_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.000977832902654311,
+            "error_rms_m": 0.004109071120848529,
+            "relative_error_rms": 0.8218142241697056,
+            "gain": 0.1814338341864395,
+            "orthogonal_error_rms_m": 0.00036496750653112185,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0013946645134871318,
+            "requested_endpoint_m": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.0004585598360370424,
+              -3.4400005800350186e-05,
+              -2.739224029046916e-06
+            ],
+            "endpoint_error_m": 0.00045985648519257033,
+            "endpoint_residual_m": 0.00045985648519257033,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0014537986476968925,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 15,
+          "name": "bend_plus_x_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.000976789051531458,
+            "error_rms_m": 0.004109695985820977,
+            "relative_error_rms": 0.8219391971641953,
+            "gain": 0.1812903151063736,
+            "orthogonal_error_rms_m": 0.0003639538327968524,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0013934278691142754,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.00045543384709217927,
+              3.324590578432374e-05,
+              2.1014736630853292e-06
+            ],
+            "endpoint_error_m": 0.00045665051792389254,
+            "endpoint_residual_m": 0.00045665051792389254,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0014584975855818486,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 16,
+          "name": "bend_minus_y_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.001047340321286594,
+            "error_rms_m": 0.00405331862967203,
+            "relative_error_rms": 0.8106637259344058,
+            "gain": 0.19335059669892743,
+            "orthogonal_error_rms_m": 0.0004028776706357938,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0014954479260947855,
+            "requested_endpoint_m": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              2.946635309952761e-05,
+              -0.0005833873092266628,
+              -2.596605609417324e-07
+            ],
+            "endpoint_error_m": 0.0005841310520382553,
+            "endpoint_residual_m": 0.0005841310520382553,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0011250845349237,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 17,
+          "name": "bend_plus_y_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.001047443389428432,
+            "error_rms_m": 0.004053589464943277,
+            "relative_error_rms": 0.8107178929886553,
+            "gain": 0.19331100207516408,
+            "orthogonal_error_rms_m": 0.0004036199523991832,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0014948386516428715,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -3.290553852758338e-05,
+              0.000586278128234502,
+              2.4066079407081276e-06
+            ],
+            "endpoint_error_m": 0.0005872057645099558,
+            "endpoint_residual_m": 0.0005872057645099558,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.001128355009411628,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        }
+      ]
+    },
+    {
+      "source": 66991,
+      "nominal_native_index": 17,
+      "parent_input_hashes": {
+        "snapshot.pkl": {
+          "expected_sha256": "a9382c261cd1cd94d2fce27dbbb4aa9437daf3caa70418af3173fd1d85477c70",
+          "actual_sha256": "a9382c261cd1cd94d2fce27dbbb4aa9437daf3caa70418af3173fd1d85477c70"
+        },
+        "bank.npz": {
+          "expected_sha256": "66e18d90d240e81d9566a2c2b08b7c1fd5dd12e25b8651afa83bfe3c1da32cab",
+          "actual_sha256": "66e18d90d240e81d9566a2c2b08b7c1fd5dd12e25b8651afa83bfe3c1da32cab"
+        },
+        "choice.json": {
+          "expected_sha256": "2a652012f87a93408472b495c86c15e5a7a393db6c2807ca8c510535038c9823",
+          "actual_sha256": "2a652012f87a93408472b495c86c15e5a7a393db6c2807ca8c510535038c9823"
+        }
+      },
+      "choice_lock_bank_sha256_verified": true,
+      "native_choice_recomputed_from_all_q_members": true,
+      "controller_contract_verified_from_snapshot": true,
+      "choice_lock_precedes_recorded_output_mtimes": true,
+      "choice_lock_created_unix": 1796149877.314705,
+      "first_recorded_output_mtime_unix": 1796149877.343035,
+      "nominal_repeat_exact_all_array_bytes": true,
+      "reverse_order_exact_all_18_slots_all_array_bytes": true,
+      "successful_nonzero_slots": 0,
+      "rows": [
+        {
+          "slot": 0,
+          "name": "nominal",
+          "family": "nominal",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0106459234841571e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true
+          },
+          "passed": true,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 1,
+          "name": "neutral_replan",
+          "family": "neutral",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0,
+            "achieved_rms_m": 0.0,
+            "error_rms_m": 0.0,
+            "relative_error_rms": null,
+            "gain": null,
+            "orthogonal_error_rms_m": 0.0,
+            "sign_agreements": 0,
+            "sign_denominator": 0,
+            "sign_agreement": null,
+            "requested_peak_m": 0.0,
+            "achieved_peak_m": 0.0,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "endpoint_error_m": 0.0,
+            "endpoint_residual_m": 0.0,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 1.0106459234841571e-07,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true
+          },
+          "passed": true,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 2,
+          "name": "endpoint_minus_x_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.00023277111279640841,
+            "error_rms_m": 0.002301209984247076,
+            "relative_error_rms": 0.9204839936988304,
+            "gain": 0.08068919994832403,
+            "orthogonal_error_rms_m": 0.00011614741613828278,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.00032371319634770214,
+            "requested_endpoint_m": [
+              -0.0037071035275578253,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.0002684423181324447,
+              -0.0001798309586302782,
+              1.9742888426987903e-05
+            ],
+            "endpoint_error_m": 0.0034434168885762507,
+            "endpoint_residual_m": 0.00032371319634770214,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005345880622429062,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 3,
+          "name": "endpoint_plus_x_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.0002328644588684995,
+            "error_rms_m": 0.0023012294454279915,
+            "relative_error_rms": 0.9204917781711965,
+            "gain": 0.08068551165594383,
+            "orthogonal_error_rms_m": 0.00011635036531629396,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.0003239379317717203,
+            "requested_endpoint_m": [
+              0.0037071035275578253,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.00026841105805541776,
+              0.00018029934226890254,
+              -1.9581489512088268e-05
+            ],
+            "endpoint_error_m": 0.003443471676573902,
+            "endpoint_residual_m": 0.0003239379317717203,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005336968761186745,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 4,
+          "name": "endpoint_minus_y_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.0003606978496001648,
+            "error_rms_m": 0.002148356003077471,
+            "relative_error_rms": 0.8593424012309885,
+            "gain": 0.1411735538197741,
+            "orthogonal_error_rms_m": 7.44352862762616e-05,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.0005502762815891928,
+            "requested_endpoint_m": [
+              0.0,
+              -0.0037071035275578253,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.00011793496308498685,
+              -0.0005372634476848159,
+              1.559866480171923e-05
+            ],
+            "endpoint_error_m": 0.003172071579556612,
+            "endpoint_residual_m": 0.0005502762815891928,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0002706338902882248,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 5,
+          "name": "endpoint_plus_y_2.5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025,
+            "achieved_rms_m": 0.0003607976461717289,
+            "error_rms_m": 0.0021482571390939306,
+            "relative_error_rms": 0.8593028556375722,
+            "gain": 0.14121329646520175,
+            "orthogonal_error_rms_m": 7.444778114224796e-05,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.0037071035275578253,
+            "achieved_peak_m": 0.0005504931018495156,
+            "requested_endpoint_m": [
+              0.0,
+              0.0037071035275578253,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.00011803280860755994,
+              0.0005374681561739758,
+              -1.5456143602432526e-05
+            ],
+            "endpoint_error_m": 0.003171869956951338,
+            "endpoint_residual_m": 0.0005504931018495156,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.00027087028252758644,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 6,
+          "name": "endpoint_minus_x_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.0004934120643993448,
+            "error_rms_m": 0.004566568033986474,
+            "relative_error_rms": 0.9133136067972948,
+            "gain": 0.08779823712535467,
+            "orthogonal_error_rms_m": 0.00022526030328671532,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.0006793648691437781,
+            "requested_endpoint_m": [
+              -0.007414207055115651,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.0005825372938420004,
+              -0.0003473311584799299,
+              3.934454293763601e-05
+            ],
+            "endpoint_error_m": 0.006840606599842645,
+            "endpoint_residual_m": 0.0006793648691437781,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0010467639092855893,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 7,
+          "name": "endpoint_plus_x_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.000465778586310361,
+            "error_rms_m": 0.004602508969649506,
+            "relative_error_rms": 0.9205017939299011,
+            "gain": 0.08067721751522247,
+            "orthogonal_error_rms_m": 0.0002328719730137473,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.0006479565220603336,
+            "requested_endpoint_m": [
+              0.007414207055115651,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0005367116945547146,
+              0.0003609267547290129,
+              -3.898832042437128e-05
+            ],
+            "endpoint_error_m": 0.006887069815672405,
+            "endpoint_residual_m": 0.0006479565220603336,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0010659352374894264,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 8,
+          "name": "endpoint_minus_y_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.0007173861251117943,
+            "error_rms_m": 0.004300314366590198,
+            "relative_error_rms": 0.8600628733180395,
+            "gain": 0.14043878402001708,
+            "orthogonal_error_rms_m": 0.0001468555449323913,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.001088723960214676,
+            "requested_endpoint_m": [
+              0.0,
+              -0.007414207055115651,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.00023098521952202855,
+              -0.0010634760701369594,
+              3.137416379661584e-05
+            ],
+            "endpoint_error_m": 0.006355007675318732,
+            "endpoint_residual_m": 0.001088723960214676,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005410310450530381,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 9,
+          "name": "endpoint_plus_y_5mm_rms",
+          "family": "endpoint",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005,
+            "achieved_rms_m": 0.0007217820465544986,
+            "error_rms_m": 0.0042963384040621295,
+            "relative_error_rms": 0.8592676808124259,
+            "gain": 0.1412489128101855,
+            "orthogonal_error_rms_m": 0.00014895616293700533,
+            "sign_agreements": 6,
+            "sign_denominator": 6,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.007414207055115651,
+            "achieved_peak_m": 0.0011015464100034803,
+            "requested_endpoint_m": [
+              0.0,
+              0.007414207055115651,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0002362890792305672,
+              0.0010754640816956762,
+              -3.0805412031043033e-05
+            ],
+            "endpoint_error_m": 0.00634322031664163,
+            "endpoint_residual_m": 0.0011015464100034803,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005420070401312847,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "endpoint_tracking": false
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 10,
+          "name": "bend_minus_x_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0005169528070335971,
+            "error_rms_m": 0.0020867774959748876,
+            "relative_error_rms": 0.8347109983899549,
+            "gain": 0.17300799095941552,
+            "orthogonal_error_rms_m": 0.000283137199694923,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0006301517528037574,
+            "requested_endpoint_m": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.000536987038195047,
+              9.872506909611167e-05,
+              -1.5312851730286958e-05
+            ],
+            "endpoint_error_m": 0.0005462016128552117,
+            "endpoint_residual_m": 0.0005462016128552117,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0007991168282357687,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 11,
+          "name": "bend_plus_x_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0004841240918184806,
+            "error_rms_m": 0.002108279130911786,
+            "relative_error_rms": 0.8433116523647143,
+            "gain": 0.16316281939527316,
+            "orthogonal_error_rms_m": 0.00026074504036074746,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0005852582181637703,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0004936879042761744,
+              -8.851911844595661e-05,
+              1.517788364735484e-05
+            ],
+            "endpoint_error_m": 0.0005017905432658761,
+            "endpoint_residual_m": 0.0005017905432658761,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0006725611722092321,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 12,
+          "name": "bend_minus_y_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0004937877902220531,
+            "error_rms_m": 0.002063728986190389,
+            "relative_error_rms": 0.8254915944761554,
+            "gain": 0.17878792426639764,
+            "orthogonal_error_rms_m": 0.00020986750612132316,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0006686154724362508,
+            "requested_endpoint_m": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              4.852949771527726e-05,
+              -0.0003600800580048913,
+              -1.8072450781558835e-05
+            ],
+            "endpoint_error_m": 0.00036378479049921104,
+            "endpoint_residual_m": 0.00036378479049921104,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005090554771863996,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 13,
+          "name": "bend_plus_y_2.5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.0025000000000000005,
+            "achieved_rms_m": 0.0004950373730012043,
+            "error_rms_m": 0.0020637818304993887,
+            "relative_error_rms": 0.8255127321997553,
+            "gain": 0.17886932454148222,
+            "orthogonal_error_rms_m": 0.00021236296824280674,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.003921028058883955,
+            "achieved_peak_m": 0.0006686414215505177,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -4.537962565775988e-05,
+              0.00036768488108998576,
+              1.7495992643890013e-05
+            ],
+            "endpoint_error_m": 0.0003708875732153754,
+            "endpoint_residual_m": 0.0003708875732153754,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0005089657817599896,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 14,
+          "name": "bend_minus_x_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.001002564296036423,
+            "error_rms_m": 0.004194119225562308,
+            "relative_error_rms": 0.8388238451124614,
+            "gain": 0.16828998178911272,
+            "orthogonal_error_rms_m": 0.0005450662514066623,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0012106485268780498,
+            "requested_endpoint_m": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.0010328609346987316,
+              0.00019650549106553505,
+              -2.9519614891060364e-05
+            ],
+            "endpoint_error_m": 0.0010518020375094171,
+            "endpoint_residual_m": 0.0010518020375094171,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0014807282762786538,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 15,
+          "name": "bend_plus_x_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.0009687110372557849,
+            "error_rms_m": 0.004216621899027115,
+            "relative_error_rms": 0.8433243798054229,
+            "gain": 0.16317001668692294,
+            "orthogonal_error_rms_m": 0.0005222927484284177,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0011703359471603204,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.0009903465311206228,
+              -0.00017017323579524013,
+              3.054039951155829e-05
+            ],
+            "endpoint_error_m": 0.0010053247723427483,
+            "endpoint_residual_m": 0.0010053247723427483,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0013449050072796836,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 16,
+          "name": "bend_minus_y_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.0009857145759063852,
+            "error_rms_m": 0.004127059583402461,
+            "relative_error_rms": 0.825411916680492,
+            "gain": 0.1787802484040044,
+            "orthogonal_error_rms_m": 0.0004154200219890308,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0013371961583662423,
+            "requested_endpoint_m": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              0.00010246846096551021,
+              -0.0007040955067404708,
+              -3.515168603229757e-05
+            ],
+            "endpoint_error_m": 0.0007123804525221574,
+            "endpoint_residual_m": 0.0007123804525221574,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0010182793102926923,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        },
+        {
+          "slot": 17,
+          "name": "bend_plus_y_5mm_rms",
+          "family": "bend",
+          "metrics": {
+            "command_knots": 6,
+            "requested_rms_m": 0.005000000000000001,
+            "achieved_rms_m": 0.0009987027064120556,
+            "error_rms_m": 0.004125926116314335,
+            "relative_error_rms": 0.8251852232628669,
+            "gain": 0.17948281557020154,
+            "orthogonal_error_rms_m": 0.0004382408797334966,
+            "sign_agreements": 5,
+            "sign_denominator": 5,
+            "sign_agreement": 1.0,
+            "requested_peak_m": 0.00784205611776791,
+            "achieved_peak_m": 0.0013569490986792049,
+            "requested_endpoint_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "achieved_endpoint_m": [
+              -0.00012718626318281023,
+              0.0007541564113125176,
+              3.467409840196556e-05
+            ],
+            "endpoint_error_m": 0.0007655916217972683,
+            "endpoint_residual_m": 0.0007655916217972683,
+            "initial_pair_discrepancy_m": 0.0,
+            "orientation_change_max_rad": 0.0009651048541888458,
+            "joint_limit_violation_max_rad": 0.0
+          },
+          "checks": {
+            "command_bounds": true,
+            "rotation_gripper_bytes": true,
+            "six_commands_executed": true,
+            "joint_limits": true,
+            "orientation_preserved": true,
+            "tracking_rms": false,
+            "projection_gain": false,
+            "off_axis": true,
+            "bend_returns": true
+          },
+          "passed": false,
+          "exact_command_reconstruction": true,
+          "exact_forward_reverse_all_array_bytes": true,
+          "initial_integration_matches_locked_snapshot_bytes": true
+        }
+      ]
+    }
+  ],
+  "family_summary": {
+    "endpoint": {
+      "n_source_slots": 16,
+      "passed": 0,
+      "projection_gain_min_max": [
+        0.08067721751522247,
+        0.19083255404034855
+      ],
+      "relative_rms_error_min_max": [
+        0.809462362443435,
+        0.9205017939299011
+      ],
+      "failed_gate_counts": {
+        "command_bounds": 0,
+        "rotation_gripper_bytes": 0,
+        "six_commands_executed": 0,
+        "joint_limits": 0,
+        "orientation_preserved": 0,
+        "tracking_rms": 16,
+        "projection_gain": 16,
+        "off_axis": 0,
+        "endpoint_tracking": 16
+      }
+    },
+    "bend": {
+      "n_source_slots": 16,
+      "passed": 0,
+      "projection_gain_min_max": [
+        0.16316281939527316,
+        0.19335059669892743
+      ],
+      "relative_rms_error_min_max": [
+        0.8106637259344058,
+        0.8433243798054229
+      ],
+      "failed_gate_counts": {
+        "command_bounds": 0,
+        "rotation_gripper_bytes": 0,
+        "six_commands_executed": 0,
+        "joint_limits": 0,
+        "orientation_preserved": 0,
+        "tracking_rms": 16,
+        "projection_gain": 16,
+        "off_axis": 0,
+        "bend_returns": 0
+      }
+    }
+  },
+  "raw_records_unchanged": true,
+  "attempt01_preserved_unchanged": true,
+  "input_file_inventory": {
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/choice-lock.json": {
+      "sha256": "78dc42f15829a4b1b7fcd9e165172c69a2755da717c80827a63bf8f064192288",
+      "bytes": 9724
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-00.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-01.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-02.npz": {
+      "sha256": "766d84f5416207155e8e4bd19d13189b5d7948a81ac1df65f40277664def1ef9",
+      "bytes": 6431
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-03.npz": {
+      "sha256": "c2f1bd5dbde4ad85a6556d0f3c82a432b6ee641a7df819e80ecee892b5bd2c5b",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-04.npz": {
+      "sha256": "2bd88035701f1133995386c8ec626a77e1dec90e8ae5a93ba773c9a5226bd739",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-05.npz": {
+      "sha256": "785624ccf0f82e23b32882f31a5cc43a1015bba3f6e7531772c3decd74033073",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-06.npz": {
+      "sha256": "0b37ff5c10f079bfc6ada6c6a62c6bb2487421f4a7ad4b6cf6eed059e761f0d7",
+      "bytes": 6446
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-07.npz": {
+      "sha256": "23838a1b46cb1444f585dd8e113166bfaf9c334a2487f15551541d90837d22ad",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-08.npz": {
+      "sha256": "1b3365c966626cd7b61d2703168a8342bb8815b95abfd692a31d8f901df4da06",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-09.npz": {
+      "sha256": "6786622ee180f72a77ce21404f89fabb7971260119aaeeba1957b61cef83b8a3",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-10.npz": {
+      "sha256": "fca028f8e9e123e44367487303459da5f5b8f092ef6a03a401af9fb19d86bc05",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-11.npz": {
+      "sha256": "8468193a85bdf781fabaf35184e8e83d6f5940093bfdf0758e0c2ffca2670904",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-12.npz": {
+      "sha256": "4365c06ddbe46b4c9f149b1069bc79e30279de08945ae8c9662a130787d0eda2",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-13.npz": {
+      "sha256": "c383ff07dcbd351c6e679d88825d592bc69f8db3947d298529cb2b08909d9973",
+      "bytes": 6440
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-14.npz": {
+      "sha256": "bf450e903db1edb948130c0ae5e953e57134ff7c2537b9a046565b5d8f1e26c7",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-15.npz": {
+      "sha256": "4fb125551935b321d173140c23a69df82a24ed8ca57cdc4d73ace48bb29da290",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-16.npz": {
+      "sha256": "2deea27743566a93d07a75859de0a88c6caa83b82fd47ecbd3f7c781e5f0922f",
+      "bytes": 6428
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/forward-17.npz": {
+      "sha256": "0c56c345972cbd0399aa0cd74acb51c1ea30eba70e82d6b0309dd1605e2ef319",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/locked-bank.npz": {
+      "sha256": "81d72dfc2f8ee35e9ab30ecc047485bd63a71b2d27a3970df628e4e743ebcd99",
+      "bytes": 1414
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/nominal-repeat.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-00.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-01.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-02.npz": {
+      "sha256": "766d84f5416207155e8e4bd19d13189b5d7948a81ac1df65f40277664def1ef9",
+      "bytes": 6431
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-03.npz": {
+      "sha256": "c2f1bd5dbde4ad85a6556d0f3c82a432b6ee641a7df819e80ecee892b5bd2c5b",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-04.npz": {
+      "sha256": "2bd88035701f1133995386c8ec626a77e1dec90e8ae5a93ba773c9a5226bd739",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-05.npz": {
+      "sha256": "785624ccf0f82e23b32882f31a5cc43a1015bba3f6e7531772c3decd74033073",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-06.npz": {
+      "sha256": "0b37ff5c10f079bfc6ada6c6a62c6bb2487421f4a7ad4b6cf6eed059e761f0d7",
+      "bytes": 6446
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-07.npz": {
+      "sha256": "23838a1b46cb1444f585dd8e113166bfaf9c334a2487f15551541d90837d22ad",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-08.npz": {
+      "sha256": "1b3365c966626cd7b61d2703168a8342bb8815b95abfd692a31d8f901df4da06",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-09.npz": {
+      "sha256": "6786622ee180f72a77ce21404f89fabb7971260119aaeeba1957b61cef83b8a3",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-10.npz": {
+      "sha256": "fca028f8e9e123e44367487303459da5f5b8f092ef6a03a401af9fb19d86bc05",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-11.npz": {
+      "sha256": "8468193a85bdf781fabaf35184e8e83d6f5940093bfdf0758e0c2ffca2670904",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-12.npz": {
+      "sha256": "4365c06ddbe46b4c9f149b1069bc79e30279de08945ae8c9662a130787d0eda2",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-13.npz": {
+      "sha256": "c383ff07dcbd351c6e679d88825d592bc69f8db3947d298529cb2b08909d9973",
+      "bytes": 6440
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-14.npz": {
+      "sha256": "bf450e903db1edb948130c0ae5e953e57134ff7c2537b9a046565b5d8f1e26c7",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-15.npz": {
+      "sha256": "4fb125551935b321d173140c23a69df82a24ed8ca57cdc4d73ace48bb29da290",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-16.npz": {
+      "sha256": "2deea27743566a93d07a75859de0a88c6caa83b82fd47ecbd3f7c781e5f0922f",
+      "bytes": 6428
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/reverse-17.npz": {
+      "sha256": "0c56c345972cbd0399aa0cd74acb51c1ea30eba70e82d6b0309dd1605e2ef319",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66990/verification.json": {
+      "sha256": "ad91b74e4d78efe33726b864105cabd86861e1124b4e6ffe50bb92c9e68f3ca5",
+      "bytes": 35980
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/choice-lock.json": {
+      "sha256": "382ca78f626be8c56ce1ba633ecb687ef7a17996be3a0dae5187e818460bd2a5",
+      "bytes": 9756
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-00.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-01.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-02.npz": {
+      "sha256": "e28815ab45ebef24fcf72b8508a8f6c896206023cd79685ec6b7b87d85b5b38a",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-03.npz": {
+      "sha256": "8d75424075633f0abb2a213c56bc19faa4f67d91b996f7899d4b95f2232e5a08",
+      "bytes": 6234
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-04.npz": {
+      "sha256": "efaa1740176d8d651a80c4e39ed84a9eb252cfa1989cc5b2c36ad33f0043f6b7",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-05.npz": {
+      "sha256": "e120a3d0db7f541fd45997cff2570ca680b7817ed214ef9337fec12f80afb834",
+      "bytes": 6230
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-06.npz": {
+      "sha256": "fbe1c0ec74d92e6858ee902dd2582dadf83d8bd76a3140bf1ae4a045bf150fca",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-07.npz": {
+      "sha256": "5f57b136015f307e007e486858bf3daf8bcc76cb0fd1b7a361861e3c5b1f9e6e",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-08.npz": {
+      "sha256": "5f081cf44764032173e77bb7a245bc0f652658eab338e42099926fa1e8a7426d",
+      "bytes": 6226
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-09.npz": {
+      "sha256": "91276b9c1a4caaabc5aaca82313d8f6a6a3c6b9e56068ef71cad4c70f9db452a",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-10.npz": {
+      "sha256": "e96619156d001b980f0a2bce5b8c13a1fbd285d2d5ba3fc9e1be5ae8b3621ab7",
+      "bytes": 6226
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-11.npz": {
+      "sha256": "fa04ffc53023807b2e20db9c9452aedbc88b11333d26897c8b1cd783056925d2",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-12.npz": {
+      "sha256": "270f440469b65107d660d6f6b53271d2c307cc7cd3e8d9e56542a46e7da9bf60",
+      "bytes": 6221
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-13.npz": {
+      "sha256": "69473b0b0c84eb333f0eea920c8b1b2d5af2522eea0baf9cacd3aabbfc81dec3",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-14.npz": {
+      "sha256": "67c1da9971228c57df7a20bb96c9397cdb341fa71f992b4f8ed16df143dd6276",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-15.npz": {
+      "sha256": "d6a133057169fa74a6cccbaf7418078a9ceedfb24de97be3faf9085b7b5e8c38",
+      "bytes": 6223
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-16.npz": {
+      "sha256": "5c82628b03890482409f5a983a33bd7a6d256ef47926eb303568b55075cc69ca",
+      "bytes": 6224
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/forward-17.npz": {
+      "sha256": "d815922e7a1cca9d053d22287a390ab24a6e863b2d097290feba8e3279581681",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/locked-bank.npz": {
+      "sha256": "b21a98033be5ad8b7cd0d5dcaf39924b79aabbe97247fcb40bc7b3c1ca3f85e8",
+      "bytes": 1408
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/nominal-repeat.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-00.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-01.npz": {
+      "sha256": "aceee564b8dd43846ff5f43cadb644df914e3a492b7130575efc17002ae2923d",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-02.npz": {
+      "sha256": "e28815ab45ebef24fcf72b8508a8f6c896206023cd79685ec6b7b87d85b5b38a",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-03.npz": {
+      "sha256": "8d75424075633f0abb2a213c56bc19faa4f67d91b996f7899d4b95f2232e5a08",
+      "bytes": 6234
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-04.npz": {
+      "sha256": "efaa1740176d8d651a80c4e39ed84a9eb252cfa1989cc5b2c36ad33f0043f6b7",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-05.npz": {
+      "sha256": "e120a3d0db7f541fd45997cff2570ca680b7817ed214ef9337fec12f80afb834",
+      "bytes": 6230
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-06.npz": {
+      "sha256": "fbe1c0ec74d92e6858ee902dd2582dadf83d8bd76a3140bf1ae4a045bf150fca",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-07.npz": {
+      "sha256": "5f57b136015f307e007e486858bf3daf8bcc76cb0fd1b7a361861e3c5b1f9e6e",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-08.npz": {
+      "sha256": "5f081cf44764032173e77bb7a245bc0f652658eab338e42099926fa1e8a7426d",
+      "bytes": 6226
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-09.npz": {
+      "sha256": "91276b9c1a4caaabc5aaca82313d8f6a6a3c6b9e56068ef71cad4c70f9db452a",
+      "bytes": 6228
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-10.npz": {
+      "sha256": "e96619156d001b980f0a2bce5b8c13a1fbd285d2d5ba3fc9e1be5ae8b3621ab7",
+      "bytes": 6226
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-11.npz": {
+      "sha256": "fa04ffc53023807b2e20db9c9452aedbc88b11333d26897c8b1cd783056925d2",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-12.npz": {
+      "sha256": "270f440469b65107d660d6f6b53271d2c307cc7cd3e8d9e56542a46e7da9bf60",
+      "bytes": 6221
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-13.npz": {
+      "sha256": "69473b0b0c84eb333f0eea920c8b1b2d5af2522eea0baf9cacd3aabbfc81dec3",
+      "bytes": 6229
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-14.npz": {
+      "sha256": "67c1da9971228c57df7a20bb96c9397cdb341fa71f992b4f8ed16df143dd6276",
+      "bytes": 6225
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-15.npz": {
+      "sha256": "d6a133057169fa74a6cccbaf7418078a9ceedfb24de97be3faf9085b7b5e8c38",
+      "bytes": 6223
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-16.npz": {
+      "sha256": "5c82628b03890482409f5a983a33bd7a6d256ef47926eb303568b55075cc69ca",
+      "bytes": 6224
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/reverse-17.npz": {
+      "sha256": "d815922e7a1cca9d053d22287a390ab24a6e863b2d097290feba8e3279581681",
+      "bytes": 6227
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/66991/verification.json": {
+      "sha256": "49fd3f7b2882a314aff94f355140436af9c4d205b83cc71809444012563413d3",
+      "bytes": 36014
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/lock.json": {
+      "sha256": "c1086d880e9d3e2d7d4b817dc69d7b942c0d49dacbe8c9e1e699be86c730028a",
+      "bytes": 5516
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-02/verification.json": {
+      "sha256": "c6d8c9e0636578d1248659524e8a6d5d35af069d5563e0eb5e789a3e1629541e",
+      "bytes": 81648
+    }
+  },
+  "attempt01_file_inventory": {
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/choice-lock.json": {
+      "sha256": "4792c75a3ae213b13e45d92604ee6914d1e3bc8829ed7385eac62de5fd36aef8",
+      "bytes": 9724
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-00.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-01.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-02.npz": {
+      "sha256": "766d84f5416207155e8e4bd19d13189b5d7948a81ac1df65f40277664def1ef9",
+      "bytes": 6431
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-03.npz": {
+      "sha256": "c2f1bd5dbde4ad85a6556d0f3c82a432b6ee641a7df819e80ecee892b5bd2c5b",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-04.npz": {
+      "sha256": "2bd88035701f1133995386c8ec626a77e1dec90e8ae5a93ba773c9a5226bd739",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-05.npz": {
+      "sha256": "785624ccf0f82e23b32882f31a5cc43a1015bba3f6e7531772c3decd74033073",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-06.npz": {
+      "sha256": "0b37ff5c10f079bfc6ada6c6a62c6bb2487421f4a7ad4b6cf6eed059e761f0d7",
+      "bytes": 6446
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-07.npz": {
+      "sha256": "23838a1b46cb1444f585dd8e113166bfaf9c334a2487f15551541d90837d22ad",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-08.npz": {
+      "sha256": "1b3365c966626cd7b61d2703168a8342bb8815b95abfd692a31d8f901df4da06",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-09.npz": {
+      "sha256": "6786622ee180f72a77ce21404f89fabb7971260119aaeeba1957b61cef83b8a3",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-10.npz": {
+      "sha256": "fca028f8e9e123e44367487303459da5f5b8f092ef6a03a401af9fb19d86bc05",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-11.npz": {
+      "sha256": "8468193a85bdf781fabaf35184e8e83d6f5940093bfdf0758e0c2ffca2670904",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-12.npz": {
+      "sha256": "4365c06ddbe46b4c9f149b1069bc79e30279de08945ae8c9662a130787d0eda2",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-13.npz": {
+      "sha256": "c383ff07dcbd351c6e679d88825d592bc69f8db3947d298529cb2b08909d9973",
+      "bytes": 6440
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-14.npz": {
+      "sha256": "bf450e903db1edb948130c0ae5e953e57134ff7c2537b9a046565b5d8f1e26c7",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-15.npz": {
+      "sha256": "4fb125551935b321d173140c23a69df82a24ed8ca57cdc4d73ace48bb29da290",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-16.npz": {
+      "sha256": "2deea27743566a93d07a75859de0a88c6caa83b82fd47ecbd3f7c781e5f0922f",
+      "bytes": 6428
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/forward-17.npz": {
+      "sha256": "0c56c345972cbd0399aa0cd74acb51c1ea30eba70e82d6b0309dd1605e2ef319",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/locked-bank.npz": {
+      "sha256": "81d72dfc2f8ee35e9ab30ecc047485bd63a71b2d27a3970df628e4e743ebcd99",
+      "bytes": 1414
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/nominal-repeat.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-00.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-01.npz": {
+      "sha256": "d012c4efc7720a02dea15c097df64024524fc30c739e472ae3035b6756c5ee2e",
+      "bytes": 6433
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-02.npz": {
+      "sha256": "766d84f5416207155e8e4bd19d13189b5d7948a81ac1df65f40277664def1ef9",
+      "bytes": 6431
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-03.npz": {
+      "sha256": "c2f1bd5dbde4ad85a6556d0f3c82a432b6ee641a7df819e80ecee892b5bd2c5b",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-04.npz": {
+      "sha256": "2bd88035701f1133995386c8ec626a77e1dec90e8ae5a93ba773c9a5226bd739",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-05.npz": {
+      "sha256": "785624ccf0f82e23b32882f31a5cc43a1015bba3f6e7531772c3decd74033073",
+      "bytes": 6437
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-06.npz": {
+      "sha256": "0b37ff5c10f079bfc6ada6c6a62c6bb2487421f4a7ad4b6cf6eed059e761f0d7",
+      "bytes": 6446
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-07.npz": {
+      "sha256": "23838a1b46cb1444f585dd8e113166bfaf9c334a2487f15551541d90837d22ad",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-08.npz": {
+      "sha256": "1b3365c966626cd7b61d2703168a8342bb8815b95abfd692a31d8f901df4da06",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-09.npz": {
+      "sha256": "6786622ee180f72a77ce21404f89fabb7971260119aaeeba1957b61cef83b8a3",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-10.npz": {
+      "sha256": "fca028f8e9e123e44367487303459da5f5b8f092ef6a03a401af9fb19d86bc05",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-11.npz": {
+      "sha256": "8468193a85bdf781fabaf35184e8e83d6f5940093bfdf0758e0c2ffca2670904",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-12.npz": {
+      "sha256": "4365c06ddbe46b4c9f149b1069bc79e30279de08945ae8c9662a130787d0eda2",
+      "bytes": 6439
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-13.npz": {
+      "sha256": "c383ff07dcbd351c6e679d88825d592bc69f8db3947d298529cb2b08909d9973",
+      "bytes": 6440
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-14.npz": {
+      "sha256": "bf450e903db1edb948130c0ae5e953e57134ff7c2537b9a046565b5d8f1e26c7",
+      "bytes": 6436
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-15.npz": {
+      "sha256": "4fb125551935b321d173140c23a69df82a24ed8ca57cdc4d73ace48bb29da290",
+      "bytes": 6435
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-16.npz": {
+      "sha256": "2deea27743566a93d07a75859de0a88c6caa83b82fd47ecbd3f7c781e5f0922f",
+      "bytes": 6428
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/66990/reverse-17.npz": {
+      "sha256": "0c56c345972cbd0399aa0cd74acb51c1ea30eba70e82d6b0309dd1605e2ef319",
+      "bytes": 6441
+    },
+    "runs/policy-refinement-2026-12-01-engineering/direct-screen-01/lock.json": {
+      "sha256": "d1488277e3bd8d6aebbdd33bb74e2ee8fa2e5b907b3c7ecd412a1d397ad7f025",
+      "bytes": 5516
+    }
+  },
+  "verifier_source_sha256": "c21037bf989382b601bb89a193be39faa70b6ed417859da4a0b1384def85b2ba",
+  "limitations": [
+    "Raw positions and orientations were recomputed by the original harness on copied simulator state; this read-only check compares recorded arrays and does not independently rerun FK from the integration vector.",
+    "The run lock hashes harness/core/config, but copies of the exact executed source were not archived in screen02. Initial current-file hash checks matched; later edits are listed separately.",
+    "Filesystem timestamps support the stored choice-lock ordering but are not tamper-proof execution attestation.",
+    "Nominal and neutral slots are identical direct-template zero-offset controls; no neutral optimizer solve occurred in this screen.",
+    "All32nonzero source-slot requests fail frozen tracking-RMS and projection-gain gates. This rejects the tested feedforward bridge; it is not a result about task utility, learned detectors, or GTDynamics."
+  ]
+}

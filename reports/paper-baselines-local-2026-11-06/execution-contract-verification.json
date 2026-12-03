@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "created_unix": 1795319592.436838,
+  "allocated_sources": 16,
+  "checked_traces": 304,
+  "exact_future_and_slot_metadata": true,
+  "exact_snapshot_first_observations": true,
+  "exact_shared_prefix_across_futures": true,
+  "exact_selected_file_inventory": true,
+  "native_reference_parity": true,
+  "outcome_collection_sha256": "09cff9cb640733bd9527def18a4f84ff304b57c5b8958cf7cb8920fff1d60acd",
+  "protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33"
+}

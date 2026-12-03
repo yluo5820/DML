@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "execution": "local, four CPU workers; no real Slurm job submitted; no GPU",
+  "first_launch_utc": "2026-10-29T21:07:23.459308+00:00",
+  "recovery_start_utc": "2026-10-29T21:10:30Z",
+  "end_utc": "2026-10-29T21:22:36Z",
+  "first_launch_to_end_seconds": 912.540692,
+  "supervisor_exit_code": 0,
+  "workflow_status": {
+    "state": "complete",
+    "phase": "pilot",
+    "updated_unix": 1793308956.937078
+  },
+  "independent_audit_passed": true,
+  "preflight_trajectories": 8,
+  "pilot_trajectories": 216,
+  "paired_evaluations": 32,
+  "independent_pilot_source_states": 4,
+  "focused_tests": {
+    "action_map": 14,
+    "runtime": 10,
+    "independent_reporter": 8
+  },
+  "next_experiment_launched": false
+}

@@ -1,0 +1,26 @@
+{
+  "updated_utc": "2026-11-06T18:22:45.345798+00:00",
+  "state": "local_completion_goal_data_verified_encoding_running",
+  "job_id": 6790987,
+  "launch": "launch.json",
+  "fixed_checkout_must_not_be_modified": "/storage/ice1/9/8/yluo432/dml-visual-engineering-2026-11-03",
+  "output": "/home/hice1/yluo432/dml-runs/visual-engineering-2026-11-03",
+  "access": "cluster/ssh.sh shared session; reconnect only if expired",
+  "next_check": [
+    "local CPU/MPS capability and storage",
+    "actual checkpoint local loading",
+    "complete training/calibration and common candidate adapter",
+    "small frozen held-out local diagnostic"
+  ],
+  "completion_gate": "workflow state complete AND engineering verification passed; then download and independently inspect receipts",
+  "on_failure": "Preserve attempt and inspect actual cause; do not weaken exact replay/numerical checks. No automatic resubmission or hidden resource increase.",
+  "next_scientific_work": "Freeze fresh aligned RGB data/splits, progress supervision, full-prefix adapter, training and calibration conventions using measured compute/storage costs; no scientific experiment is claimed by this engineering job.",
+  "notification_policy": "Notify only on meaningful transition, failure, action required or verified completion; no unchanged status pings.",
+  "local_rgb_gate": "passed exactly on both fixed engineering sources; local-rgb-audit.json",
+  "scheduler_state": "COMPLETED 2026-11-04",
+  "gpu_engineering_state": "COMPLETED, node verification passed; local receipt audit passed",
+  "gpu_engineering_audit": "gpu-engineering-receipt-audit.json",
+  "local_run": "runs/visual-engineering-2026-11-03-cluster",
+  "goal_status": "active: complete all three locally runnable and tested baselines",
+  "local_completion_record": "reports/paper-baselines-local-2026-11-06/continuation.json"
+}

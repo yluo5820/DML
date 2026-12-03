@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "created_utc": "2026-11-22T03:58:44.640681+00:00",
+  "tests": 28,
+  "command": "PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 runs/mulligan-reference-2026-11-01/source/.venv/bin/python -m unittest discover -s tests -p 'test_visual*.py' -v",
+  "shell_syntax": "passed",
+  "bundle_hash_verification": "passed",
+  "cuda_engineering": "pending allocation",
+  "actual_frozen_staging": {
+    "passed": true,
+    "preserved_development_sources": 56,
+    "foresight_selected_epoch": 297,
+    "fierce_inspired_selected_epoch": 10
+  },
+  "bundle_file_count": 489,
+  "source_revision": "aad77492861ee941991c00d45c901ca52e255123",
+  "scheduler_test_only": "accepted; no job allocated by probe"
+}

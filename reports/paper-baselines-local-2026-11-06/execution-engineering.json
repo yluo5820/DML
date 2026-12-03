@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "engineering_only": true,
+  "new_policy_futures_generated": false,
+  "device": "CPU physics; recorded actions only",
+  "created_unix": 1793989940.8282182,
+  "sources": [
+    {
+      "source": 61990,
+      "four_worker_recorded_continuation_exact": true,
+      "recorded_steps_compared": 336,
+      "two_prefix_reverse_order_exact": true,
+      "snapshot_sha256": "51e62723e522736fcbee2f267fa6c29f47bf817b17d44693ec475f26e4743629",
+      "recorded_episode_sha256": "593cb4dc48504e12ca228c73301129d8e5dfcd55465e6ca6cd238e4130dc0003"
+    },
+    {
+      "source": 61991,
+      "four_worker_recorded_continuation_exact": true,
+      "recorded_steps_compared": 580,
+      "two_prefix_reverse_order_exact": true,
+      "snapshot_sha256": "f7db185ccd571add1d759ea09e134bc31dd5eedda8d0730c587cdb8ebeee585d",
+      "recorded_episode_sha256": "e74106012003814d07aac753cdb82e62fb505ed1ddb647d99cf8a7d5050a1fca"
+    }
+  ]
+}

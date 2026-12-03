@@ -1,0 +1,25 @@
+{
+  "checked_eastern": "2026-11-22T17:30:48-05:00",
+  "project_free_KiB": 60046460,
+  "project_free_inodes": 12230,
+  "home_free_MiB": 1485,
+  "cleanup_required": false,
+  "output_location": "project storage",
+  "parent_fullbank_measured_candidate_seconds_mean": 5.171913,
+  "parent_fullbank_candidate_groups": 1024,
+  "parent_selected_4_future_candidate_seconds_mean": 2.5384,
+  "full_bank_groups_with_order_repeats": 4160,
+  "estimated_collection_hours_from_prior_average": 5.9764328,
+  "provisional_total_hours_after_start": [
+    7,
+    10
+  ],
+  "requested_total_cap_hours": 16,
+  "node_gate_required": true,
+  "no_unrelated_jobs_modified": true,
+  "inference_batches": [
+    4,
+    12
+  ],
+  "timing_note": "Earlier single-16 batch average plus provisional overhead for retaining original four-future shape. Actual full-horizon gate required."
+}

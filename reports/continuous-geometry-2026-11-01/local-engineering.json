@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "seed": 29990,
+  "executions": 4,
+  "pooled_into_scientific_cohort": false,
+  "run": "runs/continuous-geometry-2026-11-01-local-check",
+  "replay": {
+    "passed": true,
+    "maximum_error": 0.0,
+    "reason": "matched"
+  },
+  "same_seed_policy_draw_equal": true,
+  "different_seed_policy_draw_differs": true,
+  "complete_sha256": "f16a7fa365ce3b729281eb862d9fa675deb29a68909cfc2383c2809b97927bb0",
+  "inputs_sha256": "1ae5fd86e4294a3d696c5bc175938015b19b3c19d43c90a80f06996c96b65055",
+  "protocol_sha256": "a1b202d3a92e93e373557a100ddbf05f568f0c217e0f3c5b398d8746f8176838",
+  "runner_at_start_sha256": "b08f2b8da6194784a86279c36ee7e7d92391bbf44a324f3ecb344a5b8bb30ce9",
+  "note": "Simulator/preflight code unchanged after this check. Subsequent additions were portable scoring and independent reporting/audit checks. Cluster repeats both preflight sources under the final fixed revision."
+}

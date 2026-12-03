@@ -1,0 +1,11 @@
+objc[65712]: Class AVFFrameReceiver is implemented in both /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x16b16c3a8) and /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x7017ee03a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[65712]: Class AVFAudioReceiver is implemented in both /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x16b16c3f8) and /Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x7017ee03f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+asset_load_passed
+cpu_head_load_passed
+/Users/yluo/Downloads/Projects/DML/src/dml_pilot/paper_baselines/numpy_visual_heads.py:8: RuntimeWarning: divide by zero encountered in matmul
+  out=np.asarray(x,dtype=np.float64)@np.asarray(state[key+'.weight'],dtype=np.float64).T
+/Users/yluo/Downloads/Projects/DML/src/dml_pilot/paper_baselines/numpy_visual_heads.py:8: RuntimeWarning: overflow encountered in matmul
+  out=np.asarray(x,dtype=np.float64)@np.asarray(state[key+'.weight'],dtype=np.float64).T
+/Users/yluo/Downloads/Projects/DML/src/dml_pilot/paper_baselines/numpy_visual_heads.py:8: RuntimeWarning: invalid value encountered in matmul
+  out=np.asarray(x,dtype=np.float64)@np.asarray(state[key+'.weight'],dtype=np.float64).T
+{"normalization": 1.4901161193847656e-08, "native_q": 8.65530995763919e-08, "foresight": 1.0005357924391944e-06, "fierce": 5.541320511337489e-07}

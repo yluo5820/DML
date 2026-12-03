@@ -1,0 +1,2 @@
+Master running (pid=39803)
+sbatch: Job 7349679 to start at 2026-11-28T17:23:32 a using 32 processors on nodes atl1-1-03-017-30-0 in partition ice-gpu

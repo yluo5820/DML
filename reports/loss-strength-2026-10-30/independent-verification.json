@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "test_data_loaded": false,
+  "sources": {
+    "train": 128,
+    "selection": 32
+  },
+  "identity": {
+    "manifest_sha256": "8e47f30a27e35a8d980db205e59398bc92f101843b6ed970a86b60aac2054d60",
+    "script_sha256": "7004dc02b53232938c4b1bb1a56c0cbefba7c80bb2a8bdfbc70045af17900bea"
+  },
+  "all_12_fits": {
+    "bce-11": {
+      "selected_epoch": 9,
+      "checkpoint_sha256": "9fc5656f91e964bc0a96ad34311374214e595109a8fedd41606bb0a0c94e1fca",
+      "independent_selection_delta_mse": 0.11873399769939288
+    },
+    "bce-22": {
+      "selected_epoch": 48,
+      "checkpoint_sha256": "c5784e29eaba857183c5136c289fcc4d0e52004e9ef6c339e72af4f14c66b471",
+      "independent_selection_delta_mse": 0.11886905451595439
+    },
+    "bce-33": {
+      "selected_epoch": 21,
+      "checkpoint_sha256": "64d4ee8ef268b95d0b506c87368c1f2463c5513b57e5b066b68129200aa064b0",
+      "independent_selection_delta_mse": 0.11886907990418959
+    },
+    "weight1-11": {
+      "selected_epoch": 9,
+      "checkpoint_sha256": "e2dc9b2a7aaa8654141d5d0697f687c83f888ae4dfb0fea949332b24cfe032c5",
+      "independent_selection_delta_mse": 0.11874031930650947
+    },
+    "weight1-22": {
+      "selected_epoch": 37,
+      "checkpoint_sha256": "52831a2968d40a3d6ad944bd1ca583e9e011a5093405be18ed24fc5c63f52f3c",
+      "independent_selection_delta_mse": 0.1188815042956961
+    },
+    "weight1-33": {
+      "selected_epoch": 27,
+      "checkpoint_sha256": "2e1d2870425189b888e2f58238d7c2adca78b8e50cf9565906b1b74ba5d6c14e",
+      "independent_selection_delta_mse": 0.11887208463417098
+    },
+    "weight32-11": {
+      "selected_epoch": 49,
+      "checkpoint_sha256": "382c913680f9fd14ed408b2c402efd656cf705bc1638f67fe457d11252ad7173",
+      "independent_selection_delta_mse": 0.1183107179446467
+    },
+    "weight32-22": {
+      "selected_epoch": 0,
+      "checkpoint_sha256": "61bce2fc9eefcb2cdf967e2ff6ab40d3afb7bf7a2cfde0cc32f0d4ea06176c5b",
+      "independent_selection_delta_mse": 0.11925284896002217
+    },
+    "weight32-33": {
+      "selected_epoch": 1,
+      "checkpoint_sha256": "4112962ad9c9800c0a606e73c4820a8efe35e829de17f41fdf63f24dc92d8d8e",
+      "independent_selection_delta_mse": 0.11903223166482085
+    },
+    "difference_only-11": {
+      "selected_epoch": 27,
+      "checkpoint_sha256": "ee6c3722a1c5cec81d7dc54e67f2ab57da440aa05b115929419ece1db4de9a43",
+      "independent_selection_delta_mse": 0.11858351549619733
+    },
+    "difference_only-22": {
+      "selected_epoch": 0,
+      "checkpoint_sha256": "f10a5ba9a900d4a9eda8468701d939c6ad25f3c46e6d63b331da4a607467990d",
+      "independent_selection_delta_mse": 0.11925284896002217
+    },
+    "difference_only-33": {
+      "selected_epoch": 2,
+      "checkpoint_sha256": "0ef1c4ab4d170676f4131f73ede90b8a7c8746618a267baa1de8e4109d6dbf9b",
+      "independent_selection_delta_mse": 0.1190242656303847
+    }
+  },
+  "original_control_reproduction": {
+    "bce-11": {
+      "same_selected_epoch": true,
+      "max_parameter_difference": 2.9802322387695312e-08
+    },
+    "bce-22": {
+      "same_selected_epoch": true,
+      "max_parameter_difference": 3.0547380447387695e-07
+    },
+    "bce-33": {
+      "same_selected_epoch": true,
+      "max_parameter_difference": 4.395842552185059e-06
+    },
+    "weight1-11": {
+      "same_selected_epoch": true,
+      "max_parameter_difference": 3.285706043243408e-06
+    },
+    "weight1-22": {
+      "same_selected_epoch": true,
+      "max_parameter_difference": 3.8780272006988525e-06
+    },
+    "weight1-33": {
+      "same_selected_epoch": true,
+      "max_parameter_difference": 2.8172507882118225e-07
+    }
+  },
+  "ensembles": {
+    "bce": {
+      "selection_difference_mse": 0.11882507110639215,
+      "choices": [
+        0,
+        31,
+        0,
+        0,
+        1
+      ],
+      "success_descriptive": 0.60546875
+    },
+    "weight1": {
+      "selection_difference_mse": 0.11883053518823301,
+      "choices": [
+        0,
+        32,
+        0,
+        0,
+        0
+      ],
+      "success_descriptive": 0.59375
+    },
+    "weight32": {
+      "selection_difference_mse": 0.11889745774708665,
+      "choices": [
+        0,
+        30,
+        0,
+        0,
+        2
+      ],
+      "success_descriptive": 0.578125
+    },
+    "difference_only": {
+      "selection_difference_mse": 0.11897978248627855,
+      "choices": [
+        0,
+        32,
+        0,
+        0,
+        0
+      ],
+      "success_descriptive": 0.59375
+    }
+  },
+  "primary_development_difference": 6.692255885364096e-05
+}

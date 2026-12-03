@@ -1,0 +1,40 @@
+{
+  "phase": "submitted",
+  "revision": "f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e",
+  "project": "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
+  "output": "/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01",
+  "cpus": 32,
+  "memory_gib": 64,
+  "wall_limit_hours": 4,
+  "gpus": 0,
+  "model_bundle_manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049",
+  "verified_model_bundle_files": 12,
+  "home_free_bytes": 2276548608,
+  "submitted_utc": "2026-11-01T19:19:35.314527+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--chdir",
+    "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01",
+    "--export",
+    "ALL,DML_PROJECT=/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01,DML_RESULTS=/home/hice1/yluo432/dml-runs/geometry-fresh-2026-11-01,DML_REVISION=f37b60e9f1318cf84b54dc60e2169f23c5d3bd6e",
+    "/storage/ice1/9/8/yluo432/dml-geometry-fresh-2026-11-01/cluster/geometry_fresh.sbatch"
+  ],
+  "sbatch_stdout": "6756021\n",
+  "sbatch_stderr": "",
+  "sbatch_exit_code": 0,
+  "job_id": 6756021,
+  "state": "RUNNING",
+  "start_utc": "2026-11-01T19:19:51Z",
+  "hard_end_utc": "2026-11-01T23:19:51Z",
+  "start_eastern": "2026-11-01T14:19:51-05:00",
+  "hard_end_eastern": "2026-11-01T18:19:51-05:00",
+  "node": "atl1-1-01-002-36-0",
+  "estimated_results_eastern": [
+    "2026-11-01T15:50:00-05:00",
+    "2026-11-01T16:50:00-05:00"
+  ],
+  "estimate_note": "Initial 1.5\u20132.5 hours after start; refine using measured throughput. Temporary environment setup observed running.",
+  "automation_id": "finish-dml-fresh-geometry-evaluation",
+  "startup_verified": "Temporary environment and software tests passed; cluster portable inference and simulator preflight passed; fresh test collection started."
+}

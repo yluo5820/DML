@@ -1,0 +1,21 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+Verified 64 points from 320 seed records.
+square_narrow 0 human_baseline 73.123 70.797 -2.325 [-2.681, -1.969]
+square_narrow 0 mulligan 81.5 79.028 -2.472 [-3.764, -1.181]
+square_narrow 1 human_baseline 84.855 85.73 0.875 [0.073, 1.677]
+square_narrow 1 mulligan 93.38 93.525 0.145 [-0.527, 0.817]
+square_narrow 2 human_baseline 91.785 92.233 0.448 [-0.489, 1.384]
+square_narrow 2 mulligan 95.393 95.28 -0.112 [-0.348, 0.123]
+square_narrow 3 human_baseline 93.9 94.895 0.995 [0.154, 1.836]
+square_narrow 3 mulligan 95.682 96.43 0.747 [0.323, 1.172]
+square_broad 0 human_baseline 50.892 49.03 -1.862 [-2.772, -0.952]
+square_broad 0 mulligan 54.225 52.556 -1.669 [-2.761, -0.577]
+square_broad 1 human_baseline 64.387 63.225 -1.163 [-1.422, -0.904]
+square_broad 1 mulligan 72.841 71.744 -1.097 [-1.592, -0.602]
+square_broad 2 human_baseline 71.072 70.575 -0.497 [-1.582, 0.589]
+square_broad 2 mulligan 82.152 82.363 0.211 [-0.28, 0.701]
+square_broad 3 human_baseline 78.459 78.551 0.093 [-0.453, 0.638]
+square_broad 3 mulligan 86.031 86.352 0.321 [-0.008, 0.65]

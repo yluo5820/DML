@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "created_unix": 1794028836.60504,
+  "check": "Every archived file equals its original Git blob and extracted bytes; all tracked src/scripts and frozen protocol present. Early archives intentionally exclude documentation and Git metadata.",
+  "sources": [
+    {
+      "source": "runs/paper-baselines-2026-11-06/data-source-675ccfc",
+      "revision": "675ccfc46e26a9de94e789a8a3525393bcb8f06f",
+      "archive_sha256": "7a427e095b9c1b29ed12cddee3b06a810489bc79721901696eed4971e3f54058",
+      "archived_files_checked": 116,
+      "all_tracked_src_scripts_present": true
+    },
+    {
+      "source": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
+      "revision": "2726ee8e9bfaa50fa8ff5a82f588a1da42a42faf",
+      "archive_sha256": "96911888d462481330850db4137fc4355e9443097d1baf27f0b79a35c657cbf5",
+      "archived_files_checked": 118,
+      "all_tracked_src_scripts_present": true
+    },
+    {
+      "source": "runs/paper-baselines-2026-11-06/validation-source-196e0bf",
+      "revision": "196e0bf914a9e60c84e37924253044967c846a53",
+      "archive_sha256": "b1b6a0e85e45347d6b73dc8b4be7f292c35aa14565625e9e53c3f976aec6a597",
+      "archived_files_checked": 123,
+      "all_tracked_src_scripts_present": true
+    },
+    {
+      "source": "runs/paper-baselines-2026-11-06/completion-source-8f2bee6",
+      "revision": "8f2bee6c5d00d612afdd661747f9b143f08aed82",
+      "archive_sha256": "6906c16d481e1d4830cb348c0f2699d34bf8d02b57d9f57d2050a590363cb00c",
+      "archived_files_checked": 165,
+      "all_tracked_src_scripts_present": true
+    },
+    {
+      "source": "runs/paper-baselines-2026-11-06/native-calibration-source-4ab1ffb",
+      "revision": "4ab1ffb8285c65ca9112eb5c2223083c135f89b7",
+      "archive_sha256": "ef600606ed2c2f44d3b2dc5ba38f9ecf60191cb99656ed329a252c8c8bc8b673",
+      "archived_files_checked": 163,
+      "all_tracked_src_scripts_present": true
+    },
+    {
+      "source": "runs/paper-baselines-2026-11-06/resumed-feature-check-source-603e5be",
+      "revision": "603e5bec08d3da6deb7285c427cd5d1320d08206",
+      "archive_sha256": "994a8c5bbbfaee2380f7ccdcf0080240665eedcfdba16c2838937d60f7b8c9fc",
+      "archived_files_checked": 765,
+      "all_tracked_src_scripts_present": true
+    }
+  ]
+}

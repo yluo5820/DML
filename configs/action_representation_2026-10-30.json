@@ -1,0 +1,16 @@
+{
+  "schema": "dml-action-representation-v1",
+  "seeds": [11, 22, 33],
+  "representations": ["absolute", "relative"],
+  "head_seed_offset": 50000,
+  "context_width": 64,
+  "head_width": 64,
+  "physical_scale_m": 0.01,
+  "context_scale_floor": 0.01,
+  "gradient_clip": 5.0,
+  "difference_weight": 1.0,
+  "fit16": {"first_seed": 28000, "sources": 16, "updates": 2000, "lr": 0.001, "weight_decay": 0.0, "record_updates": [0, 1, 10, 50, 100, 250, 500, 1000, 2000]},
+  "development": {"lr": 0.0001, "weight_decay": 0.001, "batch_sources": 16, "maximum_epochs": 50, "patience": 8},
+  "primary": "relative minus absolute ensemble selection probability-difference MSE",
+  "resource": {"cpu_threads": 1, "seconds_limit": 600}
+}

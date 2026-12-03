@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "engineering_only": true,
+  "sources": [
+    {
+      "source": 61990,
+      "executed_steps": 18,
+      "exact_render_no_render_replay": true,
+      "exact_pixel_replay": true,
+      "camera_warmup_draws_before_recording": 1,
+      "elapsed_seconds": 87.7413976659991,
+      "file_sha256": "14c8864b3006b3a64782625ce87e0650cca24f0125dd0c5fa6be9aae84bb2ab1",
+      "bytes": 1218636,
+      "model_xml_sha256": "56a5a8c6832d99c6696a6ba9b8aacf78cd15943ce487a8366befc2d265bbe98a",
+      "continuation_sha256": "9f4ba4c639a228b5a33aa1c72249c728c4efcec1cac0c6b15cf1c6feb2d13c49"
+    },
+    {
+      "source": 61991,
+      "executed_steps": 18,
+      "exact_render_no_render_replay": true,
+      "exact_pixel_replay": true,
+      "camera_warmup_draws_before_recording": 1,
+      "elapsed_seconds": 87.57331675000023,
+      "file_sha256": "b575787466a5350504c78395eaade0e30f250e10eeddc95dbbef9926a659ffdb",
+      "bytes": 1203288,
+      "model_xml_sha256": "56a5a8c6832d99c6696a6ba9b8aacf78cd15943ce487a8366befc2d265bbe98a",
+      "continuation_sha256": "9f4ba4c639a228b5a33aa1c72249c728c4efcec1cac0c6b15cf1c6feb2d13c49"
+    }
+  ]
+}

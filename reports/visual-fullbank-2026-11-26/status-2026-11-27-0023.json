@@ -1,0 +1,163 @@
+{
+  "checked_eastern": "2026-11-27T00:23:48.968742-05:00",
+  "job_id": 7353925,
+  "queue": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "slurm_load_jobs error: Invalid job id specified\n"
+  },
+  "slurm": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "slurm_load_jobs error: Invalid job id specified\n"
+  },
+  "accounting": {
+    "returncode": 0,
+    "stdout": "JobID|State|Start|End|ElapsedRaw|ExitCode\n7353925|FAILED|2026-11-26T23:55:28|2026-11-26T23:59:00|212|1:0\n7353925.batch|FAILED|2026-11-26T23:55:28|2026-11-26T23:59:00|212|1:0\n7353925.extern|COMPLETED|2026-11-26T23:55:28|2026-11-26T23:59:00|212|0:0\n",
+    "stderr": ""
+  },
+  "output_exists": true,
+  "workflow_status.json": {
+    "updated_unix": 1795755534.5660355,
+    "state": "failed",
+    "passed": false
+  },
+  "supervisor_status.json": {
+    "state": "failed",
+    "exit_code": 1,
+    "passed": false,
+    "updated_unix": 1795755537.3991475
+  },
+  "failure-status.json": {
+    "type": "RuntimeError",
+    "error": "Full-cohort pipeline time/storage gate failed; no scientific collection",
+    "updated_unix": 1795755534.5649436
+  },
+  "throughput.json": {
+    "passed": false,
+    "scientific_collection_started": false,
+    "pair_groups": 2080,
+    "all_normalized_pair_seconds": [
+      18.442613396805246,
+      19.44494082952151,
+      20.557245658105238,
+      21.58087762413779,
+      22.37840745188684,
+      22.499113134418923,
+      22.98107965218757,
+      22.854087581935648
+    ],
+    "maximum_pair_seconds": 22.98107965218757,
+    "source_setup_total_seconds": 1092.304998651147,
+    "projected_seconds": 58326.89327648149,
+    "remaining_seconds": 56973.47364401817,
+    "storage_passed": true,
+    "space": {
+      "free_bytes": 38019207168,
+      "free_inodes": 12453
+    },
+    "cold_start_seconds": 4.711266578990035,
+    "cold_start_already_charged_to_deadline": true,
+    "previous_gpu_seconds": 207
+  },
+  "engineering/status.json": {
+    "state": "running",
+    "completed_sources": 2
+  },
+  "engineering_summary": {
+    "passed": true,
+    "device": "cuda",
+    "lanes": 16,
+    "groups": 2,
+    "scientific_collection_started": false
+  },
+  "completed_sources": 0,
+  "completed_source_ids": [],
+  "stdout": {
+    "bytes": 757,
+    "tail": [
+      "Begin Slurm Prolog: Nov-26-2026 23:55:28",
+      "Job ID:    7353925",
+      "User ID:   yluo432",
+      "Account:   coc",
+      "Job name:  dml-visual-fullbank",
+      "Partition: ice-gpu",
+      "QOS:       coc-ice",
+      "---------------------------------------",
+      "Host: atl1-1-03-017-16-0; Slurm job: 7353925; GPUs: 0",
+      "NVIDIA H200, 143771 MiB",
+      "---------------------------------------",
+      "Begin Slurm Epilog: Nov-26-2026 23:59:00",
+      "Job ID:        7353925",
+      "User ID:       yluo432",
+      "Account:       coc",
+      "Job name:      dml-visual-fullbank",
+      "Resources:     cpu=32,gres/gpu:h200=1,mem=96G,node=1",
+      "Rsrc Used:     cput=01:53:04,vmem=0,walltime=00:03:32,mem=41569372K,energy_used=0",
+      "Partition:     ice-gpu",
+      "QOS:           coc-ice",
+      "Nodes:         atl1-1-03-017-16-0",
+      "---------------------------------------"
+    ]
+  },
+  "stderr": {
+    "bytes": 82,
+    "tail": [
+      "Using Python 3.12.13 environment at: /tmp/dml-visual-fullbank-7353925.3EKISr/venv"
+    ]
+  },
+  "workflow_log": {
+    "bytes": 43399,
+    "tail": [
+      "WARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...",
+      "Got error: No module named 'robosuite_task_zoo'",
+      "[robosuite INFO] Loading controller configuration from: /tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)",
+      "[robosuite INFO] Loading controller configuration from: /tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)",
+      "[robosuite WARNING] No private macro file found! (macros.py:57)",
+      "WARNING:robosuite_logs:No private macro file found!",
+      "[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)",
+      "WARNING:robosuite_logs:It is recommended to use a private macro file",
+      "[robosuite WARNING] To setup, run: python /tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)",
+      "WARNING:robosuite_logs:To setup, run: python /tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py",
+      "[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)",
+      "WARNING:robosuite_logs:Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.",
+      "[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)",
+      "WARNING:robosuite_logs:Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot.",
+      "Traceback (most recent call last):",
+      "  File \"/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/scripts/run_visual_fullbank_pipeline.py\", line 212, in <module>",
+      "    if __name__=='__main__': main()",
+      "                             ^^^^^^",
+      "  File \"/storage/ice1/9/8/yluo432/dml-visual-fullbank-2026-11-26/scripts/run_visual_fullbank_pipeline.py\", line 182, in main",
+      "    if not gate['passed']: raise RuntimeError('Full-cohort pipeline time/storage gate failed; no scientific collection')",
+      "                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "RuntimeError: Full-cohort pipeline time/storage gate failed; no scientific collection"
+    ]
+  },
+  "setup_log": {
+    "bytes": 9813,
+    "tail": [
+      " + triton==3.6.0",
+      " + typer==0.25.1",
+      " + typing==3.10.0.0",
+      " + typing-extensions==4.15.0",
+      " + typing-inspect==0.9.0",
+      " + typing-inspection==0.4.2",
+      " + tzdata==2026.2",
+      " + urllib3==2.7.0",
+      " + uvloop==0.22.1",
+      " + wandb==0.26.1",
+      " + wrapt==2.5.0",
+      " + xxhash==3.7.0",
+      " + yarl==1.24.2",
+      " + zipp==4.1.0",
+      " + zmq==0.0.0",
+      "Using Python 3.12.13 environment at: /tmp/dml-visual-fullbank-7353925.3EKISr/venv",
+      "Resolved 1 package in 81ms",
+      "Downloading timm (2.4MiB)",
+      " Downloaded timm",
+      "Prepared 1 package in 230ms",
+      "Installed 1 package in 22ms",
+      " + timm==1.0.22"
+    ]
+  }
+}

@@ -1,0 +1,884 @@
+{
+  "passed": true,
+  "device": "cuda",
+  "lanes": 16,
+  "groups": 2,
+  "inference_batches": [
+    4,
+    12
+  ],
+  "sources": [
+    {
+      "source": 66990,
+      "source_setup_seconds": 8.533632801962085,
+      "native_parity": {
+        "normalized_actions": 0.0,
+        "min_q": 0.0
+      },
+      "model_identities": [
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        }
+      ],
+      "second_group_model_identities": [
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66990,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        }
+      ],
+      "exact_order_checks": [
+        {
+          "slot": 0,
+          "exact": true,
+          "max_integration_error": 0.0
+        },
+        {
+          "slot": 16,
+          "exact": true,
+          "max_integration_error": 0.0
+        },
+        {
+          "slot": 1,
+          "exact": true,
+          "max_integration_error": 0.0
+        }
+      ],
+      "exact_old_future_traces": 8,
+      "exact_previous_serial_slots": [
+        0,
+        1,
+        16
+      ]
+    },
+    {
+      "source": 66991,
+      "source_setup_seconds": 0.5978804681217298,
+      "native_parity": {
+        "normalized_actions": 0.0,
+        "min_q": 0.0
+      },
+      "model_identities": [
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        }
+      ],
+      "second_group_model_identities": [
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        },
+        {
+          "source": 66991,
+          "current_xml_sha256": "00cfe69ee3203d76a7390d2709c1c48a8d41e5a28ffe32e6cd48ceba7c603647",
+          "original_xml_sha256": "a1637ac53cd930163ed3b0bdf3abb81bf407928a8ab9986901ff4c362e72b7f2",
+          "current_asset_root": "/tmp/dml-visual-fullbank-7353925.3EKISr/venv/lib/python3.12/site-packages/robosuite/models/assets",
+          "asset_count": 70,
+          "exact_relocated_xml_match": true
+        }
+      ],
+      "exact_order_checks": [
+        {
+          "slot": 0,
+          "exact": true,
+          "max_integration_error": 0.0
+        },
+        {
+          "slot": 17,
+          "exact": true,
+          "max_integration_error": 0.0
+        },
+        {
+          "slot": 1,
+          "exact": true,
+          "max_integration_error": 0.0
+        }
+      ],
+      "exact_old_future_traces": 8,
+      "exact_previous_serial_slots": [
+        0,
+        1,
+        17
+      ]
+    }
+  ],
+  "pair_samples": [
+    {
+      "pair_wall_seconds": 6.290028066956438,
+      "restore_seconds": 0.024368374957703054,
+      "group_chunks": [
+        20,
+        20
+      ],
+      "inference_seconds": [
+        2.8615008660126477,
+        2.8706165889743716
+      ],
+      "worker_seconds": [
+        1.1724032260244712,
+        1.2636732200626284
+      ],
+      "receive_wait_seconds": [
+        0.17475265194661915,
+        0.0953242388786748
+      ],
+      "source": 66990,
+      "pair_index": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "serialization_seconds": 0.18106435297522694
+    },
+    {
+      "pair_wall_seconds": 6.648212944972329,
+      "restore_seconds": 0.016376408049836755,
+      "group_chunks": [
+        20,
+        20
+      ],
+      "inference_seconds": [
+        3.1942491912050173,
+        3.1794562151189893
+      ],
+      "worker_seconds": [
+        1.0794178509386256,
+        1.08723009203095
+      ],
+      "receive_wait_seconds": [
+        0.14866763865575194,
+        0.05629508220590651
+      ],
+      "source": 66990,
+      "pair_index": 1,
+      "slots": [
+        16,
+        0
+      ],
+      "serialization_seconds": 0.17457331100013107
+    },
+    {
+      "pair_wall_seconds": 7.090372157981619,
+      "restore_seconds": 0.01697607198730111,
+      "group_chunks": [
+        20,
+        20
+      ],
+      "inference_seconds": [
+        3.3399460779037327,
+        3.3678242248715833
+      ],
+      "worker_seconds": [
+        1.0780699726892635,
+        0.9851581670809537
+      ],
+      "receive_wait_seconds": [
+        0.13209477497730404,
+        0.10073027899488807
+      ],
+      "source": 66990,
+      "pair_index": 2,
+      "slots": [
+        0,
+        16
+      ],
+      "serialization_seconds": 0.12269649398513138
+    },
+    {
+      "pair_wall_seconds": 7.449520945898257,
+      "restore_seconds": 0.016565398895181715,
+      "group_chunks": [
+        20,
+        20
+      ],
+      "inference_seconds": [
+        3.518178300000727,
+        3.5621681748889387
+      ],
+      "worker_seconds": [
+        1.087100519100204,
+        0.9855685149086639
+      ],
+      "receive_wait_seconds": [
+        0.15826860128436238,
+        0.0960958048235625
+      ],
+      "source": 66990,
+      "pair_index": 3,
+      "slots": [
+        1,
+        0
+      ],
+      "serialization_seconds": 0.12271681695710868
+    },
+    {
+      "pair_wall_seconds": 6.907553322031163,
+      "restore_seconds": 0.0167138259857893,
+      "group_chunks": [
+        18,
+        18
+      ],
+      "inference_seconds": [
+        3.2840594260487705,
+        3.3032548053888604
+      ],
+      "worker_seconds": [
+        0.9012366789393127,
+        0.9253954399609938
+      ],
+      "receive_wait_seconds": [
+        0.1411634790711105,
+        0.0826127011096105
+      ],
+      "source": 66991,
+      "pair_index": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "serialization_seconds": 0.15931218909099698
+    },
+    {
+      "pair_wall_seconds": 6.937584047089331,
+      "restore_seconds": 0.016726354020647705,
+      "group_chunks": [
+        18,
+        18
+      ],
+      "inference_seconds": [
+        3.277509209117852,
+        3.2962098480202258
+      ],
+      "worker_seconds": [
+        0.9389896710636094,
+        0.9159436089685187
+      ],
+      "receive_wait_seconds": [
+        0.14837989211082458,
+        0.07597402867395431
+      ],
+      "source": 66991,
+      "pair_index": 1,
+      "slots": [
+        17,
+        0
+      ],
+      "serialization_seconds": 0.16739904799032956
+    },
+    {
+      "pair_wall_seconds": 7.1382582020014524,
+      "restore_seconds": 0.01678358798380941,
+      "group_chunks": [
+        18,
+        18
+      ],
+      "inference_seconds": [
+        3.407133544096723,
+        3.4053688837448135
+      ],
+      "worker_seconds": [
+        0.952727835974656,
+        0.9400523661170155
+      ],
+      "receive_wait_seconds": [
+        0.14009490353055298,
+        0.07526557624805719
+      ],
+      "source": 66991,
+      "pair_index": 2,
+      "slots": [
+        0,
+        17
+      ],
+      "serialization_seconds": 0.11892484605778009
+    },
+    {
+      "pair_wall_seconds": 7.0990111799910665,
+      "restore_seconds": 0.016537868999876082,
+      "group_chunks": [
+        18,
+        18
+      ],
+      "inference_seconds": [
+        3.363325227983296,
+        3.3801678030285984
+      ],
+      "worker_seconds": [
+        0.9478084648726508,
+        0.9521551878424361
+      ],
+      "receive_wait_seconds": [
+        0.12320198712404817,
+        0.06305262458045036
+      ],
+      "source": 66991,
+      "pair_index": 3,
+      "slots": [
+        1,
+        0
+      ],
+      "serialization_seconds": 0.11806910904124379
+    }
+  ],
+  "cold_start_seconds": 4.711266578990035,
+  "cold_start": [
+    {
+      "source": 66990,
+      "seconds": 4.517671035951935,
+      "timing": {
+        "pair_wall_seconds": 4.439325436018407,
+        "restore_seconds": 0.016898761969059706,
+        "group_chunks": [
+          1,
+          1
+        ],
+        "inference_seconds": [
+          0.0,
+          0.0
+        ],
+        "worker_seconds": [
+          4.30376674910076,
+          4.420667106984183
+        ],
+        "receive_wait_seconds": [
+          4.304149898001924,
+          0.11690203193575144
+        ]
+      },
+      "exact": true
+    },
+    {
+      "source": 66991,
+      "seconds": 0.1935955430381,
+      "timing": {
+        "pair_wall_seconds": 0.11102299799676985,
+        "restore_seconds": 0.016567469923757017,
+        "group_chunks": [
+          1,
+          1
+        ],
+        "inference_seconds": [
+          0.0,
+          0.0
+        ],
+        "worker_seconds": [
+          0.08524774410761893,
+          0.07232953899074346
+        ],
+        "receive_wait_seconds": [
+          0.06568209000397474,
+          0.00723615603055805
+        ]
+      },
+      "exact": true
+    }
+  ],
+  "scientific_collection_started": false,
+  "files": {
+    "66991-candidate-01.npz": "1df6a43168059aebea68d9bae616c36c2e653f3183c4ad89ac2701ff9ad3cb77",
+    "66990-warm-1.npz": "bbfe33ccc90cd1812351e031c46b95480f5cf775a31983d136d84e4dd283c199",
+    "66990-candidate-00.npz": "3eed320595f4eab7822e6c04c0d0de34bdafc08f672a16317703b927439e4fc3",
+    "66991-repeat-00.npz": "95526e5bc4841dc1f2ed990bdd18c5c1ea1c49f3bcd35c9628caf4d750c755a2",
+    "66990-repeat-16.npz": "a9a438a604bfd8d79201df09d23a0eccb65216d0e8ffa9edb58d9a7bf2e0c3cf",
+    "66990-warm-0.npz": "d6ed94a15e0cc719033fef75b5fa173924d04132d00701ba08193ca8ebf980bb",
+    "66991-repeat-01.npz": "1df6a43168059aebea68d9bae616c36c2e653f3183c4ad89ac2701ff9ad3cb77",
+    "66990-candidate-16.npz": "a9a438a604bfd8d79201df09d23a0eccb65216d0e8ffa9edb58d9a7bf2e0c3cf",
+    "66991-repeat-17.npz": "3213a34f299df494d473d5eb85a67b75659cb765c2245f3500931c629b82a2e8",
+    "66990-candidate-01.npz": "ee35f921a4633befbfcbfacb28008fafd4e4d54e121cc8ffb972aec868d53467",
+    "66990-repeat-01.npz": "ee35f921a4633befbfcbfacb28008fafd4e4d54e121cc8ffb972aec868d53467",
+    "66991-candidate-00.npz": "95526e5bc4841dc1f2ed990bdd18c5c1ea1c49f3bcd35c9628caf4d750c755a2",
+    "66991-warm-1.npz": "9d1142a0c53c24e4b253c2aca1fef1e29e2c28c32a5eab5a467df7935c7063eb",
+    "66990-repeat-00.npz": "3eed320595f4eab7822e6c04c0d0de34bdafc08f672a16317703b927439e4fc3",
+    "66991-warm-0.npz": "db30c16cd9aa9403cb08f79ece32c0830b89e0ff19bf8a209c6b9a7414af9db1",
+    "66991-candidate-17.npz": "3213a34f299df494d473d5eb85a67b75659cb765c2245f3500931c629b82a2e8"
+  }
+}

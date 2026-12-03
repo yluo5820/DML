@@ -1,0 +1,11 @@
+{
+  "revision": "603e5bec08d3da6deb7285c427cd5d1320d08206",
+  "archive": "runs/paper-baselines-2026-11-06/resumed-feature-check-source-603e5be.tar",
+  "archive_sha256": "994a8c5bbbfaee2380f7ccdcf0080240665eedcfdba16c2838937d60f7b8c9fc",
+  "entrypoint": "runs/paper-baselines-2026-11-06/resumed-feature-check-source-603e5be/scripts/check_resumed_visual_feature.py",
+  "entrypoint_sha256": "50561661e03563f763369e376539dccfc281cf32ea3852a0954d4e5518ee3556",
+  "reference_implementation": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
+  "source_fixed_before_test_execution": 65068,
+  "all_32_candidates_reverse_order": true,
+  "created_unix": 1794028757.7410078
+}

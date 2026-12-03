@@ -1,0 +1,123 @@
+{
+  "label": "Post-run descriptive audit of already-saved member scores; no new inference, fitting, selection, or simulation",
+  "input_results_sha256": "2d1532e828e50200c18dde17f9db88d571daecce365fc8a7555e4b80bc258899",
+  "rows": [
+    {
+      "source": 27110,
+      "member_argmax": {
+        "11": "plus_full",
+        "22": "minus_full",
+        "33": "minus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": -0.007152438163757324,
+        "22": 0.015831470489501953,
+        "33": 0.0009534358978271484
+      },
+      "ensemble_score_advantage_over_nominal": 0.003210902214050293
+    },
+    {
+      "source": 27111,
+      "member_argmax": {
+        "11": "minus_full",
+        "22": "minus_full",
+        "33": "minus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": 0.05701267719268799,
+        "22": 0.007817745208740234,
+        "33": 0.0016543865203857422
+      },
+      "ensemble_score_advantage_over_nominal": 0.02216160297393799
+    },
+    {
+      "source": 27112,
+      "member_argmax": {
+        "11": "minus_full",
+        "22": "minus_full",
+        "33": "plus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": 0.0072890520095825195,
+        "22": 0.021997809410095215,
+        "33": -0.01986074447631836
+      },
+      "ensemble_score_advantage_over_nominal": 0.003142058849334717
+    },
+    {
+      "source": 27113,
+      "member_argmax": {
+        "11": "minus_full",
+        "22": "minus_full",
+        "33": "plus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": 0.012027621269226074,
+        "22": 0.02294600009918213,
+        "33": -0.00633394718170166
+      },
+      "ensemble_score_advantage_over_nominal": 0.009546637535095215
+    },
+    {
+      "source": 27114,
+      "member_argmax": {
+        "11": "minus_full",
+        "22": "minus_full",
+        "33": "minus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": 0.02048039436340332,
+        "22": 0.04940438270568848,
+        "33": 0.01653885841369629
+      },
+      "ensemble_score_advantage_over_nominal": 0.028807878494262695
+    },
+    {
+      "source": 27115,
+      "member_argmax": {
+        "11": "minus_full",
+        "22": "minus_full",
+        "33": "minus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": 0.03920245170593262,
+        "22": 0.016263216733932495,
+        "33": 0.0004639625549316406
+      },
+      "ensemble_score_advantage_over_nominal": 0.01864321529865265
+    },
+    {
+      "source": 27116,
+      "member_argmax": {
+        "11": "minus_full",
+        "22": "minus_full",
+        "33": "plus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": 0.0049517154693603516,
+        "22": 0.010006546974182129,
+        "33": -0.008780956268310547
+      },
+      "ensemble_score_advantage_over_nominal": 0.0020591020584106445
+    },
+    {
+      "source": 27117,
+      "member_argmax": {
+        "11": "minus_full",
+        "22": "minus_full",
+        "33": "minus_full"
+      },
+      "member_score_advantage_of_ensemble_choice_over_nominal": {
+        "11": 0.04740282893180847,
+        "22": 0.033808350563049316,
+        "33": 0.014073014259338379
+      },
+      "ensemble_score_advantage_over_nominal": 0.03176140785217285
+    }
+  ],
+  "limitations": [
+    "Three training initializations are not calibrated uncertainty estimates.",
+    "No single member or margin rule was evaluated or selected on this cohort.",
+    "No counterfactual outcomes beyond the actually executed choices are inferred."
+  ]
+}

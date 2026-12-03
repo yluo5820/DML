@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "revision": "e4448709b9d9a7e8312b7e80c7ae0d4d4b9e99fb",
+  "started_utc": "2026-10-30T04:32:20.995746+00:00",
+  "resource": "one local CPU thread, no GPU or simulator",
+  "budget_seconds": 600,
+  "output": "/Users/yluo/Downloads/Projects/DML/runs/action-representation-2026-10-30",
+  "input_manifest_sha256": "8e47f30a27e35a8d980db205e59398bc92f101843b6ed970a86b60aac2054d60",
+  "source_hashes": {
+    "config.json": "214932d47cf0dff7dbe29bfabf9581af73c53e4052e725bec3950cfecc0230e6",
+    "loss_strength_probe.py": "7004dc02b53232938c4b1bb1a56c0cbefba7c80bb2a8bdfbc70045af17900bea",
+    "action_representation_study.py": "02fc4ce64a2743f9628eab51c0580d3e60c020b3f1713e648636d149572206d7",
+    "PROTOCOL.md": "b1b7db47252e31284ca819bb52349e9848fdb6a0bcc4f310d3a645299a183665"
+  },
+  "end_utc": "2026-10-30T04:32:27Z",
+  "elapsed_fit_seconds": 5.7649900913238525,
+  "verification": "independent-verification.json",
+  "private_sync": {
+    "status": "pending_connection",
+    "local_results_commit": "5f1a9f5",
+    "reason": "Shared .local/ice.sock is absent; noninteractive private push failed authentication.",
+    "reconnect_command": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "state": "verified_complete",
+  "job_id": 7235351,
+  "launch_record": "launch.json",
+  "no_goal_created": true,
+  "fixed_revision": "aad77492861ee941991c00d45c901ca52e255123",
+  "input_upload": "complete; all 489 hashes independently verified on ICE",
+  "ssh": "bash cluster/ssh.sh; uses default shared ice-login connection from /Users/yluo/.local/bin/ice-connect",
+  "queued_checkout": "/storage/ice1/9/8/yluo432/dml-visual-baselines-fresh-2026-11-21",
+  "output": "/storage/ice1/9/8/yluo432/dml-runs/visual-baselines-fresh-2026-11-21",
+  "runtime_estimate": "Completed November 22 at 10:09:26 Eastern; independent local verification passed.",
+  "next": [],
+  "last_check": {
+    "job_id": 7235351,
+    "verified_eastern": "2026-11-22T16:53:47.038544-05:00",
+    "started_eastern": "2026-11-22T08:34:14-05:00",
+    "completed_eastern": "2026-11-22T10:09:26-05:00",
+    "slurm_state": "COMPLETED",
+    "exit_code": "0:0",
+    "selected_continuations": 2288,
+    "all_128_allocated_sources_eligible_and_verified": true,
+    "results_and_raw_predictions_exact_node_local_agreement": true
+  },
+  "working_fallback_socket": "/Users/yluo/Downloads/Projects/VLM/benchmarks/.local/ice.sock",
+  "local_download": "runs/visual-baselines-fresh-2026-11-21-cluster",
+  "local_audit": "runs/visual-baselines-fresh-2026-11-21-local-audit",
+  "updated_eastern": "2026-11-22T16:53:47.038544-05:00",
+  "actual_completed_eastern": "2026-11-22T10:09:26-05:00",
+  "completion_record": "completion.json",
+  "connection": "Default ice-login shared session via /Users/yluo/.local/bin/ice-connect worked for retrieval and verification.",
+  "delivery": "Verified results and interpretation prepared; all requested computation and independent local verification complete."
+}

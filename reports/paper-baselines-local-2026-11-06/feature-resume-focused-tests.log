@@ -1,0 +1,9 @@
+test_corrupt_alignment_or_shared_history_is_rejected (test_visual_feature_resume.FeatureResumeTest.test_corrupt_alignment_or_shared_history_is_rejected) ... ok
+test_feature_stage_copies_verified_bytes_without_recomputation (test_visual_feature_resume.FeatureResumeTest.test_feature_stage_copies_verified_bytes_without_recomputation) ... ok
+test_only_logged_allocated_prefix_is_reusable (test_visual_feature_resume.FeatureResumeTest.test_only_logged_allocated_prefix_is_reusable) ... ok
+test_terminal_file_cannot_mask_a_live_process (test_visual_feature_resume.FeatureResumeTest.test_terminal_file_cannot_mask_a_live_process) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.209s
+
+OK

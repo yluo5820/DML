@@ -1,0 +1,72 @@
+{
+  "schema": "dml-controller-model-failed-probe-independent-v1",
+  "verified_at_utc": "2026-12-01T19:18:58.015076+00:00",
+  "run": "/Users/yluo/Downloads/Projects/DML/runs/policy-refinement-2026-12-01-engineering/constrained-model-slot7-02",
+  "source": 66991,
+  "slot": 7,
+  "independent_record_consistency_verified": true,
+  "construction_passed": false,
+  "full_controller_screen_completed": false,
+  "scientific_submission_authorized": false,
+  "physical_execution_performed": false,
+  "task_outcomes_evaluated": false,
+  "preserved_rejection_reason": "RuntimeError:fixed predictor-call budget exhausted",
+  "predictor_calls": 2400,
+  "predictor_calls_completed": 2400,
+  "budget": {
+    "algorithm": "SLSQP",
+    "max_iterations": 80,
+    "max_predictor_calls": 2400,
+    "max_wall_seconds": 120.0,
+    "finite_difference_step": 0.0001,
+    "ftol": 1e-09,
+    "emitted_constraint_tolerance": 1e-06,
+    "orientation_constraint_fraction_of_physical_limit": 0.9,
+    "joint_tolerance_fraction_of_physical_limit": 0.9,
+    "finite_difference_scheme": "central_second_order_one_sided_at_bounds"
+  },
+  "evidence": {
+    "construction_passed": false,
+    "request_sha256_reconstructed": "e15f0870b9bcfe19ba81731dede26f49e3a71c7dca1259cb75e5b4d25d32450a",
+    "rejection_reason": "RuntimeError:fixed predictor-call budget exhausted",
+    "model_prediction_recomputed": false
+  },
+  "archived_source_hashes": {
+    "scripts/policy_refinement_controller_model.py": "0f3199089b3405970bdb826fb137e1d831fe1c852d5950d28f21622e9856da94",
+    "scripts/policy_refinement_constrained_inverse.py": "8ed19f8f22b544fbc0edd0eda52b636a4ad8fbafcc29958ff2fa4c6db7eb940e"
+  },
+  "causal_input_sha256_reconstructed": "ee28cde5daaaa16ec419c57c69eb6420013c58f37e4419ee15463d73d5fa5c64",
+  "archived_xml_serialization_sha256": "c8d19df632f5e0993e1024fcda37303b2e88e5d125b013d382ff9e283dcf7af6",
+  "metadata_receipts": {
+    "causal-robot-dynamics.json": "43e5b72ac5d4ddc6b0384b0afaa532d24c6334f2c8b108191fde98177dfedce6",
+    "static-workspace-collision.json": "42a3a2c8a03c7873fd64bc7537aea91aae16904b9e89274499ac1f8653f49646"
+  },
+  "original_physical_thresholds": {
+    "relative_tracking_rms_error_max": 0.5,
+    "projection_gain_min": 0.5,
+    "projection_gain_max": 1.5,
+    "off_axis_rms_fraction_max": 0.5,
+    "endpoint_relative_error_max": 0.5,
+    "bend_final_offset_fraction_of_peak_max": 0.25,
+    "position_numerical_allowance_m": 0.0001,
+    "orientation_change_from_nominal_max_rad": 0.01,
+    "joint_limit_tolerance_rad": 0.001
+  },
+  "probe_inventory": {
+    "lock.json": "1d4f43a86c162157bbae5bee04f28bed0a4c9b5ff1a889f5a0b904e1d1bc501d",
+    "policy_refinement_constrained_inverse.py": "8ed19f8f22b544fbc0edd0eda52b636a4ad8fbafcc29958ff2fa4c6db7eb940e",
+    "policy_refinement_controller_model.py": "0f3199089b3405970bdb826fb137e1d831fe1c852d5950d28f21622e9856da94",
+    "verification.json": "b6699fa8895f9885befa42ddd4312e8e57c4b6592afaed2b75d472b1ad7fb33d"
+  },
+  "verifier_source_sha256": "8b2eeb7b996b55ff816dea6f44e48a0381e03c9d73dd296d324319942e51e259",
+  "runtime": {
+    "executable": "/Users/yluo/Downloads/Projects/DML/runs/mulligan-reference-2026-11-01/source/.venv/bin/python",
+    "python": "3.12.2 | packaged by conda-forge | (main, Feb 16 2024, 20:54:21) [Clang 16.0.6 ]",
+    "numpy": "2.2.6"
+  },
+  "limitations": [
+    "This is a failed model-construction probe, not a physical controller screen.",
+    "Trace objective values are not independently simulated; a derivative probe is not an accepted action.",
+    "XML serialization was reproduced with archived source; model dynamics and optimization were not rerun."
+  ]
+}

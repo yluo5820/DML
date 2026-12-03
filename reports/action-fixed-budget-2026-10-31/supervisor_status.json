@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "command": [
+    ".venv/bin/python",
+    "runs/action-fixed-budget-2026-10-31/source/action_fixed_budget.py",
+    "--config",
+    "runs/action-fixed-budget-2026-10-31/source/config.json",
+    "--manifest",
+    "runs/action-fixed-budget-2026-10-31/input-manifest.json",
+    "--output",
+    "runs/action-fixed-budget-2026-10-31/fit"
+  ],
+  "cwd": "/Users/yluo/Downloads/Projects/DML",
+  "start_utc": "2026-11-01T03:06:53Z",
+  "deadline_utc": "2026-11-01T03:16:53Z",
+  "end_utc": "2026-11-01T03:07:00Z",
+  "budget_seconds": 600.0,
+  "supervisor_pid": 98573,
+  "child_pid": 98577,
+  "child_pgid": 98577,
+  "exit_code": 0,
+  "stop_reason": "child_exited",
+  "log": "/Users/yluo/Downloads/Projects/DML/runs/action-fixed-budget-2026-10-31/workflow.log",
+  "caffeinate_pid": 98576,
+  "updated_utc": "2026-11-01T03:07:00Z",
+  "elapsed_seconds": 7.098825931549072,
+  "monotonic_elapsed_seconds": 7.098752957972465,
+  "group_cleanup": {
+    "term_sent": false,
+    "kill_sent": false
+  },
+  "supervisor_exit_code": 0
+}

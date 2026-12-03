@@ -1,0 +1,44 @@
+{
+  "status": "completed_verified",
+  "revision": "c29e0fc1b65ac4f4957e8cb856bd4fdb13518c58",
+  "prepared_utc": "2026-11-01T03:06:53.640387+00:00",
+  "sources": {
+    "action_fixed_budget.py": {
+      "repository_path": "scripts/action_fixed_budget.py",
+      "sha256": "3b28b590333abdd6253596e80e317085eb4792fa0f4585d6ba10d8e7c1f58439"
+    },
+    "action_representation_study.py": {
+      "repository_path": "scripts/action_representation_study.py",
+      "sha256": "02fc4ce64a2743f9628eab51c0580d3e60c020b3f1713e648636d149572206d7"
+    },
+    "loss_strength_probe.py": {
+      "repository_path": "scripts/loss_strength_probe.py",
+      "sha256": "7004dc02b53232938c4b1bb1a56c0cbefba7c80bb2a8bdfbc70045af17900bea"
+    },
+    "config.json": {
+      "repository_path": "configs/action_fixed_budget_2026-10-31.json",
+      "sha256": "c9f72e3e771c76502b53c88eef2d4ba80b311d0b65616f60d4eb7a73dcb24c47"
+    },
+    "PROTOCOL.md": {
+      "repository_path": "reports/action-fixed-budget-2026-10-31/PROTOCOL.md",
+      "sha256": "541a49013e575966695146f57605dd7446cf7e7c894223e37a595e3593b21111"
+    }
+  },
+  "input_manifest_sha256": "8a4bbb01abfe08da62814b0dc045061b1dbc104a032e412a5f95b0d04a0a4875",
+  "resource": "one local CPU thread; no GPU or new simulator outcomes",
+  "budget_seconds": 600,
+  "output": "/Users/yluo/Downloads/Projects/DML/runs/action-fixed-budget-2026-10-31",
+  "auditor_dependencies": {
+    "scripts/audit_action_fixed_budget.py": "b28f12c0033d242143efbe9ae7f43246762bce89c9f29d6adbaa8ba0ed575c47",
+    "scripts/audit_action_representation.py": "90dbe3069cf3fa5283d964e1a501cd305a7afbaf556da5e60ce33a3c310c2c03",
+    "scripts/presentation_detector.py": "70b651a3a752c4320fb693d40742fa24514b5988882df479d9d7fb2e2b717606"
+  },
+  "end_utc": "2026-11-01T03:07:00Z",
+  "elapsed_fit_seconds": 6.332777976989746,
+  "verification": "independent-verification.json",
+  "private_sync": {
+    "status": "pending_connection",
+    "reason": "Existing shared ICE control socket is absent; local results complete.",
+    "reconnect_command": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "allocated_new_seeds": [
+    27100,
+    27101,
+    27110,
+    27111,
+    27112,
+    27113,
+    27114,
+    27115,
+    27116,
+    27117
+  ],
+  "prior_configurations": [
+    {
+      "path": "configs/branch_supervision_pilot.json",
+      "sha256": "042ae8535510d7144aa163cbadadc92de706f240c249bae8ba70e52ac10ac8e3"
+    },
+    {
+      "path": "configs/can_diffusion_env.json",
+      "sha256": "ddd1bcf3ec5489328d98204193e6f789e1521e401c8f187bc52c85c753c654db"
+    },
+    {
+      "path": "configs/can_diffusion_pilot.json",
+      "sha256": "ece76cf0a3f10b287aa5a78907eb45925f3c2e381e40b3d24a6b7bd261f34ad5"
+    },
+    {
+      "path": "configs/can_diffusion_smoke.json",
+      "sha256": "0b8196495608311d1e3756d3e47380e98f5264bc9b0557596bda6ce2e3b6849d"
+    },
+    {
+      "path": "configs/can_friction_0.05.json",
+      "sha256": "39367d4b1ead24719cb4178b5e20abb2d512f53067442b0c7f2b5fcdb57f45ed"
+    },
+    {
+      "path": "configs/can_friction_0.07.json",
+      "sha256": "1068615c9477c62ea207625de75e04353076be65ef03420380844cdacc2abc5a"
+    },
+    {
+      "path": "configs/can_friction_0.08.json",
+      "sha256": "05b1550b46be2b261152e614b56c6f9783e9e5473ec66c8eb2fe2c1445183718"
+    },
+    {
+      "path": "configs/can_friction_0.15.json",
+      "sha256": "f9b6f838a8e6441ce08dd0b2331dd6f3d783b68760b0a624f2578723fbe35122"
+    },
+    {
+      "path": "configs/can_friction_calibration.json",
+      "sha256": "3c582ceb0367c9717e7c4303b4b64c904c090cfb5fb94a09fd9dd021c8aa2711"
+    },
+    {
+      "path": "configs/can_friction_development.json",
+      "sha256": "cee570fc237391c3bdc970c292bb6971f0d6b0b0b5366aeb69955e1fff993296"
+    },
+    {
+      "path": "configs/can_friction_recovery_probe.json",
+      "sha256": "5528b16a82dccd80307276674f55a11096d23f963e428fba2652a79456f10c25"
+    },
+    {
+      "path": "configs/can_friction_test_0.json",
+      "sha256": "5a32813b9711a653979379f9e497323ba93f865ec19cb2032e03ef24f65ad373"
+    },
+    {
+      "path": "configs/can_friction_test_1.json",
+      "sha256": "41bdbf2d9d0a66fdb7afb80d7471b9b4f3ba9372f14ea54eea10ab1ed9d774eb"
+    },
+    {
+      "path": "configs/can_friction_test_2.json",
+      "sha256": "c2322b301a70ad430bd2dd23d74b7d52088d38a104614a3e844d80ed20a233cb"
+    },
+    {
+      "path": "configs/can_friction_test_3.json",
+      "sha256": "85d1ade7f6a52b787dd48374be294304a2a85320e3acee047882ece43e5892ef"
+    },
+    {
+      "path": "configs/can_pilot.json",
+      "sha256": "d6615235a60ad80fe29762f9536ada6c95344f1d08788fbee6915011a21706bb"
+    },
+    {
+      "path": "configs/can_smoke.json",
+      "sha256": "a03f6b398aa6e83bca6cfe662f06271ce2aa90366a051e7f2cb6ba6318709af5"
+    },
+    {
+      "path": "configs/checkpoint.json",
+      "sha256": "1800f97b7d867b47fdfcb84d8de16600f09d4a22c955f02a3428d46c5531094d"
+    },
+    {
+      "path": "configs/constructive_critic_2026-10-28.json",
+      "sha256": "b5bfc85fee74809b89ce4bd42c4467f3b32a22b032fb24b945d468b30bf64c90"
+    },
+    {
+      "path": "configs/diffusion_assets.json",
+      "sha256": "3b88a6f7b37b430fdee3cf12f477e163333d4b50a9df016e25c53239ecf938c8"
+    },
+    {
+      "path": "configs/fixture_smoke.json",
+      "sha256": "298478ba6c4262338efbc95a738874d7b12a40ca904b083eebcf0b4494c9369a"
+    },
+    {
+      "path": "configs/ice_experiment.json",
+      "sha256": "bde1420123323a8c16318e148d6926a04a81c4244f19c8358e650c079f6a9b90"
+    },
+    {
+      "path": "configs/ice_input_manifest.json",
+      "sha256": "856aebac7c60ae7ebdae453499ae3be03eddc2c6f040e08b1296d760aa192509"
+    },
+    {
+      "path": "configs/lift_diffusion_assets.json",
+      "sha256": "0865ba32afe071252e1b517be19532c781d8495843b144bc51cc6f9c030416bc"
+    },
+    {
+      "path": "configs/lift_diffusion_env.json",
+      "sha256": "fbc573eb5be28754ed1d29531745d7a0145c78f859db57d7e9924dd1df40a142"
+    },
+    {
+      "path": "configs/mechanism_pilot_2026-10-29.json",
+      "sha256": "e6cc3754acfef13087860715f769eaa04e1e9cfd755944f6006efa80417ef022"
+    },
+    {
+      "path": "configs/presentation_action_utility_2026-10-29.json",
+      "sha256": "9fa171897a23fa7c939dc7b24bd9c3ba321c2be80680f770a43fdbb834ad94a7"
+    },
+    {
+      "path": "configs/presentation_detector_2026-10-29.json",
+      "sha256": "3c9001a8d15518589f57c6a47bd3984449877a6cc41d26f388a18103a1a63a70"
+    },
+    {
+      "path": "configs/square_diffusion_assets.json",
+      "sha256": "c7fdb57ed03d22ac0b46350e583bae0d6d08c53425c6fca6c387cee785f6424e"
+    },
+    {
+      "path": "configs/square_diffusion_env.json",
+      "sha256": "ee9fb5d1b07e0500cb8c9135edd5479d78b1ac272ee46961b593e16907b83d57"
+    }
+  ],
+  "collisions": [],
+  "scope": "All current JSON configurations: explicit seed/count, seed lists and range fields; separate literal search of old report references found no matching source IDs. Not a claim about arbitrary external datasets."
+}

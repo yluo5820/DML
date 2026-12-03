@@ -1,0 +1,28 @@
+{
+  "attempts": [
+    {
+      "label": "initial combined",
+      "exit_code": 139,
+      "stage": "Not localized; no explicit stage markers"
+    },
+    {
+      "label": "archived native Q comparison",
+      "exit_code": 139,
+      "stage": "After asset loader passed, before model-load completion marker"
+    },
+    {
+      "label": "faulthandler stage probe",
+      "exit_code": 139,
+      "stage": "Restoring frozen Foresight tensors to saved MPS device in ad hoc torch.load without map_location"
+    }
+  ],
+  "captured_fault_trace_excerpt": "Observed stdout stage markers: beforeheadload, loaded, prefix, features, encoded, bank (1,32,6,7), repeat, beforemodel, constructed. No state marker.\nFatal Python error: Segmentation fault\n  torch/storage.py:270 in mps\n  torch/serialization.py:568 in _mps_deserialize\n  torch/serialization.py:734 in default_restore_location\n  torch/serialization.py:2116 in load_tensor\n  torch/serialization.py:2154 in persistent_load\n  torch/_weights_only_unpickler.py:541 in load\n  torch/serialization.py:2190 in _load\n  torch/serialization.py:1570 in load\n  <stdin>:13 in <module>\nExit139. Duplicate AVFoundation class warnings also appeared, but they are not established as the cause.\n",
+  "diagnostic_command": "PYTHONPATH=src:scripts OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMBA_NUM_THREADS=1 runs/mulligan-reference-2026-11-01/source/.venv/bin/python -X faulthandler < preserved failure source",
+  "command_source": "verification-source/frozen-head-smoke-mps-failure.py",
+  "resolution": "Use map_location=cpu in the ad hoc comparison, as production scorer and independent auditor already do. Corrected comparison passed; no implementation, model, criterion or numerical tolerance changed.",
+  "production_paths_already_cpu_mapped": true,
+  "new_scientific_data_or_outcomes": false,
+  "corrected_receipt": "frozen-head-audit-smoke.json",
+  "corrected_log": "frozen-head-audit-smoke-cpu.log",
+  "numpy_warning_note": "Corrected run emitted macOS matmul floating-point warnings; every compared output was explicitly finite and passed unchanged tolerance."
+}

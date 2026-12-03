@@ -1,0 +1,29 @@
+{
+  "checked_utc": "2026-11-01T20:41:59.543688+00:00",
+  "job_id": 6756021,
+  "slurm_state": "COMPLETED",
+  "slurm_exit_code": "0:0",
+  "slurm_elapsed": "01:22:00",
+  "start_eastern": "2026-11-01T14:19:51-05:00",
+  "end_eastern": "2026-11-01T15:41:51-05:00",
+  "supervisor_status": "completed",
+  "supervisor_exit_code": 0,
+  "workflow_state": "complete",
+  "workflow_phase": "audited",
+  "execution_attempts": 5138,
+  "reported_source_records_including_preflight": 130,
+  "reported_complete_records_including_preflight": 130,
+  "reported_branch_records": 5120,
+  "worker_errors": [],
+  "evaluation_files": [
+    "RESULTS.md",
+    "results.json",
+    "raw_predictions.json",
+    "comparison.png",
+    "verification.json"
+  ],
+  "independent_verification": "Pending download; no final numerical outcome claim.",
+  "download_attempt": "Shared SSH socket disappeared between the successful status check and rsync; no data downloaded. Explicit ssh control check confirmed socket absent.",
+  "connection_requirement": "bash /Users/yluo/Downloads/Projects/DML/cluster/connect.sh",
+  "recorded_utc": "2026-11-01T20:52:26.039057+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "created_utc": "2026-11-02T00:46:52.082627+00:00",
+  "software_checks": 11,
+  "supervisor_checks": 6,
+  "native_local_checks": {
+    "passed": true,
+    "source": 30990,
+    "scientific_collection_started": false,
+    "elapsed_seconds": 7.451091766357422,
+    "exact_live_restore": true,
+    "native_batch2_samples2": {
+      "normalized_actions": 0.0,
+      "min_q": 0.0
+    },
+    "numpy_critic_max_absolute_error": 2.595089080292823e-07,
+    "numpy_critic_tolerance": {
+      "atol": 5e-05,
+      "rtol": 2e-05
+    },
+    "model_manifest_sha256": "347ba2fa6cc7aaba0b2341dbe7a67604c87c88e9e9f3fbe6e801090c98a7b1bd",
+    "code_sha256": {
+      "/Users/yluo/Downloads/Projects/DML/scripts/check_mulligan_local.py": "ef2e0df7600c5c02fbe7e00800bdb729a39791bbcd3b599d4dcec6825013bdc3",
+      "/Users/yluo/Downloads/Projects/DML/scripts/mulligan_runtime.py": "fbe15361bc40e734297d5ed85fd63e823609fd170b365adf5d6e22085cfb825e",
+      "/Users/yluo/Downloads/Projects/DML/scripts/audit_mulligan_pilot.py": "3dd521b56b7d5e3647a63fb88025d9d514bbe31ca4d29e2a63aea0085ae1ace2"
+    },
+    "scope": "Short engineering state restore and batch-order test; the separate full-horizon CUDA/16-lane checks remain mandatory."
+  },
+  "script_sha256": {
+    "scripts/fetch_mulligan_inputs.py": "cccaba961651190f849d71e45eacf4ebba95ebeca548bcc4c88e14e91a489953",
+    "scripts/audit_mulligan_pilot.py": "5ac1b4076f5fd8b1ed36618ccbb7e6342f8ba39c0a90815b1d9a60fe27f7af59",
+    "scripts/check_mulligan_local.py": "ef2e0df7600c5c02fbe7e00800bdb729a39791bbcd3b599d4dcec6825013bdc3",
+    "scripts/mulligan_runtime.py": "fbe15361bc40e734297d5ed85fd63e823609fd170b365adf5d6e22085cfb825e",
+    "scripts/audit_mulligan_reference.py": "88315bb52fdcfba92c7cfa293467b66cd43104530fa2673f8ba2c2bdeacc428e",
+    "scripts/preflight_mulligan.py": "41a6b048dc985ff8abdb31bbfee9928a45c4bea46d2afad4d675a55ffbbae291",
+    "scripts/run_mulligan_pilot.py": "11f5b444bb9b771cef99ddd2acc6c7d2aa6c68c77b2c799315c5025936bf1c26",
+    "scripts/report_mulligan_pilot.py": "a99b0346d32ed765a13a9cd354bd800710cd5043c05282b68620dc9707889f16",
+    "scripts/check_mulligan_runtime.py": "9474f1a7b6bda3a5705c93499a9e719c1656deea1e6938c1f41cc8ce51103065",
+    "cluster/mulligan_pilot.sbatch": "f91565e7b4e12dc6eb6fd23659b67f10d11670ed1b6eb719f04be7f6da0115ec",
+    "cluster/mulligan_workflow.sh": "5f29395cbfa3a3a80b50af7717683903c5f4313ff77b312eef8a955b2c860e27",
+    "cluster/submit_mulligan.py": "4f8dc8c8dcd0e8f18883b5e6a91a8d6fa3e7e9af7bf72af79f26d28961b9093e",
+    "configs/mulligan_pilot_2026-11-01.json": "da5811a2a71f8f8a927feeb86afe9d8f642d17f7b5b7805ab8a164f6442a43b8",
+    "tests/test_mulligan_pilot.py": "eb34cc3921820a7ca9b9845b7c127a6cad47dcdd37c8bf0d2a593d62140fd51b"
+  },
+  "scope": "Local checks; full CUDA/horizon/time/storage gate still mandatory before scientific collection. Audit archive handling changed after local numerical check; critic and normalization math unchanged."
+}

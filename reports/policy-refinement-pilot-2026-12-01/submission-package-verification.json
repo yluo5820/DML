@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-01T19:52:56.625285+00:00",
+  "revision": "ca380e274347a0f0aa0bc71561e05d40b1642d1f",
+  "bundle_manifest_sha256": "71fb4c052df3529d84e886fb1a3e86c994084527d61b9f005be7cbca56e5a7fc",
+  "checks": {
+    "gtsam": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+    "GTDynamics": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+    "vjepa2": "204698b45b3712590f06245fbfba32d3be539812",
+    "project_entrypoints_match_commit": true
+  },
+  "input_files_verified": 114,
+  "no_new_simulation": true
+}

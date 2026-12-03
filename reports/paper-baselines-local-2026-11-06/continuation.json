@@ -1,0 +1,85 @@
+{
+  "updated_utc": "2026-11-07T06:04:46.913079+00:00",
+  "goal": "paused_by_user_before_new_evaluation_request",
+  "state": "local_diagnostic_verified",
+  "scientific_training_started": true,
+  "test_outcomes_seen": true,
+  "next": [
+    "Fresh 128-source evaluation is tracked separately in reports/visual-baselines-fresh-2026-11-21."
+  ],
+  "protocol": "configs/visual_baselines_local_2026-11-06.json",
+  "data_run": "runs/paper-baselines-2026-11-06/data",
+  "fit_run": "runs/paper-baselines-2026-11-06/completion-attempt3/fit",
+  "fit_source": "runs/paper-baselines-2026-11-06/fit-source-2726ee8",
+  "encoding_supervisor": "runs/paper-baselines-2026-11-06/encode-supervisor.json",
+  "data_audit": "data-audit.json",
+  "encoding_audit": "encoding-audit.json",
+  "predictor_supervisor": "runs/paper-baselines-2026-11-06/predictor-supervisor.json",
+  "predictor_log": "runs/paper-baselines-2026-11-06/predictor.log",
+  "predictor_start_utc": "2026-11-06T18:26:03Z",
+  "predictor_deadline_utc": "2026-11-07T06:26:03Z",
+  "execution_note": "Foresight model/features/predictor are reused unchanged from prior attempts. Only the first-update-failed FIERCE-inspired readout is fitted on CPU with the same fixed seed/data/architecture/optimizer/300 epochs; CPU dropout stream can differ. Calibration/locks use original 2726ee8 MPS; prediction/execution/audit use original 196e0bf. No new post-fit time is added.",
+  "predictor_last_verified_epoch": 200,
+  "first_epoch_seconds": 115.0509189160075,
+  "runtime_estimate": "Completed; all 16 test sources and 304 selected continuations audited.",
+  "postfit_budget_note": "Original one-hour guard preserved as failed at 68/72 complete features. Explicit execution amendment adds one bounded 90-minute continuation; all scientific settings unchanged.",
+  "continuation_runner": {
+    "state": "complete",
+    "session_id": 88425,
+    "source": "runs/paper-baselines-2026-11-06/cpu-head-repair-source-30800d6",
+    "status": "runs/paper-baselines-2026-11-06/completion-attempt3/continuation_workflow.json",
+    "log": "runs/paper-baselines-2026-11-06/completion-attempt3.log",
+    "pid": 38680
+  },
+  "manual_completion_requirements": [
+    "Inspect final independent audit and all 16 source identities, exact selected-union pairing/replay, model hashes, uncertainty and result denominators.",
+    "Verify attempt3 uses the complete attempt2 features and unchanged Foresight checkpoint, plus the disclosed CPU-trained FIERCE-inspired head.",
+    "Both extra original-paper calibration and first-resumed-source reverse-prediction checks are already passed; preserve their original receipts and metadata correction.",
+    "Promote verified results only, finish README/usage/progress, preserve all attempted artifacts and sync to the existing private remote if available."
+  ],
+  "software_tests": {
+    "pinned_native_runtime": 36,
+    "passed": true,
+    "receipt": "reports/paper-baselines-local-2026-11-06/pinned-runtime-tests.log"
+  },
+  "monitor_receipt": "runs/paper-baselines-2026-11-06/monitor-halfway.json",
+  "git_sync": {
+    "state": "persistent_reconnection_requested_for_final_sync",
+    "last_successful_commit": "87c9eee53d5c0107d90c84663a247515114b9ec3",
+    "checked_utc": "2026-11-07T03:46:05.578194+00:00",
+    "receipt": "Push confirmed 4ab1ffb..87c9eee to ice/codex/mechanism-pilot after user reconnected.",
+    "pending_from_commit": "c26fe4f",
+    "note": "Both saved socket paths were absent. Asked once after the successful earlier sync to reconnect and leave the terminal session open; do not repeat while unanswered.",
+    "requested_utc": "2026-11-07T06:03:47.372848+00:00"
+  },
+  "native_calibration_validation_source": "native-calibration-source.json",
+  "predictor_completed_utc": "2026-11-07T04:10:57Z",
+  "predictor_audit": "predictor-completion-audit.json",
+  "execution_amendment_plan": "execution-amendment-plan.json",
+  "active_run": "runs/paper-baselines-2026-11-06/completion-attempt3",
+  "original_attempt_preserved": "runs/paper-baselines-2026-11-06",
+  "resumed_feature_validation_source": "resumed-feature-check-source.json",
+  "archived_sources_audit": "archived-sources-audit.json",
+  "manual_checks_passed": {
+    "native_band": "native-calibration-verification.json",
+    "reused_features": "preserved-features-audit.json",
+    "new_source_reference_replay": "resumed-feature-reference-verification.json",
+    "reference_identity_metadata_correction": "resumed-feature-reference-identity.json"
+  },
+  "postfit_deadline_utc": "2026-11-07T06:42:16Z",
+  "head_backend_amendment": "head-backend-amendment.json",
+  "execution_workload": {
+    "allocated_sources": 16,
+    "distinct_locked_executable_prefixes": 76,
+    "paired_futures_per_prefix": 4,
+    "planned_nonrepeat_continuations": 304,
+    "repeat_sources": [
+      65056,
+      65064
+    ],
+    "execution_status": "runs/paper-baselines-2026-11-06/completion-attempt3/outcomes/status.json",
+    "execution_deadline_utc": "2026-11-07T10:01:16Z"
+  },
+  "pending_final_artifacts": [],
+  "additional_execution_contract": "execution-contract-verification.json"
+}

@@ -1,0 +1,29 @@
+{
+  "phase": "submitted",
+  "revision": "23e34f98b7fa05ba5f776d29c98b00a165fe60af",
+  "project": "/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01",
+  "output": "/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01",
+  "banks": "/storage/ice1/9/8/yluo432/dml-mulligan-banks-2026-11-01",
+  "gpus": 1,
+  "gpu_type": "h200",
+  "cpus": 32,
+  "memory_gib": 64,
+  "wall_limit_hours": 8,
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--chdir",
+    "/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01",
+    "--export",
+    "ALL,DML_PROJECT=/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01,DML_RESULTS=/home/hice1/yluo432/dml-runs/mulligan-pilot-2026-11-01,DML_BANKS=/storage/ice1/9/8/yluo432/dml-mulligan-banks-2026-11-01,DML_REVISION=23e34f98b7fa05ba5f776d29c98b00a165fe60af",
+    "/storage/ice1/9/8/yluo432/dml-mulligan-pilot-2026-11-01/cluster/mulligan_pilot.sbatch"
+  ],
+  "submitted_utc": "2026-11-02T00:47:54.291162+00:00",
+  "home_free_bytes": 2665037824,
+  "project_free_bytes": 4148822016,
+  "scientific_collection_started": false,
+  "sbatch_stdout": "6768594\n",
+  "sbatch_stderr": "",
+  "sbatch_exit_code": 0,
+  "job_id": 6768594
+}

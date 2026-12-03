@@ -1,0 +1,15 @@
+{
+  "source_output": "/storage/ice1/9/8/yluo432/dml-runs/visual-fullbank-2026-11-26",
+  "local_run": "runs/visual-fullbank-2026-11-26-attempt2-failed",
+  "downloaded_files_including_added_slurm_receipts": 573,
+  "local_file_bytes": 47089691,
+  "remote_regular_file_checksums_identical": true,
+  "checksum_metadata_only_difference": [
+    ".d..t.... receipts/"
+  ],
+  "metadata_difference_reason": "The separate Slurm receipt copy added receipts/slurm-submission locally; the parent receipts directory timestamp differs. No regular file content differs.",
+  "slurm_receipts_preserved": true,
+  "slurm_receipt_checksums_identical": true,
+  "slurm_checksum_rsync_exit_code": 0,
+  "all_prior_artifacts_retained": true
+}

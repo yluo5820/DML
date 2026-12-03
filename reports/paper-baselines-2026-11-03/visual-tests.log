@@ -1,0 +1,12 @@
+test_alignment_and_source_leakage_rejected (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_ar_does_not_read_real_next_frame_as_context (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_causal_data_query_excludes_future_and_outcome (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_chunk_branching_uses_later_commands_without_cross_branch_history (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_encoder_stays_frozen_and_frame_local (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_progress_independent_of_candidate_and_future (test_visual_reconstruction.VisualReconstructionTests) ... ok
+test_progress_labels_mask_and_gradient_direction (test_visual_reconstruction.VisualReconstructionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.129s
+
+OK

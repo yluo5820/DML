@@ -1,0 +1,14 @@
+{
+  "shared_connection": "default ice-login master available",
+  "project_quota_used_kib": 296239144,
+  "project_quota_limit_kib": 314572800,
+  "project_headroom_bytes": 18773663744,
+  "project_files_used": 995647,
+  "project_files_limit": 1000000,
+  "project_inodes_free": 4353,
+  "frozen_bundle_remote": "/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21",
+  "bundle_manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49",
+  "cleanup_performed": false,
+  "note": "Initial quota and existing-manifest check only. Actual output-size/inode and complete-cohort time gates still required before scientific collection. Public caches and dependency builds belong in job-owned node temporary storage.",
+  "recorded_eastern": "2026-12-01T14:24:46.709423-05:00"
+}

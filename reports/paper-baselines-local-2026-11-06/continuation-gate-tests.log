@@ -1,0 +1,7 @@
+test_completed_receipt_requires_all_epochs_and_exact_model (test_visual_continuation_gate.ContinuationGateTests) ... ok
+test_does_not_continue_failed_or_partial_training (test_visual_continuation_gate.ContinuationGateTests) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK

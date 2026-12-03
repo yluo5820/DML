@@ -1,0 +1,12 @@
+{
+  "revision": "30800d6a1df3ab6ae91c26911927af92e84351c0",
+  "source": "runs/paper-baselines-2026-11-06/cpu-head-repair-source-30800d6",
+  "archive": "runs/paper-baselines-2026-11-06/cpu-head-repair-source-30800d6.tar",
+  "archive_sha256": "dcd774b690c1d1a4004efb16a7efb8593c4a6b68e7c35595abceb6316dde53f5",
+  "entrypoint_sha256": "a19f0713872d714822905f977d8337ff3e6dfdc1f160fd0c690a7041baf24f7b",
+  "original_fit_source": "fit-source-2726ee8",
+  "unchanged_validation_source": "validation-source-196e0bf",
+  "launch_as_module_with_original_imports_first": true,
+  "no_postfit_deadline_extension": true,
+  "created_unix": 1794030726.488606
+}

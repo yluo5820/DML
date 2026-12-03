@@ -1,0 +1,6 @@
+{
+  "bundle_manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49",
+  "training_protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "evaluation_protocol_sha256": "e2b20b916b4cefd8248fd1a517d12fe92e32c3810fc14f309c5566508472fd03",
+  "training_or_calibration_performed": false
+}

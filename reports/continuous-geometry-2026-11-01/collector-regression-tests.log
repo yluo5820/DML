@@ -1,0 +1,67 @@
+test_audit_accounts_for_float32_absolute_coordinate_rounding (test_mechanism_actions.MechanismActionsTests) ... ok
+test_audit_detects_bit_only_changes (test_mechanism_actions.MechanismActionsTests) ... ok
+test_audit_detects_modified_tail_rotation_and_gripper (test_mechanism_actions.MechanismActionsTests) ... ok
+test_audit_rejects_limit_violation_and_wrong_envelope (test_mechanism_actions.MechanismActionsTests) ... ok
+test_audit_rejects_malformed_candidate_and_parameters (test_mechanism_actions.MechanismActionsTests) ... ok
+test_expected_envelope_and_preserved_components (test_mechanism_actions.MechanismActionsTests) ... ok
+test_invalid_limits (test_mechanism_actions.MechanismActionsTests) ... ok
+test_invalid_predictions (test_mechanism_actions.MechanismActionsTests) ... ok
+test_invalid_probe_axis (test_mechanism_actions.MechanismActionsTests) ... ok
+test_invalid_z (test_mechanism_actions.MechanismActionsTests) ... ok
+test_no_input_mutation_or_shared_prediction_memory (test_mechanism_actions.MechanismActionsTests) ... ok
+test_probe_order_axis_and_independent_arrays (test_mechanism_actions.MechanismActionsTests) ... ok
+test_rejects_overflowing_correction (test_mechanism_actions.MechanismActionsTests) ... ok
+test_zero_preserves_every_bit_including_executable_signed_zero (test_mechanism_actions.MechanismActionsTests) ... ok
+test_changed_executed_orientation_rejected_even_with_updated_hash (test_mechanism_report.MechanismReportTest) ... ok
+test_correction_preserves_signed_zero_and_unexecuted_bits (test_mechanism_report.MechanismReportTest) ... ok
+test_default_refuses_incomplete_and_writes_only_verification (test_mechanism_report.MechanismReportTest) ... Refusing results: run is incomplete (1 missing items). See /private/var/folders/ms/28hvhzzx63g3n4c1gjnxt5nw0000gn/T/tmp67inb6rt/report/verification.json.
+ok
+test_missing_query_and_changed_outcome_hash_rejected (test_mechanism_report.MechanismReportTest) ... ok
+test_nominal_first_ties_and_paired_harms (test_mechanism_report.MechanismReportTest) ... ok
+test_nonfinite_trace_rejected_even_with_matching_hash (test_mechanism_report.MechanismReportTest) ... ok
+test_seed_from_another_stream_rejected (test_mechanism_report.MechanismReportTest) ... ok
+test_unfinished_attempt_cost_flagged (test_mechanism_report.MechanismReportTest) ... ok
+test_accepts_intact_completed_preflight (test_mechanism_runtime.CompletedPreflightIntegrityTests) ... ok
+test_rejects_missing_run_receipt (test_mechanism_runtime.CompletedPreflightIntegrityTests) ... ok
+test_rejects_missing_trajectory (test_mechanism_runtime.CompletedPreflightIntegrityTests) ... ok
+test_rejects_modified_trajectory (test_mechanism_runtime.CompletedPreflightIntegrityTests) ... ok
+test_restores_both_states_after_exception (test_mechanism_runtime.EnvironmentRandomnessTests) ... ok
+test_restores_caller_states_and_reproduces_draws (test_mechanism_runtime.EnvironmentRandomnessTests) ... ok
+test_phase_streams_sources_steps_namespaces_and_roots_are_separate (test_mechanism_runtime.SeedIntegrityTests) ... ok
+test_reproducible_and_independent_of_candidate_identity_or_order (test_mechanism_runtime.SeedIntegrityTests) ... ok
+test_copied_controller_buffers_compare_contents_and_detect_mutations (test_mechanism_runtime.SnapshotIntegrityTests) ... ok
+test_detects_nested_controller_history_and_rng_mutations (test_mechanism_runtime.SnapshotIntegrityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.031s
+
+OK
+test_causal_features_only_current_candidate_changes (test_paired_supervision.PairedSupervisionTests) ... ok
+test_compact_storage_preserves_observations_and_actions (test_paired_supervision.PairedSupervisionTests) ... ok
+test_concordance_reports_ties_and_denominators (test_paired_supervision.PairedSupervisionTests) ... ok
+test_difference_gradient_rewards_better_action (test_paired_supervision.PairedSupervisionTests) ... ok
+test_epoch_zero_and_matched_schedule (test_paired_supervision.PairedSupervisionTests) ... ok
+test_freeze_refuses_changed_choice_and_prior_execution (test_paired_supervision.PairedSupervisionTests) ... ok
+test_frozen_checkpoint_mutation_rejected (test_paired_supervision.PairedSupervisionTests) ... ok
+test_full_training_receipts_and_test_gate (test_paired_supervision.PairedSupervisionTests) ... {"fit": "N", "seed": 11, "selected_epoch": 0}
+{"fit": "N", "seed": 22, "selected_epoch": 0}
+{"fit": "N", "seed": 33, "selected_epoch": 0}
+{"fit": "B", "seed": 11, "selected_epoch": 0}
+{"fit": "B", "seed": 22, "selected_epoch": 0}
+{"fit": "B", "seed": 33, "selected_epoch": 0}
+{"fit": "P", "seed": 11, "selected_epoch": 0}
+{"fit": "P", "seed": 22, "selected_epoch": 0}
+{"fit": "P", "seed": 33, "selected_epoch": 0}
+ok
+test_invalid_overlapping_allocation_rejected (test_paired_supervision.PairedSupervisionTests) ... ok
+test_nominal_arm_has_no_alternative_training_gradient (test_paired_supervision.PairedSupervisionTests) ... ok
+test_paired_intervals_cluster_by_source (test_paired_supervision.PairedSupervisionTests) ... ok
+test_repeats_do_not_change_source_weight (test_paired_supervision.PairedSupervisionTests) ... ok
+test_soft_target_bce_equals_all_binary_repeats (test_paired_supervision.PairedSupervisionTests) ... ok
+test_split_half_does_not_evaluate_on_selection_futures (test_paired_supervision.PairedSupervisionTests) ... ok
+test_ties_contribute_difference_loss (test_paired_supervision.PairedSupervisionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.664s
+
+OK

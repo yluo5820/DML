@@ -1,0 +1,110 @@
+{
+  "attempted_eastern": "2026-12-01T14:55:38.154344-05:00",
+  "revision": "ca380e274347a0f0aa0bc71561e05d40b1642d1f",
+  "manifest_sha256": "71fb4c052df3529d84e886fb1a3e86c994084527d61b9f005be7cbca56e5a7fc",
+  "remote_bundle_verified": true,
+  "project_free_bytes": 18633732096,
+  "project_free_inodes": 4288,
+  "quota": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 296375796  314572800 314572800       -  995712  1000000 1000000       -\n",
+  "script_sha256": "ebf163d9fcdd30cad23d302b5a0132b9bc39284421cb8e90790eddbd33c517e2",
+  "bundle_remote": "/storage/ice1/9/8/yluo432/dml-inputs/policy-refinement-2026-12-01",
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01",
+  "slurm_logs_remote": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm",
+  "resources": {
+    "gpus": 1,
+    "gpu_type": "H200",
+    "cpus": 32,
+    "memory_GiB": 64,
+    "wall_seconds": 28800,
+    "nice": 0,
+    "setup_and_engineering_included": true,
+    "automatic_retry": false
+  },
+  "sbatch_returncode": 0,
+  "sbatch_stdout": "7464652\n",
+  "sbatch_stderr": "",
+  "job_id": 7464652,
+  "submitted": true,
+  "slurm_record": "JobId=7464652 JobName=dml-policy-refinement UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583333 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A SubmitTime=2026-12-01T14:55:38 EligibleTime=2026-12-01T14:55:38 AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-01T14:55:38 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3806270 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=32,mem=64G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=32 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=(null) SubmitLine=sbatch --parsable --nice=0 --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.err --export=ALL WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.out TresPerNode=gres/gpu:h200:1 TresPerTask=cpu=32\n",
+  "own_queue": "7464652|dml-policy-refinement|PENDING|583333|(None)\n7369710|ivlf-train-05|PENDING|573337|(Priority)\n7369711|ivlf-train-06|PENDING|573333|(Dependency)\n",
+  "scientific_protocol_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf",
+  "scientific_config": "configs/policy_refinement_pilot_2026-12-01.json",
+  "science_ids": {
+    "dev": [
+      69000,
+      69001,
+      69002,
+      69003,
+      69004,
+      69005,
+      69006,
+      69007
+    ],
+    "fresh": [
+      69100,
+      69101,
+      69102,
+      69103,
+      69104,
+      69105,
+      69106,
+      69107,
+      69108,
+      69109,
+      69110,
+      69111,
+      69112,
+      69113,
+      69114,
+      69115,
+      69116,
+      69117,
+      69118,
+      69119,
+      69120,
+      69121,
+      69122,
+      69123,
+      69124,
+      69125,
+      69126,
+      69127,
+      69128,
+      69129,
+      69130,
+      69131
+    ]
+  },
+  "engineering_sources": [
+    66990,
+    66991
+  ],
+  "futures": {
+    "dev": [
+      100,
+      101,
+      102,
+      103
+    ],
+    "fresh": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ]
+  },
+  "local_controller_gate_passed": true,
+  "local_independent_audit": "reports/policy-refinement-pilot-2026-12-01/constrained-screen-02-final-audit.json",
+  "software_checks": {
+    "passed": 109,
+    "subtests_passed": 40,
+    "scientific_auditor_integration_tests_passed": true
+  },
+  "no_scientific_outcomes_collected_at_submission": true,
+  "queue_estimate_not_available": true,
+  "connection_requirement": "bash /Users/yluo/.local/bin/ice-connect"
+}

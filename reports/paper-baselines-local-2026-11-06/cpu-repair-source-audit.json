@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "revision": "30800d6a1df3ab6ae91c26911927af92e84351c0",
+  "archive_sha256": "dcd774b690c1d1a4004efb16a7efb8593c4a6b68e7c35595abceb6316dde53f5",
+  "archived_files_checked": 168,
+  "source": "runs/paper-baselines-2026-11-06/cpu-head-repair-source-30800d6",
+  "original_fit_helper_verified": true
+}

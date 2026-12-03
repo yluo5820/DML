@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "preflight": [
+    {
+      "seed": 27990,
+      "passed": true
+    },
+    {
+      "seed": 27991,
+      "passed": true
+    }
+  ],
+  "new_collector_source": 28000,
+  "all_40_branches_and_5_reverse_checks_passed": true,
+  "terminal_executions": 53,
+  "pooled_into_cluster_data": false,
+  "source_archive_sha256": "1765331db8bad8bab6d3788d8b78aec7574674c336b472273276bf693fa3b56c",
+  "source_manifest_sha256": "236e49f96ea38a0a63af26c5d2f2682247d1eb580db79f348d1907b3321b6f10",
+  "completed_unix": 1793319260.221212
+}

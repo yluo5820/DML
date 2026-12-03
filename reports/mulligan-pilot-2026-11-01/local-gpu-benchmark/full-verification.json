@@ -1,0 +1,123 @@
+{
+  "source": 30990,
+  "scientific_collection_started": false,
+  "started_utc": "2026-11-02T02:33:16.325700+00:00",
+  "scope": "Two fixed engineering proposals, 16 streams, forward/reversed order; not the complete scientific runtime gate.",
+  "model_manifest_sha256": "347ba2fa6cc7aaba0b2341dbe7a67604c87c88e9e9f3fbe6e801090c98a7b1bd",
+  "snapshot_sha256": "b515d8a877bd95397560abc7feee771ed74a53d823155733d07960069400e09b",
+  "code_sha256": {
+    "benchmark_mulligan_mps_rollout.py": "fd1824d222a912c87edf914f625306a2fd9a638033640deefbd66cfc548102a1",
+    "mulligan_runtime.py": "fbe15361bc40e734297d5ed85fd63e823609fd170b365adf5d6e22085cfb825e",
+    "preflight_mulligan.py": "41a6b048dc985ff8abdb31bbfee9928a45c4bea46d2afad4d675a55ffbbae291"
+  },
+  "records": [
+    {
+      "elapsed": 150.5486307500105,
+      "inference_seconds": 148.02087895813747,
+      "physics_seconds": 2.5266897140536457,
+      "queries": 56,
+      "candidate": 0,
+      "ordinal": 0,
+      "terminal_steps": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        193,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        357
+      ]
+    },
+    {
+      "elapsed": 163.79986016699695,
+      "inference_seconds": 161.2349078709376,
+      "physics_seconds": 2.564024418912595,
+      "queries": 56,
+      "candidate": 1,
+      "ordinal": 1,
+      "terminal_steps": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        196,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400
+      ]
+    },
+    {
+      "elapsed": 181.91916579101235,
+      "inference_seconds": 179.52883233004832,
+      "physics_seconds": 2.3893936272361316,
+      "queries": 56,
+      "candidate": 1,
+      "ordinal": 2,
+      "terminal_steps": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        196,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400
+      ]
+    },
+    {
+      "elapsed": 188.1015216249798,
+      "inference_seconds": 185.74947249982506,
+      "physics_seconds": 2.351074458885705,
+      "queries": 56,
+      "candidate": 0,
+      "ordinal": 3,
+      "terminal_steps": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        193,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        357
+      ]
+    }
+  ],
+  "passed": true,
+  "phase": "complete",
+  "elapsed_seconds": 692.5151924160018,
+  "full_horizon_replay_order_exact": true
+}

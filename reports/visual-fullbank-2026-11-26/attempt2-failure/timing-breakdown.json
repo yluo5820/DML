@@ -1,0 +1,158 @@
+{
+  "samples": [
+    {
+      "source": 66990,
+      "pair": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "chunks": [
+        20,
+        20
+      ],
+      "wall_seconds": 6.290028066956438,
+      "comparison_and_serialization_seconds": 0.18106435297522694,
+      "inference_seconds": 5.732117454987019,
+      "inference_seconds_per_group_query": 0.15084519618386893,
+      "inference_fraction_of_wall": 0.9113023652628349,
+      "receive_wait_seconds": 0.27007689082529396,
+      "normalized_pair_seconds": 18.442613396805246
+    },
+    {
+      "source": 66990,
+      "pair": 1,
+      "slots": [
+        16,
+        0
+      ],
+      "chunks": [
+        20,
+        20
+      ],
+      "wall_seconds": 6.648212944972329,
+      "comparison_and_serialization_seconds": 0.17457331100013107,
+      "inference_seconds": 6.373705406324007,
+      "inference_seconds_per_group_query": 0.16772908964010544,
+      "inference_fraction_of_wall": 0.9587095749007383,
+      "receive_wait_seconds": 0.20496272086165845,
+      "normalized_pair_seconds": 19.44494082952151
+    },
+    {
+      "source": 66990,
+      "pair": 2,
+      "slots": [
+        0,
+        16
+      ],
+      "chunks": [
+        20,
+        20
+      ],
+      "wall_seconds": 7.090372157981619,
+      "comparison_and_serialization_seconds": 0.12269649398513138,
+      "inference_seconds": 6.707770302775316,
+      "inference_seconds_per_group_query": 0.1765202711256662,
+      "inference_fraction_of_wall": 0.9460392421326419,
+      "receive_wait_seconds": 0.2328250539721921,
+      "normalized_pair_seconds": 20.557245658105238
+    },
+    {
+      "source": 66990,
+      "pair": 3,
+      "slots": [
+        1,
+        0
+      ],
+      "chunks": [
+        20,
+        20
+      ],
+      "wall_seconds": 7.449520945898257,
+      "comparison_and_serialization_seconds": 0.12271681695710868,
+      "inference_seconds": 7.080346474889666,
+      "inference_seconds_per_group_query": 0.18632490723393857,
+      "inference_fraction_of_wall": 0.9504431931006435,
+      "receive_wait_seconds": 0.2543644061079249,
+      "normalized_pair_seconds": 21.58087762413779
+    },
+    {
+      "source": 66991,
+      "pair": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "chunks": [
+        18,
+        18
+      ],
+      "wall_seconds": 6.907553322031163,
+      "comparison_and_serialization_seconds": 0.15931218909099698,
+      "inference_seconds": 6.587314231437631,
+      "inference_seconds_per_group_query": 0.19374453621875384,
+      "inference_fraction_of_wall": 0.9536392879411946,
+      "receive_wait_seconds": 0.22377618018072098,
+      "normalized_pair_seconds": 22.37840745188684
+    },
+    {
+      "source": 66991,
+      "pair": 1,
+      "slots": [
+        17,
+        0
+      ],
+      "chunks": [
+        18,
+        18
+      ],
+      "wall_seconds": 6.937584047089331,
+      "comparison_and_serialization_seconds": 0.16739904799032956,
+      "inference_seconds": 6.573719057138078,
+      "inference_seconds_per_group_query": 0.19334467815111994,
+      "inference_fraction_of_wall": 0.9475516278460204,
+      "receive_wait_seconds": 0.2243539207847789,
+      "normalized_pair_seconds": 22.499113134418923
+    },
+    {
+      "source": 66991,
+      "pair": 2,
+      "slots": [
+        0,
+        17
+      ],
+      "chunks": [
+        18,
+        18
+      ],
+      "wall_seconds": 7.1382582020014524,
+      "comparison_and_serialization_seconds": 0.11892484605778009,
+      "inference_seconds": 6.812502427841537,
+      "inference_seconds_per_group_query": 0.20036771846592755,
+      "inference_fraction_of_wall": 0.9543648093216103,
+      "receive_wait_seconds": 0.21536047977861017,
+      "normalized_pair_seconds": 22.98107965218757
+    },
+    {
+      "source": 66991,
+      "pair": 3,
+      "slots": [
+        1,
+        0
+      ],
+      "chunks": [
+        18,
+        18
+      ],
+      "wall_seconds": 7.0990111799910665,
+      "comparison_and_serialization_seconds": 0.11806910904124379,
+      "inference_seconds": 6.743493031011894,
+      "inference_seconds_per_group_query": 0.19833803032387926,
+      "inference_fraction_of_wall": 0.9499200466142076,
+      "receive_wait_seconds": 0.18625461170449853,
+      "normalized_pair_seconds": 22.854087581935648
+    }
+  ],
+  "max_sample_index": 6,
+  "interpretation": "Policy-inference stage dominates recorded wall time; this stage includes host work and transfers, so the records do not isolate GPU kernels, clock behavior, or a particular hardware cause. Timing drift is observed, not causally attributed."
+}

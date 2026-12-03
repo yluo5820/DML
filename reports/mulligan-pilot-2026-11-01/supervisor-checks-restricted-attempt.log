@@ -1,0 +1,74 @@
+test_deadline_counts_sleep_and_clock_rollback (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+test_deadline_kills_group_after_parent_exits_on_term (test_local_job_supervisor.LocalJobSupervisorTests) ... ERROR
+test_lock_rejects_second_writer_and_signal_stops_first (test_local_job_supervisor.LocalJobSupervisorTests) ... ERROR
+test_nonzero_exit (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+test_normal_and_failed_exit_clean_surviving_descendants (test_local_job_supervisor.LocalJobSupervisorTests) ... test_success_and_log_capture (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+
+======================================================================
+ERROR: test_deadline_kills_group_after_parent_exits_on_term (test_local_job_supervisor.LocalJobSupervisorTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 94, in test_deadline_kills_group_after_parent_exits_on_term
+    self.assert_not_running(int((self.root / "descendant.pid").read_text()))
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 41, in assert_not_running
+    state = subprocess.run(["ps", "-p", str(pid), "-o", "stat="], capture_output=True, text=True)
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 1863, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 1] Operation not permitted: 'ps'
+
+======================================================================
+ERROR: test_lock_rejects_second_writer_and_signal_stops_first (test_local_job_supervisor.LocalJobSupervisorTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 127, in test_lock_rejects_second_writer_and_signal_stops_first
+    self.assert_not_running(child_pid)
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 41, in assert_not_running
+    state = subprocess.run(["ps", "-p", str(pid), "-o", "stat="], capture_output=True, text=True)
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 1863, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 1] Operation not permitted: 'ps'
+
+======================================================================
+ERROR: test_normal_and_failed_exit_clean_surviving_descendants (test_local_job_supervisor.LocalJobSupervisorTests) (code=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 105, in test_normal_and_failed_exit_clean_surviving_descendants
+    self.assert_not_running(int(pidfile.read_text()))
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 41, in assert_not_running
+    state = subprocess.run(["ps", "-p", str(pid), "-o", "stat="], capture_output=True, text=True)
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 1863, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 1] Operation not permitted: 'ps'
+
+======================================================================
+ERROR: test_normal_and_failed_exit_clean_surviving_descendants (test_local_job_supervisor.LocalJobSupervisorTests) (code=9)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 105, in test_normal_and_failed_exit_clean_surviving_descendants
+    self.assert_not_running(int(pidfile.read_text()))
+  File "/Users/yluo/Downloads/Projects/DML/tests/test_local_job_supervisor.py", line 41, in assert_not_running
+    state = subprocess.run(["ps", "-p", str(pid), "-o", "stat="], capture_output=True, text=True)
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/homebrew/anaconda3/envs/mujoco/lib/python3.10/subprocess.py", line 1863, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 1] Operation not permitted: 'ps'
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.662s
+
+FAILED (errors=4)

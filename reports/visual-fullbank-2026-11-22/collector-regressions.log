@@ -1,0 +1,19 @@
+test_conditional_concordance_counts_ties (test_mulligan_pilot.MulliganTests.test_conditional_concordance_counts_ties) ... ok
+test_cross_evaluation_does_not_use_its_own_labels (test_mulligan_pilot.MulliganTests.test_cross_evaluation_does_not_use_its_own_labels) ... ok
+test_earlier_slot_ties_and_nested_choices (test_mulligan_pilot.MulliganTests.test_earlier_slot_ties_and_nested_choices) ... ok
+test_early_successes_remain_zero_benefit (test_mulligan_pilot.MulliganTests.test_early_successes_remain_zero_benefit) ... ok
+test_independent_primary_and_intervals (test_mulligan_pilot.MulliganTests.test_independent_primary_and_intervals) ... ok
+test_independent_streams_and_stable_placements (test_mulligan_pilot.MulliganTests.test_independent_streams_and_stable_placements) ... ok
+test_known_improvement_and_source_unit (test_mulligan_pilot.MulliganTests.test_known_improvement_and_source_unit) ... ok
+test_reject_partial_cohort (test_mulligan_pilot.MulliganTests.test_reject_partial_cohort) ... ok
+test_report_retains_all_early_successes (test_mulligan_pilot.MulliganTests.test_report_retains_all_early_successes) ... /Users/yluo/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/ms/28hvhzzx63g3n4c1gjnxt5nw0000gn/T/matplotlib-jjxgvxkm because there was an issue with the default path (/Users/yluo/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Matplotlib is building the font cache; this may take a moment.
+ok
+test_retained_trace_size_and_exact_commands (test_mulligan_pilot.MulliganTests.test_retained_trace_size_and_exact_commands) ... ok
+test_uniform_expected_counts_proposal_multiplicities (test_mulligan_pilot.MulliganTests.test_uniform_expected_counts_proposal_multiplicities) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 10.749s
+
+OK

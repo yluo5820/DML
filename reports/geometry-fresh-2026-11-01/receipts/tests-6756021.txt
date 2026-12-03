@@ -1,0 +1,10 @@
+test_allocation_and_early_success_weights_and_pair_counts (test_geometry_fresh.GeometryFreshTests.test_allocation_and_early_success_weights_and_pair_counts) ... ok
+test_common_selection_rule_includes_zero_and_breaks_ties_earlier (test_geometry_fresh.GeometryFreshTests.test_common_selection_rule_includes_zero_and_breaks_ties_earlier) ... ok
+test_probability_metric_applies_sigmoid_after_ensemble (test_geometry_fresh.GeometryFreshTests.test_probability_metric_applies_sigmoid_after_ensemble) ... ok
+test_protocol_rejects_shrunk_or_reused_test_allocation (test_geometry_fresh.GeometryFreshTests.test_protocol_rejects_shrunk_or_reused_test_allocation) ... ok
+test_split_half_uses_only_opposite_outcomes (test_geometry_fresh.GeometryFreshTests.test_split_half_uses_only_opposite_outcomes) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.027s
+
+OK

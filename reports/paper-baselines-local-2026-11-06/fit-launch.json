@@ -1,0 +1,14 @@
+{
+  "revision": "2726ee8e9bfaa50fa8ff5a82f588a1da42a42faf",
+  "source_archive_sha256": "96911888d462481330850db4137fc4355e9443097d1baf27f0b79a35c657cbf5",
+  "protocol_sha256": "fda466f21423e7bf429fbb2238841fcd6be27a36cea205b2654a186ba9231b33",
+  "device": "mps",
+  "implicit_cpu_fallback": false,
+  "precision": "float32",
+  "fitting_output": "runs/paper-baselines-2026-11-06/fit",
+  "stage_budgets_seconds": {
+    "encode": 3600,
+    "predictor": 43200,
+    "features_heads_calibrate_lock_combined": 3600
+  }
+}

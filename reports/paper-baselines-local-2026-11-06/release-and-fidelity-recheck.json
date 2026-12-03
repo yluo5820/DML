@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-11-06T18:41:49.721407+00:00",
+  "foresight": {
+    "url": "https://haoranzhangumich.github.io/Forsight_web/",
+    "observation": "Project page still labels code TBD."
+  },
+  "fierce": {
+    "url": "https://github.com/ar-mine/FIERCE",
+    "observation": "Main branch shows one commit, README only, implementation preparation notice."
+  },
+  "paper_fidelity_recheck": {
+    "url": "https://arxiv.org/html/2606.23085v1",
+    "observations": [
+      "Equation 7 and Appendix 7 use predicted latent tokens; our readout input matches that choice.",
+      "Appendix 8 allows predictor fitting on all non-test splits; our pilot deliberately fits only its training split.",
+      "Appendix 9 estimates mean from successful calibration rollouts; our declared calibration convention uses a separate training-success reference.",
+      "Paper monitoring uses a time-varying >= threshold; our fixed-query diagnostic uses a declared strict > boundary."
+    ]
+  },
+  "no_running_protocol_or_model_changed": true
+}

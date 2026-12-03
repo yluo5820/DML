@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "scope": "Supplemental identity metadata; original exact replay receipt is unchanged",
+  "reason": "The original receipt recorded the torch.no_grad decorator wrapper filename instead of the wrapped feature function",
+  "original_verification_sha256": "f4cf47e35d40f860d4a23c81d26f6f77d24caab5db61231b6e798cc85878b714",
+  "actual_feature_module": "/Users/yluo/Downloads/Projects/DML/runs/paper-baselines-2026-11-06/fit-source-2726ee8/src/dml_pilot/paper_baselines/visual_features.py",
+  "actual_feature_module_sha256": "6e51dca2fe2076a41f46fccff7d81d6b30840c469c4d135c6391999ed30da598",
+  "unwrap_method": "inspect.unwrap(readout_features)",
+  "same_explicit_original_source_import_path": true,
+  "no_reexecution_or_outcome_change": true,
+  "created_unix": 1794030822.851212
+}

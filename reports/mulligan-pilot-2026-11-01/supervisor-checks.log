@@ -1,0 +1,11 @@
+test_deadline_counts_sleep_and_clock_rollback (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+test_deadline_kills_group_after_parent_exits_on_term (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+test_lock_rejects_second_writer_and_signal_stops_first (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+test_nonzero_exit (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+test_normal_and_failed_exit_clean_surviving_descendants (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+test_success_and_log_capture (test_local_job_supervisor.LocalJobSupervisorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.658s
+
+OK

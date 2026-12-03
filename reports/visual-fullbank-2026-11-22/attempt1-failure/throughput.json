@@ -1,0 +1,14 @@
+{
+  "passed": false,
+  "fits_time": false,
+  "fits_storage": true,
+  "estimated_seconds_with_margin": 124005.15890658628,
+  "remaining_seconds": 57277.471507549286,
+  "full_horizon_seconds_per_16_future_candidate": 25.481847597530578,
+  "candidate_groups_including_order_repeats": 4160,
+  "space": {
+    "free_bytes": 60642983936,
+    "free_inodes": 10608
+  },
+  "scientific_collection_started": false
+}

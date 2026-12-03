@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-11-06T17:42:46.081011+00:00",
+  "passed": true,
+  "scope": "downloaded receipt, raw-data hashes/alignment, and fixed source archive; not a local re-execution of CUDA predictions",
+  "job_id": 6790987,
+  "revision": "c599ddccf6fa9731f21c7598bea0e13ec5ab49ad",
+  "archived_files_matched_to_git": 201,
+  "local_run": "runs/visual-engineering-2026-11-03-cluster",
+  "node_engineering_passed": true,
+  "scientific_model_trained": false,
+  "sources": [
+    61990,
+    61991
+  ],
+  "encoder_parameters": 1012173952,
+  "predictor_parameters": 305220992,
+  "peak_allocated_gpu_bytes": 6505888768,
+  "steady_microbatch_two_step_seconds": [
+    0.7473337179981172,
+    0.7445309790055035
+  ],
+  "remaining": "locally runnable full pipelines, real-input local model tests, fitted/calibrated small held-out diagnostic within declared scope"
+}

@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "methods": {
+    "nominal": {
+      "changed_actions_vs_grid5": 57,
+      "off_original_amplitudes": 0,
+      "boundary_choices": 0,
+      "member_disagreement_sources": 0,
+      "total_score_slots": 64,
+      "total_unique_head_evaluations": 64,
+      "mean_logit_gain_vs_grid5": -0.5118409735150635,
+      "mean_predicted_probability_gain_vs_grid5": -0.10440647875541509,
+      "mean_measured_gain_vs_grid5": -0.119140625,
+      "mean_dense_gap": 0.5153694722879057,
+      "max_dense_gap": 1.6715733806292215,
+      "effect_mse_descriptive": 0.09880321148352109,
+      "mean_selected_member_logit_std": 0.2967453502923278
+    },
+    "grid5": {
+      "changed_actions_vs_grid5": 0,
+      "off_original_amplitudes": 0,
+      "boundary_choices": 44,
+      "member_disagreement_sources": 29,
+      "total_score_slots": 320,
+      "total_unique_head_evaluations": 320,
+      "mean_logit_gain_vs_grid5": 0.0,
+      "mean_predicted_probability_gain_vs_grid5": 0.0,
+      "mean_measured_gain_vs_grid5": 0.0,
+      "mean_dense_gap": 0.003528498772842177,
+      "max_dense_gap": 0.048054615656534905,
+      "effect_mse_descriptive": 0.0,
+      "mean_selected_member_logit_std": 0.2754487226841353
+    },
+    "uniform37": {
+      "changed_actions_vs_grid5": 22,
+      "off_original_amplitudes": 22,
+      "boundary_choices": 39,
+      "member_disagreement_sources": 32,
+      "total_score_slots": 2368,
+      "total_unique_head_evaluations": 2368,
+      "mean_logit_gain_vs_grid5": 0.0033885520727684098,
+      "mean_predicted_probability_gain_vs_grid5": 0.0005575626159707737,
+      "mean_measured_gain_vs_grid5": 0.021484375,
+      "mean_dense_gap": 0.00013994670007376735,
+      "max_dense_gap": 0.001302043596903557,
+      "effect_mse_descriptive": 0.018225027588135097,
+      "mean_selected_member_logit_std": 0.2779740102244284
+    },
+    "cem37": {
+      "changed_actions_vs_grid5": 25,
+      "off_original_amplitudes": 25,
+      "boundary_choices": 39,
+      "member_disagreement_sources": 32,
+      "total_score_slots": 2368,
+      "total_unique_head_evaluations": 2368,
+      "mean_logit_gain_vs_grid5": 0.0034588832446994927,
+      "mean_predicted_probability_gain_vs_grid5": 0.0005711417772015313,
+      "mean_measured_gain_vs_grid5": 0.0234375,
+      "mean_dense_gap": 6.96155281426844e-05,
+      "max_dense_gap": 0.0009135802586872632,
+      "effect_mse_descriptive": 0.026274682375731967,
+      "mean_selected_member_logit_std": 0.2781498866632835
+    }
+  },
+  "distinct_source_action_banks": 168,
+  "independent_search_and_sweep_queries": 69184,
+  "main_continuations": 1344
+}

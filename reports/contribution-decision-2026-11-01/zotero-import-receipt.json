@@ -1,0 +1,56 @@
+{
+  "status": "verified",
+  "collection": "DML — Action Sensitivity Literature",
+  "library_id": 1,
+  "collection_key": "3BKG7GF2",
+  "new_count": 5,
+  "already_present": {
+    "FIERCE": "8KQZ6WKN",
+    "AD-WM": "YKRKI9W6"
+  },
+  "items": [
+    {
+      "key": "6A7E7GGL",
+      "title": "RESCUE: Is this alarm worth acting on? Counterfactual evaluation of VLA runtime monitors",
+      "citation_key": "ahmedtaristizabal2026rescue",
+      "url": "https://arxiv.org/abs/2610.13516",
+      "collection_key": "3BKG7GF2",
+      "read_back_verified": true
+    },
+    {
+      "key": "H3IPH6W6",
+      "title": "Mulligan: Performance-guided data collection for efficient on-robot learning",
+      "citation_key": "ankile2026mulligan",
+      "url": "https://arxiv.org/abs/2610.05882",
+      "collection_key": "3BKG7GF2",
+      "read_back_verified": true
+    },
+    {
+      "key": "GXJ5L8S6",
+      "title": "Rollout allocation strategies for classification-based policy iteration",
+      "citation_key": "gabillon2010rolloutallocation",
+      "url": "https://mohammadghavamzadeh.github.io/PUBLICATIONS/icml10-rollout.pdf",
+      "collection_key": "3BKG7GF2",
+      "read_back_verified": true
+    },
+    {
+      "key": "6K9545RR",
+      "title": "SO(2)-equivariant reinforcement learning",
+      "citation_key": "wang2022so2equivariantrl",
+      "url": "https://arxiv.org/abs/2203.04439",
+      "collection_key": "3BKG7GF2",
+      "read_back_verified": true
+    },
+    {
+      "key": "66VA4LG8",
+      "title": "QT-Opt: Scalable deep reinforcement learning for vision-based robotic manipulation",
+      "citation_key": "kalashnikov2018qtopt",
+      "url": "https://arxiv.org/abs/1806.10293",
+      "collection_key": "3BKG7GF2",
+      "read_back_verified": true
+    }
+  ],
+  "attachments_requested": false,
+  "source": "new-references.bib",
+  "date": "2026-11-01"
+}

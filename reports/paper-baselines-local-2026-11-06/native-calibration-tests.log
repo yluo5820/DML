@@ -1,0 +1,7 @@
+test_calibration_mean_and_inclusive_latched_alarm (test_foresight_native_calibration.NativeCalibrationTest) ... ok
+test_misaligned_grid_is_rejected (test_foresight_native_calibration.NativeCalibrationTest) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.017s
+
+OK

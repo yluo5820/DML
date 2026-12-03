@@ -1,0 +1,27 @@
+{
+  "passed": false,
+  "scientific_collection_started": false,
+  "pair_groups": 2080,
+  "all_normalized_pair_seconds": [
+    18.442613396805246,
+    19.44494082952151,
+    20.557245658105238,
+    21.58087762413779,
+    22.37840745188684,
+    22.499113134418923,
+    22.98107965218757,
+    22.854087581935648
+  ],
+  "maximum_pair_seconds": 22.98107965218757,
+  "source_setup_total_seconds": 1092.304998651147,
+  "projected_seconds": 58326.89327648149,
+  "remaining_seconds": 56973.47364401817,
+  "storage_passed": true,
+  "space": {
+    "free_bytes": 38019207168,
+    "free_inodes": 12453
+  },
+  "cold_start_seconds": 4.711266578990035,
+  "cold_start_already_charged_to_deadline": true,
+  "previous_gpu_seconds": 207
+}
