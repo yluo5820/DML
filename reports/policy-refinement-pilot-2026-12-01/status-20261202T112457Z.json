@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-12-02T11:25:25.511432+00:00",
+  "job_id": 7464652,
+  "output_exists": false,
+  "scheduler": {
+    "squeue": {
+      "returncode": 0,
+      "stdout": "7464652|PENDING|(Priority)|N/A|0:00\n",
+      "stderr": ""
+    },
+    "sacct": {
+      "returncode": 0,
+      "stdout": "JobID|State|Elapsed|Start|End|ExitCode\n7464652|PENDING|00:00:00|Unknown|Unknown|0:0\n",
+      "stderr": ""
+    },
+    "scontrol": {
+      "returncode": 0,
+      "stdout": "JobId=7464652 JobName=dml-policy-refinement UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583333 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=Priority Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A SubmitTime=2026-12-01T14:55:38 EligibleTime=2026-12-01T14:55:38 AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-02T06:24:44 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3806270 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=32,mem=64G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=32 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=(null) SubmitLine=sbatch --parsable --nice=0 --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.err --export=ALL WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.out TresPerNode=gres/gpu:h200:1 TresPerTask=cpu=32\n",
+      "stderr": ""
+    }
+  },
+  "files": {},
+  "source_completion": {
+    "dev": [],
+    "fresh": []
+  }
+}

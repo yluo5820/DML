@@ -1,6 +1,6 @@
 {
   "status": "submitted_pending",
-  "updated_at": "2026-12-01T19:56:17.579685+00:00",
+  "updated_at": "2026-12-03T18:16:44.016575+00:00",
   "submitted": true,
   "slurm_job_id": 7464652,
   "scientific_sources_collected": 0,
@@ -117,6 +117,23 @@
   },
   "project_free_bytes_at_submission": 18633732096,
   "project_free_inodes_at_submission": 4288,
-  "start_estimate": null,
-  "initial_runtime_estimate": "Several hours after allocation; eight-hour total cap including setup/engineering/audit; actual node timing gate required"
+  "start_estimate": "2026-12-04T13:50:00-05:00",
+  "initial_runtime_estimate": "Several hours after allocation; eight-hour total cap including setup/engineering/audit; actual node timing gate required",
+  "last_checked_utc": "2026-12-03T18:16:44.016575+00:00",
+  "latest_status_receipt": "status-20261203T181630Z-manual.json",
+  "latest_scheduler_state": "PENDING",
+  "latest_scheduler_reason": "Priority",
+  "allocation_started": false,
+  "completed_development_sources": 0,
+  "completed_fresh_sources": 0,
+  "last_check_material_transition": true,
+  "access_state": "available",
+  "last_verified_remote_check_utc": "2026-12-03T18:16:44.016575+00:00",
+  "last_verified_status_receipt": "status-20261203T181630Z-manual.json",
+  "current_remote_job_state": "PENDING",
+  "connection_requirement": "bash /Users/yluo/.local/bin/ice-connect",
+  "reconnection_request_recorded_utc": "2026-12-03T18:09:38.949236+00:00",
+  "reconnection_resolved_utc": "2026-12-03T18:16:44.016575+00:00",
+  "start_estimate_is_tentative": true,
+  "last_transition_type": "shared_ssh_connection_restored"
 }

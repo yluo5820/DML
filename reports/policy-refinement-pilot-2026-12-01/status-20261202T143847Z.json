@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-02T14:39:10.407253+00:00",
+  "scheduled_heartbeat_utc": "2026-12-02T14:38:47.216Z",
+  "job_id": 7464652,
+  "access_state": "unavailable",
+  "ssh_returncode": 1,
+  "error": "Shared ICE control socket still missing; remote query did not execute.",
+  "last_verified_remote_check_utc": "2026-12-02T11:25:25.511432+00:00",
+  "last_verified_status_receipt": "status-20261202T112457Z.json",
+  "current_remote_job_state": "unknown",
+  "job_failure_inferred": false,
+  "reconnection_already_requested": true,
+  "material_transition": false
+}

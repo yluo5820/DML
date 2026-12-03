@@ -1,5 +1,7 @@
 # DML: failure prediction and action selection
 
+**Current research direction:** learned policies, structured action refinement, and failure-related evaluation. Start with the [research plan](RESEARCH_PLAN.md) for the chosen direction, evidence, queued pilot and future alternatives; see the [progress log](RESEARCH_PROGRESS.md) for the chronological record. The sections below retain the original development-pilot setup and early experiments.
+
 This repository implements the **development pilot** for the proposal. The first
 milestone is a trustworthy path from a frozen robot policy to restored states,
 executed alternatives, and measured outcomes. It includes a frozen Diffusion

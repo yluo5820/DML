@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-12-02T14:38:09.838529+00:00",
+  "job_id": 7464652,
+  "access_state": "unavailable",
+  "ssh_returncode": 1,
+  "error": "Shared ICE control socket is missing; remote status query did not execute.",
+  "connection_requirement": "bash /Users/yluo/.local/bin/ice-connect",
+  "last_verified_remote_check_utc": "2026-12-02T11:25:25.511432+00:00",
+  "last_verified_scheduler_state": "PENDING",
+  "last_verified_scheduler_reason": "Priority",
+  "last_verified_status_receipt": "status-20261202T112457Z.json",
+  "current_remote_job_state": "unknown",
+  "job_failure_inferred": false,
+  "scheduled_heartbeat_utc": "2026-12-02T12:30:17.802Z"
+}

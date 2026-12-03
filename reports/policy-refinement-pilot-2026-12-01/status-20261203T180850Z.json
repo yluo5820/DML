@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-12-03T18:09:38.949236+00:00",
+  "job_id": 7464652,
+  "access_state": "unavailable",
+  "remote_query_executed": false,
+  "returncode": 1,
+  "error": "Configured ICE SSH socket is absent; previously working shared socket is also absent.",
+  "configured_socket": "/Users/yluo/.ssh/ice-d15f849a42241f2607e1f78d55b8f47e1ffacd5f",
+  "previous_socket": "/Users/yluo/.ssh/ice-59c240b9a330b637816855cc664203773d005508",
+  "previous_socket_check_returncode": 255,
+  "connection_requirement": "bash /Users/yluo/.local/bin/ice-connect",
+  "last_verified_remote_check_utc": "2026-12-03T16:59:40.028773+00:00",
+  "last_verified_status_receipt": "status-20261203T165925Z.json",
+  "last_verified_scheduler_state": "PENDING",
+  "last_verified_scheduler_reason": "Priority",
+  "current_remote_job_state": "unknown"
+}
