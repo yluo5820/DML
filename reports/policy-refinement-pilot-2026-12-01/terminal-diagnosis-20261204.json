@@ -1,0 +1,43 @@
+{
+  "transfer_verified": true,
+  "files_verified": 49,
+  "total_bytes": 31499955,
+  "controller_self_report": {
+    "schema": "dml-controller-model-screen-v1",
+    "screen_passed": true,
+    "nonzero_passed": 32,
+    "nonzero_required": 32,
+    "scientific_sources_collected": 0,
+    "physical_criteria_unchanged": true
+  },
+  "missing_from_engineering_source_archive": [
+    "main.cpp",
+    "CMakeLists.txt"
+  ],
+  "engineering_source_members": [
+    "node-controller-gate/source/check_refinement_controller_model.py",
+    "node-controller-gate/source/policy_refinement_controller_model.py",
+    "node-controller-gate/source/policy_refinement_constrained_inverse.py",
+    "node-controller-gate/source/check_policy_refinement_controller.py",
+    "node-controller-gate/source/diagnose_refinement_controller.py",
+    "node-controller-gate/source/gtdynamics_refinement_backend.py",
+    "node-controller-gate/source/policy_refinement.py",
+    "node-controller-gate/source/mulligan_runtime.py",
+    "node-controller-gate/source/visual_fullbank_runtime.py",
+    "node-controller-gate/source/policy_refinement_engineering_constrained_model_2026-12-01.json",
+    "node-controller-gate/source/policy_refinement_engineering_gtdynamics_2026-12-01.json",
+    "node-controller-gate/source/panda-model.json",
+    "node-controller-gate/source/protocol.json",
+    "node-controller-gate/source/gtdynamics_refinement"
+  ],
+  "same_sources_preserved_in_submission_archive_and_match_build_and_original_planner": {
+    "cpp/gtdynamics_refinement/main.cpp": "d221c97d95e9227a3952373586ee9eef5ca0669b4eaf9560ef2117eee232de52",
+    "cpp/gtdynamics_refinement/CMakeLists.txt": "401d4e5eb0d816f690c6809fea76fea7bb85db8a0393b6bf4d1d28466bf3b367",
+    "scripts/gtdynamics_refinement_backend.py": "921ddb67201b287e5180b2c3b7e1aab4879fa9d22bf73f51e6943c2ee8942a88"
+  },
+  "independent_controller_audit_passed": false,
+  "scientific_sources_collected": 0,
+  "cause": "Engineering evidence archive omits main.cpp and CMakeLists.txt required by the platform-specific planner identity audit. Auditor failed first on missing source/main.cpp. The source bytes remain preserved in the full submitted DML archive.",
+  "repair_applied": false,
+  "requeue_performed": false
+}
