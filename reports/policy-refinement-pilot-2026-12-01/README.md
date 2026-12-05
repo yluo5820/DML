@@ -152,3 +152,8 @@ The next implementation step is to repair evidence archiving and exercise the pl
 The missing C++ evidence archive is fixed and pre-action hashes include both files. Both engineering archive paths now use PAX to retain fractional timestamps. A new excluded-state screen passed32/32 motions; full independent verification passed before and after archive/extraction. **46 software tests and six subtests pass.** The original failed run and all diagnostic failures remain preserved. Exact Linux request hashes require the matching Linux numerical stack; a read-only Linux reconstruction matched the original request exactly. No criterion was weakened. See [repair receipt](archive-repair-20261205.json).
 
 A new attempt is being prepared with12CPUs, one compatible GPU,64GiB and7h49m maximum, explicitly deducting617seconds from the original eight-hour total budget. Scientific protocol, models and source IDs remain unchanged. The existing failed launch receipt remains immutable.
+
+
+## Latest ETA and priority check — December 5, 11:46 Eastern
+
+Job **7568426** is still queued, with no actual start estimate or output. A same-request test-only probe forecasts **December 8 around 18:00 Eastern**. Treat late December 8 to early December 9 as a rough results planning window only if allocation and all validation gates succeed; there is no measured full-cohort completion estimate yet. The conditional 7h49m cutoff would be December 9 at01:46:35. Nice0 was reasserted; this is the user's only queued job, with no other user jobs to deprioritize. [Latest receipt](status-20261205T164604Z-eta-priority.json).
