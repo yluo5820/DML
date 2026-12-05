@@ -1,0 +1,283 @@
+{
+  "checked_utc": "2026-12-05T16:58:34.979800+00:00",
+  "user_deadline": "Whole project due December7; this round should finish well beforehand. Early December6 is planning target, not guarantee.",
+  "job_id": 7568426,
+  "amendment_applied": true,
+  "partition_before": "ice-gpu",
+  "partitions_after": [
+    "coc-gpu",
+    "ice-gpu"
+  ],
+  "account": "coc",
+  "authorized_qos": "coc-ice",
+  "partition_priority_tiers": {
+    "coc-gpu": 10,
+    "ice-gpu": 2
+  },
+  "unchanged_fields_verified": {
+    "JobId": true,
+    "SubmitTime": true,
+    "EligibleTime": true,
+    "NumCPUs": true,
+    "CPUs/Task": true,
+    "TimeLimit": true,
+    "Features": true,
+    "MinMemoryNode": true,
+    "Requeue": true,
+    "Nice": true,
+    "ReqTRES": true
+  },
+  "batch_script_sha256": "7933b68699b890750b03bb71735a47bc3c21151252249b9cba7a8d1c3cb1f1fa",
+  "scientific_protocol_unchanged": true,
+  "no_new_allocations": true,
+  "no_scientific_collection_yet": true,
+  "scheduler_probes": [
+    {
+      "name": "current",
+      "checked_unix": 1796489740.8340333,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--gres=gpu:1",
+        "--mem=64G",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=12",
+        "--time=07:49:00",
+        "--partition=ice-gpu",
+        "--constraint=H100|H200|A100-80GB"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7573347 to start at 2026-12-08T20:52:40 a using 12 processors on nodes atl1-1-03-017-30-0 in partition ice-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "own_partition",
+      "checked_unix": 1796489740.8700259,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--gres=gpu:1",
+        "--mem=64G",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=12",
+        "--time=07:49:00",
+        "--partition=coc-gpu,ice-gpu",
+        "--constraint=H100|H200|A100-80GB"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7573348 to start at 2026-12-06T00:36:38 a using 12 processors on nodes atl1-1-01-005-15-0 in partition coc-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "own_eight",
+      "checked_unix": 1796489740.9061925,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--gres=gpu:1",
+        "--mem=64G",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=8",
+        "--time=07:49:00",
+        "--partition=coc-gpu,ice-gpu",
+        "--constraint=H100|H200|A100-80GB"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7573349 to start at 2026-12-06T00:36:38 a using 8 processors on nodes atl1-1-01-005-15-0 in partition coc-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "broader_twelve",
+      "checked_unix": 1796489740.940837,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--gres=gpu:1",
+        "--mem=64G",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=12",
+        "--time=07:49:00",
+        "--partition=coc-gpu,ice-gpu",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7573350 to start at 2026-12-05T23:19:18 a using 12 processors on nodes atl1-1-03-004-21-0 in partition coc-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "broader_eight",
+      "checked_unix": 1796489740.9752502,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--gres=gpu:1",
+        "--mem=64G",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=8",
+        "--time=07:49:00",
+        "--partition=coc-gpu,ice-gpu",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7573351 to start at 2026-12-05T23:07:40 a using 8 processors on nodes atl1-1-03-004-21-0 in partition coc-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "four_hour",
+      "checked_unix": 1796489741.0096552,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--gres=gpu:1",
+        "--mem=64G",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=8",
+        "--time=04:00:00",
+        "--partition=coc-gpu,ice-gpu",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7573352 to start at 2026-12-05T23:07:41 a using 8 processors on nodes atl1-1-03-004-21-0 in partition coc-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "two_hour",
+      "checked_unix": 1796489741.0453615,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--gres=gpu:1",
+        "--mem=64G",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=8",
+        "--time=02:00:00",
+        "--partition=coc-gpu,ice-gpu",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7573353 to start at 2026-12-05T23:07:41 a using 8 processors on nodes atl1-1-03-004-21-0 in partition coc-gpu\n",
+      "allocation_created": false
+    }
+  ],
+  "raw_amendment": {
+    "checked_unix": 1796489785.462602,
+    "job_id": 7568426,
+    "scope": "Add authorized coc-gpu partition while retaining ice-gpu; all other resources and frozen artifacts unchanged",
+    "before": {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "-o",
+        "7568426"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7568426 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583336 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=Priority Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=07:49:00 TimeMin=N/A SubmitTime=2026-12-05T06:44:15 EligibleTime=2026-12-05T06:44:15 AccrueTime=2026-12-05T06:44:16 StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T11:56:14 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3361753 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB DelayBoot=00:00:00 Prefer=H100|H200|A100-80GB OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --gres=gpu:1 --constraint=H100|H200|A100-80GB --cpus-per-task=12 --mem=64G --time=07:49:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+      "stderr": ""
+    },
+    "script_sha256_before": "7933b68699b890750b03bb71735a47bc3c21151252249b9cba7a8d1c3cb1f1fa",
+    "update": {
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=7568426",
+        "Partition=coc-gpu,ice-gpu",
+        "Nice=0"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "after": {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "-o",
+        "7568426"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7568426 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583333 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=07:49:00 TimeMin=N/A SubmitTime=2026-12-05T06:44:15 EligibleTime=2026-12-05T06:44:15 AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T11:56:14 Scheduler=Main Partition=coc-gpu,ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3361753 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB DelayBoot=00:00:00 Prefer=H100|H200|A100-80GB OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --gres=gpu:1 --constraint=H100|H200|A100-80GB --cpus-per-task=12 --mem=64G --time=07:49:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+      "stderr": ""
+    },
+    "script_sha256_after": "7933b68699b890750b03bb71735a47bc3c21151252249b9cba7a8d1c3cb1f1fa",
+    "queue": {
+      "command": [
+        "squeue",
+        "-u",
+        "yluo432",
+        "-o",
+        "%.18i %.30j %.12T %.14P %.10Q %.8y %.50R"
+      ],
+      "returncode": 0,
+      "stdout": "             JOBID                           NAME        STATE      PARTITION   PRIORITY     NICE                                   NODELIST(REASON)\n           7568426          dml-refinement-repair      PENDING coc-gpu,ice-gp     583333        0                                             (None)\n",
+      "stderr": ""
+    },
+    "job_and_queue_age_preserved": false,
+    "passed": false
+  },
+  "latest_status": "             JOBID PARTITION     NAME     USER ST          START_TIME  NODES SCHEDNODES           NODELIST(REASON)\n           7568426 coc-gpu,i dml-refi  yluo432 PD                 N/A      1 (null)               (Priority)\nJobId=7568426 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583333 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=Priority Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=07:49:00 TimeMin=N/A SubmitTime=2026-12-05T06:44:15 EligibleTime=2026-12-05T06:44:15 AccrueTime=2026-12-05T11:56:26 StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T11:56:44 Scheduler=Main Partition=coc-gpu,ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3361753 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB DelayBoot=00:00:00 Prefer=H100|H200|A100-80GB OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --gres=gpu:1 --constraint=H100|H200|A100-80GB --cpus-per-task=12 --mem=64G --time=07:49:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+  "age_verification": {
+    "original_assertion_failed": true,
+    "reason": "Partition amendment reset AccrueTime from 06:44:16 to 11:56:26 and Priority from583336 to583333. JobID, original submit time and eligible time retained; full queue age was not preserved.",
+    "accrue_time_after": "2026-12-05T11:56:26"
+  },
+  "placement_decision": "Add coc-gpu while retaining ice-gpu, 12CPUs,64GiB,H100/H200/A100-80GB and full7h49m. No shorter/sharded job submitted. Eight CPUs did not improve the same-GPU forecast; broadening GPU eligibility bought only about1h, and reducing that request from7h49 to4h or2h did not improve its forecast.",
+  "local_fallback": {
+    "physical_cpu_cores": 14,
+    "unified_memory_bytes": 25769803776,
+    "metal_available_outside_sandbox": true,
+    "checkpoint_present": "runs/paper-baselines-2026-11-03/weights/vjepa2-ac-vitg.pt",
+    "previous_native_mps_seconds_per_candidate_16_futures": [
+      150.5486307500105,
+      163.79986016699695,
+      181.91916579101235,
+      188.1015216249798
+    ],
+    "previous_timing_receipt": "reports/mulligan-pilot-2026-11-01/local-gpu-benchmark/full-verification.json",
+    "current_8_future_full_workflow_measured": false,
+    "new_local_scientific_run_started": false,
+    "conclusion": "Local fallback is available for engineering but not demonstrated faster for the current full visual/native workflow. Prior MPS timings are different workload measurements, not a current full-run ETA."
+  },
+  "priority": "Only DML7568426 live; Nice0 retained. No other user job modified.",
+  "latest_test_only_start_eastern": "2026-12-06T00:36:38-05:00",
+  "actual_job_start_estimate": null,
+  "conditional_slurm_cutoff_eastern": "2026-12-06T08:25:38-05:00",
+  "results_planning_window": "December6 morning conditional on allocation forecast and all engineering/runtime/storage/scientific audits passing. No measured full-cohort runtime yet.",
+  "fallback_if_queue_does_not_improve": "Reassess actual placement and measure excluded-state eight-lane local throughput before choosing any local science. Sharding requires execution-budget/receipt support and must preserve all40sources, dev-before-fresh lock and exact audits; do not blindly shorten the current job."
+}
