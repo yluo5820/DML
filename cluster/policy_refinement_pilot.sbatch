@@ -23,6 +23,7 @@ bundle_identity=${DML_BUNDLE_MANIFEST_SHA256:?expected SHA256 of the submitted b
 results=${DML_RESULTS:?new persistent project output directory}
 frozen=${DML_FROZEN_BUNDLE:-/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21}
 bootstrap=${DML_BOOTSTRAP_PYTHON:-/home/hice1/yluo432/anaconda3/bin/python3.11}
+prior_seconds=${DML_PRIOR_ALLOCATION_SECONDS:-0}
 test -n "${SLURM_JOB_ID:-}"
 case "$(hostname -s)" in *login*|*Login*) exit 91;; esac
 test -n "${SLURM_JOB_GPUS:-}${SLURM_STEP_GPUS:-}"
@@ -43,7 +44,7 @@ finish() {
       fi
     done
     if [[ -d "$work/node-controller-gate" && ! -f "$results/receipts/node-controller-gate.tar.gz" ]]; then
-      timeout 60 tar -C "$work" -czf "$results/receipts/node-controller-gate.partial.tar.gz" node-controller-gate &&
+      timeout 60 tar --format=pax -C "$work" -czf "$results/receipts/node-controller-gate.partial.tar.gz" node-controller-gate &&
         mv "$results/receipts/node-controller-gate.partial.tar.gz" "$results/receipts/node-controller-gate.tar.gz" || true
     fi
   fi
@@ -80,17 +81,21 @@ sacct -j "$SLURM_JOB_ID" --parsable2 --format=JobID,State,Start,End,Elapsed,Time
 nvidia-smi > "$results/receipts/nvidia-smi.txt"
 lfs quota -u "${USER:?}" /storage/ice1 > "$results/receipts/project-quota-start.txt"
 df -Pk "${TMPDIR:-/tmp}" > "$results/receipts/node-storage-start.txt"
-"$bootstrap" - "$results" <<'PY'
+"$bootstrap" - "$results" "$prior_seconds" <<'PY'
 import json,re,sys,time
 from datetime import datetime
 from pathlib import Path
 p=Path(sys.argv[1]);text=(p/'receipts/slurm.txt').read_text()
 start=datetime.fromisoformat(re.search(r'\bStartTime=(\S+)',text).group(1)).timestamp()
 end=datetime.fromisoformat(re.search(r'\bEndTime=(\S+)',text).group(1)).timestamp()
-assert 0<end-start<=8*3600+1,'Allocation exceeds approved total budget'
+prior=float(sys.argv[2])
+assert 0<=prior<8*3600 and 0<end-start<=8*3600-prior,'Allocation exceeds original cumulative budget'
 (p/'receipts/allocation-start.txt').write_text(str(start))
 (p/'receipts/deadline.txt').write_text(str(end-120))
 (p/'receipts/setup-deadline.txt').write_text(str(min(start+5400,end-1800)))
+(p/'receipts/allocation-budget.json').write_text(json.dumps({'original_total_seconds':8*3600,
+ 'prior_allocation_seconds':prior,'actual_start_unix':start,'actual_end_unix':end,
+ 'workflow_deadline_unix':end-120},indent=2)+'\n')
 (p/'workflow_status.json').write_text(json.dumps({'state':'running','passed':False,'phase':'setup',
  'allocation_start_unix':start,'allocation_end_unix':end,'updated_unix':time.time()},indent=2)+'\n')
 PY
@@ -248,11 +253,13 @@ cp -p "$work/node-controller-gate/verification.json" "$payload/pilot-inputs/node
 cp -p "$work/node-controller-audit.json" "$payload/pilot-inputs/node-audit.json"
 cp -p "$payload/pilot-inputs/node-gate.json" "$results/receipts/node-gate.json"
 cp -p "$payload/pilot-inputs/node-audit.json" "$results/receipts/node-audit.json"
-tar -C "$work" -czf "$results/receipts/node-controller-gate.tar.gz" node-controller-gate
+# Preserve subsecond times used by the unchanged pre-action ordering audit.
+tar --format=pax -C "$work" -czf "$results/receipts/node-controller-gate.tar.gz" node-controller-gate
 phase=pilot
 run_bounded 28800 workflow "$deadline" "$python" scripts/run_policy_refinement_pilot.py \
   --config "$payload/pilot-config.json" --run "$results" --bundle "$payload" --device cuda --stage all \
-  --allocation-start-unix "$(cat "$results/receipts/allocation-start.txt")"
+  --allocation-start-unix "$(cat "$results/receipts/allocation-start.txt")" \
+  --allocation-end-unix "$deadline" --prior-allocation-seconds "$prior_seconds"
 "$python" - "$results/workflow_status.json" <<'PY'
 import json,sys
 r=json.load(open(sys.argv[1]));assert r.get('state')=='complete' and r.get('passed') is True

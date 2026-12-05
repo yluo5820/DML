@@ -1,0 +1,71 @@
+{
+  "checked_utc": "2026-12-05T11:40:55.066215+00:00",
+  "failed_job": 7464652,
+  "failure": "Required C++ evidence omitted from engineering source archive",
+  "repair_scope": [
+    "Archive and pre-action-lock main.cpp and CMakeLists.txt",
+    "PAX engineering archive retains fractional timestamps",
+    "Bound retry workflow to actual Slurm end and prior 617 allocated seconds"
+  ],
+  "scientific_protocol_changed": false,
+  "physical_or_replay_tolerances_changed": false,
+  "frozen_model_bundle_changed": false,
+  "prior_attempt_preserved": true,
+  "prior_gpu_seconds": 617,
+  "maximum_remaining_gpu_seconds": 28183,
+  "planned_retry_wall_seconds": 28140,
+  "software_tests_passed": 46,
+  "software_subtests_passed": 6,
+  "bash_syntax_passed": true,
+  "local_engineering_sources": [
+    66990,
+    66991
+  ],
+  "scientific_sources_collected": 0,
+  "artifacts": {
+    "local-controller-audit.json": {
+      "path": "runs/policy-refinement-2026-12-05-archive-repair/local-controller-audit.json",
+      "sha256": "8ad729faca85d7d86c5fcfd2168f5e9876b51a61d29dbda20664ee1bfa7ee587",
+      "bytes": 222387
+    },
+    "roundtrip-audit.json": {
+      "path": "runs/policy-refinement-2026-12-05-archive-repair/roundtrip-audit.json",
+      "sha256": "dc35766f6f4fc8d25c88b620f1f1646488ae949770bc1b21e32f26842dba9a5f",
+      "bytes": 222397
+    },
+    "software-checks-v2.log": {
+      "path": "runs/policy-refinement-2026-12-05-archive-repair/software-checks-v2.log",
+      "sha256": "5fa71ac9347d991412a322e0344ce4e7d61832eb3ff4941805a0a933fd8b9ee3",
+      "bytes": 581
+    },
+    "linux-request-diagnosis.json": {
+      "path": "runs/policy-refinement-2026-12-05-archive-repair/linux-request-diagnosis.json",
+      "sha256": "95349c2e99eaf6e3596b04d8149b6425729d03aa654dbc1e85f6f33787e6e36b",
+      "bytes": 215
+    },
+    "geometry-diagnosis.json": {
+      "path": "runs/policy-refinement-2026-12-05-archive-repair/geometry-diagnosis.json",
+      "sha256": "1b7c7ebb862516361f04d232d64452d81ccd414003f21415f3939a22ada0ec09",
+      "bytes": 1061
+    },
+    "supplement-receipt.json": {
+      "path": "runs/policy-refinement-2026-12-05-archive-repair/supplement-receipt.json",
+      "sha256": "5c2aa6ff7077d308728d6b6b14a7f5d47574b6157b06326c6598739c6f5b65c8",
+      "bytes": 53316
+    }
+  },
+  "local-controller-audit.json": {
+    "independent_record_consistency_verified": true,
+    "frozen_controller_screen_passed": true,
+    "nonzero_physical_passed": 32,
+    "nonzero_required": 32
+  },
+  "roundtrip-audit.json": {
+    "independent_record_consistency_verified": true,
+    "frozen_controller_screen_passed": true,
+    "nonzero_physical_passed": 32,
+    "nonzero_required": 32
+  },
+  "cross_platform_finding": "Independent and production geometry serialization agree on Mac; Linux NumPy2.2.6 independently reproduces recorded Linux request SHA exactly. Preserve exact checks; use the matching Linux numerical stack when auditing Linux planner request hashes. No hash or physical tolerance was relaxed.",
+  "old_archive_limitation": "Old GNU tar truncated fractional mtimes; source66991 forward records cannot satisfy downloaded exact lock ordering from that archive. No timestamps repaired. Fresh excluded checks and PAX roundtrip pass instead."
+}

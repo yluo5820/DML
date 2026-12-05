@@ -9,10 +9,31 @@ import unittest
 from unittest.mock import patch
 
 import numpy as np
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from test_collect_policy_refinement import FakeEnvironment, FakePolicy, CONFIG, IDENTITY
 import run_policy_refinement_pilot as runner
+
+
+def test_retry_budget_includes_prior_allocation_and_actual_slurm_end():
+    from audit_policy_refinement_pilot import verify_allocation_budget
+    cfg = {'runtime_budget_seconds': 28800}
+    start = 1796500000.
+    lock = runner.allocation_budget(cfg, start, start + 28140 - 120, 617)
+    verify_allocation_budget(lock, cfg)
+    assert lock['allocation_start_unix'] == start
+    assert lock['allocation_deadline_unix'] - start == 28020
+    assert lock['prior_allocation_seconds'] == 617
+    for duration, prior in [(28800, 617), (28184, 617), (0, 617), (28140, -1), (float('nan'), 617)]:
+        with pytest.raises(ValueError):
+            runner.allocation_budget(cfg, start, start + duration, prior)
+        invalid = dict(allocation_start_unix=start, allocation_deadline_unix=start + duration,
+                       prior_allocation_seconds=prior)
+        with pytest.raises((AssertionError, ValueError)):
+            verify_allocation_budget(invalid, cfg)
+    original = dict(allocation_start_unix=start, allocation_deadline_unix=start+28800)
+    verify_allocation_budget(original, cfg)
 
 
 def config():

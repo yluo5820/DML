@@ -511,13 +511,22 @@ def describe_physical_motion(directory,snapshot,config,bundle,reps):
             'full_environment_task_contacts_included':True,'paired_future':100,'rows':rows}
 
 
+def verify_allocation_budget(lock, config):
+    prior = lock.get('prior_allocation_seconds', 0)
+    duration = lock['allocation_deadline_unix'] - lock['allocation_start_unix']
+    require(np.isfinite([prior, duration]).all() and prior >= 0 and duration > 0
+            and prior + duration <= config['runtime_budget_seconds'], 'Original cumulative allocation budget')
+    if 'prior_allocation_seconds' not in lock:
+        require(duration == config['runtime_budget_seconds'], 'Original allocation budget')
+
+
 def verify(run,bundle,report):
     run,bundle,report=Path(run).resolve(),Path(bundle).resolve(),Path(report).resolve()
     if report.exists():raise FileExistsError('Preserve prior audit report: '+str(report))
     config=read(run/'protocol.json');config_hash=validate_protocol(config);run_lock=read(run/'run-lock.json')
     before=files_under(run)
     require(run_lock['config_sha256']==config_hash and not run_lock['scientific_sources_started'],'Frozen run lock')
-    require(run_lock['allocation_deadline_unix']-run_lock['allocation_start_unix']==config['runtime_budget_seconds'],'Original allocation budget')
+    verify_allocation_budget(run_lock, config)
     root=Path(__file__).resolve().parents[1]
     for name,digest in run_lock['source_hashes'].items():require(sha(root/name)==digest,'Frozen runner dependency: '+name)
     required_sources={'scripts/audit_policy_refinement_pilot.py','scripts/audit_policy_refinement.py',

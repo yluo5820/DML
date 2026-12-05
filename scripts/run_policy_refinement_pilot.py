@@ -520,13 +520,28 @@ def _passed(path):
     return sha(path)
 
 
-def prepare(run, config, bundle, allocation_start):
+def allocation_budget(config, allocation_start, allocation_end=None, prior_seconds=0):
+    """Execution ceiling across attempts; the scientific protocol stays frozen."""
+    total = config['runtime_budget_seconds']
+    if not np.isfinite(prior_seconds) or not 0 <= prior_seconds < total:
+        raise ValueError('Invalid prior allocation usage')
+    end = allocation_start + total - prior_seconds if allocation_end is None else allocation_end
+    if not np.isfinite([allocation_start, end]).all() or not 0 < end - allocation_start <= total - prior_seconds:
+        raise ValueError('Allocation exceeds remaining original budget')
+    return {'allocation_start_unix': allocation_start, 'allocation_deadline_unix': end,
+            'prior_allocation_seconds': prior_seconds}
+
+
+def prepare(run, config, bundle, allocation_start, allocation_end=None, prior_seconds=0):
     validate_protocol(config)
+    budget = allocation_budget(config, allocation_start, allocation_end, prior_seconds)
     run = Path(run); run.mkdir(parents=True, exist_ok=True)
     if (run / 'run-lock.json').exists():
         lock = read(run / 'run-lock.json')
         if lock['config_sha256'] != canonical(config) or lock['allocation_start_unix'] != allocation_start:
             raise ValueError('Run lock/config/allocation identity changed')
+        if any(lock.get(key, 0) != value for key, value in budget.items()):
+            raise ValueError('Recorded allocation budget changed')
         for path, digest in lock['source_hashes'].items():
             if sha(path) != digest: raise ValueError(f'Frozen runner dependency changed: {path}')
         for path, digest in lock['staging_asset_hashes'].items():
@@ -574,7 +589,7 @@ def prepare(run, config, bundle, allocation_start):
               'src/dml_pilot/paper_baselines/foresight.py', 'src/dml_pilot/paper_baselines/fierce_adaptation.py',
               'scripts/collect_visual_local.py', 'scripts/visual_fullbank_runtime.py']
     lock = {'schema': 'dml-refinement-run-v1', 'config_sha256': canonical(config),
-            'allocation_start_unix': allocation_start, 'allocation_deadline_unix': allocation_start + config['runtime_budget_seconds'],
+            **budget,
             'source_hashes': {path: sha(path) for path in files}, 'local_gates': gates,
             'node_gates': node_gates, 'staging_asset_hashes': assets,
             'submission_manifest_sha256': sha(submission), 'dml_revision': submission_manifest['dml_revision'],
@@ -703,9 +718,12 @@ def main():
     parser.add_argument('--config', type=Path, required=True); parser.add_argument('--run', type=Path, required=True)
     parser.add_argument('--bundle', type=Path, required=True); parser.add_argument('--device', choices=['cpu', 'cuda', 'mps'], default='cuda')
     parser.add_argument('--allocation-start-unix', type=float, required=True)
+    parser.add_argument('--allocation-end-unix', type=float)
+    parser.add_argument('--prior-allocation-seconds', type=float, default=0)
     parser.add_argument('--stage', choices=['prepare', 'engineering', 'runtime-gate', 'dev', 'freeze-dev', 'fresh', 'all'], default='all')
     args = parser.parse_args(); config = read(args.config)
-    lock = prepare(args.run, config, args.bundle, args.allocation_start_unix)
+    lock = prepare(args.run, config, args.bundle, args.allocation_start_unix,
+                   args.allocation_end_unix, args.prior_allocation_seconds)
     status(args.run, 'prepared', config_sha256=canonical(config))
     if args.stage == 'prepare': return
     if args.stage == 'freeze-dev': freeze_development(args.run, config); return
