@@ -39,9 +39,9 @@ Sources: [current evidence overview](RESEARCH_PROGRESS.md#current-project-positi
 
 The full bank expands the previously inspected 128-source comparison; it is a mechanism diagnostic, not an independent replication. Can and Square-Narrow studies use different policies, interventions and cohorts, so their rates must not be pooled or treated as one method leaderboard.
 
-## The queued refinement pilot
+## The current refinement pilot
 
-**Latest verified status, December 6 at 17:01 Eastern:** retry **7595720** is pending, with no reserved start or scientific collection. Archive, platform-identity and launcher-budget repairs passed their relevant checks; full allocated-node validation remains required. It requests both `coc-gpu` and `ice-gpu`. Same-resource scheduling probes favored retaining both over ice-only, but provide no start guarantee. The [continuation record](reports/policy-refinement-pilot-2026-12-01/continuation.json) holds the latest execution receipt and tentative estimate.
+**Latest verified status, December 6 at 18:06 Eastern:** retry **7595720** is running on an L40S since17:32:59. Allocated-node engineering, exact replay/order and full-cohort runtime/storage gates passed;3/8development and0/32fresh sources are complete. Conservative node completion is around00:16December7, followed by independent local verification. These are execution forecasts, not verified scientific findings. The [continuation record](reports/policy-refinement-pilot-2026-12-01/continuation.json) and [deadline resource assessment](reports/policy-refinement-pilot-2026-12-01/COMPUTE_FEASIBILITY.md) record the evidence.
 
 | Element | Frozen design |
 |---|---|

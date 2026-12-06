@@ -1,0 +1,129 @@
+{
+  "checked_unix": 1796598394.04822,
+  "job_id": 7595720,
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair",
+  "squeue": "             JOBID        STATE           START_TIME           TIME   TIME_LIMIT                         NODELIST(REASON)\n           7595720      RUNNING  2026-12-06T17:32:59          33:35      7:38:00                       atl1-1-03-004-21-0\n",
+  "sacct": "7595720|RUNNING|2026-12-06T17:32:59|Unknown|2015|07:38:00|atl1-1-03-004-21-0|0:0\n",
+  "scontrol": "JobId=7595720 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583335 Nice=0 Account=coc QOS=coc-ice JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:33:35 TimeLimit=07:38:00 TimeMin=N/A SubmitTime=2026-12-06T14:33:11 EligibleTime=2026-12-06T14:33:11 AccrueTime=2026-12-06T14:33:13 StartTime=2026-12-06T17:32:59 EndTime=2026-12-07T01:11:00 Deadline=N/A PreemptEligibleTime=2026-12-06T18:02:59 PreemptTime=None SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-06T17:32:59 Scheduler=Backfill Partition=coc-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3664988 ReqNodeList=(null) ExcNodeList=(null) NodeList=atl1-1-03-004-21-0 BatchHost=atl1-1-03-004-21-0 NumNodes=1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1,gres/gpu:l40s=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB|A100-40GB|L40S|A40 DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --partition=coc-gpu,ice-gpu --gres=gpu:1 --constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40 --cpus-per-task=12 --mem=64G --time=07:38:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-7595720.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-7595720.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+  "sources": {
+    "dev": [
+      {
+        "source": 69000,
+        "complete": true,
+        "early_success": false,
+        "unique_executable_chunks": 17,
+        "elapsed_seconds": 151.61798608489335,
+        "timings": {
+          "prefix_seconds": 1.4709368399344385,
+          "construction_scoring_seconds": 84.47626780578867,
+          "outcome_seconds": 65.66234836028889
+        },
+        "exact_replay_and_order": true
+      },
+      {
+        "source": 69001,
+        "complete": true,
+        "early_success": false,
+        "unique_executable_chunks": 17,
+        "elapsed_seconds": 188.4783845548518,
+        "timings": {
+          "prefix_seconds": 1.4786053597927094,
+          "construction_scoring_seconds": 159.8444745587185,
+          "outcome_seconds": 27.148885142989457
+        },
+        "exact_replay_and_order": false
+      },
+      {
+        "source": 69002,
+        "complete": true,
+        "early_success": false,
+        "unique_executable_chunks": 17,
+        "elapsed_seconds": 174.6330615603365,
+        "timings": {
+          "prefix_seconds": 1.4358337689191103,
+          "construction_scoring_seconds": 138.97740232478827,
+          "outcome_seconds": 34.20086107170209
+        },
+        "exact_replay_and_order": false
+      }
+    ],
+    "fresh": []
+  },
+  "receipts": {
+    "workflow_status.json": {
+      "state": "running",
+      "passed": false,
+      "phase": "collection",
+      "allocation_start_unix": 1796596379.0,
+      "allocation_end_unix": 1796623859.0,
+      "updated_unix": 1796598341.9672527,
+      "config_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf",
+      "source": 69003,
+      "role": "dev",
+      "completed_engineering_banks": 3,
+      "completed_scientific_sources": 3
+    },
+    "runtime-gate.json": {
+      "passed": true,
+      "projected_seconds_including_reserve": 22739.53433869021,
+      "remaining_seconds": 25912.28679060936,
+      "projected_retained_bytes": 5193956824,
+      "usable_quota_bytes": 11516792819,
+      "projected_inodes": 2726,
+      "usable_quota_inodes": 3168,
+      "full_horizon_scaling": 1.0,
+      "conservative_factor": 1.5,
+      "science_sources": 40,
+      "fixed_cohort_sources": 40,
+      "development_sources": 8,
+      "fresh_sources": 32,
+      "scientific_order_check_sources": 2,
+      "logical_chunks_per_source": 18,
+      "engineering_banks_in_projection": 0,
+      "includes_prefix_construction_scoring_outcomes": true,
+      "quota": {
+        "available_bytes": 16372301824,
+        "available_inodes": 9595,
+        "used_bytes": 305750245376,
+        "used_inodes": 990405,
+        "raw_lfs_quota": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 298584224  314572800 314572800       -  990405  1000000 1000000       -\n",
+        "checked_unix": 1796597826.7230804,
+        "run_used_bytes": 294367245,
+        "run_used_inodes": 320
+      },
+      "measurement": {
+        "prefix_seconds": 1.87293567834422,
+        "construction_scoring_seconds": 108.41676247492433,
+        "outcome_seconds": 12.596440149071329,
+        "outcome_executed_steps": 2720,
+        "lanes": 8,
+        "prefix_construction_bytes": 44833298,
+        "outcome_bytes": 2202250.6108202445
+      },
+      "engineering_receipt_sha256": "d9dec662ac8e27b2ac2dbf4177bd8b49c2bd19f9f908d88b864da28b87912737",
+      "config_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf"
+    },
+    "failure-status.json": null,
+    "completion.json": null
+  },
+  "engineering_summary": {
+    "passed": true,
+    "config_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf",
+    "node_controller_gate_hashes": {
+      "node_gate_receipt": "86b5e34c4925d42036f3d0be9710257e96681e3cfd5a007bdebaf39f30d8b31a",
+      "node_audit_receipt": "5b9c3c7a0b92db94ae6f4bf34729b46c0e0c3b208a8a85eefbdbcfb1562b1988"
+    },
+    "native_batch_layouts": [
+      4,
+      8
+    ],
+    "exact_full_horizon_replay_order": true,
+    "source_identity_note": "Runtime prefixes generated natively on this node; saved-state controller validation is the separate node gate."
+  },
+  "eta": {
+    "gate_origin_eastern": "2026-12-06T17:57:06.713209-05:00",
+    "uninflated_node_completion_eastern": "2026-12-06T22:19:46.402769-05:00",
+    "conservative_node_completion_eastern": "2026-12-07T00:16:06.247548-05:00",
+    "assumptions": "Engineering-derived full-horizon forecast including 30-minute node audit reserve; not a guarantee and excludes local download/audit. All fixed sources retained."
+  }
+}
