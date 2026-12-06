@@ -1,10 +1,21 @@
 {
-  "status": "verified_local_upload_pending_destination_approval",
+  "status": "uploaded_and_download_verified",
   "archive": "runs/h2-handoff-2026-12-06/dml-h2-full-2026-12-06.tar.gz",
   "requested_destination": "draft GitHub release yluo5820/DML h2-artifacts-2026-12-06",
-  "uploaded": false,
+  "uploaded": true,
   "automatic_approval_rejection": "Research-data upload to a public repository destination was not explicitly approved, despite draft-only flag. User asked to authorize destination.",
-  "pending_question": "Approve GitHub draft release or use a different destination",
+  "pending_question": null,
   "new_training_or_simulation": false,
-  "current_ice_job_modified": false
+  "current_ice_job_modified": false,
+  "destination_authorization": "User explicitly approved GitHub draft release attachment after clarification that no large file enters Git history.",
+  "completed_utc": "2026-12-06T22:19:59.416019+00:00",
+  "release_url": "https://github.com/yluo5820/DML/releases/tag/untagged-ce19959132e52f8ab11b",
+  "release_id": 471584206,
+  "release_tag": "h2-artifacts-2026-12-06",
+  "draft": true,
+  "collaborator_write_access_required": true,
+  "prior_approval_rejection_resolved": true,
+  "download_verification": "download-verification.json",
+  "forwarding_instructions": "TEAMMATE_INSTRUCTIONS.txt",
+  "large_files_committed_to_git": false
 }

@@ -1,0 +1,40 @@
+{
+  "verified_utc": "2026-12-06T22:19:59.416019+00:00",
+  "status": "PASS",
+  "authenticated_cli_download_succeeded": true,
+  "anonymous_archive_head_http_status": 404,
+  "release_url": "https://github.com/yluo5820/DML/releases/tag/untagged-ce19959132e52f8ab11b",
+  "release_id": 471584206,
+  "draft": true,
+  "tag": "h2-artifacts-2026-12-06",
+  "assets": [
+    {
+      "name": "dml-h2-full-2026-12-06.tar.gz",
+      "bytes": 559744705,
+      "sha256": "af2b1b814eff30bdad0942a1c8110d847c052f8cbf75c3f2773cf7f7a3bbdd86",
+      "uploaded_and_downloaded_bytes_match": true,
+      "github_digest_matches": true
+    },
+    {
+      "name": "H2_HANDOFF.txt",
+      "bytes": 6015,
+      "sha256": "072dea29ce47462a7b858dd713a8e575030df912a6a4a8ebc3e14c0f0b74504e",
+      "uploaded_and_downloaded_bytes_match": true,
+      "github_digest_matches": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 96,
+      "sha256": "2bebabea30c7fc55e7430f563c1e95a16a86b6cdc170ba71913fd546b1e4a886",
+      "uploaded_and_downloaded_bytes_match": true,
+      "github_digest_matches": true
+    },
+    {
+      "name": "TEAMMATE_INSTRUCTIONS.txt",
+      "bytes": 2142,
+      "sha256": "eba7673cf7ec0413f3f00614dbc987ea99fdeb3852f325e43d047c9c5a2275e1",
+      "uploaded_and_downloaded_bytes_match": true,
+      "github_digest_matches": true
+    }
+  ]
+}
