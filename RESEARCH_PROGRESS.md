@@ -1,5 +1,12 @@
 # Research progress and current direction
 
+## Square-Narrow timing comparison — December 6, 2026
+
+The 24-episode paired study is complete. Simulator-informed selection gained
+1.56 percentage points over the native choice at both step 36 and step 60.
+The earlier-minus-later gain was 0.00 percentage points with a paired 95%
+interval of [−4.69, +4.17]. See the [protocol, results, and verification record](reports/intervention-timing-2026-12-06/README.md).
+
 ## Current project position — December 3, 2026
 
 Start with the [current research plan](RESEARCH_PLAN.md) for the chosen direction, the evidence behind it, the queued pilot, result-dependent next steps and deferred alternatives. Latest verified queue status is recorded in [continuation.json](reports/policy-refinement-pilot-2026-12-01/continuation.json).
