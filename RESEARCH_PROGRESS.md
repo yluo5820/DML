@@ -1276,3 +1276,10 @@ Same-resource test-only scheduling moved from December8 to **December6 00:36:38 
 The amendment retained jobID, submit and eligible times, but Slurm reset AccrueTime and its small three-point age contribution. An assertion caught this, and the original failed verification receipt is preserved alongside explicit post-change verification of all unchanged fields. No claim that full queue age was preserved is made. This is a scheduling effect, not a science failure. DML is the only live user job; no unrelated job was changed.
 
 Local fallback checks find14cores,24GiB RAM,working Metal and the frozen visual checkpoint. Previous16-lane native-policy Metal engineering took150–188seconds per candidate, so the current full8-lane/visual workflow is not yet demonstrated to finish sooner locally. A local alternative would need an excluded-state runtime/replay/scoring gate, with the same complete cohort and audits. No future outcomes informed execution changes. [Review, scheduler probes and mutation receipts](reports/policy-refinement-pilot-2026-12-01/deadline-execution-review-20261205.json).
+
+
+### Refinement pilot pending; actual-job start projection now05:00 — December5,23:22 Eastern
+
+The requested live check confirms **job7568426 is PENDING for Priority**, not running. The actual job now projects **December6 at05:00 Eastern** on an H100 node, with a conditional7h49m cutoff at12:49. This supersedes the previous00:36 test-only forecast; neither is guaranteed. Plan late morning to early afternoon only if that allocation and all engineering/runtime/storage/scientific audit gates succeed. No measured full-cohort runtime is available.
+
+There is no output directory, stdout/stderr or scientific completion:0/8development and0/32fresh. Shared ICE access works. DML is the only live user job, remains Nice0 and eligible for coc-gpu plus ice-gpu. No resource, experiment, code or unrelated job was changed. [Live status](reports/policy-refinement-pilot-2026-12-01/status-20261206T042219Z-manual.json).

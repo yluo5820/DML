@@ -1,0 +1,87 @@
+{
+  "checked_utc": "2026-12-06T04:22:19.653230+00:00",
+  "checked_eastern": "2026-12-05T23:22:19.658933-05:00",
+  "job_id": 7568426,
+  "scontrol": {
+    "command": [
+      "scontrol",
+      "show",
+      "job",
+      "-o",
+      "7568426"
+    ],
+    "returncode": 0,
+    "stdout": "JobId=7568426 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583340 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=Priority Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=07:49:00 TimeMin=N/A SubmitTime=2026-12-05T06:44:15 EligibleTime=2026-12-05T06:44:15 AccrueTime=2026-12-05T11:56:26 StartTime=2026-12-06T05:00:00 EndTime=2026-12-06T12:49:00 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T23:21:54 Scheduler=Main Partition=coc-gpu,ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3361753 ReqNodeList=(null) ExcNodeList=(null) NodeList= SchedNodeList=atl1-1-03-013-8-0 NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB DelayBoot=00:00:00 Prefer=H100|H200|A100-80GB OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --gres=gpu:1 --constraint=H100|H200|A100-80GB --cpus-per-task=12 --mem=64G --time=07:49:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+    "stderr": ""
+  },
+  "sacct": {
+    "command": [
+      "sacct",
+      "-j",
+      "7568426",
+      "--format=JobID,State,Start,Elapsed,End,ExitCode",
+      "-P"
+    ],
+    "returncode": 0,
+    "stdout": "JobID|State|Start|Elapsed|End|ExitCode\n7568426|PENDING|Unknown|00:00:00|Unknown|0:0\n",
+    "stderr": ""
+  },
+  "own_queue": {
+    "command": [
+      "squeue",
+      "-u",
+      "yluo432",
+      "-o",
+      "%.18i %.30j %.12T %.15P %.10Q %.8y %.35R"
+    ],
+    "returncode": 0,
+    "stdout": "             JOBID                           NAME        STATE       PARTITION   PRIORITY     NICE                    NODELIST(REASON)\n           7568426          dml-refinement-repair      PENDING coc-gpu,ice-gpu     583340        0                          (Priority)\n",
+    "stderr": ""
+  },
+  "output_exists": false,
+  "files": {
+    "workflow_status.json": {
+      "exists": false
+    },
+    "supervisor_status.json": {
+      "exists": false
+    },
+    "failure-status.json": {
+      "exists": false
+    },
+    "engineering/status.json": {
+      "exists": false
+    },
+    "engineering/verification.json": {
+      "exists": false
+    },
+    "throughput.json": {
+      "exists": false
+    },
+    "completion.json": {
+      "exists": false
+    },
+    "workflow.log": {
+      "exists": false
+    },
+    "logs/workflow.log": {
+      "exists": false
+    },
+    "logs/setup.log": {
+      "exists": false
+    },
+    "policy-refinement-7568426.out": {
+      "exists": false
+    },
+    "policy-refinement-7568426.err": {
+      "exists": false
+    }
+  },
+  "source_complete_files": [],
+  "scientific_sources_collected": 0,
+  "completed_development_sources": 0,
+  "completed_fresh_sources": 0,
+  "changes_made": false,
+  "start_estimate_is_tentative": true,
+  "results_eta_measured": false
+}
