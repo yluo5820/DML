@@ -1,0 +1,258 @@
+{
+  "policy-refinement-2026-12-05-repair": {
+    "engineering/66990-fresh/prefix/bank.npz": {
+      "sha256": "f58de26ead5ed62e98e35459f964811a08bb7e337708773d03610ccf380d140f",
+      "bytes": 10932
+    },
+    "engineering/66990-fresh/prefix/complete.json": {
+      "sha256": "6531b1415df38b3faa013269d58da9c1ebdd712397667b72afb5ff3da94ef69a",
+      "bytes": 1354
+    },
+    "engineering/66990-fresh/prefix/nominal.npz": {
+      "sha256": "84be989f84e4cffc31c22b73ee8e408e415dbd55e6e7bea95d748397ec9d4818",
+      "bytes": 752
+    },
+    "engineering/66990-fresh/prefix/policy_queries.json": {
+      "sha256": "afe0eac0e715de99790e9334e3eaadb9fc4ced976d1802d822f5ad621c4b9c12",
+      "bytes": 3976
+    },
+    "engineering/66990-fresh/prefix/pre_action_lock.json": {
+      "sha256": "bcb3bdfa586e21382ec1f6d886591d6fed00be36c71dde2126596cf461046172",
+      "bytes": 1628
+    },
+    "engineering/66990-fresh/prefix/prefix.npz": {
+      "sha256": "5806694a7b3d0abe63714cc13e4a01916738d0f8f43c996c0063326e5d53217a",
+      "bytes": 1262816
+    },
+    "engineering/66990-fresh/prefix/snapshot.pkl": {
+      "sha256": "92b3d5471d8f3864da12e4e0258e18ef9eed8a5c9aebab1522ffd1aed15f1407",
+      "bytes": 26367
+    },
+    "failure-status.json": {
+      "sha256": "7d7aaba9b1c0d8ccc945f838019bb0208648db0ab8c6e545b99f6e49002642d2",
+      "bytes": 192
+    },
+    "logs/archive-backend-runtime.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "logs/backend-verification.log": {
+      "sha256": "a2f62431da2f6c5ee656471bce18905314646d0542f3746fbc2e86ccd5363839",
+      "bytes": 827
+    },
+    "logs/build-gtdynamics.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "logs/download-vjepa-checkpoint.log": {
+      "sha256": "584a20d2b22ef999b905cce4830fd4536aa6d82d75915082c57e98d0688f2e7d",
+      "bytes": 3635
+    },
+    "logs/install-timm.log": {
+      "sha256": "af98f5d4763972373f97802b2a7b96ba415d975dc27f73a4d4025862820f8935",
+      "bytes": 226
+    },
+    "logs/install-uv.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "logs/launcher.log": {
+      "sha256": "b82281df5df8db6da304630c23cb24997e008d7ef8cb5973355f71e6f7f513ae",
+      "bytes": 571
+    },
+    "logs/node-controller-audit.log": {
+      "sha256": "4121ad9b47dd8d1be13d993bbaff8dd44c9fd496554578001e0468a8adf8329c",
+      "bytes": 967
+    },
+    "logs/node-controller-gate.log": {
+      "sha256": "6c9a76ae5a5ac6bff5973c8f2fd168575421a4a1e4b4b6569bd44df1fc616e3d",
+      "bytes": 3666
+    },
+    "logs/python-environment.log": {
+      "sha256": "d37ef23959ce8652c844f875dcada0d2dd066be939ff067a757b0f2dce7b1f67",
+      "bytes": 9621
+    },
+    "logs/stage-frozen-models.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "logs/verify-backbone.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "logs/verify-unpack.log": {
+      "sha256": "581c83a3c09f6da531bc6e3c21f4f3e885f5d7cfb5257589d7c44e3ee60047df",
+      "bytes": 126
+    },
+    "logs/workflow.log": {
+      "sha256": "4a2879bae1497a35b2fdb095d959bdd6f7d887936e3bed3f47656395c5f96425",
+      "bytes": 3752
+    },
+    "protocol.json": {
+      "sha256": "aef995a4d92d7068f610dc02e3250939027a46926f5cee1bf20cb0c1065d5a5a",
+      "bytes": 5384
+    },
+    "receipts/allocation-budget.json": {
+      "sha256": "dbd8c5d5910a37b8168cd52a3f7d153106f12bf0f02e916840f9fec7a39ae93e",
+      "bytes": 189
+    },
+    "receipts/allocation-start.txt": {
+      "sha256": "4cc231f02a680bfef540294c8c4503de648276f71a1b6738a5379a5fae2572e6",
+      "bytes": 12
+    },
+    "receipts/backbone.json": {
+      "sha256": "ecab814def1b8dee63a42abdb278c09f86e05511a76d8b404d1d0bfb8d8870d9",
+      "bytes": 175
+    },
+    "receipts/backend-build.log": {
+      "sha256": "ff59cb86cdda9d3db8eadcedaef3e8ccc91632fcd05a4f8f4e13696faacbffbd",
+      "bytes": 1324
+    },
+    "receipts/backend-configure.log": {
+      "sha256": "c2f95db1e6a5b7ff98ffbb738df26de3f73f7366756dc62baf009711581b70f3",
+      "bytes": 1882
+    },
+    "receipts/backend-linked-libraries.txt": {
+      "sha256": "eb4047925f00ca99ddf13d451ece3b7c120aa4fdcee5409ee266c257cab5eacd",
+      "bytes": 1744
+    },
+    "receipts/backend-runtime.json": {
+      "sha256": "f01102933cbb4f61a916aa36e3e6d5e477798c462990001ffec364a2da183237",
+      "bytes": 1055
+    },
+    "receipts/backend-runtime.tar.gz": {
+      "sha256": "ea64902137fc6c5ab73e00a7adb0e65ff24a42bad18913751e7a51fee137509a",
+      "bytes": 6031443
+    },
+    "receipts/backend-verification.json": {
+      "sha256": "0e7bc3527c4bdb67c46557acfc2673a42d97d4348ab9e44929826f2735067e75",
+      "bytes": 109178
+    },
+    "receipts/build_receipt.json": {
+      "sha256": "f36ce07cd21a0016ab60b1b60c625e5e2796dcb2819b96dea46f1c83d4d1230f",
+      "bytes": 2062
+    },
+    "receipts/cmake.txt": {
+      "sha256": "7e7adc8e36a68ba428602f991671d15d9e37b349ec07a24043492fde86f490df",
+      "bytes": 91
+    },
+    "receipts/compiler.txt": {
+      "sha256": "cb02437c27a32fe862207bb85e42da600cc85ad510a1387f68d86333e8a4669a",
+      "bytes": 225
+    },
+    "receipts/deadline.txt": {
+      "sha256": "53acad65beb2c6c79119b1a003f723d720aea371624dd6d2c230f0af4373d7b8",
+      "bytes": 12
+    },
+    "receipts/dml-source.tar.gz": {
+      "sha256": "e1770f89c63a9048208db7c86f16e3078673cc656694c211310e2c8560e8a32c",
+      "bytes": 17549999
+    },
+    "receipts/gtsam-build.log": {
+      "sha256": "484d161d2dfcab825e567dc7b5e13057c1ccdf3b565730acae283427c97aee28",
+      "bytes": 215126
+    },
+    "receipts/gtsam-configure.log": {
+      "sha256": "2d782a37fe5e1a8ba3260b2b9f984131d7b763a396e511e58a5428be51fe9e0f",
+      "bytes": 6637
+    },
+    "receipts/modules.txt": {
+      "sha256": "f25d44b772781ab32ebcde74480acf80967207b1d05308adfc40ce445b20d723",
+      "bytes": 355
+    },
+    "receipts/node-audit.json": {
+      "sha256": "5ea3aa06187f3f0bab086d967a7e514648db649fc8d678c8f9adeb069c71db71",
+      "bytes": 222305
+    },
+    "receipts/node-controller-gate.tar.gz": {
+      "sha256": "82a58025bf684a6c2410484fdecb28908ca917b5e975b7ec3820ac3e3a3c7c57",
+      "bytes": 5402501
+    },
+    "receipts/node-gate.json": {
+      "sha256": "89f5f08bb5af9fbbcc589ab6a8dd30c7bd3daf174828ec3d7c2aedf88ecbb458",
+      "bytes": 13447000
+    },
+    "receipts/node-storage-start.txt": {
+      "sha256": "58836afdbb2e104291d2e2537ee0f4ed2a961defee90f805497f55796efaadf0",
+      "bytes": 132
+    },
+    "receipts/nvidia-smi.txt": {
+      "sha256": "cba39b204d77ea24309d3a30e385abdf707f5b255a1e1df74fe03560d50f1185",
+      "bytes": 1689
+    },
+    "receipts/original-pilot-config.json": {
+      "sha256": "aef995a4d92d7068f610dc02e3250939027a46926f5cee1bf20cb0c1065d5a5a",
+      "bytes": 5384
+    },
+    "receipts/packages.txt": {
+      "sha256": "883a8a0c3d7ba2ea92da3495192bc7c4cb7b91ff1083453ec8dc2f05de966e96",
+      "bytes": 3590
+    },
+    "receipts/pilot-inputs.tar.gz": {
+      "sha256": "53393fe4a714f71ff82fcf21ad6a10149ea6e38cef4517b8d0fc71c87fa3c9c3",
+      "bytes": 2186716
+    },
+    "receipts/project-quota-start.txt": {
+      "sha256": "5ca4c62ae6f4aa7a62cbdee48debd0ad401d999b2b60e4334ecbba270ace88d4",
+      "bytes": 215
+    },
+    "receipts/setup-deadline.txt": {
+      "sha256": "5d1545f9e3406c27c04c13d260be68df8864935563fb6b8daf5541c2bea1e153",
+      "bytes": 12
+    },
+    "receipts/slurm-accounting-start.txt": {
+      "sha256": "ad2450bbe4fba1fb5f3ecf1247518494214f61fabff3a7c3433a0cc58bc46420",
+      "bytes": 402
+    },
+    "receipts/slurm.txt": {
+      "sha256": "090f49d185aa519ff316aec5a0614e59f75c334d2257973cdab8888a1d49eb97",
+      "bytes": 2349
+    },
+    "receipts/submission-manifest.json": {
+      "sha256": "6f22992b15e34ba2255f1a1dcc7f894e9abc1cdc77ef80d13ed356d69582700c",
+      "bytes": 3545
+    },
+    "receipts/vjepa-checkpoint-headers.txt": {
+      "sha256": "5679d689f1343d98245ad6d0f00da63e22de5ca2b21662bdcc2a6ee25823e226",
+      "bytes": 586
+    },
+    "run-lock.json": {
+      "sha256": "fa92bfb67dac65fafc83dd3b6c712eef115c298c4f6bbba92535411057aac5cb",
+      "bytes": 256026
+    },
+    "supervisor_status.json": {
+      "sha256": "7d7aaba9b1c0d8ccc945f838019bb0208648db0ab8c6e545b99f6e49002642d2",
+      "bytes": 192
+    },
+    "workflow_status.json": {
+      "sha256": "ba22aa388327955ae02cc7900bdae3b1bb6a43c54bcbf1f0da51d82bb283027f",
+      "bytes": 471
+    }
+  },
+  "policy-refinement-2026-12-05-repair-slurm": {
+    "pilot.sbatch": {
+      "sha256": "7933b68699b890750b03bb71735a47bc3c21151252249b9cba7a8d1c3cb1f1fa",
+      "bytes": 15064
+    },
+    "policy-refinement-7568426.err": {
+      "sha256": "df95c1dec7ac7bc8544b84a4415e90b92e9121b3dc2bb9919a11d70922c7fe8e",
+      "bytes": 84
+    },
+    "policy-refinement-7568426.out": {
+      "sha256": "09af8506322a444f5409be0673c4dbd6a18ce4260cdef128f37a96f1f4dbe8a8",
+      "bytes": 770
+    },
+    "preflight.json": {
+      "sha256": "b80980f4414a3ee603b8db9286f27844113df6c172271e237e88811cb45fcb9b",
+      "bytes": 1062
+    },
+    "submission-attempt.json": {
+      "sha256": "b94f953830346abad52050ead0885d48ea0bbf481dafaba8ee1503d9bda52362",
+      "bytes": 2125
+    },
+    "submission-result.json": {
+      "sha256": "f5a3e571051a4ace4dc44d829bba06ff375b5d807ecab8f14985d35e41fa7379",
+      "bytes": 4339
+    }
+  }
+}

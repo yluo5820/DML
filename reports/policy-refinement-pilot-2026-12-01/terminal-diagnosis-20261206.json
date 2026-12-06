@@ -1,0 +1,2780 @@
+{
+  "checked_utc": "2026-12-06T12:20:42.251574+00:00",
+  "job_id": 7568426,
+  "state": "FAILED",
+  "actual_start_eastern": "2026-12-06T03:11:00-05:00",
+  "actual_end_eastern": "2026-12-06T03:21:43-05:00",
+  "allocated_seconds": 643,
+  "node": "atl1-1-03-013-13-0",
+  "gpu": "H10080GB",
+  "accounting": {
+    "command": [
+      "sacct",
+      "-j",
+      "7568426",
+      "--format=JobID,State,Start,ElapsedRaw,End,ExitCode,NodeList,AllocCPUS",
+      "-P"
+    ],
+    "returncode": 0,
+    "stdout": "JobID|State|Start|ElapsedRaw|End|ExitCode|NodeList|AllocCPUS\n7568426|FAILED|2026-12-06T03:11:00|643|2026-12-06T03:21:43|1:0|atl1-1-03-013-13-0|12\n7568426.batch|FAILED|2026-12-06T03:11:00|643|2026-12-06T03:21:43|1:0|atl1-1-03-013-13-0|12\n7568426.extern|COMPLETED|2026-12-06T03:11:00|644|2026-12-06T03:21:44|0:0|atl1-1-03-013-13-0|12\n",
+    "stderr": ""
+  },
+  "own_queue": {
+    "command": [
+      "squeue",
+      "-u",
+      "yluo432",
+      "-o",
+      "%.18i %.30j %.12T %.15P %.10Q %.8y %.35R"
+    ],
+    "returncode": 0,
+    "stdout": "             JOBID                           NAME        STATE       PARTITION   PRIORITY     NICE                    NODELIST(REASON)\n",
+    "stderr": ""
+  },
+  "controller_screen_passed": true,
+  "independent_controller_audit_passed": true,
+  "nonzero_physical_checks_passed": 32,
+  "nonzero_physical_checks_required": 32,
+  "failed_phase": "engineering_fresh source66990 before candidate construction",
+  "exception": "ValueError: Known static workspace differs from frozen receipt",
+  "failure_location": "scripts/run_policy_refinement_pilot.py:222-223",
+  "failure_condition": "Exact canonical hash of live static_workspace_metadata compared with frozen Mac receipt.",
+  "previous_packaging_repair_passed_on_node": true,
+  "completed_development_sources": 0,
+  "completed_fresh_sources": 0,
+  "full_horizon_cuda_gate_completed": false,
+  "runtime_storage_gate_completed": false,
+  "new_job_submitted": false,
+  "new_code_changes": false,
+  "remaining_total_budget_seconds": 27540,
+  "cumulative_allocated_seconds": 1260,
+  "download_verification": {
+    "download_sha256_passed": true,
+    "all_files_verified": 63,
+    "total_bytes": 46814860,
+    "download_root": "runs/policy-refinement-2026-12-05-failed-7568426",
+    "comparisons": {
+      "static-workspace-collision.json": {
+        "structure_differences": [],
+        "value_differences": [
+          {
+            "path": "/geometries/1/pos/0",
+            "frozen": -0.02918976494812825,
+            "node_screen": -0.029189764948128253,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/geometries/1/pos/1",
+            "frozen": -0.0008794657433381033,
+            "node_screen": -0.0008794657433381035,
+            "absolute_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/geometries/1/quat/0",
+            "frozen": 0.004117442190191032,
+            "node_screen": 0.004117442190191056,
+            "absolute_difference": 2.42861286636753e-17
+          },
+          {
+            "path": "/geometries/1/quat/1",
+            "frozen": 0.5649162892401779,
+            "node_screen": 0.564916289240178,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/1/quat/2",
+            "frozen": 0.013287536953695939,
+            "node_screen": 0.013287536953695944,
+            "absolute_difference": 5.204170427930421e-18
+          },
+          {
+            "path": "/geometries/1/size/1",
+            "frozen": 0.09678180273792579,
+            "node_screen": 0.09678180273792582,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/geometries/1/size/2",
+            "frozen": 0.13696475672841643,
+            "node_screen": 0.13696475672841646,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/geometries/2/pos/0",
+            "frozen": 2.2333600180782723e-06,
+            "node_screen": 2.233360018076015e-06,
+            "absolute_difference": 2.2573428044327104e-18
+          },
+          {
+            "path": "/geometries/2/quat/2",
+            "frozen": 3.250701827977525e-05,
+            "node_screen": 3.2507018279775255e-05,
+            "absolute_difference": 6.776263578034403e-21
+          },
+          {
+            "path": "/geometries/3/pos/1",
+            "frozen": -0.07032155242600999,
+            "node_screen": -0.07032155242600997,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/3/pos/2",
+            "frozen": 0.031178238962717285,
+            "node_screen": 0.03117823896271728,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/geometries/3/quat/0",
+            "frozen": 0.5748395185688816,
+            "node_screen": 0.5748395185688817,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/3/size/0",
+            "frozen": 0.05511758456737486,
+            "node_screen": 0.055117584567374873,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/3/size/1",
+            "frozen": 0.07206326213341196,
+            "node_screen": 0.07206326213341202,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/geometries/3/size/2",
+            "frozen": 0.14560717062694645,
+            "node_screen": 0.14560717062694647,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/geometries/4/pos/0",
+            "frozen": 0.04434830651028118,
+            "node_screen": 0.04434830651028119,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/geometries/4/pos/1",
+            "frozen": 0.024928326043788408,
+            "node_screen": 0.02492832604378841,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/geometries/4/quat/0",
+            "frozen": 0.06152642695272303,
+            "node_screen": 0.06152642695272498,
+            "absolute_difference": 1.949829186997931e-15
+          },
+          {
+            "path": "/geometries/4/quat/1",
+            "frozen": 0.34982386113764713,
+            "node_screen": 0.34982386113764685,
+            "absolute_difference": 2.7755575615628914e-16
+          },
+          {
+            "path": "/geometries/4/quat/2",
+            "frozen": 0.2342914407032685,
+            "node_screen": 0.23429144070326938,
+            "absolute_difference": 8.881784197001252e-16
+          },
+          {
+            "path": "/geometries/4/quat/3",
+            "frozen": 0.9049559579219146,
+            "node_screen": 0.9049559579219149,
+            "absolute_difference": 2.220446049250313e-16
+          },
+          {
+            "path": "/geometries/4/size/0",
+            "frozen": 0.06700028505462377,
+            "node_screen": 0.0670002850546238,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/geometries/4/size/1",
+            "frozen": 0.06723617244837261,
+            "node_screen": 0.06723617244837274,
+            "absolute_difference": 1.249000902703301e-16
+          },
+          {
+            "path": "/geometries/4/size/2",
+            "frozen": 0.13452230594613018,
+            "node_screen": 0.1345223059461303,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/5/pos/0",
+            "frozen": -0.038550293782220996,
+            "node_screen": -0.038550293782221,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/geometries/5/pos/1",
+            "frozen": 0.039525609740403186,
+            "node_screen": 0.03952560974040319,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/geometries/5/pos/2",
+            "frozen": 0.024716241294624602,
+            "node_screen": 0.0247162412946246,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/geometries/5/quat/0",
+            "frozen": 0.8135664015423966,
+            "node_screen": 0.813566401542397,
+            "absolute_difference": 4.440892098500626e-16
+          },
+          {
+            "path": "/geometries/5/quat/1",
+            "frozen": 0.4650414654536131,
+            "node_screen": 0.46504146545361225,
+            "absolute_difference": 8.326672684688674e-16
+          },
+          {
+            "path": "/geometries/5/quat/2",
+            "frozen": 0.3097916222493188,
+            "node_screen": 0.3097916222493201,
+            "absolute_difference": 1.3322676295501878e-15
+          },
+          {
+            "path": "/geometries/5/quat/3",
+            "frozen": 0.16085800096435648,
+            "node_screen": 0.1608580009643543,
+            "absolute_difference": 2.192690473634684e-15
+          },
+          {
+            "path": "/geometries/5/size/0",
+            "frozen": 0.067596907270172,
+            "node_screen": 0.06759690727017202,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/geometries/5/size/1",
+            "frozen": 0.06833362798828586,
+            "node_screen": 0.06833362798828592,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/geometries/6/pos/0",
+            "frozen": -6.367782928270055e-05,
+            "node_screen": -6.367782928270019e-05,
+            "absolute_difference": 3.6591823321385775e-19
+          },
+          {
+            "path": "/geometries/6/pos/1",
+            "frozen": 0.03841237238901031,
+            "node_screen": 0.03841237238901032,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/geometries/6/pos/2",
+            "frozen": -0.10997017276152861,
+            "node_screen": -0.10997017276152862,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/6/quat/0",
+            "frozen": 0.990766975437971,
+            "node_screen": 0.9907669754379711,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/6/quat/1",
+            "frozen": -0.13557061118016325,
+            "node_screen": -0.13557061118016328,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/geometries/6/quat/2",
+            "frozen": 0.0009631055707835466,
+            "node_screen": 0.0009631055707835467,
+            "absolute_difference": 1.0842021724855044e-19
+          },
+          {
+            "path": "/geometries/6/size/0",
+            "frozen": 0.055414025891630886,
+            "node_screen": 0.0554140258916309,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/6/size/2",
+            "frozen": 0.17212466873427057,
+            "node_screen": 0.17212466873427062,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/geometries/7/pos/0",
+            "frozen": 0.05100229468882071,
+            "node_screen": 0.05100229468882069,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/geometries/7/pos/1",
+            "frozen": 0.006932672925551056,
+            "node_screen": 0.0069326729255510585,
+            "absolute_difference": 2.6020852139652106e-18
+          },
+          {
+            "path": "/geometries/7/pos/2",
+            "frozen": 0.006168992845328934,
+            "node_screen": 0.006168992845328932,
+            "absolute_difference": 2.6020852139652106e-18
+          },
+          {
+            "path": "/geometries/7/quat/0",
+            "frozen": -0.04608409462416937,
+            "node_screen": -0.04608409462416935,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/geometries/7/quat/2",
+            "frozen": 0.044494053684973986,
+            "node_screen": 0.044494053684974,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/7/size/0",
+            "frozen": 0.04743505993789375,
+            "node_screen": 0.047435059937893764,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/7/size/1",
+            "frozen": 0.0728086582368283,
+            "node_screen": 0.07280865823682829,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/7/size/2",
+            "frozen": 0.10055312654987443,
+            "node_screen": 0.10055312654987442,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/8/quat/1",
+            "frozen": 0.27802138256278225,
+            "node_screen": 0.2780213825627824,
+            "absolute_difference": 1.6653345369377348e-16
+          },
+          {
+            "path": "/geometries/8/quat/2",
+            "frozen": -0.6704617545659058,
+            "node_screen": -0.6704617545659061,
+            "absolute_difference": 2.220446049250313e-16
+          },
+          {
+            "path": "/geometries/8/quat/3",
+            "frozen": 0.2633688643495788,
+            "node_screen": 0.26336886434957885,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/geometries/8/size/0",
+            "frozen": 0.030079795229078273,
+            "node_screen": 0.0300797952290783,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/geometries/8/size/1",
+            "frozen": 0.043901876581363124,
+            "node_screen": 0.043901876581363145,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/geometries/8/size/2",
+            "frozen": 0.07367135333728089,
+            "node_screen": 0.0736713533372809,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/geometries/9/pos/1",
+            "frozen": -2.7665657500156256e-06,
+            "node_screen": -2.766565750015255e-06,
+            "absolute_difference": 3.705769144237564e-19
+          },
+          {
+            "path": "/geometries/9/quat/0",
+            "frozen": 0.4934617768059719,
+            "node_screen": 0.49346177680597203,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/9/quat/1",
+            "frozen": 0.5065668516383569,
+            "node_screen": 0.506566851638357,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/9/quat/2",
+            "frozen": 0.5062239331053157,
+            "node_screen": 0.5062239331053158,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/9/quat/3",
+            "frozen": 0.4935816337791368,
+            "node_screen": 0.4935816337791369,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/geometries/9/size/0",
+            "frozen": 0.0316414129467146,
+            "node_screen": 0.03164141294671461,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/geometries/9/size/1",
+            "frozen": 0.048672013538853746,
+            "node_screen": 0.04867201353885377,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/geometries/9/size/2",
+            "frozen": 0.10394595560976382,
+            "node_screen": 0.10394595560976386,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/geometries/10/pos/0",
+            "frozen": -2.4233498533016375e-05,
+            "node_screen": -2.423349853301662e-05,
+            "absolute_difference": 2.439454888092385e-19
+          },
+          {
+            "path": "/geometries/10/pos/2",
+            "frozen": 0.023781563803985446,
+            "node_screen": 0.02378156380398545,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/geometries/10/quat/2",
+            "frozen": -2.7933507737479487e-05,
+            "node_screen": -2.7933507737479507e-05,
+            "absolute_difference": 2.0328790734103208e-20
+          },
+          {
+            "path": "/geometries/10/size/1",
+            "frozen": 0.013564667215135844,
+            "node_screen": 0.013564667215135846,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/geometries/12/pos/0",
+            "frozen": 2.4233498533016375e-05,
+            "node_screen": 2.423349853301662e-05,
+            "absolute_difference": 2.439454888092385e-19
+          },
+          {
+            "path": "/geometries/12/pos/2",
+            "frozen": 0.023781563803985446,
+            "node_screen": 0.02378156380398545,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/geometries/12/quat/1",
+            "frozen": 2.7933507737479487e-05,
+            "node_screen": 2.7933507737479507e-05,
+            "absolute_difference": 2.0328790734103208e-20
+          },
+          {
+            "path": "/geometries/12/size/1",
+            "frozen": 0.013564667215135844,
+            "node_screen": 0.013564667215135846,
+            "absolute_difference": 1.734723475976807e-18
+          }
+        ],
+        "max_numeric_abs_difference": 2.192690473634684e-15
+      },
+      "static-robot-passive.json": {
+        "structure_differences": [],
+        "value_differences": [
+          {
+            "path": "/robot_geoms_including_noncollision/0/pos/0",
+            "frozen": -0.024341708288227265,
+            "node_screen": -0.02434170828822727,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/0/pos/1",
+            "frozen": 0.06898584110227564,
+            "node_screen": 0.06898584110227565,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/0/pos/2",
+            "frozen": 0.03700129727856044,
+            "node_screen": 0.03700129727856048,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/0/size/0",
+            "frozen": 0.006721684992173906,
+            "node_screen": 0.006721684992173892,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/0/size/2",
+            "frozen": 0.009017701791368694,
+            "node_screen": 0.009017701791368652,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/1/pos/1",
+            "frozen": 0.07288967775048143,
+            "node_screen": 0.07288967775048141,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/1/pos/2",
+            "frozen": 0.036978753192825356,
+            "node_screen": 0.03697875319282534,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/1/size/1",
+            "frozen": 0.004994675087345898,
+            "node_screen": 0.0049946750873458845,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/1/size/2",
+            "frozen": 0.004152247773008308,
+            "node_screen": 0.004152247773008322,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/2/pos/0",
+            "frozen": -0.02374683401351514,
+            "node_screen": -0.023746834013515142,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/2/pos/1",
+            "frozen": -0.0653529626175835,
+            "node_screen": -0.06535296261758348,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/2/quat/2",
+            "frozen": -0.058586878205109605,
+            "node_screen": -0.05858687820510913,
+            "absolute_difference": 4.718447854656915e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/2/quat/3",
+            "frozen": -0.058586878205109605,
+            "node_screen": -0.05858687820510913,
+            "absolute_difference": 4.718447854656915e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/2/size/0",
+            "frozen": 0.008518417723243665,
+            "node_screen": 0.008518417723243658,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/2/size/2",
+            "frozen": 0.010431735652768344,
+            "node_screen": 0.010431735652768347,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/3/pos/0",
+            "frozen": -0.024884207481542957,
+            "node_screen": -0.024884207481542953,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/3/pos/1",
+            "frozen": -0.07268133731311806,
+            "node_screen": -0.07268133731311803,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/3/pos/2",
+            "frozen": 0.06293128766863301,
+            "node_screen": 0.06293128766863297,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/3/size/0",
+            "frozen": 0.0045382066909469485,
+            "node_screen": 0.004538206690946945,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/3/size/1",
+            "frozen": 0.005927338914337235,
+            "node_screen": 0.005927338914337207,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/3/size/2",
+            "frozen": 0.004029288522886781,
+            "node_screen": 0.00402928852288674,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/4/pos/1",
+            "frozen": -0.06560424890739973,
+            "node_screen": -0.06560424890739971,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/4/pos/2",
+            "frozen": 0.04800138000478801,
+            "node_screen": 0.04800138000478802,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/4/quat/0",
+            "frozen": 0.761134030077896,
+            "node_screen": 0.7611340300778966,
+            "absolute_difference": 5.551115123125783e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/4/quat/3",
+            "frozen": 0.6485946255230471,
+            "node_screen": 0.6485946255230466,
+            "absolute_difference": 5.551115123125783e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/4/size/0",
+            "frozen": 0.01362411874558519,
+            "node_screen": 0.013624118745585164,
+            "absolute_difference": 2.6020852139652106e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/4/size/1",
+            "frozen": 0.011548739552291748,
+            "node_screen": 0.01154873955229175,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/4/size/2",
+            "frozen": 0.011549620590304783,
+            "node_screen": 0.011549620590304769,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/5/pos/0",
+            "frozen": -0.059638856145652494,
+            "node_screen": -0.05963885614565249,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/5/pos/1",
+            "frozen": 0.05788506757340671,
+            "node_screen": 0.057885067573406675,
+            "absolute_difference": 3.469446951953614e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/5/pos/2",
+            "frozen": 0.036908485711572,
+            "node_screen": 0.03690848571157199,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/5/size/0",
+            "frozen": 0.002069069108583943,
+            "node_screen": 0.002069069108583908,
+            "absolute_difference": 3.469446951953614e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/5/size/1",
+            "frozen": 0.011970141735760028,
+            "node_screen": 0.011970141735760035,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/5/size/2",
+            "frozen": 0.011871515988352484,
+            "node_screen": 0.011871515988352498,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/6/pos/0",
+            "frozen": -0.05939270816828617,
+            "node_screen": -0.0593927081682817,
+            "absolute_difference": 4.468647674116255e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/6/pos/1",
+            "frozen": 0.058061358106951164,
+            "node_screen": 0.058061358106951885,
+            "absolute_difference": 7.216449660063518e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/6/pos/2",
+            "frozen": 0.03593566523922996,
+            "node_screen": 0.03593566523921602,
+            "absolute_difference": 1.3940237852949622e-14
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/6/size/0",
+            "frozen": 0.007926290108901175,
+            "node_screen": 0.007926290108905644,
+            "absolute_difference": 4.468647674116255e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/6/size/1",
+            "frozen": 0.001283359301905082,
+            "node_screen": 0.0012833593019058037,
+            "absolute_difference": 7.216449660063518e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/6/size/2",
+            "frozen": 0.009264336209162907,
+            "node_screen": 0.009264336209176847,
+            "absolute_difference": 1.3940237852949622e-14
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/7/pos/0",
+            "frozen": 0.011052803930680512,
+            "node_screen": 0.011052803930680513,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/7/pos/2",
+            "frozen": 0.04606270196816847,
+            "node_screen": 0.04606270196816846,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/7/quat/1",
+            "frozen": -0.04827113022101434,
+            "node_screen": -0.048271130221014334,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/7/quat/2",
+            "frozen": -0.039430218417121646,
+            "node_screen": -0.03943021841712164,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/7/size/2",
+            "frozen": 0.039125462392464776,
+            "node_screen": 0.03912546239246479,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/pos/0",
+            "frozen": -0.029952925602624404,
+            "node_screen": -0.029952925602624397,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/pos/1",
+            "frozen": -3.4480123769307197e-05,
+            "node_screen": -3.4480123769308606e-05,
+            "absolute_difference": 1.4094628242311558e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/pos/2",
+            "frozen": 0.05349454494934371,
+            "node_screen": 0.053494544949343706,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/quat/0",
+            "frozen": -0.0011472463318779112,
+            "node_screen": -0.0011472463318779047,
+            "absolute_difference": 6.5052130349130266e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/quat/1",
+            "frozen": 0.5378004040607486,
+            "node_screen": 0.5378004040607485,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/quat/2",
+            "frozen": 0.00039544962167065525,
+            "node_screen": 0.00039544962167065156,
+            "absolute_difference": 3.686287386450715e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/size/1",
+            "frozen": 0.09466225184890026,
+            "node_screen": 0.09466225184890024,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/8/size/2",
+            "frozen": 0.13511465702641465,
+            "node_screen": 0.13511465702641462,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/9/pos/0",
+            "frozen": -0.02499927457441431,
+            "node_screen": -0.024999274574414313,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/9/pos/1",
+            "frozen": -0.07303207218940579,
+            "node_screen": -0.07303207218940581,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/9/pos/2",
+            "frozen": 0.032895041826518784,
+            "node_screen": 0.0328950418265188,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/9/size/0",
+            "frozen": 0.0046602754669342605,
+            "node_screen": 0.004660275466934264,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/9/size/1",
+            "frozen": 0.005846074226454126,
+            "node_screen": 0.005846074226454154,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/9/size/2",
+            "frozen": 0.003967957374302139,
+            "node_screen": 0.003967957374302125,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/10/pos/1",
+            "frozen": -0.06548630797724157,
+            "node_screen": -0.06548630797724159,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/10/pos/2",
+            "frozen": 0.032974104398351675,
+            "node_screen": 0.03297410439835167,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/10/size/0",
+            "frozen": 0.008516037962588579,
+            "node_screen": 0.008516037962588577,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/10/size/1",
+            "frozen": 0.009039894676345831,
+            "node_screen": 0.009039894676345838,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/10/size/2",
+            "frozen": 0.01029691238229407,
+            "node_screen": 0.010296912382294056,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/11/pos/2",
+            "frozen": 0.04608744224394781,
+            "node_screen": 0.04608744224394782,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/11/quat/1",
+            "frozen": -0.039428462712116044,
+            "node_screen": -0.03942846271211604,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/11/size/0",
+            "frozen": 0.002281808809176486,
+            "node_screen": 0.0022818088091764864,
+            "absolute_difference": 4.336808689942018e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/12/pos/0",
+            "frozen": -0.02918976494812825,
+            "node_screen": -0.029189764948128253,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/12/pos/1",
+            "frozen": -0.0008794657433381033,
+            "node_screen": -0.0008794657433381035,
+            "absolute_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/12/quat/0",
+            "frozen": 0.004117442190191032,
+            "node_screen": 0.004117442190191056,
+            "absolute_difference": 2.42861286636753e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/12/quat/1",
+            "frozen": 0.5649162892401779,
+            "node_screen": 0.564916289240178,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/12/quat/2",
+            "frozen": 0.013287536953695939,
+            "node_screen": 0.013287536953695944,
+            "absolute_difference": 5.204170427930421e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/12/size/1",
+            "frozen": 0.09678180273792579,
+            "node_screen": 0.09678180273792582,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/12/size/2",
+            "frozen": 0.13696475672841643,
+            "node_screen": 0.13696475672841646,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/13/pos/0",
+            "frozen": 2.241522543388649e-06,
+            "node_screen": 2.241522543390092e-06,
+            "absolute_difference": 1.4429206256477006e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/13/pos/1",
+            "frozen": -0.03247938590237314,
+            "node_screen": -0.03247938590237313,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/13/pos/2",
+            "frozen": -0.06757587078328017,
+            "node_screen": -0.06757587078328016,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/13/size/1",
+            "frozen": 0.07550334215635826,
+            "node_screen": 0.07550334215635823,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/14/pos/0",
+            "frozen": 2.2333600180782723e-06,
+            "node_screen": 2.233360018076015e-06,
+            "absolute_difference": 2.2573428044327104e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/14/quat/2",
+            "frozen": 3.250701827977525e-05,
+            "node_screen": 3.2507018279775255e-05,
+            "absolute_difference": 6.776263578034403e-21
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/15/pos/0",
+            "frozen": 3.0825557972511406e-06,
+            "node_screen": 3.082555797250514e-06,
+            "absolute_difference": 6.2680438096818225e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/15/pos/1",
+            "frozen": -0.06860275289482919,
+            "node_screen": -0.06860275289482917,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/15/pos/2",
+            "frozen": 0.03220972978389963,
+            "node_screen": 0.032209729783899625,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/15/quat/1",
+            "frozen": 0.8280034980672494,
+            "node_screen": 0.8280034980672493,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/15/size/0",
+            "frozen": 0.05503707116698216,
+            "node_screen": 0.05503707116698214,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/15/size/1",
+            "frozen": 0.07533227085326517,
+            "node_screen": 0.07533227085326513,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/16/pos/1",
+            "frozen": -0.07032155242600999,
+            "node_screen": -0.07032155242600997,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/16/pos/2",
+            "frozen": 0.031178238962717285,
+            "node_screen": 0.03117823896271728,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/16/quat/0",
+            "frozen": 0.5748395185688816,
+            "node_screen": 0.5748395185688817,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/16/size/0",
+            "frozen": 0.05511758456737486,
+            "node_screen": 0.055117584567374873,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/16/size/1",
+            "frozen": 0.07206326213341196,
+            "node_screen": 0.07206326213341202,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/16/size/2",
+            "frozen": 0.14560717062694645,
+            "node_screen": 0.14560717062694647,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/pos/1",
+            "frozen": 0.024441450628395818,
+            "node_screen": 0.02444145062839582,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/quat/0",
+            "frozen": 0.007293897775106971,
+            "node_screen": 0.007293897775102254,
+            "absolute_difference": 4.717580492918927e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/quat/1",
+            "frozen": 0.36871760322989383,
+            "node_screen": 0.3687176032298951,
+            "absolute_difference": 1.27675647831893e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/quat/2",
+            "frozen": 0.2211004564384932,
+            "node_screen": 0.2211004564384912,
+            "absolute_difference": 1.9984014443252818e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/quat/3",
+            "frozen": 0.9028337146376086,
+            "node_screen": 0.9028337146376084,
+            "absolute_difference": 2.220446049250313e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/size/0",
+            "frozen": 0.07066376607969978,
+            "node_screen": 0.07066376607969976,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/size/1",
+            "frozen": 0.06837324468962616,
+            "node_screen": 0.06837324468962597,
+            "absolute_difference": 1.942890293094024e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/17/size/2",
+            "frozen": 0.13296002363942633,
+            "node_screen": 0.13296002363942624,
+            "absolute_difference": 8.326672684688674e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/pos/0",
+            "frozen": 0.02155347929602633,
+            "node_screen": 0.021553479296026336,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/pos/1",
+            "frozen": -0.011223170486489468,
+            "node_screen": -0.011223170486489464,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/pos/2",
+            "frozen": -0.01154831924405206,
+            "node_screen": -0.011548319244052061,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/quat/0",
+            "frozen": 0.3291682614773305,
+            "node_screen": 0.3291682614773304,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/quat/1",
+            "frozen": 0.6258180691191275,
+            "node_screen": 0.6258180691191276,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/quat/2",
+            "frozen": -0.5932883996359153,
+            "node_screen": -0.5932883996359154,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/quat/3",
+            "frozen": 0.3847192156072476,
+            "node_screen": 0.3847192156072475,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/size/1",
+            "frozen": 0.013013179254360947,
+            "node_screen": 0.013013179254360956,
+            "absolute_difference": 8.673617379884035e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/18/size/2",
+            "frozen": 0.01455727826948727,
+            "node_screen": 0.014557278269487271,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/pos/0",
+            "frozen": 0.056876712658805145,
+            "node_screen": 0.05687671265880516,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/pos/1",
+            "frozen": -0.011394921138707242,
+            "node_screen": -0.011394921138707244,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/pos/2",
+            "frozen": -0.061174464668154974,
+            "node_screen": -0.06117446466815499,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/quat/0",
+            "frozen": 0.38547173114576094,
+            "node_screen": 0.38547173114576117,
+            "absolute_difference": 2.220446049250313e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/quat/1",
+            "frozen": 0.0036283026466535236,
+            "node_screen": 0.003628302646653523,
+            "absolute_difference": 4.336808689942018e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/quat/2",
+            "frozen": -0.0015157592111827056,
+            "node_screen": -0.001515759211182706,
+            "absolute_difference": 4.336808689942018e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/size/0",
+            "frozen": 0.01510730961179886,
+            "node_screen": 0.015107309611798875,
+            "absolute_difference": 1.5612511283791264e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/size/1",
+            "frozen": 0.017707568304280285,
+            "node_screen": 0.01770756830428028,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/19/size/2",
+            "frozen": 0.02994593344776575,
+            "node_screen": 0.029945933447765742,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/pos/0",
+            "frozen": 0.07749117220192955,
+            "node_screen": 0.07749117220192957,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/pos/1",
+            "frozen": 0.07963346994730366,
+            "node_screen": 0.07963346994730369,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/pos/2",
+            "frozen": -0.004022888671434727,
+            "node_screen": -0.004022888671434729,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/quat/0",
+            "frozen": 0.6223236213514122,
+            "node_screen": 0.6223236213514123,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/quat/1",
+            "frozen": 0.2830157282776023,
+            "node_screen": 0.28301572827760224,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/quat/2",
+            "frozen": 0.3370649525633943,
+            "node_screen": 0.3370649525633942,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/quat/3",
+            "frozen": 0.6473041214213004,
+            "node_screen": 0.6473041214213006,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/size/0",
+            "frozen": 0.02378144396002546,
+            "node_screen": 0.023781443960025437,
+            "absolute_difference": 2.42861286636753e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/size/1",
+            "frozen": 0.05261498963821032,
+            "node_screen": 0.05261498963821033,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/20/size/2",
+            "frozen": 0.06628928054906494,
+            "node_screen": 0.06628928054906497,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/pos/0",
+            "frozen": 0.04434830651028118,
+            "node_screen": 0.04434830651028119,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/pos/1",
+            "frozen": 0.024928326043788408,
+            "node_screen": 0.02492832604378841,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/quat/0",
+            "frozen": 0.06152642695272303,
+            "node_screen": 0.06152642695272498,
+            "absolute_difference": 1.949829186997931e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/quat/1",
+            "frozen": 0.34982386113764713,
+            "node_screen": 0.34982386113764685,
+            "absolute_difference": 2.7755575615628914e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/quat/2",
+            "frozen": 0.2342914407032685,
+            "node_screen": 0.23429144070326938,
+            "absolute_difference": 8.881784197001252e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/quat/3",
+            "frozen": 0.9049559579219146,
+            "node_screen": 0.9049559579219149,
+            "absolute_difference": 2.220446049250313e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/size/0",
+            "frozen": 0.06700028505462377,
+            "node_screen": 0.0670002850546238,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/size/1",
+            "frozen": 0.06723617244837261,
+            "node_screen": 0.06723617244837274,
+            "absolute_difference": 1.249000902703301e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/21/size/2",
+            "frozen": 0.13452230594613018,
+            "node_screen": 0.1345223059461303,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/22/pos/0",
+            "frozen": -0.025622488232817327,
+            "node_screen": -0.02562248823281732,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/22/pos/1",
+            "frozen": 0.06118521677679808,
+            "node_screen": 0.06118521677679809,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/22/quat/0",
+            "frozen": 0.2697823805611785,
+            "node_screen": 0.26978238056117854,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/22/quat/1",
+            "frozen": 0.27528413245564914,
+            "node_screen": 0.2752841324556493,
+            "absolute_difference": 1.6653345369377348e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/22/size/0",
+            "frozen": 0.015107011792972146,
+            "node_screen": 0.015107011792972153,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/22/size/1",
+            "frozen": 0.01770614658250461,
+            "node_screen": 0.017706146582504606,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/22/size/2",
+            "frozen": 0.029940828248537207,
+            "node_screen": 0.029940828248537197,
+            "absolute_difference": 1.0408340855860843e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/pos/0",
+            "frozen": -0.04155194583829738,
+            "node_screen": -0.041551945838297376,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/pos/1",
+            "frozen": 0.03869380698133709,
+            "node_screen": 0.038693806981337085,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/quat/0",
+            "frozen": 0.8129421986158565,
+            "node_screen": 0.8129421986158587,
+            "absolute_difference": 2.220446049250313e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/quat/1",
+            "frozen": 0.46243229529744406,
+            "node_screen": 0.4624322952974403,
+            "absolute_difference": 3.774758283725532e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/quat/2",
+            "frozen": 0.30235319294301455,
+            "node_screen": 0.30235319294302027,
+            "absolute_difference": 5.717648576819556e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/quat/3",
+            "frozen": 0.1840214680213205,
+            "node_screen": 0.18402146802131056,
+            "absolute_difference": 9.936496070395151e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/size/0",
+            "frozen": 0.07127172082404772,
+            "node_screen": 0.07127172082404763,
+            "absolute_difference": 8.326672684688674e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/23/size/1",
+            "frozen": 0.07057997146103152,
+            "node_screen": 0.07057997146103173,
+            "absolute_difference": 2.0816681711721685e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/24/pos/0",
+            "frozen": -0.005009008937760641,
+            "node_screen": -0.005009008937760643,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/24/pos/1",
+            "frozen": 0.004010283411658487,
+            "node_screen": 0.004010283411658488,
+            "absolute_difference": 8.673617379884035e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/24/quat/0",
+            "frozen": 0.23971927543340615,
+            "node_screen": 0.2397192754334062,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/24/quat/3",
+            "frozen": 0.6960821262572436,
+            "node_screen": 0.6960821262572437,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/24/size/0",
+            "frozen": 0.023757967906633006,
+            "node_screen": 0.023757967906633013,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/24/size/1",
+            "frozen": 0.05261209946479204,
+            "node_screen": 0.05261209946479205,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/24/size/2",
+            "frozen": 0.06629550716616804,
+            "node_screen": 0.06629550716616807,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/pos/1",
+            "frozen": 0.011544521239329766,
+            "node_screen": 0.01154452123932977,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/quat/0",
+            "frozen": 0.6915441988367002,
+            "node_screen": 0.6915441988367003,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/quat/1",
+            "frozen": 0.14753515193101296,
+            "node_screen": 0.14753515193101285,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/quat/2",
+            "frozen": -0.209629736198772,
+            "node_screen": -0.2096297361987719,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/quat/3",
+            "frozen": 0.6753187200879551,
+            "node_screen": 0.6753187200879552,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/size/0",
+            "frozen": 0.012229588578652511,
+            "node_screen": 0.012229588578652507,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/size/1",
+            "frozen": 0.01302134687854283,
+            "node_screen": 0.013021346878542834,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/25/size/2",
+            "frozen": 0.014547230524552191,
+            "node_screen": 0.014547230524552195,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/pos/0",
+            "frozen": -0.038550293782220996,
+            "node_screen": -0.038550293782221,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/pos/1",
+            "frozen": 0.039525609740403186,
+            "node_screen": 0.03952560974040319,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/pos/2",
+            "frozen": 0.024716241294624602,
+            "node_screen": 0.0247162412946246,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/quat/0",
+            "frozen": 0.8135664015423966,
+            "node_screen": 0.813566401542397,
+            "absolute_difference": 4.440892098500626e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/quat/1",
+            "frozen": 0.4650414654536131,
+            "node_screen": 0.46504146545361225,
+            "absolute_difference": 8.326672684688674e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/quat/2",
+            "frozen": 0.3097916222493188,
+            "node_screen": 0.3097916222493201,
+            "absolute_difference": 1.3322676295501878e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/quat/3",
+            "frozen": 0.16085800096435648,
+            "node_screen": 0.1608580009643543,
+            "absolute_difference": 2.192690473634684e-15
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/size/0",
+            "frozen": 0.067596907270172,
+            "node_screen": 0.06759690727017202,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/26/size/1",
+            "frozen": 0.06833362798828586,
+            "node_screen": 0.06833362798828592,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/27/pos/0",
+            "frozen": -0.00012909485862386014,
+            "node_screen": -0.00012909485862385993,
+            "absolute_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/27/pos/2",
+            "frozen": -0.03272962745406162,
+            "node_screen": -0.032729627454061626,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/28/pos/0",
+            "frozen": -0.010146973008116166,
+            "node_screen": -0.01014697300811613,
+            "absolute_difference": 3.642919299551295e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/28/pos/1",
+            "frozen": 0.10322720446456879,
+            "node_screen": 0.1032272044645688,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/28/pos/2",
+            "frozen": -0.11142132989773164,
+            "node_screen": -0.11142132989773167,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/28/size/0",
+            "frozen": 0.007150973012497107,
+            "node_screen": 0.007150973012497071,
+            "absolute_difference": 3.642919299551295e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/28/size/1",
+            "frozen": 0.004314205430640872,
+            "node_screen": 0.004314205430640886,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/28/size/2",
+            "frozen": 0.022765668111950063,
+            "node_screen": 0.022765668111950035,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/29/pos/0",
+            "frozen": -1.4688406428415825e-07,
+            "node_screen": -1.4688406428270633e-07,
+            "absolute_difference": 1.4519203507122776e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/29/pos/1",
+            "frozen": 0.04425269899881886,
+            "node_screen": 0.04425269899881885,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/29/pos/2",
+            "frozen": -0.1112985364910775,
+            "node_screen": -0.11129853649107746,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/29/quat/2",
+            "frozen": 7.806785654875536e-06,
+            "node_screen": 7.806785654875538e-06,
+            "absolute_difference": 1.6940658945086007e-21
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/29/size/0",
+            "frozen": 0.05500610251851579,
+            "node_screen": 0.055006102518515794,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/29/size/1",
+            "frozen": 0.07090316779836423,
+            "node_screen": 0.0709031677983642,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/29/size/2",
+            "frozen": 0.16921005299548833,
+            "node_screen": 0.16921005299548839,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/pos/0",
+            "frozen": -6.367782928270055e-05,
+            "node_screen": -6.367782928270019e-05,
+            "absolute_difference": 3.6591823321385775e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/pos/1",
+            "frozen": 0.03841237238901031,
+            "node_screen": 0.03841237238901032,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/pos/2",
+            "frozen": -0.10997017276152861,
+            "node_screen": -0.10997017276152862,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/quat/0",
+            "frozen": 0.990766975437971,
+            "node_screen": 0.9907669754379711,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/quat/1",
+            "frozen": -0.13557061118016325,
+            "node_screen": -0.13557061118016328,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/quat/2",
+            "frozen": 0.0009631055707835466,
+            "node_screen": 0.0009631055707835467,
+            "absolute_difference": 1.0842021724855044e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/size/0",
+            "frozen": 0.055414025891630886,
+            "node_screen": 0.0554140258916309,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/30/size/2",
+            "frozen": 0.17212466873427057,
+            "node_screen": 0.17212466873427062,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/31/pos/0",
+            "frozen": 0.0253868646488961,
+            "node_screen": 0.025386864648896095,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/31/quat/0",
+            "frozen": 0.18717086192104235,
+            "node_screen": 0.18717086192104226,
+            "absolute_difference": 8.326672684688674e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/31/quat/3",
+            "frozen": 0.700900459071995,
+            "node_screen": 0.7009004590719949,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/31/size/0",
+            "frozen": 0.04231361993986836,
+            "node_screen": 0.04231361993986837,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/31/size/2",
+            "frozen": 0.10797261779702687,
+            "node_screen": 0.10797261779702685,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/32/pos/0",
+            "frozen": 9.689108469085214e-05,
+            "node_screen": 9.689108469085224e-05,
+            "absolute_difference": 9.486769009248164e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/32/pos/1",
+            "frozen": 0.0014892230010303059,
+            "node_screen": 0.0014892230010303063,
+            "absolute_difference": 4.336808689942018e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/33/pos/0",
+            "frozen": 0.10335279754047844,
+            "node_screen": 0.10335279754047838,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/33/pos/1",
+            "frozen": 0.0681941343503117,
+            "node_screen": 0.06819413435031169,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/33/pos/2",
+            "frozen": -0.0005820681944969148,
+            "node_screen": -0.0005820681944968289,
+            "absolute_difference": 8.586881206085195e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/33/quat/2",
+            "frozen": 0.402850832086026,
+            "node_screen": 0.40285083208602607,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/33/size/0",
+            "frozen": 0.002553512600435588,
+            "node_screen": 0.0025535126004355637,
+            "absolute_difference": 2.42861286636753e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/33/size/1",
+            "frozen": 0.03768593806115591,
+            "node_screen": 0.03768593806115581,
+            "absolute_difference": 9.71445146547012e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/33/size/2",
+            "frozen": 0.05078916691675375,
+            "node_screen": 0.05078916691675372,
+            "absolute_difference": 3.469446951953614e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/34/pos/1",
+            "frozen": 0.07772552760031984,
+            "node_screen": 0.07772552760031978,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/34/pos/2",
+            "frozen": -0.010604832102366834,
+            "node_screen": -0.010604832102366828,
+            "absolute_difference": 5.204170427930421e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/34/size/1",
+            "frozen": 0.0006685310759858842,
+            "node_screen": 0.0006685310759858287,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/34/size/2",
+            "frozen": 0.002202168326071353,
+            "node_screen": 0.0022021683260713583,
+            "absolute_difference": 5.204170427930421e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/35/pos/0",
+            "frozen": 0.09866820820510747,
+            "node_screen": 0.0986682082051075,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/35/pos/1",
+            "frozen": 0.0758848797580537,
+            "node_screen": 0.07588487975805372,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/35/pos/2",
+            "frozen": -3.8181710005217596e-06,
+            "node_screen": -3.81817100052172e-06,
+            "absolute_difference": 3.9810548520952116e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/35/size/0",
+            "frozen": 0.002199208223227278,
+            "node_screen": 0.002199208223227306,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/35/size/1",
+            "frozen": 0.00041987859218685364,
+            "node_screen": 0.0004198785921868675,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/36/pos/0",
+            "frozen": 0.08820306862025482,
+            "node_screen": 0.08820306862025486,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/36/pos/2",
+            "frozen": 0.010619456721566117,
+            "node_screen": 0.010619456721566119,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/36/size/0",
+            "frozen": 0.0010650714698336727,
+            "node_screen": 0.0010650714698337144,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/36/size/2",
+            "frozen": 0.002181543195523822,
+            "node_screen": 0.0021815431955238204,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/37/pos/2",
+            "frozen": -2.4449509566792064e-06,
+            "node_screen": -2.4449509566792042e-06,
+            "absolute_difference": 2.117582368135751e-21
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/38/pos/2",
+            "frozen": -1.3116993498973299e-07,
+            "node_screen": -1.311699349897321e-07,
+            "absolute_difference": 8.735027268559972e-22
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/39/pos/0",
+            "frozen": 0.11443527115057757,
+            "node_screen": 0.11443527115057758,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/39/pos/1",
+            "frozen": 0.0709366981546893,
+            "node_screen": 0.07093669815468932,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/39/pos/2",
+            "frozen": -1.2481409253318182e-06,
+            "node_screen": -1.2481409253317083e-06,
+            "absolute_difference": 1.0990252490624547e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/39/size/0",
+            "frozen": 0.0015132732458000425,
+            "node_screen": 0.0015132732458000564,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/39/size/1",
+            "frozen": 0.0009947006266131236,
+            "node_screen": 0.0009947006266131514,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/39/size/2",
+            "frozen": 0.0016492481167556484,
+            "node_screen": 0.0016492481167556482,
+            "absolute_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/40/pos/0",
+            "frozen": -0.0007293958901336772,
+            "node_screen": -0.0007293958901336783,
+            "absolute_difference": 1.0842021724855044e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/40/pos/1",
+            "frozen": -0.00010126083569862345,
+            "node_screen": -0.00010126083569862323,
+            "absolute_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/40/pos/2",
+            "frozen": 0.0525373761578054,
+            "node_screen": 0.05253737615780542,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/40/quat/0",
+            "frozen": -2.693852775507023e-17,
+            "node_screen": 0.0,
+            "absolute_difference": 2.693852775507023e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/40/quat/2",
+            "frozen": 2.693852775507023e-17,
+            "node_screen": 0.0,
+            "absolute_difference": 2.693852775507023e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/40/size/0",
+            "frozen": 0.001978376977011643,
+            "node_screen": 0.001978376977011664,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/40/size/2",
+            "frozen": 0.017046396502750284,
+            "node_screen": 0.017046396502750288,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/41/pos/1",
+            "frozen": 0.07575305701762342,
+            "node_screen": 0.07575305701762343,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/41/pos/2",
+            "frozen": -6.295992416365893e-05,
+            "node_screen": -6.295992416366098e-05,
+            "absolute_difference": 2.0464316005663896e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/41/quat/2",
+            "frozen": 0.4489017312282298,
+            "node_screen": 0.44890173122822985,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/41/size/0",
+            "frozen": 0.005065375775344869,
+            "node_screen": 0.005065375775344883,
+            "absolute_difference": 1.474514954580286e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/41/size/1",
+            "frozen": 0.030108907898549055,
+            "node_screen": 0.03010890789854906,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/42/pos/0",
+            "frozen": 0.08805239203071977,
+            "node_screen": 0.0880523920307198,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/42/pos/2",
+            "frozen": -1.2223203211381494e-05,
+            "node_screen": -1.2223203211381483e-05,
+            "absolute_difference": 1.0164395367051604e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/42/size/0",
+            "frozen": 0.004924394215110789,
+            "node_screen": 0.004924394215110817,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/43/pos/0",
+            "frozen": 0.08830260957988743,
+            "node_screen": 0.08830260957988749,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/43/pos/1",
+            "frozen": 0.07748926476917978,
+            "node_screen": 0.07748926476917975,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/43/pos/2",
+            "frozen": -0.0248656124658139,
+            "node_screen": -0.024865612465813904,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/43/size/0",
+            "frozen": 0.0014423904248809377,
+            "node_screen": 0.0014423904248808822,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/43/size/1",
+            "frozen": 0.0003357376030850845,
+            "node_screen": 0.00033573760308511225,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/43/size/2",
+            "frozen": 0.0017096121645720254,
+            "node_screen": 0.0017096121645720289,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/44/pos/1",
+            "frozen": 0.0774555160061979,
+            "node_screen": 0.07745551600619789,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/44/size/1",
+            "frozen": 0.0005345149294996021,
+            "node_screen": 0.0005345149294995882,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/45/pos/0",
+            "frozen": 0.007414994619282197,
+            "node_screen": 0.007414994619282198,
+            "absolute_difference": 8.673617379884035e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/45/pos/1",
+            "frozen": 0.0001249444288307793,
+            "node_screen": 0.0001249444288307781,
+            "absolute_difference": 1.1926223897340549e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/45/quat/0",
+            "frozen": -0.003161706385849966,
+            "node_screen": -0.0031617063858500605,
+            "absolute_difference": 9.454242944073599e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/45/quat/2",
+            "frozen": 0.004784057177229798,
+            "node_screen": 0.004784057177229795,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/45/size/0",
+            "frozen": 0.012027097636686874,
+            "node_screen": 0.01202709763668687,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/46/pos/0",
+            "frozen": 0.08954532260430538,
+            "node_screen": 0.08954532260430541,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/46/pos/1",
+            "frozen": 0.07420171056898621,
+            "node_screen": 0.07420171056898622,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/46/pos/2",
+            "frozen": -2.573636947492301e-05,
+            "node_screen": -2.5736369474923047e-05,
+            "absolute_difference": 3.7269449679189215e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/46/size/0",
+            "frozen": 0.004435408003983925,
+            "node_screen": 0.004435408003983945,
+            "absolute_difference": 1.9949319973733282e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/46/size/2",
+            "frozen": 0.035867564523005935,
+            "node_screen": 0.03586756452300596,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/47/pos/0",
+            "frozen": 0.058400500256606994,
+            "node_screen": 0.058400500256607,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/47/pos/1",
+            "frozen": 0.003517891695918138,
+            "node_screen": 0.003517891695918141,
+            "absolute_difference": 2.6020852139652106e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/47/quat/0",
+            "frozen": 0.022166292511331512,
+            "node_screen": 0.02216629251133151,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/47/quat/2",
+            "frozen": 0.012110557451595776,
+            "node_screen": 0.012110557451595838,
+            "absolute_difference": 6.245004513516506e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/47/size/0",
+            "frozen": 0.04701426447971511,
+            "node_screen": 0.047014264479715115,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/47/size/2",
+            "frozen": 0.10707661775922975,
+            "node_screen": 0.10707661775922976,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/pos/0",
+            "frozen": 0.05100229468882071,
+            "node_screen": 0.05100229468882069,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/pos/1",
+            "frozen": 0.006932672925551056,
+            "node_screen": 0.0069326729255510585,
+            "absolute_difference": 2.6020852139652106e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/pos/2",
+            "frozen": 0.006168992845328934,
+            "node_screen": 0.006168992845328932,
+            "absolute_difference": 2.6020852139652106e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/quat/0",
+            "frozen": -0.04608409462416937,
+            "node_screen": -0.04608409462416935,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/quat/2",
+            "frozen": 0.044494053684973986,
+            "node_screen": 0.044494053684974,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/size/0",
+            "frozen": 0.04743505993789375,
+            "node_screen": 0.047435059937893764,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/size/1",
+            "frozen": 0.0728086582368283,
+            "node_screen": 0.07280865823682829,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/48/size/2",
+            "frozen": 0.10055312654987443,
+            "node_screen": 0.10055312654987442,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/pos/0",
+            "frozen": 0.04177794929556134,
+            "node_screen": 0.041777949295561334,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/pos/2",
+            "frozen": 0.08217257939665189,
+            "node_screen": 0.0821725793966519,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/quat/0",
+            "frozen": 0.20301881930773574,
+            "node_screen": 0.203018819307736,
+            "absolute_difference": 2.498001805406602e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/quat/1",
+            "frozen": 0.6187935505752903,
+            "node_screen": 0.6187935505752902,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/quat/2",
+            "frozen": -0.3443685916003515,
+            "node_screen": -0.34436859160035166,
+            "absolute_difference": 1.6653345369377348e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/quat/3",
+            "frozen": 0.6762308584296577,
+            "node_screen": 0.6762308584296576,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/size/0",
+            "frozen": 0.018701513142655085,
+            "node_screen": 0.01870151314265507,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/size/1",
+            "frozen": 0.04140710849875714,
+            "node_screen": 0.04140710849875716,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/49/size/2",
+            "frozen": 0.041116532623577444,
+            "node_screen": 0.04111653262357748,
+            "absolute_difference": 3.469446951953614e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/pos/0",
+            "frozen": 0.06381396836309196,
+            "node_screen": 0.06381396836309194,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/pos/2",
+            "frozen": 0.08298630374596931,
+            "node_screen": 0.08298630374596934,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/quat/0",
+            "frozen": 0.5826980195739575,
+            "node_screen": 0.5826980195739578,
+            "absolute_difference": 3.3306690738754696e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/quat/1",
+            "frozen": 0.736460288281489,
+            "node_screen": 0.7364602882814887,
+            "absolute_difference": 3.3306690738754696e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/quat/2",
+            "frozen": -0.2694897317446242,
+            "node_screen": -0.2694897317446241,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/quat/3",
+            "frozen": -0.21322416901736502,
+            "node_screen": -0.21322416901736516,
+            "absolute_difference": 1.3877787807814457e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/size/0",
+            "frozen": 0.0016177576003690139,
+            "node_screen": 0.0016177576003690037,
+            "absolute_difference": 1.0191500421363742e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/size/1",
+            "frozen": 0.013455290512609,
+            "node_screen": 0.013455290512608964,
+            "absolute_difference": 3.642919299551295e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/50/size/2",
+            "frozen": 0.018323059009296715,
+            "node_screen": 0.018323059009296712,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/pos/0",
+            "frozen": -0.03175905104885384,
+            "node_screen": -0.03175905104885383,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/pos/1",
+            "frozen": -0.031760756656377134,
+            "node_screen": -0.03176075665637713,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/pos/2",
+            "frozen": 0.08578118912986032,
+            "node_screen": 0.08578118912986034,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/quat/0",
+            "frozen": 0.6533526773562814,
+            "node_screen": 0.6533526773562813,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/quat/1",
+            "frozen": 0.6533526773562814,
+            "node_screen": 0.6533526773562813,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/quat/2",
+            "frozen": -0.27042610634215686,
+            "node_screen": -0.27042610634215697,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/quat/3",
+            "frozen": -0.27042610634215686,
+            "node_screen": -0.27042610634215697,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/size/0",
+            "frozen": 0.005737661062185132,
+            "node_screen": 0.005737661062185137,
+            "absolute_difference": 5.204170427930421e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/size/1",
+            "frozen": 0.005813812388866032,
+            "node_screen": 0.005813812388866018,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/51/size/2",
+            "frozen": 0.007919129983107726,
+            "node_screen": 0.007919129983107707,
+            "absolute_difference": 1.9081958235744878e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/52/pos/0",
+            "frozen": -0.03695030706999616,
+            "node_screen": -0.036950307069996156,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/52/pos/1",
+            "frozen": -0.03694226997942996,
+            "node_screen": -0.036942269979429954,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/52/size/0",
+            "frozen": 0.0031393078255446405,
+            "node_screen": 0.0031393078255446336,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/52/size/1",
+            "frozen": 0.0031382705554492477,
+            "node_screen": 0.0031382705554492407,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/pos/0",
+            "frozen": 0.017698491775897125,
+            "node_screen": 0.017698491775897135,
+            "absolute_difference": 1.0408340855860843e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/pos/1",
+            "frozen": 0.06383850006629069,
+            "node_screen": 0.06383850006629067,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/quat/0",
+            "frozen": 0.3305731456641077,
+            "node_screen": 0.3305731456641076,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/quat/1",
+            "frozen": 0.2612215242147086,
+            "node_screen": 0.2612215242147085,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/quat/2",
+            "frozen": 0.5622830522125032,
+            "node_screen": 0.5622830522125033,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/quat/3",
+            "frozen": 0.7115634053598282,
+            "node_screen": 0.7115634053598283,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/size/0",
+            "frozen": 0.0016190384132056114,
+            "node_screen": 0.0016190384132055951,
+            "absolute_difference": 1.6263032587282567e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/size/1",
+            "frozen": 0.013496529153851688,
+            "node_screen": 0.01349652915385169,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/54/size/2",
+            "frozen": 0.018311199692079907,
+            "node_screen": 0.01831119969207991,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/pos/0",
+            "frozen": 0.04115967612351132,
+            "node_screen": 0.041159676123511325,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/pos/1",
+            "frozen": 0.04120410616433944,
+            "node_screen": 0.041204106164339456,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/quat/0",
+            "frozen": 0.17688032089412747,
+            "node_screen": 0.17688032089412764,
+            "absolute_difference": 1.6653345369377348e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/quat/1",
+            "frozen": 0.6090280252053984,
+            "node_screen": 0.6090280252053983,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/quat/2",
+            "frozen": -0.3592838216708538,
+            "node_screen": -0.35928382167085404,
+            "absolute_difference": 2.220446049250313e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/quat/3",
+            "frozen": 0.6846264325019826,
+            "node_screen": 0.6846264325019827,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/size/0",
+            "frozen": 0.0024828941855134182,
+            "node_screen": 0.002482894185513425,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/size/1",
+            "frozen": 0.006248718230325725,
+            "node_screen": 0.006248718230325744,
+            "absolute_difference": 1.9081958235744878e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/55/size/2",
+            "frozen": 0.01183336516167,
+            "node_screen": 0.011833365161670013,
+            "absolute_difference": 1.214306433183765e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/56/pos/0",
+            "frozen": 1.2152224224424022e-06,
+            "node_screen": 1.2152224224425635e-06,
+            "absolute_difference": 1.6135977645194421e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/56/pos/1",
+            "frozen": 4.2939697628408726e-05,
+            "node_screen": 4.2939697628409715e-05,
+            "absolute_difference": 9.893344823930228e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/56/quat/0",
+            "frozen": -0.00027383003268950196,
+            "node_screen": -0.0002738300326894927,
+            "absolute_difference": 9.269928574751063e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/56/quat/1",
+            "frozen": 0.7071907349053331,
+            "node_screen": 0.7071907349053332,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/56/quat/2",
+            "frozen": -0.001961169731338262,
+            "node_screen": -0.0019611697313382526,
+            "absolute_difference": 9.540979117872439e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/56/quat/3",
+            "frozen": 0.7070200444785545,
+            "node_screen": 0.7070200444785544,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/56/size/2",
+            "frozen": 0.04402307205441005,
+            "node_screen": 0.044023072054410056,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/57/quat/1",
+            "frozen": 0.27802138256278225,
+            "node_screen": 0.2780213825627824,
+            "absolute_difference": 1.6653345369377348e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/57/quat/2",
+            "frozen": -0.6704617545659058,
+            "node_screen": -0.6704617545659061,
+            "absolute_difference": 2.220446049250313e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/57/quat/3",
+            "frozen": 0.2633688643495788,
+            "node_screen": 0.26336886434957885,
+            "absolute_difference": 5.551115123125783e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/57/size/0",
+            "frozen": 0.030079795229078273,
+            "node_screen": 0.0300797952290783,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/57/size/1",
+            "frozen": 0.043901876581363124,
+            "node_screen": 0.043901876581363145,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/57/size/2",
+            "frozen": 0.07367135333728089,
+            "node_screen": 0.0736713533372809,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/58/pos/0",
+            "frozen": 0.0008410495508376617,
+            "node_screen": 0.0008410495508376616,
+            "absolute_difference": 1.0842021724855044e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/58/pos/1",
+            "frozen": 1.697083939377833e-05,
+            "node_screen": 1.6970839393777967e-05,
+            "absolute_difference": 3.6253010142484055e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/58/pos/2",
+            "frozen": 0.02526305721052991,
+            "node_screen": 0.025263057210529908,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/58/quat/1",
+            "frozen": 0.5084885429740773,
+            "node_screen": 0.5084885429740774,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/58/quat/2",
+            "frozen": 0.508082239487883,
+            "node_screen": 0.5080822394878831,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/58/size/2",
+            "frozen": 0.10407923162648286,
+            "node_screen": 0.10407923162648289,
+            "absolute_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/pos/1",
+            "frozen": -2.7665657500156256e-06,
+            "node_screen": -2.766565750015255e-06,
+            "absolute_difference": 3.705769144237564e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/quat/0",
+            "frozen": 0.4934617768059719,
+            "node_screen": 0.49346177680597203,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/quat/1",
+            "frozen": 0.5065668516383569,
+            "node_screen": 0.506566851638357,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/quat/2",
+            "frozen": 0.5062239331053157,
+            "node_screen": 0.5062239331053158,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/quat/3",
+            "frozen": 0.4935816337791368,
+            "node_screen": 0.4935816337791369,
+            "absolute_difference": 1.1102230246251565e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/size/0",
+            "frozen": 0.0316414129467146,
+            "node_screen": 0.03164141294671461,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/size/1",
+            "frozen": 0.048672013538853746,
+            "node_screen": 0.04867201353885377,
+            "absolute_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/59/size/2",
+            "frozen": 0.10394595560976382,
+            "node_screen": 0.10394595560976386,
+            "absolute_difference": 4.163336342344337e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/60/pos/0",
+            "frozen": -1.8291121574975272e-06,
+            "node_screen": -1.8291121574975075e-06,
+            "absolute_difference": 1.9693516023662483e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/60/pos/1",
+            "frozen": 0.01231591550898146,
+            "node_screen": 0.012315915508981465,
+            "absolute_difference": 5.204170427930421e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/60/pos/2",
+            "frozen": 0.02453964360807869,
+            "node_screen": 0.024539643608078705,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/60/quat/1",
+            "frozen": 0.08553630159225195,
+            "node_screen": 0.08553630159225227,
+            "absolute_difference": 3.191891195797325e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/60/quat/2",
+            "frozen": -0.08553630159225195,
+            "node_screen": -0.08553630159225227,
+            "absolute_difference": 3.191891195797325e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/60/size/0",
+            "frozen": 0.015366376598150442,
+            "node_screen": 0.015366376598150471,
+            "absolute_difference": 2.949029909160572e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/60/size/2",
+            "frozen": 0.03131827157444511,
+            "node_screen": 0.031318271574445104,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/61/pos/0",
+            "frozen": -2.4233498533016375e-05,
+            "node_screen": -2.423349853301662e-05,
+            "absolute_difference": 2.439454888092385e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/61/pos/2",
+            "frozen": 0.023781563803985446,
+            "node_screen": 0.02378156380398545,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/61/quat/2",
+            "frozen": -2.7933507737479487e-05,
+            "node_screen": -2.7933507737479507e-05,
+            "absolute_difference": 2.0328790734103208e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/61/size/1",
+            "frozen": 0.013564667215135844,
+            "node_screen": 0.013564667215135846,
+            "absolute_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/63/pos/0",
+            "frozen": 1.8291121574975272e-06,
+            "node_screen": 1.8291121574975075e-06,
+            "absolute_difference": 1.9693516023662483e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/63/pos/1",
+            "frozen": -0.01231591550898146,
+            "node_screen": -0.012315915508981465,
+            "absolute_difference": 5.204170427930421e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/63/pos/2",
+            "frozen": 0.02453964360807869,
+            "node_screen": 0.024539643608078705,
+            "absolute_difference": 1.3877787807814457e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/63/quat/1",
+            "frozen": 0.08553630159225195,
+            "node_screen": 0.08553630159225227,
+            "absolute_difference": 3.191891195797325e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/63/quat/2",
+            "frozen": 0.08553630159225195,
+            "node_screen": 0.08553630159225227,
+            "absolute_difference": 3.191891195797325e-16
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/63/size/0",
+            "frozen": 0.015366376598150442,
+            "node_screen": 0.015366376598150471,
+            "absolute_difference": 2.949029909160572e-17
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/63/size/2",
+            "frozen": 0.03131827157444511,
+            "node_screen": 0.031318271574445104,
+            "absolute_difference": 6.938893903907228e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/64/pos/0",
+            "frozen": 2.4233498533016375e-05,
+            "node_screen": 2.423349853301662e-05,
+            "absolute_difference": 2.439454888092385e-19
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/64/pos/2",
+            "frozen": 0.023781563803985446,
+            "node_screen": 0.02378156380398545,
+            "absolute_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/64/quat/1",
+            "frozen": 2.7933507737479487e-05,
+            "node_screen": 2.7933507737479507e-05,
+            "absolute_difference": 2.0328790734103208e-20
+          },
+          {
+            "path": "/robot_geoms_including_noncollision/64/size/1",
+            "frozen": 0.013564667215135844,
+            "node_screen": 0.013564667215135846,
+            "absolute_difference": 1.734723475976807e-18
+          }
+        ],
+        "max_numeric_abs_difference": 1.3940237852949622e-14
+      }
+    },
+    "scope": "Compare unchanged local frozen receipt with independently passed Linux controller-screen receipt. The failing live workflow workspace was not written before the exception, so these differences do not by themselves establish every field of that failed comparison. No tolerance, identity check or artifact changed."
+  },
+  "raw_log_and_source_location": "runs/policy-refinement-2026-12-05-failed-7568426",
+  "interpretation": "Execution validation failure before scientific collection; no detector-utility or motion-efficacy conclusion. Archived node versus frozen metadata exhibit small numeric differences, but the failing live metadata was not archived before raising; exact causal repair still needs reproduction. No hashes or physical/replay tolerances weakened."
+}
