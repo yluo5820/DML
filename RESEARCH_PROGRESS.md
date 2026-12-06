@@ -2,10 +2,10 @@
 
 ## Square-Narrow timing comparison — December 6, 2026
 
-The 24-episode paired study is complete. Simulator-informed selection gained
-1.56 percentage points over the native choice at both step 36 and step 60.
-The earlier-minus-later gain was 0.00 percentage points with a paired 95%
-interval of [−4.69, +4.17]. See the [protocol, results, and verification record](reports/intervention-timing-2026-12-06/README.md).
+The paired study is complete across three disjoint cohorts totaling 128
+episodes. The pooled earlier-minus-later selection gain was −0.39 percentage
+points with a paired 95% interval of [−1.76, +0.88]. The 104 follow-up episodes
+alone gave −0.48 points [−1.80, +0.72]. See the [protocol, separate cohort results, and verification record](reports/intervention-timing-2026-12-06/README.md).
 
 ## Current project position — December 3, 2026
 

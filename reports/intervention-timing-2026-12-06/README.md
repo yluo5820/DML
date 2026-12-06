@@ -1,6 +1,9 @@
 # Intervention timing in Square-Narrow
 
-Completed December 6, 2026. **Simulator-informed selection improved observed
+The full study completed December 6, 2026, with 128 distinct episode pairs.
+See the [follow-up and combined estimates](#follow-up-and-combined-estimates).
+
+In the initial 24-episode run, **simulator-informed selection improved observed
 success by 1.56 percentage points over the native choice at both decision
 times.** The earlier-minus-later difference was **0.00 percentage points**
 with a paired 95% interval of **[−4.69, +4.17]**.
@@ -66,3 +69,31 @@ addresses the proposal's branching-supervision hypothesis directly.
   locks, and rollout traces remain in the local WSL run archive at
   `/var/tmp/dml-3080.K03JzD/science-job.6alDHT/results`. Preserve that archive
   separately to enable a trace-level audit.
+
+## Follow-up and combined estimates
+
+The same frozen protocol was run on two disjoint follow-up cohorts with 48
+seeds (70400–70447) and 56 seeds (70448–70503). Both ran on the RTX 3080 under
+WSL 2 and passed collection verification. The replication took 2 h 56 m 29 s.
+The extension took 4 h 17 m 21 s. See the [48-episode receipt](replication-48.json)
+and [56-episode receipt](extension-56.json).
+
+| Cohort | Gain at step 36 | Gain at step 60 | Earlier minus later, pp [95% paired interval] |
+|---|---:|---:|---:|
+| Initial 24 | +1.56 pp | +1.56 pp | 0.00 [−4.69, +4.17] |
+| Replication 48 | 0.00 pp | 0.00 pp | 0.00 [−2.08, +2.08] |
+| Extension 56 | +0.22 pp | +1.12 pp | −0.89 [−2.46, +0.45] |
+| **Pooled follow-up 104** | **+0.12 pp** | **+0.60 pp** | **−0.48 [−1.80, +0.72]** |
+| **Pooled all 128** | **+0.39 pp** | **+0.78 pp** | **−0.39 [−1.76, +0.88]** |
+
+Gains are measured relative to native selection at the corresponding time.
+The pooled success rates weight each cohort by its episode count. Intervals
+resample the concatenated episode-pair differences with 10,000 draws and
+seed 20261206. The [combined receipt](combined-summary.json) records both
+pooled estimates, and the individual receipts retain every paired difference.
+
+The separate cohorts and pooled results give no clear evidence that moving
+the decision earlier improved selection. The 104 follow-up episodes narrow
+the range of plausible effects relative to the initial pilot. Their interval
+still includes zero and applies to the specified Square-Narrow policy,
+candidate bank, selection rule, and two intervention times.
