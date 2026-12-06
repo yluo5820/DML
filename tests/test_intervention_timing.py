@@ -1,4 +1,6 @@
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -6,7 +8,8 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from run_intervention_timing import (
-    ENGINEERING, EXTENSION_SOURCES, REPLICATION_SOURCES, SOURCES, candidate_slots, selector_values, summarize,
+    ENGINEERING, EXTENSION_SOURCES, REPLICATION_SOURCES, SOURCES, candidate_slots, resume_progress,
+    selector_values, summarize,
 )
 from preflight_mulligan import rollout
 from mulligan_runtime import seed_for
@@ -22,6 +25,20 @@ class TimingTests(unittest.TestCase):
         self.assertEqual(len(combined), 128)
         self.assertEqual(len(set(combined)), 128)
         self.assertFalse(set(combined) & set(ENGINEERING))
+
+    def test_resume_checks_protocol_and_saved_pair_count(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            protocol = {'sources': EXTENSION_SOURCES}
+            (root / 'protocol.json').write_text(json.dumps(protocol))
+            self.assertEqual(resume_progress(root, protocol, 56), 0)
+            (root / 'progress.json').write_text(json.dumps({'verified_sources': 12, 'total': 56}))
+            self.assertEqual(resume_progress(root, protocol, 56), 12)
+            with self.assertRaises(ValueError):
+                resume_progress(root, {'sources': SOURCES}, 56)
+            (root / 'results.json').write_text('{}')
+            with self.assertRaises(ValueError):
+                resume_progress(root, protocol, 56)
 
     def test_native_slot_is_unique_and_first(self):
         slots = candidate_slots(11, 70200)

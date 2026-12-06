@@ -171,6 +171,21 @@ def verify_source(folder, expected):
                 assert bool(success[-1]) == bool(expected[slot, lane])
 
 
+def resume_progress(previous, protocol, total):
+    if json.loads((previous / 'protocol.json').read_text()) != json.loads(json.dumps(protocol)):
+        raise ValueError('The previous results directory has a different scientific protocol')
+    if (previous / 'results.json').exists():
+        raise ValueError('The previous run already has its final result')
+    path = previous / 'progress.json'
+    if not path.exists():
+        return 0
+    progress = json.loads(path.read_text())
+    completed = progress['verified_sources']
+    if progress['total'] != total or type(completed) is not int or not 0 <= completed <= total:
+        raise ValueError('Invalid saved progress')
+    return completed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--inputs', type=Path, required=True)
@@ -182,7 +197,13 @@ def main():
                         help='Use the disjoint 48-episode replication cohort')
     cohort.add_argument('--extension', action='store_true',
                         help='Use the disjoint 56-episode extension cohort')
+    parser.add_argument('--resume-from', type=Path,
+                        help='Reuse verified pairs from a stopped, matching run')
     args = parser.parse_args()
+    if args.resume_from and (not args.extension or args.engineering_only):
+        parser.error('--resume-from requires --extension and a scientific run')
+    if args.resume_from and args.resume_from.resolve() in (args.output.resolve(), *args.output.resolve().parents):
+        parser.error('The resumed output must be separate from the stopped run')
     args.output.mkdir(parents=True, exist_ok=True)
     sources, cohort_name = SOURCES, 'initial_timing'
     if args.replication:
@@ -193,7 +214,11 @@ def main():
                 'excluded_engineering_sources': ENGINEERING, 'futures': FUTURES,
                 'candidates_including_native': CANDIDATES,
                 'primary': 'early minus late difference in split-half selector improvement over N32'}
+    completed = resume_progress(args.resume_from, protocol, len(sources)) if args.resume_from else 0
     atomic_json(args.output / 'protocol.json', protocol)
+    if args.resume_from:
+        atomic_json(args.output / 'resume.json', {'source': str(args.resume_from.resolve()),
+                    'verified_pairs_to_reuse': completed})
     policy = ReferencePolicy(args.inputs / 'divl/seed-1', 'cuda')
     farm = Farm(len(FUTURES))
     try:
@@ -207,7 +232,7 @@ def main():
             raise RuntimeError('Excluded episodes did not provide a full-horizon timing estimate')
         remaining = args.deadline_unix - time.time()
         worst_chunks = (DEADLINE - min(STEPS) + 5) // 6
-        main_batches = len(sources) * len(STEPS) * CANDIDATES
+        main_batches = (len(sources) - completed) * len(STEPS) * CANDIDATES
         projection = max(timings) * worst_chunks * main_batches * 1.25 + 1200
         required_bytes = main_batches * len(FUTURES) * (DEADLINE - min(STEPS)) * 159 + 256 * 1024**2
         available = shutil.disk_usage(args.output).free
@@ -219,13 +244,21 @@ def main():
         if projection >= remaining or required_bytes >= available:
             raise RuntimeError('Frozen scientific cohort exceeds the measured allocation or filesystem budget')
         rows = []
-        for source in sources:
+        for index, source in enumerate(sources):
             # Counterbalance condition order while retaining fixed analysis order.
             order = STEPS if source % 2 == 0 else STEPS[::-1]
             per_step = {}
             for step in order:
                 folder = args.output / f'test/{source}-{step}'
-                outcome, _ = collect(policy, farm, source, step, folder, args.deadline_unix)
+                if index < completed:
+                    saved = args.resume_from / f'test/{source}-{step}'
+                    record = json.loads((saved / 'outcomes.json').read_text())
+                    outcome = np.asarray(record['success'], dtype=bool)
+                    if outcome.shape != (CANDIDATES, len(FUTURES)):
+                        raise ValueError(f'Unexpected archived outcome dimensions in {saved}')
+                    shutil.copytree(saved, folder)
+                else:
+                    outcome, _ = collect(policy, farm, source, step, folder, args.deadline_unix)
                 verify_source(folder, outcome)
                 per_step[step] = outcome
             rows.append([per_step[step] for step in STEPS])
