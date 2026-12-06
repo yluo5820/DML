@@ -1,6 +1,6 @@
 # Research plan for policy guided action refinement
 
-Updated December 3, 2026. This is the current entry point for the project's direction, evidence, next decisions and deferred alternatives. The [research progress log](RESEARCH_PROGRESS.md) preserves the chronological record; the [detailed mechanism plan](reports/contribution-decision-2026-11-01/MECHANISM_PLAN.md) preserves the original proposals, mechanism cards and literature links.
+Updated December 6, 2026. This is the current entry point for the project's direction, evidence, next decisions and deferred alternatives. The [research progress log](RESEARCH_PROGRESS.md) preserves the chronological record; the [detailed mechanism plan](reports/contribution-decision-2026-11-01/MECHANISM_PLAN.md) preserves the original proposals, mechanism cards and literature links.
 
 ## Main question and chosen direction
 
@@ -41,7 +41,7 @@ The full bank expands the previously inspected 128-source comparison; it is a me
 
 ## The queued refinement pilot
 
-**Status as of December 3 at 13:16 Eastern:** ICE job **7464652** is queued for priority, with no allocation or scientific collection yet. Engineering passed locally; node validation remains required. The [continuation record](reports/policy-refinement-pilot-2026-12-01/continuation.json) holds the latest check and tentative scheduler estimate.
+**Latest verified status, December 6 at 17:01 Eastern:** retry **7595720** is pending, with no reserved start or scientific collection. Archive, platform-identity and launcher-budget repairs passed their relevant checks; full allocated-node validation remains required. It requests both `coc-gpu` and `ice-gpu`. Same-resource scheduling probes favored retaining both over ice-only, but provide no start guarantee. The [continuation record](reports/policy-refinement-pilot-2026-12-01/continuation.json) holds the latest execution receipt and tentative estimate.
 
 | Element | Frozen design |
 |---|---|
@@ -55,7 +55,7 @@ The full bank expands the previously inspected 128-source comparison; it is a me
 | Cohorts | Excluded engineering 66990–66991; development 69000–69007 with four futures; fresh 69100–69131 with eight futures |
 | Primary contrast | Frozen Foresight reconstruction minus uniform expected selection over the same 18 logical slots, averaged within source then across 32 fresh sources |
 | Other comparisons | Nominal, native critic, FIERCE-inspired, each refinement family, privileged opposite-half selection and optimistic same-bank hindsight |
-| Compute and checks | One H200, 32 CPUs, 64 GiB, eight hours total; node replay/controller audit and measured whole-cohort runtime/storage gates before science |
+| Compute and checks | Current retry: one compatible GPU, 12 CPUs, 64 GiB, 7h38m; 1,262 seconds from earlier attempts count toward the original eight-hour total. Node replay/controller audit and measured whole-cohort runtime/storage gates still precede science. |
 
 The planner constructs a kinematic reference, not a contact-rich object plan. It does not receive actual future motion, task outcomes or detector scores. The conversion uses current robot state and fixed robot/table/controller properties; it excludes object state and measured contact forces. A converged trajectory solver is not enough: the original controller must realize the intended displacement. Local verification now passes all **32 nonzero refinements and four controls**, including exact replay/order and an independent audit, under the unchanged thresholds. Earlier failed bridges remain preserved.
 
@@ -63,7 +63,7 @@ This pilot separates **whether the bank contains beneficial motion changes** fro
 
 Development locks identities without retuning models, scales or selectors. Early successes stay in the utility denominator. Rejected scientific constructions use the declared exact-nominal fallback and retain their slots/reasons. Only bit-identical commands share simulation; logical multiplicity stays in uniform expectations. Eight futures are nested within each source, and intervals resample sources. Collection must be followed by node and independent local audits before scientific conclusions.
 
-Exact implementation, failed attempts and receipts: [refinement report](reports/policy-refinement-pilot-2026-12-01/README.md), [frozen configuration](configs/policy_refinement_pilot_2026-12-01.json), [launch record](reports/policy-refinement-pilot-2026-12-01/launch.json). The fixed job revision is `ca380e274347a0f0aa0bc71561e05d40b1642d1f`; documentation changes do not alter it.
+Exact implementation, failed attempts and receipts: [refinement report](reports/policy-refinement-pilot-2026-12-01/README.md), [frozen scientific configuration](configs/policy_refinement_pilot_2026-12-01.json), [original launch](reports/policy-refinement-pilot-2026-12-01/launch.json), and [current retry](reports/policy-refinement-pilot-2026-12-01/retry-launch-budget-20261206.json). The latest submitted code is fixed at `8d005843db0925ff54c25e8fca4550c6b1a4a5bb`; earlier revisions and failed attempts remain preserved. This documentation merge does not alter the submitted bundle or scientific protocol.
 
 ## How the result determines the next experiment
 
@@ -99,6 +99,12 @@ These remain available branches of the research program. They are not changes to
 | Stronger paper fidelity and simulation throughput | Extend reference reproductions when artifacts/scale permit; revisit the discussed MuJoCo Warp/Supermimic acceleration options if simulation becomes the bottleneck. | Separate method fidelity from infrastructure; benchmark actual workload and preserve simulator/controller/replay behavior before adopting an acceleration route |
 
 We retain the learned policy instead of making a standalone planner-plus-detector system the immediate target. Neural goal/dynamics factors could still support such a system later, but would introduce additional learning questions before the current proposal/selection interaction is understood. These alternatives are connected by the same principle: choose a formulation because it resolves a measured limitation, not merely because a tool or optimizer is available.
+
+## H2 work using the existing data
+
+The [H2 handoff](reports/h2-handoff-2026-12-06/README.md) supplies raw natural rollouts and candidate branches, frozen GRUs and paired/BCE critics, source code, provenance and offline CPU recipes. It supports work on the supervision axis: whether paired alternative-action outcomes improve selection under matched information, architecture and data cost. This complements the policy-centered refinement pilot, which holds its evaluators fixed.
+
+The original loss comparison is not an established matched-cost H2 result. Natural GRUs use causal history sequences and failure targets; the compact paired critic uses two-frame/action features and success targets. A paired-GRU adapter must preserve pre-action information, and a new confirmatory evaluation needs a frozen plan and fresh sources. Historical test cohorts and their later development reclassification are documented in the handoff. No new H2 training or collection was launched by packaging these artifacts.
 
 ## Detailed records and reading
 

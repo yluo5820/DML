@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-06T19:19:15.117659+00:00",
+  "checked_eastern": "2026-12-06T14:19:15.117659-05:00",
+  "job_id": 7590794,
+  "access_state": "unavailable",
+  "check_exit_code": 1,
+  "error": "Control socket connect(/Users/yluo/.ssh/ice-d15f849a42241f2607e1f78d55b8f47e1ffacd5f): No such file or directory\nCannot access the shared ICE connection. Connect in your terminal with: bash /Users/yluo/.local/bin/ice-connect\nAgent sessions also need permission to access SSH.\n",
+  "known_alternate_shared_sockets_available": false,
+  "job_state_verified": false,
+  "last_successful_check_utc": "2026-12-06T12:57:52.891418+00:00",
+  "last_observed_slurm_state": "PENDING",
+  "connection_requirement": "bash /Users/yluo/.local/bin/ice-connect",
+  "job_or_resource_changes_made": false
+}

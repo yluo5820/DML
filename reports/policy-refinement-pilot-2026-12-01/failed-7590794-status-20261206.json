@@ -1,0 +1,77 @@
+{
+  "job_id": 7590794,
+  "checked_unix": 1796585041.4257724,
+  "checked_eastern": "2026-12-06T14:24:01.425778",
+  "output_exists": true,
+  "scontrol": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "slurm_load_jobs error: Invalid job id specified\n"
+  },
+  "squeue": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "slurm_load_jobs error: Invalid job id specified\n"
+  },
+  "accounting": {
+    "returncode": 0,
+    "stdout": "JobIDRaw|State|Start|End|ElapsedRaw|Timelimit|AllocTRES|ExitCode\n7590794|FAILED|2026-12-06T11:50:21|2026-12-06T11:50:23|2|07:39:00|billing=12,cpu=12,gres/gpu:l40s=1,gres/gpu=1,mem=64G,node=1|1:0\n7590794.batch|FAILED|2026-12-06T11:50:21|2026-12-06T11:50:23|2||cpu=12,gres/gpu:l40s=1,gres/gpu=1,mem=64G,node=1|1:0\n7590794.extern|COMPLETED|2026-12-06T11:50:21|2026-12-06T11:50:23|2||billing=12,cpu=12,gres/gpu:l40s=1,gres/gpu=1,mem=64G,node=1|0:0\n",
+    "stderr": ""
+  },
+  "own_queue": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "status": {
+    "workflow_status.json": {
+      "state": "failed",
+      "passed": false,
+      "exit_code": 1,
+      "last_launcher_phase": "bootstrap",
+      "signal": null,
+      "updated_unix": 1796575823.4833925,
+      "local_download_audit_pending": false
+    },
+    "supervisor_status.json": {
+      "state": "failed",
+      "passed": false,
+      "exit_code": 1,
+      "last_launcher_phase": "bootstrap",
+      "signal": null,
+      "updated_unix": 1796575823.4833925,
+      "local_download_audit_pending": false
+    },
+    "failure-status.json": {
+      "state": "failed",
+      "passed": false,
+      "exit_code": 1,
+      "last_launcher_phase": "bootstrap",
+      "signal": null,
+      "updated_unix": 1796575823.4833925,
+      "local_download_audit_pending": false
+    }
+  },
+  "completed_sources": {
+    "engineering": [],
+    "dev": [],
+    "fresh": []
+  },
+  "source_directories": {
+    "engineering": [],
+    "dev": [],
+    "fresh": []
+  },
+  "recent_logs": {
+    "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-repair-slurm/policy-refinement-7590794.out": {
+      "bytes": 680,
+      "modified_unix": 1796575823.0,
+      "tail": "---------------------------------------\nBegin Slurm Prolog: Dec-06-2026 11:50:22\nJob ID:    7590794\nUser ID:   yluo432\nAccount:   coc\nJob name:  dml-refinement-repair\nPartition: coc-gpu\nQOS:       coc-ice\n---------------------------------------\n---------------------------------------\nBegin Slurm Epilog: Dec-06-2026 11:50:23\nJob ID:        7590794\nUser ID:       yluo432\nAccount:       coc\nJob name:      dml-refinement-repair\nResources:     cpu=12,gres/gpu:l40s=1,mem=64G,node=1\nRsrc Used:     cput=00:00:24,vmem=0,walltime=00:00:02,mem=24104K,energy_used=0\nPartition:     coc-gpu\nQOS:           coc-ice\nNodes:         atl1-1-03-004-21-0\n---------------------------------------\n"
+    },
+    "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-repair-slurm/policy-refinement-7590794.err": {
+      "bytes": 135,
+      "modified_unix": 1796575823.0,
+      "tail": "Traceback (most recent call last):\n  File \"<stdin>\", line 8, in <module>\nAssertionError: Allocation exceeds original cumulative budget\n"
+    }
+  }
+}

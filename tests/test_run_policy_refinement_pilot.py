@@ -9,10 +9,31 @@ import unittest
 from unittest.mock import patch
 
 import numpy as np
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from test_collect_policy_refinement import FakeEnvironment, FakePolicy, CONFIG, IDENTITY
 import run_policy_refinement_pilot as runner
+
+
+def test_retry_budget_includes_prior_allocation_and_actual_slurm_end():
+    from audit_policy_refinement_pilot import verify_allocation_budget
+    cfg = {'runtime_budget_seconds': 28800}
+    start = 1796500000.
+    lock = runner.allocation_budget(cfg, start, start + 28140 - 120, 617)
+    verify_allocation_budget(lock, cfg)
+    assert lock['allocation_start_unix'] == start
+    assert lock['allocation_deadline_unix'] - start == 28020
+    assert lock['prior_allocation_seconds'] == 617
+    for duration, prior in [(28800, 617), (28184, 617), (0, 617), (28140, -1), (float('nan'), 617)]:
+        with pytest.raises(ValueError):
+            runner.allocation_budget(cfg, start, start + duration, prior)
+        invalid = dict(allocation_start_unix=start, allocation_deadline_unix=start + duration,
+                       prior_allocation_seconds=prior)
+        with pytest.raises((AssertionError, ValueError)):
+            verify_allocation_budget(invalid, cfg)
+    original = dict(allocation_start_unix=start, allocation_deadline_unix=start+28800)
+    verify_allocation_budget(original, cfg)
 
 
 def config():
@@ -253,6 +274,7 @@ class GateTests(unittest.TestCase):
             runner.write_new(inputs / 'local-gate.json', {'screen_passed': True, 'nonzero_passed': 32, 'nonzero_required': 32})
             runner.write_new(inputs / 'local-audit.json', {'frozen_controller_screen_passed': True, 'independent_record_consistency_verified': True})
             runner.write_new(inputs / 'manifest.json', {'files': {p.name: runner.sha(p) for p in inputs.iterdir()}})
+            runner.write_new(inputs / 'platform-static.json', {'test_only': 'bound by prepare; validated by runtime and audit'})
             runner.write_new(bundle / 'submission-manifest.json', {'frozen_model_bundle_manifest_sha256': runner.sha(frozen / 'manifest.json'), 'dml_revision': '1' * 40})
             cfg = config(); cfg['paths'] = {'frozen_bundle': 'frozen', 'encoder_source': 'encoder'}
             for key in ('geometry_receipt', 'workspace_receipt', 'passive_receipt', 'gtdynamics_binary', 'encoder_checkpoint'):
@@ -263,6 +285,8 @@ class GateTests(unittest.TestCase):
             lock = runner.prepare(run, cfg, bundle, 123.)
             self.assertEqual(lock['allocation_deadline_unix'], 123. + 28800)
             self.assertIn('frozen/model', lock['staging_asset_hashes'])
+            self.assertIn('pilot-inputs/platform-static.json', lock['staging_asset_hashes'])
+            self.assertIn('scripts/policy_refinement_platform.py', lock['source_hashes'])
             self.assertIn('scripts/policy_refinement_constrained_inverse.py', lock['source_hashes'])
             self.assertIn('reference/runtime.py', lock['staging_asset_hashes'])
             self.assertIn('encoder/model.py', lock['staging_asset_hashes'])

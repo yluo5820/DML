@@ -1,0 +1,9 @@
+{
+  "checked_utc": "2026-12-04T22:01:40.310872+00:00",
+  "job_id": 7464652,
+  "access_state": "unavailable",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Control socket connect(/Users/yluo/.ssh/ice-3295bd79d39bfa7d8957261f116e5a68e7b00ded): No such file or directory\nCannot access the shared ICE connection. Connect in your terminal with: bash /Users/yluo/.local/bin/ice-connect\nAgent sessions also need permission to access SSH.\n",
+  "remote_state_unknown": true
+}

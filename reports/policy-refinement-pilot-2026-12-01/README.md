@@ -1,6 +1,34 @@
 # Policy-centered refinement: implementation and controller gate
 
-Updated December 1, 2026. **The repaired controller conversion passes independent verification on all 32 nonzero refinements and all four controls across both excluded states. Exact replay and reversed-order checks pass. ICE job **7464652** was submitted December 1 at **14:55:38 Eastern** and is queued. Scientific collection has not started.** The experiment, original controller and physical validation thresholds are unchanged. These are engineering results, not detector-utility results.
+Updated from the latest verified check, December 6, 2026, 17:01 Eastern. **The launcher-budget repair is tested and ICE job 7595720 was still PENDING at that check.** It had no reserved start time. The previous job7590794 started on anL40S at11:50:21 and failed two seconds later, before setup or science: Slurm reported EndTime one second beyond StartTime+TimeLimit, which the old exact-duration guard incorrectly rejected.
+
+The launcher now validates the requested TimeLimit against the original remaining budget and uses the earliest declared, reported or original-budget end, retaining the120-second shutdown reserve. It does not accept an oversized request. All46 relevant tests pass, including12 real-launcher regression tests; replaying the failed receipt under the actual ICE bootstrap Python passes, while an oversized request still fails. Scientific/runtime/model files are unchanged from the already validated platform repair. All failed artifacts are preserved.
+
+This retry uses revision `8d005843db0925ff54c25e8fca4550c6b1a4a5bb`, a new bundle/output directory, the same12CPUs/64GiB/broadGPU request, and **7h38m** after counting1,262seconds from prior attempts. Remote hashes and the3,574-file quota probe pass. No development or fresh scientific source has run.
+
+Latest same-resource **test-only** A/B/A comparison at 17:01 Eastern: both `coc-gpu,ice-gpu` projected **December 7 at 18:28:37**; `ice-gpu` only projected **December 10 at 05:35:38**; repeating both reproduced the earlier estimate. Keep both partitions. The original jobs were ice-only; `coc-gpu` was added on December 5 to improve placement. The 56-GPU cap belongs specifically to the `coc-gpu` partition QoS, so a displayed quota reason does not explain all alternatives. These are forecasts, not reservations; the actual start remains unknown. Results require several hours after allocation and all unchanged gates/audits. **The December 7 whole-project deadline is at risk.** See the [partition comparison](ice-partition-review-20261206.json).
+
+[Budget repair](budget-repair-20261206.json) · [New launch](retry-launch-budget-20261206.json) · [Latest recorded status](ice-partition-review-20261206.json) · [Current continuation](continuation.json).
+
+## Earlier platform repair and launch (07:57 Eastern)
+
+**Historical access check (December 6, 14:19 Eastern): shared ICE connection was unavailable. Access was subsequently restored; the failed attempt and current retry are documented above. The earlier pending state and scheduler forecast below remain historical observations.** See [access receipt](access-20261206T191915Z.json).
+
+Updated December 6, 2026, 07:58 Eastern. **The platform-identity repair is verified locally and ICE job 7590794 is submitted, currently PENDING for Priority.** It uses immutable code `db992ad6ba55be41f6e4769d485340aad223159d` and a new output directory. No scientific outcomes have been collected.
+
+Both excluded sources 66990–66991 passed fresh-prefix construction of all 18 candidates, independent construction/three-head scoring audits, exact native four-/eight-future parity, and selected full-horizon forward/reverse replay: 72 forward executions plus 72 exact replays. The repair retains original model XML/assets and Mac receipts, then requires exact live static metadata equality with the independently audited same-platform screen. No numerical tolerance, physics criterion, model, cohort or endpoint changed. Full all-candidate CUDA engineering and the entire-cohort runtime/storage gate still run on the allocated node.
+
+The new request keeps 12 CPUs and 64 GiB RAM, broadens compatible GPU eligibility to H100/H200/A100-80GB/A100-40GB/L40S/A40, and uses the remaining **7h39m** of the original eight-hour total budget. Prior CUDA accounting and measured local inference memory support the broader hardware; runtime eligibility remains gated. Bundle SHA256 and a 3,574-file storage probe passed, leaving about 15.64 GiB and 10,074 inodes. DML is the only live user job, Nice 0.
+
+The latest **test-only** scheduler forecast is **December 6 at 15:28 Eastern**. The actual job has no start reservation. If that forecast holds, results are a conditional evening target; the allocation cutoff would be 23:07, not a promise of verified completion. Local full-cohort execution is not a timely fallback: measured full-horizon projection is about 22.15 hours before the conservative margin.
+
+[Repair verification](platform-repair-20261206.json) · [Launch receipt](retry-launch-20261206.json) · [Actual job status](status-7590794-20261206-submitted.json) · [Current continuation](continuation.json).
+
+## Previous attempt: December 6, 07:20 Eastern
+
+Updated December6,2026,07:20 Eastern. **Job7568426 failed during engineering at03:21:43 after starting at03:11 on an H100. No DML job is currently running or queued.** The repaired engineering archive passed the full independent controller audit:32/32 nonzero motions passed. The subsequent live workflow stopped at `Known static workspace differs from frozen receipt`, before any candidate construction or scientific outcomes. There are still0/8development and0/32fresh results.
+
+All63 run/submission/Slurm files (46,814,860bytes) are downloaded and SHA256-verified under `runs/policy-refinement-2026-12-05-failed-7568426/`. Comparisons between frozen and passed Linux-screen receipts show71 workspace numeric differences (maximum2.20e-15) and380 passive-metadata differences (maximum1.40e-14), with identical structures. These are portability evidence, not a completed diagnosis of the failed live metadata, which was not archived before raising. No check was relaxed and no retry submitted. The two attempts consumed1260seconds of the original28800-second budget, leaving7h39m. **Previous results ETAs are withdrawn.** See [failure diagnosis](terminal-diagnosis-20261206.json), [file inventory](failed-7568426-file-inventory.json), and [continuation](continuation.json). Earlier sections retain prior observations and attempts.
 
 ## What was implemented
 
@@ -119,3 +147,62 @@ Slurm accepted one H200, 32 CPUs, 64 GiB and 08:00:00 total, with Nice 0 and no 
 The source archive is inside `/storage/ice1/9/8/yluo432/dml-inputs/policy-refinement-2026-12-01`; the job extracts it only into its own temporary directory. Results will persist at `/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01`. Slurm logs are in the adjacent `policy-refinement-2026-12-01-slurm` directory. The fixed code and model identities will not follow later documentation commits.
 
 Records: [submission](submission.json), [launch](launch.json), [package verification](submission-package-verification.json), [software checks](software-verification.json), [continuation](continuation.json). No scientific outcome is claimed at submission.
+
+
+## Authorized resource amendment and actual start — December 4, 2026
+
+The user authorized testing a 12–16 CPU request and compatible GPU alternatives, then adjusting/requeuing without changing the experiment, with this experiment first among their projects. The request was amended **in place**: job 7464652 now requests **12 CPUs, one H100/H200/A100-80GB GPU, 64 GiB, and the original eight-hour total limit**. Slurm confirmed the original submit/eligible/accrual timestamps, normal Nice 0, account/QoS, paths, no-requeue setting and submitted batch-script SHA256 are unchanged. The script's historical `#SBATCH` lines remain in the archived submission; the amended Slurm job record governs the allocation. No scientific code, model, cohort, motion, objective or acceptance threshold changed.
+
+Twelve CPUs retain the frozen concurrency: four construction workers, four/eight simulator lanes, eight build workers in a separate phase, and single-threaded BLAS/OpenMP/PyTorch. The relevant workflow, scoring, audit and process-isolation regressions passed **35 tests plus three subtests**. The archived runtime uses PyTorch 2.11.0+cu128 and generic deterministic CUDA operations. H100, H200 and A100-80GB were admitted as compatible allocation candidates; this static review does not replace hardware-specific numerical/replay and measured runtime gates. Scheduler-only 12/16-CPU probes created no allocations. They forecast December 8 for a newly submitted job, supporting retention of the existing job's age rather than cancellation and resubmission.
+
+The storage check found only 2,767 free inodes. Lossless packing of the DML bare repository preserved all 2,185 unique Git objects, every reference and passing `git fsck`, while recovering space from redundant loose objects. A real write test still hit a per-metadata-target quota at 2,170 files despite 4,455 free inodes in the aggregate. Normal `uv cache prune`, with locking and without `--ci` or `--force`, then removed 5,244 unused package-cache files (reported 130.4 MiB) from `hw4-uv-cache`. No installed environment, checkpoint or research output was removed. Aggregate headroom rose to 10,503 inodes. A repeated **3,574-file write test passed**, and every temporary probe/tool file was removed. Original failed preflight receipts are retained. The unchanged measured node quota gate will still run before science.
+
+**Actual start: December 4 at 23:07:29 Eastern**, on H200 node `atl1-1-03-018-2-0`, about eleven seconds after the amendment. At 23:08, setup was building GTDynamics, with 0/8 development and 0/32 fresh source completions. Only this job was in the user's live queue, so no additional priority changes to other jobs were necessary. This preference does not override other users' scheduling classes.
+
+Allow several hours after allocation if the engineering gates pass. The **December 5 07:07:29 Eastern cutoff is the allocation limit, not a promised results time**. A defensible completion estimate awaits measured engineering throughput. The hourly monitor retains its existing identity and schedule and should read the amended resource record. [Resource and storage verification](resource-amendment-20261204.json); [actual-start status](status-20261205T040807Z-resource-amendment.json); full ignored diagnostics: `runs/refinement-resource-review-20261204/`.
+
+
+## Terminal engineering-audit failure — December 4, 2026
+
+Slurm accounting records `FAILED`, exit `1:0`, from 23:07:29 to 23:17:46 Eastern on one H200, 12 CPUs and 64 GiB. Setup, source/model staging, the Linux backend build and its FK check completed. The controller screen then reported all 32 nonzero refinements passing with unchanged physical criteria; its verification record also reports exact nominal replay and reversed-order execution. These are producer reports, not a substitute for the independent audit.
+
+The independent controller audit stopped at `verify_backend_build`, reading `node-controller-gate/source/main.cpp`. The engineering source archive omits both `main.cpp` and the subsequently required `CMakeLists.txt`. Both files are present in the full submitted DML source archive, with hashes matching the platform build receipt and original planner lock. Thus the observed exception is an incomplete evidence-package failure. The independent controller audit, full-horizon CUDA/replay gates, full-cohort runtime projection and all scientific collection remain incomplete or unstarted. No scientific result or detector-utility conclusion follows.
+
+All **49 preserved files (31,499,955 bytes)** were downloaded into `runs/policy-refinement-2026-12-01-failed-7464652-20261205T044638Z/` and checked against an independently read remote SHA256 inventory. This includes source/input/runtime archives, the controller-screen archive, build receipts, logs, terminal statuses and Slurm logs. Remote outputs remain intact. No code repair, weakened audit, additional allocation or requeue occurred under the monitor.
+
+The next implementation step is to repair evidence archiving and exercise the platform-specific independent audit on the preserved node artifacts before any new submission. Later audit checks may still uncover additional issues; passing the screen does not establish full independent validity. The original allocation consumed 617 seconds; any subsequent authorized attempt must account for that use. The existing hourly monitor was deleted because job7464652 is terminal. [Diagnosis](terminal-diagnosis-20261204.json); [terminal receipt](status-20261205T044638Z-terminal.json).
+
+
+## December5 repair validation
+
+The missing C++ evidence archive is fixed and pre-action hashes include both files. Both engineering archive paths now use PAX to retain fractional timestamps. A new excluded-state screen passed32/32 motions; full independent verification passed before and after archive/extraction. **46 software tests and six subtests pass.** The original failed run and all diagnostic failures remain preserved. Exact Linux request hashes require the matching Linux numerical stack; a read-only Linux reconstruction matched the original request exactly. No criterion was weakened. See [repair receipt](archive-repair-20261205.json).
+
+A new attempt is being prepared with12CPUs, one compatible GPU,64GiB and7h49m maximum, explicitly deducting617seconds from the original eight-hour total budget. Scientific protocol, models and source IDs remain unchanged. The existing failed launch receipt remains immutable.
+
+
+## Latest ETA and priority check — December 5, 11:46 Eastern
+
+Job **7568426** is still queued, with no actual start estimate or output. A same-request test-only probe forecasts **December 8 around 18:00 Eastern**. Treat late December 8 to early December 9 as a rough results planning window only if allocation and all validation gates succeed; there is no measured full-cohort completion estimate yet. The conditional 7h49m cutoff would be December 9 at01:46:35. Nice0 was reasserted; this is the user's only queued job, with no other user jobs to deprioritize. [Latest receipt](status-20261205T164604Z-eta-priority.json).
+
+
+## Deadline execution review — December5
+
+The user clarified that **the entire project is due December7**, so this round must finish well beforehand. Early December6 is the working target. Read-only account/partition checks identified an unused authorized route: `coc-gpu` accepts the account’s existing `coc-ice` QoS and has partition tier10 versus `ice-gpu` tier2. The existing pending job7568426 now requests both partitions, with the same12CPUs,64GiB, compatible H100/H200/A100-80GB GPUs,7h49m, source, model bundle and output location. No additional allocation or scientific run was launched. Batch-script SHA256 remains unchanged.
+
+Seven test-only probes compare placement options. The same12CPU/GPU request changes from a December8 forecast on `ice-gpu` alone to **December6 00:36:38 Eastern** with `coc-gpu` included. Reducing to8CPUs does not improve that same-GPU forecast. Allowing smaller-memory A100/L40S/A40 GPUs brings the probe forward by about an hour, but shortening that broader8CPU request from7h49m to4h or2h produces no additional improvement. These are hypothetical new-job forecasts, not reservations. We therefore retain the existing validated resource request and full budget instead of adding shard/resume engineering or an unmeasured short limit. If the midnight forecast holds, its allocation cutoff is08:25:38; results could be available December6 morning if all checks pass. Full-cohort throughput is still unmeasured.
+
+The partition amendment succeeded and retained jobID, submission time, eligible time, resources and script. Its verification deliberately flagged that **Slurm reset age accrual** from06:44:16 to11:56:26 and dropped the three-point age contribution. The initial assertion and raw receipt are preserved; this is not a scientific audit failure. The higher partition tier is the intended scheduling improvement. DML is the only live queued user job and remains Nice0; no other job was modified.
+
+Local fallback was assessed without collecting scientific data: the Mac has14CPU cores,24GiB unified memory, working Metal acceleration and the frozen encoder checkpoint. Earlier native-policy Metal engineering rollouts took150–188seconds per candidate with16futures. Those measurements do not establish the runtime of this new8-future/visual workflow, so a full local run is not currently promised as faster. The current controller screen has already passed locally; any local fallback must additionally pass its own full replay/scoring/runtime checks. The full40-source cohort, development-before-fresh lock, all slots/futures, original compute allowance and independent audits remain required. [Execution review and raw probe/amendment evidence](deadline-execution-review-20261205.json).
+
+
+## Live check — December5,23:22 Eastern
+
+Job7568426 remains **PENDING for Priority**. The actual job now has a tentative **December6 05:00 Eastern** start on an H100 node, with a conditional12:49 allocation cutoff. This is later than the previous00:36 hypothetical-job probe and remains subject to scheduler changes. No output directory, Slurm logs or source completions exist:0/8development and0/32fresh. It is the only live user job and retains Nice0 and both partitions. No resources, code, protocol or other jobs were changed. [Status receipt](status-20261206T042219Z-manual.json).
+
+
+## Second attempt: controller audit passed, live workspace identity failed — December6
+
+Slurm confirms job7568426 ran on H100 nodeatl1-1-03-013-13-0 from03:11:00 to03:21:43Eastern,643seconds,exit1:0. The job used ice-gpu from its two eligible partitions. The earlier missing-C++/PAX repair worked: node controller screen and independent audit both passed all32 nonzero motions. The workflow prepared its locked inputs and began excluded source66990, but failed its exact static-workspace hash check before construction, scoring or candidate continuation. No full-horizon CUDA/runtime gate or scientific collection completed.
+
+The independent controller-screen receipts contain tiny float discrepancies against the Mac-frozen workspace and passive receipts, with no structural differences. This identifies a concrete portability issue worth reproducing; the failing live metadata itself was not persisted before the exception, so it does not yet prove that numerical roundoff explains every live discrepancy. A correct repair must retain original geometry/source identities, raw receipts and exact recorded actions/replay, and pass the full engineering workflow before another submission. No code or scientific criteria were modified in this status check. All output and Slurm files are preserved locally and remotely, and the local copies match remote hashes. [Diagnosis](terminal-diagnosis-20261206.json).

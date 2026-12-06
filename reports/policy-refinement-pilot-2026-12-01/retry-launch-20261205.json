@@ -1,0 +1,50 @@
+{
+  "submitted_unix": 1796471055.82964,
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=dml-refinement-repair",
+    "--gres=gpu:1",
+    "--constraint=H100|H200|A100-80GB",
+    "--cpus-per-task=12",
+    "--mem=64G",
+    "--time=07:49:00",
+    "--nice=0",
+    "--no-requeue",
+    "--chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm",
+    "--output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.out",
+    "--error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.err",
+    "--export=ALL",
+    "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch"
+  ],
+  "previous_job_accounting": "7464652|FAILED|617\n7464652.batch|FAILED|617\n7464652.extern|COMPLETED|617\n",
+  "own_queue_before": "7560736_4|dppo-kl-budget|RUNNING|0\n7560736_5|dppo-kl-budget|RUNNING|0\n",
+  "preflight": {
+    "checked_unix": 1796470985.09893,
+    "bundle_verified": true,
+    "revision": "a64e3937d5b993c854b403e415cd2e9c4d82fc18",
+    "script_sha256": "7933b68699b890750b03bb71735a47bc3c21151252249b9cba7a8d1c3cb1f1fa",
+    "manifest_sha256": "6f22992b15e34ba2255f1a1dcc7f894e9abc1cdc77ef80d13ed356d69582700c",
+    "write_probe_files": 3574,
+    "probe_removed": true,
+    "quota": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 297990080  314572800 314572800       -  989652  1000000 1000000       -\n",
+    "scheduler_test_only": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7568411 to start at 2026-12-08T23:20:05 a using 12 processors on nodes atl1-1-03-012-28-0 in partition ice-gpu\n",
+      "allocation_created": false
+    },
+    "output": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair",
+    "logs": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm",
+    "prior_seconds": 617,
+    "new_limit_seconds": 28140
+  },
+  "experiment_unchanged": true,
+  "other_jobs_modified": false,
+  "returncode": 0,
+  "stdout": "7568426\n",
+  "stderr": "",
+  "submitted": true,
+  "job_id": 7568426,
+  "scontrol": "JobId=7568426 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583333 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=07:49:00 TimeMin=N/A SubmitTime=2026-12-05T06:44:15 EligibleTime=2026-12-05T06:44:15 AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T06:44:15 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3361753 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB DelayBoot=00:00:00 Prefer=H100|H200|A100-80GB OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --gres=gpu:1 --constraint=H100|H200|A100-80GB --cpus-per-task=12 --mem=64G --time=07:49:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair-slurm/policy-refinement-7568426.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n"
+}

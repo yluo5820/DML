@@ -1,0 +1,85 @@
+{
+  "checked_unix": 1796585650.411191,
+  "read_only": true,
+  "jobs_created": false,
+  "jobs_modified": false,
+  "constraint": "H100|H200|A100-80GB|A100-40GB|L40S|A40",
+  "partition": "coc-gpu,ice-gpu",
+  "account": "coc",
+  "qos": "coc-ice",
+  "host_memory": "64G",
+  "probes": [
+    {
+      "name": "four_hours12",
+      "checked_unix": 1796585617.2755709,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--partition=coc-gpu,ice-gpu",
+        "--mem=64G",
+        "--gres=gpu:1",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=12",
+        "--time=04:00:00"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7595722 to start at 2026-12-07T19:53:18 a using 12 processors on nodes atl1-1-03-007-33-0 in partition coc-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "two_hours12",
+      "checked_unix": 1796585617.3156033,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--partition=coc-gpu,ice-gpu",
+        "--mem=64G",
+        "--gres=gpu:1",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=12",
+        "--time=02:00:00"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7595723 to start at 2026-12-07T19:53:18 a using 12 processors on nodes atl1-1-03-007-33-0 in partition coc-gpu\n",
+      "allocation_created": false
+    },
+    {
+      "name": "full8",
+      "checked_unix": 1796585617.3534703,
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--account=coc",
+        "--qos=coc-ice",
+        "--partition=coc-gpu,ice-gpu",
+        "--mem=64G",
+        "--gres=gpu:1",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+        "--nice=0",
+        "--no-requeue",
+        "--wrap=true",
+        "--cpus-per-task=8",
+        "--time=07:38:00"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7595724 to start at 2026-12-07T19:53:18 a using 8 processors on nodes atl1-1-03-007-33-0 in partition coc-gpu\n",
+      "allocation_created": false
+    }
+  ],
+  "full12_baseline": "Master running (pid=31623)\n2026-12-06T14:34:01-05:00\nsbatch: Job 7595734 to start at 2026-12-07T11:57:18 a using 12 processors on nodes atl1-1-03-007-33-0 in partition coc-gpu\n",
+  "recommendation": "No demonstrated shorter-walltime or8CPU placement benefit. Keep12CPU and full remaining allocation unless actual excluded-state runtime establishes a separate feasible earlier route. Do not shorten based solely on urgency; no cohort changes.",
+  "limitations": "Scheduler test-only projections are not allocations or reservations and shifted materially within this check."
+}

@@ -1,0 +1,238 @@
+{
+  "checked_utc": "2026-12-05T04:07:18.468583+00:00",
+  "user_authorization": "Check 12\u201316 CPUs and compatible GPUs; if checks pass, adjust/requeue without scientific changes; prioritize this experiment over other experiments.",
+  "job_id": 7464652,
+  "fixed_revision": "ca380e274347a0f0aa0bc71561e05d40b1642d1f",
+  "protocol_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf",
+  "cpu_review": {
+    "chosen_cpus": 12,
+    "construction_workers_unchanged": 4,
+    "continuation_lanes_unchanged": [
+      4,
+      8
+    ],
+    "build_jobs_unchanged": 8,
+    "blas_openmp_threads": 1,
+    "torch_threads": 1,
+    "phases": "Build, construction and outcome execution are separate; cached idle worker farms do not create concurrent active banks.",
+    "full_cohort_runtime_measured": false
+  },
+  "gpu_review": {
+    "eligible": [
+      "H100",
+      "H200",
+      "A100-80GB"
+    ],
+    "frozen_runtime": "PyTorch 2.11.0+cu128, Python 3.12",
+    "reference_uv_lock_sha256": "29c1b63dd30c34f4fe040b63060f3c913ceb68c207229ac80b8d417f32cde10a",
+    "device_path": "Generic CUDA; no H200-only kernel or name assertion. TF32 off, deterministic algorithms, encoder microbatch one, canonical scorer batch one.",
+    "node_gates_required": "Unchanged saved-state controller audit, full-horizon native CUDA parity and exact replay/order, then measured full-cohort runtime/quota gates before science.",
+    "limitation": "Static software/hardware compatibility and scheduler admission do not establish measured throughput or numerical parity on a new GPU."
+  },
+  "software_checks": {
+    "tests_passed": 35,
+    "subtests_passed": 3,
+    "seconds": 3.58,
+    "files": [
+      "tests/test_run_policy_refinement_pilot.py",
+      "tests/test_policy_refinement_scoring.py",
+      "tests/test_policy_refinement_pilot_audit.py",
+      "tests/test_refinement_model_process_isolation.py"
+    ],
+    "log_sha256": "982129ee62d9bb1479ec3ea52c9a66354e66a4a12c47b67a12c2b2e0bb3901a5"
+  },
+  "test_only_scheduler_probes": {
+    "checked_utc": "2026-12-05T03:55:46.373735+00:00",
+    "scheduler_test_only": true,
+    "allocations_created": false,
+    "probes": [
+      {
+        "cpus": 12,
+        "constraint": "H100|H200|A100-80GB",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7560606 to start at 2026-12-08T19:21:05 a using 12 processors on nodes atl1-1-03-012-28-0 in partition ice-gpu\n"
+      },
+      {
+        "cpus": 16,
+        "constraint": "H100|H200|A100-80GB",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7560607 to start at 2026-12-08T19:21:05 a using 16 processors on nodes atl1-1-03-012-28-0 in partition ice-gpu\n"
+      },
+      {
+        "cpus": 12,
+        "constraint": "H100|H200",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7560608 to start at 2026-12-08T19:21:05 a using 12 processors on nodes atl1-1-03-012-28-0 in partition ice-gpu\n"
+      }
+    ],
+    "quota": {
+      "returncode": 0,
+      "stdout": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 297962516  314572800 314572800       -  997233  1000000 1000000       -\n",
+      "stderr": ""
+    }
+  },
+  "storage_repair": {
+    "initial_free_inodes": 2767,
+    "git_objects_before": 2185,
+    "git_objects_after": 2185,
+    "git_object_inventory_sha256": "8803dcebe5f656d89aab890fa7431b298902933939dbeb069d0c32bc59a21abd",
+    "git_refs_unchanged": true,
+    "git_fsck_before_exit": 0,
+    "git_fsck_after_exit": 0,
+    "git_action": "Pack reachable objects; retain all old packs and remove only redundant loose copies. No unique object or ref removed.",
+    "first_repack_failed_before_changes": "Per-MDT quota prevented creation of pack; existing 28 redundant loose copies removed first, then repack succeeded.",
+    "post_git_free_inodes": 4455,
+    "post_git_write_probe": "Failed at 2170 files despite aggregate headroom; all probe files removed, no scheduler change attempted.",
+    "cache_action": "uv 0.11.28 cache prune on /storage/ice1/9/8/yluo432/hw4-uv-cache; normal locking, no --ci/--force; only unused cache entries. Temporary tool install removed.",
+    "cache_prune_output": "Pruning cache at: /storage/ice1/9/8/yluo432/hw4-uv-cache\nRemoved 5244 files (130.4MiB)\n",
+    "post_cache_free_inodes": 10503,
+    "actual_write_probe": {
+      "target_files": 3574,
+      "created_files": 3574,
+      "temporary_directory": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/.dml-refinement-quota-probe-5ajepi7n",
+      "passed": true,
+      "temporary_directory_removed": true,
+      "elapsed_seconds": 25.209580032038502
+    },
+    "pre_amendment_quota": {
+      "command": [
+        "lfs",
+        "quota",
+        "-u",
+        "yluo432",
+        "/storage/ice1"
+      ],
+      "returncode": 0,
+      "stdout": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 297819792  314572800 314572800       -  989497  1000000 1000000       -\n",
+      "stderr": "",
+      "free_bytes": 17155080192,
+      "free_inodes": 10503
+    },
+    "research_data_checkpoints_environments_deleted": false
+  },
+  "scheduler_amendment": {
+    "checked_utc": "2026-12-05T04:06:53.089960+00:00",
+    "job_id": 7464652,
+    "experiment_changed": false,
+    "resource_update_attempted": true,
+    "before": {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "-o",
+        "7464652"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7464652 JobName=dml-policy-refinement UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583353 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=ReqNodeNotAvail,_May_be_reserved_for_other_job Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A SubmitTime=2026-12-01T14:55:38 EligibleTime=2026-12-01T14:55:38 AccrueTime=2026-12-03T12:32:46 StartTime=2026-12-05T00:59:16 EndTime=2026-12-05T08:59:16 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-04T23:06:36 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3806270 ReqNodeList=(null) ExcNodeList=(null) NodeList= SchedNodeList=atl1-1-03-017-9-0 NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=32,mem=64G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=32 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=(null) SubmitLine=sbatch --parsable --nice=0 --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.err --export=ALL WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.out TresPerNode=gres/gpu:h200:1 TresPerTask=cpu=32\n",
+      "stderr": ""
+    },
+    "manifest_sha256": "71fb4c052df3529d84e886fb1a3e86c994084527d61b9f005be7cbca56e5a7fc",
+    "batch_script_sha256_before": "ebf163d9fcdd30cad23d302b5a0132b9bc39284421cb8e90790eddbd33c517e2",
+    "quota_before": {
+      "command": [
+        "lfs",
+        "quota",
+        "-u",
+        "yluo432",
+        "/storage/ice1"
+      ],
+      "returncode": 0,
+      "stdout": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 297806444  314572800 314572800       -  989497  1000000 1000000       -\n",
+      "stderr": "",
+      "free_bytes": 17168748544,
+      "free_inodes": 10503
+    },
+    "storage_write_probe": {
+      "target_files": 3574,
+      "created_files": 3574,
+      "temporary_directory": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/.dml-refinement-quota-probe-5ajepi7n",
+      "passed": true,
+      "temporary_directory_removed": true,
+      "elapsed_seconds": 25.209580032038502
+    },
+    "quota_after_probe": {
+      "command": [
+        "lfs",
+        "quota",
+        "-u",
+        "yluo432",
+        "/storage/ice1"
+      ],
+      "returncode": 0,
+      "stdout": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 297819792  314572800 314572800       -  989497  1000000 1000000       -\n",
+      "stderr": "",
+      "free_bytes": 17155080192,
+      "free_inodes": 10503
+    },
+    "immediately_before_update": {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "-o",
+        "7464652"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7464652 JobName=dml-policy-refinement UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583353 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=ReqNodeNotAvail,_May_be_reserved_for_other_job Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A SubmitTime=2026-12-01T14:55:38 EligibleTime=2026-12-01T14:55:38 AccrueTime=2026-12-03T12:32:46 StartTime=2026-12-05T00:59:16 EndTime=2026-12-05T08:59:16 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-04T23:06:58 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3806270 ReqNodeList=(null) ExcNodeList=(null) NodeList= SchedNodeList=atl1-1-03-017-9-0 NumNodes=1-1 NumCPUs=32 NumTasks=1 CPUs/Task=32 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=32,mem=64G,node=1,billing=32,gres/gpu=1,gres/gpu:h200=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=32 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=(null) SubmitLine=sbatch --parsable --nice=0 --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.err --export=ALL WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.out TresPerNode=gres/gpu:h200:1 TresPerTask=cpu=32\n",
+      "stderr": ""
+    },
+    "update": {
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=7464652",
+        "NumCPUs=12",
+        "CPUsPerTask=12",
+        "MinCPUsNode=12",
+        "TresPerTask=cpu=12",
+        "Gres=gpu:1",
+        "Features=H100|H200|A100-80GB",
+        "Nice=0"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "after": {
+      "command": [
+        "scontrol",
+        "show",
+        "job",
+        "-o",
+        "7464652"
+      ],
+      "returncode": 0,
+      "stdout": "JobId=7464652 JobName=dml-policy-refinement UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583353 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A SubmitTime=2026-12-01T14:55:38 EligibleTime=2026-12-01T14:55:38 AccrueTime=2026-12-03T12:32:46 StartTime=2026-12-05T00:59:16 EndTime=2026-12-05T08:59:16 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-04T23:06:58 Scheduler=Main Partition=ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3806270 ReqNodeList=(null) ExcNodeList=(null) NodeList= SchedNodeList=atl1-1-03-017-9-0 NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB DelayBoot=00:00:00 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=(null) SubmitLine=sbatch --parsable --nice=0 --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-%j.err --export=ALL WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-01-slurm/policy-refinement-7464652.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+      "stderr": ""
+    },
+    "batch_script_sha256_after": "ebf163d9fcdd30cad23d302b5a0132b9bc39284421cb8e90790eddbd33c517e2",
+    "job_id_and_queue_age_preserved": true,
+    "passed": true,
+    "finished_utc": "2026-12-05T04:07:18.468583+00:00",
+    "own_live_queue": {
+      "command": [
+        "squeue",
+        "-u",
+        "yluo432",
+        "-o",
+        "%.18i %.32j %.12T %.12Q %.8y %.60R"
+      ],
+      "returncode": 0,
+      "stdout": "             JOBID                             NAME        STATE     PRIORITY     NICE                                             NODELIST(REASON)\n           7464652            dml-policy-refinement      PENDING       583353        0                                                       (None)\n",
+      "stderr": ""
+    }
+  },
+  "latest_status_receipt": "status-20261205T040807Z-resource-amendment.json",
+  "priority": "DML Nice0 retained. Only DML7464652 exists in the live user queue; no other pending jobs require lowering. No unrelated job changed in this amendment.",
+  "references": {
+    "slurm_update_implementation": "https://raw.githubusercontent.com/SchedMD/slurm/slurm-26-05-4-1/src/scontrol/update_job.c",
+    "slurm_sbatch": "https://slurm.schedmd.com/sbatch.html",
+    "pytorch_cuda_wheels": "https://pytorch.org/get-started/previous-versions/",
+    "uv_cache_safety": "https://docs.astral.sh/uv/concepts/cache/"
+  },
+  "raw_local_receipts": "runs/refinement-resource-review-20261204/"
+}

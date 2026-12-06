@@ -21,6 +21,7 @@ from audit_refinement_controller_model import (
     controller_inputs, canonical_hash, model_functions, planner_check, verify_inverse,
 )
 from audit_policy_refinement_engineering import metrics as independent_tracking_metrics
+from policy_refinement_platform import load_platform_static, verify_saved_static
 
 ALLOCATIONS = {'engineering': [66990, 66991], 'dev': list(range(69000,69008)),
                'fresh': list(range(69100,69132))}
@@ -366,9 +367,14 @@ def verify_construction(directory,snapshot,nominal,commands,rows,config,bundle):
     require(metadata['option']['density']==1.2 and metadata['option']['viscosity']==2e-5
             and metadata['option']['wind']==[0.,0.,0.],'Native static passive parameters')
     passive=read(cd/'static-passive.json')
-    require(passive==read(artifact_path(config,bundle,'passive_receipt'))
-            and all(metadata['option'][k]==v for k,v in passive['options'].items()),'Frozen native passive metadata')
-    require(workspace==read(artifact_path(config,bundle,'workspace_receipt')),'Frozen known static workspace')
+    platform=load_platform_static(bundle)
+    identity=read(cd/'platform-identity.json')
+    require(identity['source']==snapshot['source'],'Platform source identity')
+    require(identity['current_xml_sha256']==snapshot['model_hash'],'Native XML snapshot binding')
+    verify_saved_static(cd/'native-model.xml',identity,workspace,passive,platform)
+    require(passive==platform['passive']
+            and all(metadata['option'][k]==v for k,v in passive['options'].items()),'Exact audited native passive metadata')
+    require(workspace==platform['workspace'],'Exact audited known static workspace')
     bodies={b['id'] for b in robot['bodies']}
     require(all(g['is_static_workspace'] or g['bodyid'] in bodies for g in workspace['geometries']), 'No dynamic object geometry')
     xml=ET.parse(cd/'controller-model.xml').getroot()
@@ -511,22 +517,34 @@ def describe_physical_motion(directory,snapshot,config,bundle,reps):
             'full_environment_task_contacts_included':True,'paired_future':100,'rows':rows}
 
 
+def verify_allocation_budget(lock, config):
+    prior = lock.get('prior_allocation_seconds', 0)
+    duration = lock['allocation_deadline_unix'] - lock['allocation_start_unix']
+    require(np.isfinite([prior, duration]).all() and prior >= 0 and duration > 0
+            and prior + duration <= config['runtime_budget_seconds'], 'Original cumulative allocation budget')
+    if 'prior_allocation_seconds' not in lock:
+        require(duration == config['runtime_budget_seconds'], 'Original allocation budget')
+
+
 def verify(run,bundle,report):
     run,bundle,report=Path(run).resolve(),Path(bundle).resolve(),Path(report).resolve()
     if report.exists():raise FileExistsError('Preserve prior audit report: '+str(report))
     config=read(run/'protocol.json');config_hash=validate_protocol(config);run_lock=read(run/'run-lock.json')
     before=files_under(run)
     require(run_lock['config_sha256']==config_hash and not run_lock['scientific_sources_started'],'Frozen run lock')
-    require(run_lock['allocation_deadline_unix']-run_lock['allocation_start_unix']==config['runtime_budget_seconds'],'Original allocation budget')
+    verify_allocation_budget(run_lock, config)
     root=Path(__file__).resolve().parents[1]
     for name,digest in run_lock['source_hashes'].items():require(sha(root/name)==digest,'Frozen runner dependency: '+name)
     required_sources={'scripts/audit_policy_refinement_pilot.py','scripts/audit_policy_refinement.py',
         'scripts/audit_refinement_controller_model.py','scripts/audit_policy_refinement_engineering.py',
         'scripts/audit_mulligan_pilot.py','src/dml_pilot/paper_baselines/numpy_visual_heads.py',
-        'scripts/policy_refinement_scoring.py','scripts/collect_policy_refinement.py','scripts/run_policy_refinement_pilot.py'}
+        'scripts/policy_refinement_scoring.py','scripts/collect_policy_refinement.py','scripts/run_policy_refinement_pilot.py',
+        'scripts/policy_refinement_platform.py'}
     require(required_sources<=set(run_lock['source_hashes']),'All independent audit implementations must be frozen')
     require(run_lock['staging_asset_hashes'],'Frozen staging inventory required')
     for name,digest in run_lock['staging_asset_hashes'].items():require(sha(bundle/name)==digest,'Frozen staging asset: '+name)
+    require('pilot-inputs/platform-static.json' in run_lock['staging_asset_hashes'],'Platform static receipt must be frozen')
+    load_platform_static(bundle)
     submission=read(bundle/'submission-manifest.json')
     require(sha(bundle/'submission-manifest.json')==run_lock['submission_manifest_sha256']
             and submission['dml_revision']==run_lock['dml_revision']

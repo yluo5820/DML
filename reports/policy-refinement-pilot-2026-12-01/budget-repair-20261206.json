@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "checked_unix": 1796585364.2727702,
+  "revision": "8d005843db0925ff54c25e8fca4550c6b1a4a5bb",
+  "failed_job": 7590794,
+  "failure_start_eastern": "2026-12-06T11:50:21-05:00",
+  "failure_end_eastern": "2026-12-06T11:50:23-05:00",
+  "slurm_declared_limit_seconds": 27540,
+  "slurm_reported_start_end_span_seconds": 27541,
+  "root_cause": "Launcher treated reported EndTime minus StartTime as an exact requested duration; Slurm metadata had one additional second.",
+  "repair": "Validate finite requested TimeLimit against remaining original budget; effective end is minimum of reported EndTime, start+TimeLimit, original-budget end; retain120second shutdownreserve. No additional time tolerance is accepted.",
+  "cumulative_prior_seconds": 1262,
+  "remaining_original_seconds": 27538,
+  "new_request_seconds": 27480,
+  "prior_job_ids": [
+    7464652,
+    7568426,
+    7590794
+  ],
+  "runtime_and_scientific_files_unchanged_from": "db992ad6ba55be41f6e4769d485340aad223159d",
+  "runtime_file_diff": [
+    "cluster/policy_refinement_pilot.sbatch"
+  ],
+  "tests_passed": 46,
+  "test_log_sha256": "616a6eab485cdf9fa24aa495e4888772b9ef42bd7ab4b635638a3570206140ad",
+  "launcher_sha256": "3b4bd6ae915768e055a816deb3bb37f60e1202d7a114ee981bf538ee0d91b895",
+  "remote_bootstrap_smoke": {
+    "passed": true,
+    "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+    "bootstrap_sha256": "8b345b65a4dc7bc73e07990f13383ab457bb897d5cecb7a9a36efe8049888304",
+    "cases": [
+      {
+        "case": "recorded_one_second_skew",
+        "exit_code": 0,
+        "passed": true,
+        "budget": {
+          "original_total_seconds": 28800,
+          "prior_allocation_seconds": 1260.0,
+          "actual_start_unix": 1796575821.0,
+          "slurm_reported_end_unix": 1796603362.0,
+          "slurm_time_limit_seconds": 27540,
+          "effective_allocation_end_unix": 1796603361.0,
+          "workflow_deadline_unix": 1796603241.0
+        }
+      },
+      {
+        "case": "new_retry",
+        "exit_code": 0,
+        "passed": true,
+        "budget": {
+          "original_total_seconds": 28800,
+          "prior_allocation_seconds": 1262.0,
+          "actual_start_unix": 1796575821.0,
+          "slurm_reported_end_unix": 1796603362.0,
+          "slurm_time_limit_seconds": 27480,
+          "effective_allocation_end_unix": 1796603301.0,
+          "workflow_deadline_unix": 1796603181.0
+        }
+      },
+      {
+        "case": "oversized_request",
+        "exit_code": 1,
+        "passed": true
+      }
+    ]
+  },
+  "previous_full_local_integration": "platform-repair-20261206.json",
+  "preservation": {
+    "passed": true,
+    "files": {
+      "failure-status.json": {
+        "sha256": "fd1f83cc3b1c8818cc5b9a25fb2709a101b3ee18b20690c86ea3cbe08e003b04",
+        "bytes": 196
+      },
+      "receipts/node-storage-start.txt": {
+        "sha256": "fce91bf6e40aeeac13aa7e873526332c95ee558a9d4f954292c7ebbb7aa51bce",
+        "bytes": 130
+      },
+      "receipts/nvidia-smi.txt": {
+        "sha256": "cf2036606606f6a13beb92d41222e8819b3d90f45fc2de990d1e564563ba1a7d",
+        "bytes": 1689
+      },
+      "receipts/project-quota-start.txt": {
+        "sha256": "b2c21445ce96974ef6805d0967fc77710ca996e0333bbe380c544053a3b9de51",
+        "bytes": 215
+      },
+      "receipts/slurm-accounting-start.txt": {
+        "sha256": "a2f93ed44455cae045af4acec89409116873210442d316d16e6394d19ca3e90e",
+        "bytes": 402
+      },
+      "receipts/slurm.txt": {
+        "sha256": "1cf46888689354c3e2bf28a9ab4b66dcb668d25284686a2554ec976e52fa7b98",
+        "bytes": 2413
+      },
+      "supervisor_status.json": {
+        "sha256": "fd1f83cc3b1c8818cc5b9a25fb2709a101b3ee18b20690c86ea3cbe08e003b04",
+        "bytes": 196
+      },
+      "workflow_status.json": {
+        "sha256": "fd1f83cc3b1c8818cc5b9a25fb2709a101b3ee18b20690c86ea3cbe08e003b04",
+        "bytes": 196
+      }
+    },
+    "job_id": 7590794,
+    "elapsed_seconds": 2,
+    "cumulative_allocated_seconds": 1262
+  },
+  "science_sources_collected": 0
+}

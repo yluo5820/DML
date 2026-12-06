@@ -187,8 +187,10 @@ class RuntimeServices:
     def __init__(self, config, bundle, device):
         from preflight_visual_baselines import VisualSquare
         from policy_refinement_scoring import FrozenRefinementScorer
+        from policy_refinement_platform import load_platform_static
         self.config, self.bundle = config, Path(bundle)
         self.path = lambda key: Path(config['paths'][key]) if Path(config['paths'][key]).is_absolute() else self.bundle / config['paths'][key]
+        self.platform = load_platform_static(self.bundle)
         self.scorer = FrozenRefinementScorer(self.path('encoder_source'), self.path('encoder_checkpoint'), self.path('frozen_bundle'), device)
         self.policy = self.scorer.native_policy
         self.env = VisualSquare()
@@ -203,6 +205,7 @@ class RuntimeServices:
         from diagnose_refinement_controller import causal_robot_metadata, static_workspace_metadata, current_controller_parity_metadata, static_passive_metadata
         from gtdynamics_refinement_backend import geometry_from_mujoco_receipt, causal_refinement_bank, DEFAULT_WEIGHTS
         from policy_refinement_constrained_inverse import CONSTRAINED_BUDGET
+        from policy_refinement_platform import verify_live_static
         cfg = self.config
         if (cfg['bridge'] != 'causal_constrained_native_dynamics_inverse'
                 or DEFAULT_WEIGHTS != cfg['planner_weights'] or CONSTRAINED_BUDGET != cfg['controller_model']['inverse_budget']):
@@ -219,16 +222,16 @@ class RuntimeServices:
         np.testing.assert_array_equal(ctrl.origin_ori, geometry_receipt['controller']['origin_ori'])
         robot = causal_robot_metadata(self.env, snapshot['source'])
         workspace = static_workspace_metadata(self.env)
-        if canonical(workspace) != canonical(read(self.path('workspace_receipt'))):
-            raise ValueError('Known static workspace differs from frozen receipt')
         passive = static_passive_metadata(self.env)
-        if canonical(passive) != canonical(read(self.path('passive_receipt'))):
-            raise ValueError('Native passive mechanics differ from frozen receipt')
         parity = current_controller_parity_metadata(self.env)
         output.mkdir()
         write_new(output / 'robot.json', robot); write_new(output / 'workspace.json', workspace)
         write_new(output / 'parity-input.json', parity)
         write_new(output / 'static-passive.json', passive)
+        # Preserve the live inputs even if identity fails, before any planner runs.
+        (output / 'native-model.xml').write_text(self.env.raw.sim.model.get_xml())
+        identity = verify_live_static(self.env, self.platform, workspace=workspace, passive=passive)
+        write_new(output / 'platform-identity.json', identity)
         write_new(output / 'snapshot-layout.json', {
             'nq': self.env.raw.sim.model.nq, 'nv': self.env.raw.sim.model.nv,
             'integration_spec': int(self.env.spec),
@@ -520,13 +523,28 @@ def _passed(path):
     return sha(path)
 
 
-def prepare(run, config, bundle, allocation_start):
+def allocation_budget(config, allocation_start, allocation_end=None, prior_seconds=0):
+    """Execution ceiling across attempts; the scientific protocol stays frozen."""
+    total = config['runtime_budget_seconds']
+    if not np.isfinite(prior_seconds) or not 0 <= prior_seconds < total:
+        raise ValueError('Invalid prior allocation usage')
+    end = allocation_start + total - prior_seconds if allocation_end is None else allocation_end
+    if not np.isfinite([allocation_start, end]).all() or not 0 < end - allocation_start <= total - prior_seconds:
+        raise ValueError('Allocation exceeds remaining original budget')
+    return {'allocation_start_unix': allocation_start, 'allocation_deadline_unix': end,
+            'prior_allocation_seconds': prior_seconds}
+
+
+def prepare(run, config, bundle, allocation_start, allocation_end=None, prior_seconds=0):
     validate_protocol(config)
+    budget = allocation_budget(config, allocation_start, allocation_end, prior_seconds)
     run = Path(run); run.mkdir(parents=True, exist_ok=True)
     if (run / 'run-lock.json').exists():
         lock = read(run / 'run-lock.json')
         if lock['config_sha256'] != canonical(config) or lock['allocation_start_unix'] != allocation_start:
             raise ValueError('Run lock/config/allocation identity changed')
+        if any(lock.get(key, 0) != value for key, value in budget.items()):
+            raise ValueError('Recorded allocation budget changed')
         for path, digest in lock['source_hashes'].items():
             if sha(path) != digest: raise ValueError(f'Frozen runner dependency changed: {path}')
         for path, digest in lock['staging_asset_hashes'].items():
@@ -553,6 +571,7 @@ def prepare(run, config, bundle, allocation_start):
         for relative, digest in read(manifest)['files'].items(): bind(manifest.parent / relative, digest)
     for key in ('geometry_receipt', 'workspace_receipt', 'passive_receipt', 'local_gate_receipt', 'local_audit_receipt', 'node_gate_receipt', 'node_audit_receipt', 'gtdynamics_binary', 'encoder_checkpoint'):
         bind(_path(config, bundle, key))
+    bind(staging / 'pilot-inputs/platform-static.json')
     ignored_parts = {'.git', '.venv', '__pycache__', '.pytest_cache'}
     for tree in (staging / 'reference', _path(config, bundle, 'encoder_source')):
         if not tree.is_dir(): raise ValueError(f'Pinned executable source tree missing: {tree}')
@@ -572,9 +591,10 @@ def prepare(run, config, bundle, allocation_start):
               'scripts/audit_mulligan_pilot.py', 'src/dml_pilot/paper_baselines/numpy_visual_heads.py',
               'src/dml_pilot/paper_baselines/visual_features.py', 'src/dml_pilot/paper_baselines/visual_world_model.py',
               'src/dml_pilot/paper_baselines/foresight.py', 'src/dml_pilot/paper_baselines/fierce_adaptation.py',
-              'scripts/collect_visual_local.py', 'scripts/visual_fullbank_runtime.py']
+              'scripts/collect_visual_local.py', 'scripts/visual_fullbank_runtime.py',
+              'scripts/policy_refinement_platform.py']
     lock = {'schema': 'dml-refinement-run-v1', 'config_sha256': canonical(config),
-            'allocation_start_unix': allocation_start, 'allocation_deadline_unix': allocation_start + config['runtime_budget_seconds'],
+            **budget,
             'source_hashes': {path: sha(path) for path in files}, 'local_gates': gates,
             'node_gates': node_gates, 'staging_asset_hashes': assets,
             'submission_manifest_sha256': sha(submission), 'dml_revision': submission_manifest['dml_revision'],
@@ -703,9 +723,12 @@ def main():
     parser.add_argument('--config', type=Path, required=True); parser.add_argument('--run', type=Path, required=True)
     parser.add_argument('--bundle', type=Path, required=True); parser.add_argument('--device', choices=['cpu', 'cuda', 'mps'], default='cuda')
     parser.add_argument('--allocation-start-unix', type=float, required=True)
+    parser.add_argument('--allocation-end-unix', type=float)
+    parser.add_argument('--prior-allocation-seconds', type=float, default=0)
     parser.add_argument('--stage', choices=['prepare', 'engineering', 'runtime-gate', 'dev', 'freeze-dev', 'fresh', 'all'], default='all')
     args = parser.parse_args(); config = read(args.config)
-    lock = prepare(args.run, config, args.bundle, args.allocation_start_unix)
+    lock = prepare(args.run, config, args.bundle, args.allocation_start_unix,
+                   args.allocation_end_unix, args.prior_allocation_seconds)
     status(args.run, 'prepared', config_sha256=canonical(config))
     if args.stage == 'prepare': return
     if args.stage == 'freeze-dev': freeze_development(args.run, config); return

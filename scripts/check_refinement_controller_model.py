@@ -70,6 +70,23 @@ def model_receipt_worker(task):
     return model.xml, model.verify_current_parity(parity)
 
 
+def archive_sources(archive, config_path, original_path, config, binary):
+    """Lock the controller and planner implementation before any execution."""
+    files = [Path(__file__), Path('scripts/policy_refinement_controller_model.py'),
+             Path('scripts/policy_refinement_constrained_inverse.py'),
+             Path('scripts/check_policy_refinement_controller.py'), Path('scripts/diagnose_refinement_controller.py'),
+             Path('scripts/gtdynamics_refinement_backend.py'), Path('src/dml_pilot/policy_refinement.py'),
+             Path('scripts/mulligan_runtime.py'), Path('scripts/visual_fullbank_runtime.py'),
+             Path('cpp/gtdynamics_refinement/main.cpp'), Path('cpp/gtdynamics_refinement/CMakeLists.txt'),
+             Path(config_path), Path(original_path), Path(config['geometry_receipt']),
+             Path(config['parent_run']) / 'protocol.json', Path(binary)]
+    assert len({p.name for p in files}) == len(files), 'Archive name collision'
+    hashes = {str(p): sha(p) for p in files}
+    for p in files:
+        shutil.copy2(p, Path(archive) / p.name)
+    return hashes
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', type=Path, required=True)
@@ -95,16 +112,7 @@ def main():
     geometry = geometry_from_mujoco_receipt(geometry_receipt)
     assert DEFAULT_WEIGHTS == cfg['planner_weights']
     binary = Path('runs/policy-refinement-2026-12-01-engineering/dependencies/install/bin/gtdynamics_refinement')
-    files = [Path(__file__), Path('scripts/policy_refinement_controller_model.py'),
-             Path('scripts/policy_refinement_constrained_inverse.py'),
-             Path('scripts/check_policy_refinement_controller.py'), Path('scripts/diagnose_refinement_controller.py'),
-             Path('scripts/gtdynamics_refinement_backend.py'), Path('src/dml_pilot/policy_refinement.py'),
-             Path('scripts/mulligan_runtime.py'), Path('scripts/visual_fullbank_runtime.py'),
-             args.config, original_path, Path(cfg['geometry_receipt']), parent / 'protocol.json', binary]
-    assert len({p.name for p in files}) == len(files), 'Archive name collision'
-    hashes = {str(p): sha(p) for p in files}
-    for p in files:
-        shutil.copy2(p, archive / p.name)
+    hashes = archive_sources(archive, args.config, original_path, cfg, binary)
     inputs = {str(s): {n: sha(parent / 'inputs' / str(s) / n)
                       for n in ['snapshot.pkl', 'bank.npz', 'choice.json']} for s in cfg['sources']}
     write(args.output / 'lock.json', {

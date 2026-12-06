@@ -1,0 +1,163 @@
+{
+  "schema": "dml-h2-independent-data-completeness-v1",
+  "checked_utc": "2026-12-06T21:58:17.523581+00:00",
+  "stage": "runs/h2-handoff-2026-12-06/stage/DML-H2",
+  "status": "passed",
+  "scope": "Read-only data coverage, file/array integrity and cached feature/label consistency; no training, simulator execution or scientific interpretation",
+  "checks": {
+    "natural_rollouts": {
+      "train": {
+        "episodes": 1024,
+        "seed_first": 20000,
+        "seed_last": 21023,
+        "exact_seed_allocation": true,
+        "natural_arrays_verified": true
+      },
+      "selection": {
+        "episodes": 128,
+        "seed_first": 22000,
+        "seed_last": 22127,
+        "exact_seed_allocation": true,
+        "natural_arrays_verified": true
+      },
+      "calibration": {
+        "episodes": 128,
+        "seed_first": 23000,
+        "seed_last": 23127,
+        "exact_seed_allocation": true,
+        "natural_arrays_verified": true
+      },
+      "test": {
+        "episodes": 256,
+        "seed_first": 24000,
+        "seed_last": 24255,
+        "exact_seed_allocation": true,
+        "natural_arrays_verified": true
+      }
+    },
+    "branch_banks": {
+      "original_validation": {
+        "sources": 64,
+        "seed_first": 7000,
+        "seed_last": 7063,
+        "exact_seed_allocation": true,
+        "candidate_ids": [
+          "nominal",
+          "policy_sample",
+          "translation_x_positive",
+          "gripper_flip",
+          "policy_sample_2",
+          "translation_x_negative"
+        ],
+        "branches": 384,
+        "all_raw_files_present": true,
+        "npz_shapes_match_recorded_lengths": true
+      },
+      "original_test_reclassified_development": {
+        "sources": 128,
+        "seed_first": 8000,
+        "seed_last": 8127,
+        "exact_seed_allocation": true,
+        "candidate_ids": [
+          "nominal",
+          "policy_sample",
+          "translation_x_positive",
+          "gripper_flip",
+          "policy_sample_2",
+          "translation_x_negative"
+        ],
+        "branches": 768,
+        "all_raw_files_present": true,
+        "npz_shapes_match_recorded_lengths": true
+      },
+      "constructive_train": {
+        "sources": 96,
+        "seed_first": 10000,
+        "seed_last": 10095,
+        "exact_seed_allocation": true,
+        "candidate_ids": [
+          "nominal",
+          "policy_sample",
+          "policy_sample_2"
+        ],
+        "branches": 288,
+        "all_raw_files_present": true,
+        "npz_shapes_match_recorded_lengths": true
+      },
+      "constructive_validation": {
+        "sources": 32,
+        "seed_first": 11000,
+        "seed_last": 11031,
+        "exact_seed_allocation": true,
+        "candidate_ids": [
+          "nominal",
+          "policy_sample",
+          "policy_sample_2"
+        ],
+        "branches": 96,
+        "all_raw_files_present": true,
+        "npz_shapes_match_recorded_lengths": true
+      },
+      "constructive_fresh_test": {
+        "sources": 128,
+        "seed_first": 9000,
+        "seed_last": 9127,
+        "exact_seed_allocation": true,
+        "candidate_ids": [
+          "nominal",
+          "policy_sample",
+          "policy_sample_2"
+        ],
+        "branches": 384,
+        "all_raw_files_present": true,
+        "npz_shapes_match_recorded_lengths": true
+      }
+    },
+    "cached_source_hashes": {
+      "expected": 192,
+      "verified": 192,
+      "all_match": true
+    },
+    "compact_development": {
+      "train": {
+        "sources": 256,
+        "feature_shape": [
+          256,
+          3,
+          126
+        ],
+        "label_shape": [
+          256,
+          3
+        ],
+        "exact_features_from_raw_source_and_candidate_predictions": true,
+        "exact_labels_from_raw_records": true
+      },
+      "validation": {
+        "sources": 64,
+        "feature_shape": [
+          64,
+          3,
+          126
+        ],
+        "label_shape": [
+          64,
+          3
+        ],
+        "exact_features_from_raw_source_and_candidate_predictions": true,
+        "exact_labels_from_raw_records": true
+      }
+    },
+    "constructive_splits_disjoint": true,
+    "symlinks": {
+      "count": 0,
+      "dangling": [],
+      "outside_bundle": []
+    }
+  },
+  "caveats": [
+    "Original 7000/8000 cohorts retain historical validation/test names but were reclassified as constructive development; original historical study remains unchanged.",
+    "Paired raw records do not directly have the temporal GRU query-history schema; compatibility work is still needed.",
+    "Audit checks raw recorded data and existing archive provenance, not fresh simulator replay."
+  ]
+}

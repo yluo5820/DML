@@ -1,0 +1,110 @@
+{
+  "checked_utc": "2026-12-05T03:49:30.403399+00:00",
+  "job_id": 7464652,
+  "wait_hours_at_scheduler_check": 79.88686623222222,
+  "state": "PENDING",
+  "reason": "ReqNodeNotAvail, May be reserved for other job",
+  "request": {
+    "gpu": "h200:1",
+    "cpus": 32,
+    "memory_GiB": 64,
+    "wall_hours": 8
+  },
+  "ice_h200_nodes": [
+    {
+      "node": "atl1-1-03-017-2-0",
+      "cpu_total": 64,
+      "cpu_unallocated": 4,
+      "gpu_total": 8,
+      "gpu_unallocated": 0,
+      "memory_unallocated_GiB": 1150.6484375,
+      "state": "MIXED+PLANNED"
+    },
+    {
+      "node": "atl1-1-03-017-9-0",
+      "cpu_total": 64,
+      "cpu_unallocated": 4,
+      "gpu_total": 8,
+      "gpu_unallocated": 0,
+      "memory_unallocated_GiB": 1066.6484375,
+      "state": "MIXED+PLANNED"
+    },
+    {
+      "node": "atl1-1-03-017-16-0",
+      "cpu_total": 64,
+      "cpu_unallocated": 0,
+      "gpu_total": 8,
+      "gpu_unallocated": 0,
+      "memory_unallocated_GiB": 1194.6484375,
+      "state": "ALLOCATED"
+    },
+    {
+      "node": "atl1-1-03-017-23-0",
+      "cpu_total": 64,
+      "cpu_unallocated": 0,
+      "gpu_total": 8,
+      "gpu_unallocated": 4,
+      "memory_unallocated_GiB": 1246.6484375,
+      "state": "ALLOCATED"
+    },
+    {
+      "node": "atl1-1-03-017-30-0",
+      "cpu_total": 64,
+      "cpu_unallocated": 0,
+      "gpu_total": 8,
+      "gpu_unallocated": 1,
+      "memory_unallocated_GiB": 970.6484375,
+      "state": "ALLOCATED"
+    },
+    {
+      "node": "atl1-1-03-018-2-0",
+      "cpu_total": 64,
+      "cpu_unallocated": 4,
+      "gpu_total": 8,
+      "gpu_unallocated": 2,
+      "memory_unallocated_GiB": 1402.6484375,
+      "state": "MIXED+PLANNED"
+    }
+  ],
+  "nodes_with_32_unallocated_cpus": 0,
+  "total_unallocated_h200_gpus": 7,
+  "priority": {
+    "total": 583353,
+    "qos_contribution": 583333,
+    "age_contribution": 20,
+    "fairshare_displayed_contribution": 0,
+    "nice": 0,
+    "age_weight_max": 100,
+    "fairshare_weight_max": 10,
+    "qos_weight_max": 1000000,
+    "job_qos": "coc-ice",
+    "job_qos_raw_priority": 7,
+    "higher_priority_qos_raw_priority": 12
+  },
+  "visibility": {
+    "other_users_jobs_private": true,
+    "reservations_private": true,
+    "no_visible_reservations_does_not_prove_absence": true,
+    "visible_queue_does_not_show_global_rank": true
+  },
+  "observations": [
+    "No dependency or hold recorded; job is eligible and pending.",
+    "H200 restriction limits this request to six nodes in ice-gpu.",
+    "Some H200 GPUs are unallocated while their nodes lack enough CPUs; none can fit the current request now.",
+    "64 GiB host memory is below unallocated host memory on every eligible H200 node in this snapshot.",
+    "Only this DML job is visible in the current user queue.",
+    "The frozen pilot configuration uses four construction workers and four/eight futures; a lower CPU allocation requires timing and compatibility validation, not an assumed performance guarantee."
+  ],
+  "recommendation": "Review a 12\u201316-CPU allocation and supported additional NVIDIA GPU types while preserving the fixed scientific protocol and validation gates. Verify full-cohort runtime and compatibility before modifying or submitting any job; do not shorten walltime blindly.",
+  "job_changed": false,
+  "raw_receipts": [
+    "runs/refinement-queue-diagnosis-20261205T034849Z.json",
+    "runs/refinement-queue-detail-20261205T034930Z.json"
+  ],
+  "official_references": [
+    "https://slurm.schedmd.com/sched_config.html",
+    "https://slurm.schedmd.com/priority_multifactor.html",
+    "https://slurm.schedmd.com/slurm.conf.html#OPT_PrivateData",
+    "https://slurm.schedmd.com/sinfo.html"
+  ]
+}

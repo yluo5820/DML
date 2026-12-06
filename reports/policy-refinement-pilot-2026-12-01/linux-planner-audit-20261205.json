@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "numpy": "2.2.6",
+  "sources": [
+    "66990",
+    "66991"
+  ],
+  "scope": "Unchanged independent planner checks, all36 requests across both excluded sources",
+  "optimizer_or_simulator_run": false
+}

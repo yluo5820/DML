@@ -1,0 +1,33 @@
+Here is the full H2 bundle:
+https://github.com/yluo5820/DML/releases/tag/untagged-ce19959132e52f8ab11b
+
+Accept the DML collaborator invitation and sign into GitHub first. This is a draft release, so it requires write access. The 560 MB archive is a release attachment, not part of Git history.
+
+Download and verify it in a new directory (GitHub CLI must be signed in):
+
+  gh release download h2-artifacts-2026-12-06 --repo yluo5820/DML --dir h2-download
+  cd h2-download
+  shasum -a 256 -c SHA256SUMS
+  tar -xzf dml-h2-full-2026-12-06.tar.gz
+  cd DML-H2
+  python3 VERIFY_H2.py
+
+Set up the CPU environment and check the original GRUs without training:
+
+  python3.11 -m venv .venv-h2
+  .venv-h2/bin/python -m pip install -r handoff/requirements-offline.txt
+  export PYTHONPATH=src:scripts
+  export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+  .venv-h2/bin/python reports/h2-handoff-2026-12-06/train_natural_gru.py --check-only
+
+Start with H2_HANDOFF.txt, then reports/h2-handoff-2026-12-06/TRAINING.txt for optional training commands. The bundle is a self-contained source snapshot; no separate clone or cluster allocation is needed for existing-data work.
+
+Data locations:
+- runs/presentation-detector-2026-10-29/: natural rollouts and original GRU checkpoints.
+- runs/can-training-2026-10-19/comparison/: older six-candidate raw banks.
+- runs/ice-constructive-critic-2026-10-28/: additional raw branches, paired/BCE critics and development.npz.
+- handoff/DATASET_INDEX.json: complete source/split map.
+
+Keep the supplied originals unchanged and write new outputs separately. The paired arrays are 126D MLP inputs with success labels; the GRUs use 127D history sequences and failure labels. They need a causal input adapter before paired-GRU training. Future branch observations cannot enter decision inputs. Historical test cohorts have already been inspected; preserve their documented roles.
+
+Everything recorded for these H2 data/model workflows is included, but designing a new matched-cost H2 study and its fresh evaluation remains separate. The full guide explains the limits and optional frozen-policy/simulator setup.

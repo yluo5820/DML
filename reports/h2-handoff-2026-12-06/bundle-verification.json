@@ -1,0 +1,11 @@
+{
+  "source_revision": "fcb1f7be9902bf1e10f5d1c827d2bd5660693c5e",
+  "files": 14410,
+  "uncompressed_bytes": 667563881,
+  "file_manifest_sha256": "422197785eea610e90d8b35d180fc1c46f7b36ba9ef827c011076901e5d732b2",
+  "raw_data_completeness_passed": true,
+  "relocated_gru_smoke_passed": true,
+  "relocated_mlp_import_passed": true,
+  "upstream_git_restore_passed": true,
+  "simulation_or_training_performed": false
+}

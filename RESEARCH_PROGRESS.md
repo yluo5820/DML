@@ -1130,3 +1130,247 @@ The user requested a local account of the agreed direction and the alternatives 
 Deferred directions are preserved explicitly: adaptive outer search, richer motion families, direct learned risk/value factors, learned dynamics and goal factors, timing/commitment/recovery studies, evaluator information and supervision, geometric representation mechanisms, alarms that trigger recovery, policy learning from verified refinements, repeated replanning/transfer, stronger paper fidelity and simulator acceleration. They are future options rather than changes to job 7464652. The detailed mechanism plan's stale failed-controller/unsubmitted wording was corrected, and its development description now agrees with the frozen no-retuning protocol. Earlier failed attempts and findings remain preserved.
 
 This update changes documentation only. The latest verified remote status remains queued for priority at December 3 13:16 Eastern, with no scientific sources collected. The fixed compute archive, models, cohorts, resources and current priorities are unchanged.
+
+
+### Hourly monitor lost ICE access — December 3, 2026, 16:16 Eastern
+
+The shared SSH control socket is absent, so no remote scheduler or output query executed. Job **7464652** was last verified **PENDING for Priority at 15:12 Eastern**, with no allocation or outputs and 0/8 development plus 0/32 fresh sources complete. Its current state is unknown. The last tentative December 4 06:00 Eastern start estimate is now unverified; lost access is not evidence of job failure. No job, resource, priority, frozen input or remote artifact was changed.
+
+Reconnect once in the user's terminal with `bash /Users/yluo/.local/bin/ice-connect`; credentials stay in that terminal. The hourly monitor remains active and will resume read-only checks when the shared session returns. [Access receipt](reports/policy-refinement-pilot-2026-12-01/status-20261203T211601Z.json).
+
+
+### ICE access restored; pilot remains queued — December 3, 2026, 21:51 Eastern
+
+The user-requested check succeeded through the shared SSH connection. Slurm squeue, sacct and scontrol confirm job **7464652** remains **PENDING for Priority**, with zero elapsed allocation time, Nice 0 and the original eight-hour limit. No output directory or Slurm logs exist; completion is 0/8 development and 0/32 fresh sources. Slurm currently projects **December 4 at 13:00 Eastern** as a tentative start, with the eight-hour limit ending at 21:00 if that projection holds. This is a fluctuating scheduler estimate, not an actual allocation or verified results ETA.
+
+The access blocker is resolved and hourly monitoring continues. No experiment, model, cohort, resource, priority or other job was changed. Node validation and the measured full-cohort runtime/storage gate must still precede scientific collection. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261204T025123Z-manual.json).
+
+
+### Shared ICE session unavailable — December 4, 2026, 06:37 Eastern
+
+The December 3 22:35 Eastern heartbeat was processed at December 4 06:37 Eastern. The configured shared SSH socket is absent; an explicit check of the previously working socket also finds it absent. No remote scheduler or output query executed. Job **7464652** was last verified **PENDING for Priority on December 3 at 21:51 Eastern**, with no allocation or outputs and 0/8 development plus 0/32 fresh sources complete. The then-tentative December 4 13:00 Eastern start projection is unverified now. Lost access is not evidence of job failure.
+
+Reconnect through `bash /Users/yluo/.local/bin/ice-connect` in the user's terminal; credentials remain there. This is a new access interruption after the December 3 21:51 restoration. Hourly monitoring continues, and no job, experiment, resource, priority or remote artifact was changed. [Access receipt](reports/policy-refinement-pilot-2026-12-01/status-20261204T113736Z.json).
+
+
+### ICE access restored; pilot still pending — December 4, 2026, 06:50 Eastern
+
+The user-requested check succeeded through the shared connection. Slurm squeue, sacct and scontrol confirm job **7464652** remains **PENDING for Priority**, with zero elapsed allocation time, Nice 0 and the original eight-hour limit. No output directory or Slurm logs exist; completion remains 0/8 development and 0/32 fresh sources. The current tentative start is **December 4 at 08:54:48 Eastern**, with the eight-hour limit ending at 16:54:48 if that projection holds. This is a scheduler estimate, not an actual start or results promise; measured throughput is not yet available.
+
+The access blocker is resolved. Hourly monitoring continues, and the frozen experiment, resources, priorities and other jobs are unchanged. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261204T115033Z-manual.json).
+
+
+### Live status and ETA check blocked by lost session — December 4, 2026, 10:45 Eastern
+
+The user requested a fresh status and ETA. Both the currently configured shared SSH socket and the previously working socket are absent, so no remote scheduler or output query executed. Job **7464652** was last verified **PENDING for Priority at 09:42 Eastern**, with no allocation or outputs and 0/8 development plus 0/32 fresh sources complete. Its then-tentative **13:00 Eastern** start projection is now unverified. The eight-hour limit would end at 21:00 only if that start holds; this is a wall-time cutoff, not a completion forecast. Measured throughput and a verified-results ETA remain unavailable.
+
+Reconnect in the user's terminal with `bash /Users/yluo/.local/bin/ice-connect`, keeping credentials there. This is a new access interruption after the 06:50 restoration. No job or frozen scientific/execution setting was changed; hourly monitoring continues. [Access receipt](reports/policy-refinement-pilot-2026-12-01/status-20261204T154546Z-manual.json).
+
+
+### ICE visibility restored; pilot still queued — December 4, 2026, 11:51 Eastern
+
+The shared connection is available again. Slurm squeue, sacct and scontrol confirm job **7464652** remains **PENDING for Priority**, with zero elapsed allocation time, Nice 0 and the original eight-hour limit. No output directory or Slurm logs exist; completion is still 0/8 development and 0/32 fresh sources. The current tentative start is **December 4 at 14:22 Eastern**, implying a 22:22 wall-time cutoff if that projection holds. Repeated scheduler changes make this unsuitable as a promised start or results time; no measured compute throughput is available yet.
+
+The access blocker is resolved. Hourly monitoring continues. No experiment, code, model, cohort, resource, priority or other job was changed. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261204T165132Z-manual.json).
+
+
+### Live progress check blocked by shared SSH session loss — December 4, 2026, 17:01 Eastern
+
+The user-requested check found the shared ICE control socket absent. No remote scheduler or output query ran. Job **7464652** was last verified **PENDING for Priority at 15:54 Eastern**, with no allocation or outputs and 0/8 development plus 0/32 fresh sources complete. The then-tentative **19:27:58 Eastern** start projection is now unverified. No measured runtime or reliable results ETA is available; access loss does not establish a job failure. The preceding 16:59 access-failure receipt is also preserved.
+
+Reconnect in the user's terminal with `bash /Users/yluo/.local/bin/ice-connect`; credentials remain there. Hourly monitoring continues. No experiment, job, resources, priorities or remote artifacts were changed. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261204T220140Z-manual.json).
+
+
+### ICE connection restored; refinement pilot still queued — December 4, 2026, 17:07 Eastern
+
+After the user reconnected, squeue, sacct and scontrol confirmed job **7464652** remains **PENDING for Priority**, with zero allocation time, Nice 0 and the original eight-hour limit. No output directory or Slurm logs exist; 0/8 development and 0/32 fresh sources are complete. Slurm currently projects a tentative **December 4 19:29:52 Eastern** start. If that start holds, the eight-hour wall-time cutoff would be December 5 at 03:29:52; this is not a results completion forecast. Actual throughput and a reliable results ETA remain unavailable before allocation and engineering checks.
+
+Access is restored and the hourly monitor continues. No frozen experiment, resource, priority, remote artifact or other job was changed. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261204T220748Z-manual.json).
+
+
+### Hourly check lost shared ICE access — December 4, 2026, 21:47 Eastern
+
+The configured shared SSH socket and the previously working socket are both absent. No remote scheduler or output query executed. Job **7464652** was last verified **PENDING for Priority at 17:07 Eastern**, with no allocation or outputs and 0/8 development plus 0/32 fresh source completions. Its current execution state is unknown. The previous tentative 19:29:52 Eastern start projection is unverified; losing monitoring access does not imply that the job stopped or failed.
+
+Reconnect in the user's terminal with `bash /Users/yluo/.local/bin/ice-connect`, with credentials entered only there. This is a new access loss after the 17:07 restoration. The hourly monitor remains active. No experiment, job, resource, priority, or remote artifact was changed. [Access receipt](reports/policy-refinement-pilot-2026-12-01/status-20261205T024749Z.json).
+
+
+### Shared ICE access restored; pilot still pending — December 4, 2026, 21:51 Eastern
+
+The user-requested check succeeded. Slurm squeue, sacct and scontrol agree that job **7464652** is still **PENDING for Priority**, with no allocation or output directory and no Slurm logs. Development and fresh completion counts remain 0/8 and 0/32. The scheduler now projects **22:42:28 Eastern on December 4** as a tentative start, later than the previous 19:29:52 projection. The eight-hour limit would end at 06:42:28 on December 5 if this start holds; neither timestamp is a reliable results forecast. Actual node throughput is still unavailable.
+
+The access blocker is resolved and hourly monitoring continues. No job, frozen experiment, resource, priority or remote artifact was changed. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261205T025128Z-manual.json).
+
+
+### Refinement pilot remains queued; scheduler availability reason changed — December 4, 2026, 22:43 Eastern
+
+Job **7464652** remains **PENDING**, with zero allocation time and no logs or outputs (0/8 development and 0/32 fresh sources). Slurm now reports `ReqNodeNotAvail, May be reserved for other job` instead of `Priority`; this is a queue availability reason, not an execution failure. Its tentative start has moved to **23:41:29 Eastern on December 4**. No actual start or measured throughput is available, so no reliable results ETA can be given.
+
+The shared connection works. No user action, job modification or experiment change is required by this observation; hourly monitoring continues. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261205T034327Z.json).
+
+
+### Queue-delay diagnosis: CPU placement and scheduling class — December 4, 2026, 22:49 Eastern
+
+The user asked whether the prolonged wait reflects a bad resource request or competing priority. Read-only scheduler, node-allocation and priority checks show job **7464652** remains eligible and pending, without a hold or dependency, after approximately **80 hours**. The H200-specific request restricts it to six nodes in `ice-gpu`. At the detailed snapshot, these nodes have only 0–4 unallocated CPUs each; none can satisfy our 32-CPU request. Seven H200 GPUs are unallocated across those nodes, including four on a node with zero free CPUs. More than 970 GiB host memory remains unallocated on every such node, so the 64 GiB memory request is not the immediate placement obstacle. These observations establish CPU resource fragmentation in addition to GPU contention; they do not reconstruct the entire three-day scheduling history.
+
+The priority breakdown is 583,333 from QoS plus 20 from age, with fair-share displayed as zero and Nice 0. Configured weights cap age at 100 and fair-share at 10, versus 1,000,000 for QoS. Higher-class jobs can therefore outrank this job despite its wait. Other users' jobs and reservations are private: the one visible pending job and “no reservations” response cannot establish global queue position or absence of reservations. Only this DML job is currently visible in the user's live queue.
+
+The resource request is valid but restrictive. A smaller CPU allocation (roughly 12–16 as a candidate for validation) and additional supported NVIDIA GPU types merit feasibility review; runtime and numerical validation must establish suitability before any change. The frozen protocol has four construction workers and four/eight continuation futures; it does not by itself establish that fewer CPUs will meet the eight-hour total budget. No job, resource, scientific setting, priority or other experiment was modified. [Diagnosis receipt](reports/policy-refinement-pilot-2026-12-01/queue-diagnosis-20261204.json).
+
+
+### Smaller resource request passed; refinement pilot started — December 4, 2026, 23:08 Eastern
+
+The user authorized a 12–16 CPU/compatible-GPU feasibility review and adjustment with the experiment unchanged, and reaffirmed DML-first priority. We amended **existing job 7464652 in place to 12 CPUs and one H100/H200/A100-80GB GPU**, retaining 64 GiB, eight hours total, Nice 0, original submit/eligible/accrual times and no automatic retry. The batch script and frozen input/model manifests are unchanged. This retains four construction workers, four/eight simulator lanes, eight build workers in a separate phase, and single-threaded numerical libraries. The focused workflow/scoring/audit/process-isolation checks passed **35 tests and three subtests**. Static compatibility and scheduler test-only acceptance do not replace on-node validation; no scientific outcomes were inspected or used to choose resources. A new-job scheduler probe forecast December 8, so preserving the existing job's age was preferable to cancellation/resubmission.
+
+Storage required repair before amendment. Git packing preserved all 2,185 unique objects and all references, with clean integrity checks, while removing only redundant loose copies. Aggregate inode headroom improved from 2,767 to 4,455, but a real metadata write test exposed a per-target quota failure after 2,170 files. Normal locked pruning of unused uv package-cache entries recovered additional headroom: 5,244 cache files removed, 130.4 MiB reported, 10,503 aggregate inodes free. Installed environments, checkpoints and research outputs were retained. A subsequent 3,574-file write test passed and cleaned up its own temporary files. Earlier failed checks remain recorded; the protocol's node runtime/storage gates are unchanged.
+
+**The job actually started on an H200 at December 4 23:07:29 Eastern**, roughly eleven seconds after the amendment. It is building GTDynamics in setup. Scientific completion remains **0/8 development and 0/32 fresh**. The original allocation ends **December 5 07:07:29 Eastern**; this is a cutoff, not a results promise. Expect several hours if engineering and full-cohort feasibility checks pass, with a better estimate only after measured throughput. There are no other live user jobs to deprioritize; DML retains Nice 0. No other job was changed. The existing hourly monitor has been updated to this allocation and actual start.
+
+This is an execution improvement, not evidence about detector utility. Both refinement families, all sources/futures/slots, frozen models, controller conversion and physical/replay/statistical checks remain unchanged. [Resource amendment and preflight evidence](reports/policy-refinement-pilot-2026-12-01/resource-amendment-20261204.json); [actual-start receipt](reports/policy-refinement-pilot-2026-12-01/status-20261205T040807Z-resource-amendment.json); [current report](reports/policy-refinement-pilot-2026-12-01/README.md).
+
+
+### Refinement job stopped at independent engineering audit — December 4, 2026, 23:46 Eastern
+
+The hourly check found **job7464652 FAILED at 23:17:46 Eastern**, exit `1:0`, after **10m17s** on the amended H200/12-CPU allocation. Setup and Linux backend verification completed. The controller screen reported **32/32 nonzero refinements passed**, with the original physical criteria, and its records report exact replay/order. The required independent controller audit then crashed on missing `node-controller-gate/source/main.cpp`. The evidence package also lacks the subsequently required `CMakeLists.txt`; neither was included in this engineering source archive. Both files remain in the full submitted DML archive, and their hashes match the build receipt and original planner lock. This identifies a packaging/audit-input bug; it does not establish that the independent controller audit would otherwise pass.
+
+There are **0/8 development and 0/32 fresh sources**. Full-horizon CUDA/replay checks and the measured whole-cohort runtime/storage gate were not reached. No detector-utility result, sample-size conclusion or new runtime ETA is available. The eight-hour cutoff previously reported no longer describes a live allocation.
+
+All49 preserved run/log files (31,499,955bytes) were downloaded to `runs/policy-refinement-2026-12-01-failed-7464652-20261205T044638Z/` and verified against remote SHA256 hashes. Remote artifacts and earlier attempts are intact. No experiment, criterion, model, resource, other job, repair or requeue was changed by this read-only monitor. The hourly automation was **deleted after the terminal state**, as instructed. The continuation's original resource-history snapshot was also corrected from the immutable launch receipt; current amended-resource and launch receipts were already accurate.
+
+The next implementation task is to repair evidence packaging and regression-test the platform-specific audit against these preserved node artifacts, then reassess an authorized resume/requeue. A new attempt must count the617seconds already used against the original total compute budget and retain all subsequent validation gates. [Terminal diagnosis](reports/policy-refinement-pilot-2026-12-01/terminal-diagnosis-20261204.json); [status receipt](reports/policy-refinement-pilot-2026-12-01/status-20261205T044638Z-terminal.json); [current report](reports/policy-refinement-pilot-2026-12-01/README.md).
+
+
+### Refinement evidence repair verified before retry — December 5, 2026
+
+User authorized diagnosis and repair of failed job **7464652**. The collector omitted `main.cpp` and `CMakeLists.txt` from its pre-action engineering source archive, although both were present in the immutable submitted source. The repaired collector now hashes and archives both before simulator execution. Regression checks exercise the real collector archive through the independent platform audit and still reject missing or modified planner source.
+
+Two downstream portability issues were also investigated. Ordinary GNU tar had dropped fractional modification times used by the exact pre-action ordering audit; the success and failure paths now use PAX format. The old archive is retained and its timestamps were not altered. Exact planner-request reconstruction differs between the Mac and Linux numerical stacks: production and independent implementations agree locally, and a read-only Linux NumPy2.2.6 check reproduced the original Linux request hash exactly. This is not evidence of changed commands. Linux records require a matching Linux numerical stack for this exact hash check; no numerical, causal, physical, or replay criterion was relaxed.
+
+A new **excluded-state** controller screen on66990–66991 passed all32 nonzero motions. The complete independent audit passed, including the platform build-receipt branch, and passed again after a PAX archive/extraction round trip. Software verification passed **46 tests plus six subtests**; launcher shell syntax passed. This is engineering validation only: no development/fresh scientific sources were run locally or selected by outcomes.
+
+A retry must preserve the original protocol and count the617seconds already allocated. The runner and independent resource audit now accept a shorter actual allocation ceiling and explicitly account for prior usage, while rejecting cumulative usage beyond28800seconds. The planned new limit is **7h49m**, leaving43seconds unrequested; the workflow additionally reserves120seconds before Slurm termination. Fresh Linux controller, CUDA/full-horizon replay, and whole-cohort runtime/storage gates still precede science. Preparing a new immutable source/output identity; no retry has yet been submitted. [Repair and validation receipt](reports/policy-refinement-pilot-2026-12-01/archive-repair-20261205.json).
+
+
+### Repaired refinement pilot resubmitted — December5,2026,06:44 Eastern
+
+**ICE job7568426** is submitted and pending, using immutable repair revision `a64e3937d5b993c854b403e415cd2e9c4d82fc18` and manifest `6f22992b15e34ba2255f1a1dcc7f894e9abc1cdc77ef80d13ed356d69582700c`. New output: `/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-05-repair`. The original pilot-input and dependency archives are reused byte-for-byte; only the DML source archive changes. The full diff against submitted ca380e2 changes four runtime files: engineering evidence packaging, launcher archives/accounting, and runner/independent-auditor execution-budget accounting. Models, scientific protocol and all cohort/selection/physical/replay rules are unchanged.
+
+Remote SHA256 checks and a3574-file storage probe passed. Quota has about15.81GiB and10348inodes free after staging. All36 original planner requests passed the unchanged independent geometric/hash checks on Linux NumPy2.2.6, without optimization or simulation. The retry requests12CPUs,64GiB,oneH100/H200/A100-80GB,Nice0,7h49m,no automatic requeue;617 prior GPU seconds are explicitly accounted for. Two other user jobs are already running and were left untouched. The scheduler test-only forecast was December8at23:20Eastern; actual job start remained unknown immediately after submission. Results require several hours after allocation if engineering and full-cohort gates pass; the allocation cap is not a result promise.
+
+No scientific result is available yet. Previous launch, failure, diagnostic and raw records remain intact. Downloaded final records must retain fractional mtimes (PAX) and exact Linux request verification must use the matching numerical stack. The old hourly monitor was already deleted at failure; no new automation was created. [Retry launch](reports/policy-refinement-pilot-2026-12-01/retry-launch-20261205.json); [current continuation](reports/policy-refinement-pilot-2026-12-01/continuation.json); [Linux planner verification](reports/policy-refinement-pilot-2026-12-01/linux-planner-audit-20261205.json).
+
+
+### Refinement ETA and DML-first priority confirmed — December 5, 2026, 11:46 Eastern
+
+User requested an ETA estimate and renewed priority for this experiment. Job **7568426** remains **PENDING**, with no allocation, output directory or Slurm logs and zero scientific sources collected. The actual job has no Slurm start reservation. A fresh **test-only, same-resource** scheduling probe projects **December 8 at 17:57:35 Eastern**; it created no allocation and does not reserve that time for the existing job. If it holds, the 7h49m allocation would end **December 9 at 01:46:35 Eastern**. A rough planning window for results is late December 8 to early December 9, conditional on allocation and all engineering/runtime/verification gates passing. This is not a measured completion forecast; actual full-cohort throughput remains unavailable.
+
+Reasserted **Nice 0** successfully. DML is now the user's only live queued job, so there are no other pending user jobs to deprioritize; no other job was modified. The initial priority breakdown was583333 from QoS plus3 from age. Cluster-wide scheduling still controls placement. The experiment, GPU eligibility, CPU/memory request and cumulative compute budget remain unchanged. [Status and scheduling-probe receipt](reports/policy-refinement-pilot-2026-12-01/status-20261205T164604Z-eta-priority.json).
+
+
+### Earlier deadline route applied; same refinement experiment — December5, 11:58 Eastern
+
+The user clarified that December7 is the **whole-project deadline**, not this round’s completion target. Early December6 is the planning target. Account checks found that `coc-gpu` is authorized under the existing coc/coc-ice association and has a higher partition tier (10 versus2 for ice-gpu). **Existing job7568426 now requests `coc-gpu,ice-gpu`**, retaining12CPUs,64GiB,oneH100/H200/A100-80GB,7h49m,no automatic retry,Nice0 and the unchanged immutable script/source/models/protocol. It remains pending with0/8development and0/32fresh; no extra allocation or local science was launched.
+
+Same-resource test-only scheduling moved from December8 to **December6 00:36:38 Eastern**. This is not the actual job’s reservation. Conditional allocation cutoff is08:25:38; December6 morning is a planning window, subject to allocation and all engineering/runtime/storage/audit gates. Eight CPUs did not improve the same-GPU forecast; broadening to A10040/L40S/A40 bought roughly an hour, while2h/4h limits did not improve that broader request’s forecast. Splitting therefore has no demonstrated placement benefit at this snapshot and would require additional execution/audit support. We kept the full remaining budget.
+
+The amendment retained jobID, submit and eligible times, but Slurm reset AccrueTime and its small three-point age contribution. An assertion caught this, and the original failed verification receipt is preserved alongside explicit post-change verification of all unchanged fields. No claim that full queue age was preserved is made. This is a scheduling effect, not a science failure. DML is the only live user job; no unrelated job was changed.
+
+Local fallback checks find14cores,24GiB RAM,working Metal and the frozen visual checkpoint. Previous16-lane native-policy Metal engineering took150–188seconds per candidate, so the current full8-lane/visual workflow is not yet demonstrated to finish sooner locally. A local alternative would need an excluded-state runtime/replay/scoring gate, with the same complete cohort and audits. No future outcomes informed execution changes. [Review, scheduler probes and mutation receipts](reports/policy-refinement-pilot-2026-12-01/deadline-execution-review-20261205.json).
+
+
+### Refinement pilot pending; actual-job start projection now05:00 — December5,23:22 Eastern
+
+The requested live check confirms **job7568426 is PENDING for Priority**, not running. The actual job now projects **December6 at05:00 Eastern** on an H100 node, with a conditional7h49m cutoff at12:49. This supersedes the previous00:36 test-only forecast; neither is guaranteed. Plan late morning to early afternoon only if that allocation and all engineering/runtime/storage/scientific audit gates succeed. No measured full-cohort runtime is available.
+
+There is no output directory, stdout/stderr or scientific completion:0/8development and0/32fresh. Shared ICE access works. DML is the only live user job, remains Nice0 and eligible for coc-gpu plus ice-gpu. No resource, experiment, code or unrelated job was changed. [Live status](reports/policy-refinement-pilot-2026-12-01/status-20261206T042219Z-manual.json).
+
+
+### Refinement retry failed at live workspace identity; controller audit passed — December6,07:20 Eastern
+
+Job**7568426** started**03:11:00** on anH100 and failed**03:21:43 Eastern**,exit1:0,after643seconds. It is no longer running or queued. The prior archive/PAX repair worked: all32 nonzero controller motions and the full independent node audit passed. The workflow then stopped on its first excluded source66990 at `Known static workspace differs from frozen receipt`, before candidate construction/scoring/outcomes. Scientific completion remains**0/8development and0/32fresh**; no efficacy conclusion follows. The previous completion estimate is withdrawn.
+
+Downloaded all63files (46,814,860bytes), including failed prefix/snapshot, source/input/runtime archives, both controller receipts, workflow/error logs and Slurm/submission files. Local SHA256 inventory matches remote exactly. Archived Linux-controller metadata versus frozen Mac metadata shows71 workspace values different by at most2.20e-15 and380 passive values different by at most1.40e-14; structures are identical. The failed live workspace was not persisted before raising, so this is evidence for a portability mismatch requiring reproduction, not yet a complete causal repair. No tolerance, hash, physics criterion, code or scientific protocol was changed, and no retry was submitted.
+
+Total allocated compute is617+643=1260seconds, leaving27540seconds (7h39m) of the original eight-hour allowance. A further code-only attempt must first reproduce and correctly handle the identity mismatch on excluded inputs, preserve original receipts, pass the full integrated workflow gates, and retain all40sources, slots/futures and original audits. No user jobs are currently live. [Terminal diagnosis](reports/policy-refinement-pilot-2026-12-01/terminal-diagnosis-20261206.json); [verified file inventory](reports/policy-refinement-pilot-2026-12-01/failed-7568426-file-inventory.json).
+
+
+### Platform identity repair and integrated local verification — December 6, 2026
+
+The user authorized fixing the live workflow and getting the unchanged pilot running. Fresh local simulator exports reproduce the original Mac workspace and passive receipts exactly. Both excluded Linux controller-screen sources have byte-identical static metadata, independently bound to the passed node audit, but differ from Mac compiler output at floating-point roundoff scale. The repair retains the original Mac receipts and binds an additional platform receipt to the already passed independent controller screen, exact original model XML after asset-root relocation, original snapshot/protocol hashes and exact asset hashes. Live metadata must match that platform receipt exactly; no tolerance, rounding or substituted mechanics is introduced. The independent final auditor verifies the same provenance from preserved native XML and pre-action identity records.
+
+The repaired local workflow has passed a fresh native prefix on excluded source 66990, all 18 constructions, and the independent construction audit. Scoring exposed a missing local `timm` dependency; the pinned inference environment is being repaired before continuing. This is not a cluster or scientific failure, and all attempted artifacts are retained. The focused workflow/platform/audit/preflight suites pass 34 tests, including rejection of modified model/asset/static identities; launcher shell syntax passes. Full local scoring and native 4/8-future replay are still pending. No development or fresh scientific sources have run. A new immutable retry is not submitted yet; 1,260 prior allocated GPU seconds leave 27,540 seconds (7h39m) of the original allowance.
+
+
+### Platform repair verified; unchanged refinement pilot requeued — December 6, 2026, 07:57 Eastern
+
+**Job 7590794** is submitted and pending for Priority, using immutable revision `db992ad6ba55be41f6e4769d485340aad223159d`, manifest `1d9dc81eead7da2cec8ec19cc32f5a283e5866e21a7399a6551348dc6d411051`, and new output `/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-repair`. The original dependency/input archives, scientific protocol, frozen models, all 8 development/32 fresh sources, 18 logical slots, paired futures and selection/physical/replay criteria are unchanged. Both failed cluster attempts and every local attempt remain preserved. Previous allocations consumed 1,260 seconds; the new limit is 27,540 seconds (7h39m), with the existing 120-second shutdown reserve.
+
+The repair replaces a comparison between platform-specific compiled floats with exact provenance: original XML after asset-root relocation, exact assets/snapshot/protocol, original retained Mac receipts, and the independently passed same-platform controller-screen metadata. Live data must match that reference exactly, and the converter still receives the unmodified live data. Saved XML is joined to the source snapshot hash in the independent auditor; raw inputs are persisted even if validation fails. One-ULP changes, altered assets/XML, and altered receipt bindings are rejected. No rounding or relaxed tolerance was introduced.
+
+Both excluded local sources 66990–66991 passed fresh native prefixes, all 18 constructions, independent construction and three-head scoring audits, exact native four-/eight-future parity, and selected nominal/endpoint/bend continuations through first success or step400. All 72 forward executions were reproduced exactly in reverse order (144 executions including repeats); raw prefix/action/query/state-hash checks passed. This is selected-chunk local integration evidence, not a complete 18-chunk scientific bank or a replacement for allocated-node engineering. Selected actual-motion checks also met the original thresholds, recorded descriptively without changing filtering or acceptance rules. All 34 focused software tests and launcher syntax passed. The first local attempt exposed a missing `timm`; only the existing exact launcher pin1.0.22 was installed. NumPy matmul warnings were investigated: all compared/intermediate arrays were finite and 23 linear products per source agreed with independent non-BLAS einsum within6.89e-15.
+
+The GPU request now admits A100-40GB, L40S and A40 alongside the existing H100/H200/A100-80GB, retaining12CPUs and64GiB host RAM. Completed visual-baseline accounting reported4,830MiB GPU memory; native fullbank jobs reported1,032MiB, with host memory approaching40GiB. The full local scorer sampled5.84GiB live MPS tensors and10.07GiB driver allocation. These support memory feasibility, not a CUDA throughput guarantee. Full unchanged node identity, controller, numerical/replay and conservative whole-cohort runtime/storage gates remain mandatory. Remote bundle hashes and a3,574-file write probe passed; headroom is about15.64GiB/10,074inodes. DML is the only live user job atNice0; no unrelated job was changed.
+
+The latest same-resource **test-only** start forecast is December6 at15:28Eastern, improving from tomorrow’s forecasts during preflight. Actual job StartTime remainsUnknown. December6 evening is a conditional results target only; the7h39m cutoff would be23:07 if that start holds. No scientific result or measured CUDA completion estimate exists yet. Full-horizon-normalized local inference projects about22.15hours before1.5×conservative margin, engineering/reserve included, so local science was not launched. No new automation was created.
+
+[Repair verification](reports/policy-refinement-pilot-2026-12-01/platform-repair-20261206.json), [launch receipt](reports/policy-refinement-pilot-2026-12-01/retry-launch-20261206.json), [current continuation](reports/policy-refinement-pilot-2026-12-01/continuation.json).
+
+
+### Refinement status check blocked by expired shared connection — December 06, 2026, 14:19 Eastern
+
+The requested live check of job **7590794** could not reach ICE: the configured shared control socket is absent, and no known alternate DML/VLM/shared ICE sockets are available. This does **not** establish that the job failed or stopped. Its last verified state remains pending at07:57Eastern; the earlier15:28test-only forecast is not a current job reservation or verified ETA. No job, resource or frozen artifact was modified. The user was asked once to reconnect with `bash /Users/yluo/.local/bin/ice-connect`, entering credentials only in their terminal. Current status and outputs must be checked after access returns. [Access receipt](reports/policy-refinement-pilot-2026-12-01/access-20261206T191915Z.json).
+
+
+### Slurm timestamp accounting repaired; new retry7595720 — December6,2026,14:33 Eastern
+
+After access was restored, accounting showed **7590794 started11:50:21 on anL40S and failed11:50:23**, exit1:0. It failed in bootstrap before environment setup, model loading, engineering or science. The raw Slurm receipt says TimeLimit07:39:00=27,540seconds but StartTime11:50:21/EndTime19:29:22 span27,541seconds. The launcher's exact EndTime-duration assertion incorrectly treated that extra metadata second as an oversized request. This is an execution bug, not a detector or refinement result. All8 run files are downloaded and SHA256-matched to remote, with submission/stdout/stderr preserved separately.
+
+The launcher now checks the finite requested TimeLimit against the original remaining budget and takes the minimum of reportedEndTime, StartTime+TimeLimit, and the original-budget end. It retains120seconds for shutdown and rejects oversized requests even when a shorter reportedEndTime would mask them. Original raw timestamps and effective deadlines are recorded. Twelve regression tests execute the actual embedded launcher code, including the failed receipt; all46 relevant software tests pass. The same bootstrap Python3.11.7 on ICE passes the reproduced one-second-skew case and new request, while rejecting an oversized request. No simulation/model/scoring/auditing criteria were weakened or rerun unnecessarily: the only changed runtime file since the verified platform repair is the launcher. Prior two-source local construction/head/replay evidence remains valid; full allocated-node gates are still mandatory.
+
+**Job7595720** was submitted14:33:11Eastern with revision `8d005843db0925ff54c25e8fca4550c6b1a4a5bb` and manifest `93bb1a191391e2de2434a95470b3dda09455a21561d93d35dbd9aa489f9092b0`. New output `/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair`. All scientific inputs/dependency archives/models/protocol are retained byte-for-byte. Cumulative prior allocation is617+643+2=1,262seconds; request7h38m=27,480seconds stays inside the remaining27,538seconds, with58seconds unrequested and the usual shutdown reserve. Remote hashes and3,574-file write probe passed; about15.51GiB/10,031inodes remain. No unrelated job was modified; DML is the only user job at submission, Nice0.
+
+Current actual state isPENDING with StartTimeUnknown and no output or scientific results. The latest same-resource test-only forecast is **December7 at11:57Eastern**; earlier in the same check it was11:09. Two-/four-hour and8CPU probes projected19:53 and did not demonstrate earlier placement, so the full remaining request is retained. These changing estimates are not reservations. Conditional results are December7 afternoon/evening, subject to every gate and independent audit; the whole-project deadline is at risk. No new automation or local scientific run was launched.
+
+[Repair](reports/policy-refinement-pilot-2026-12-01/budget-repair-20261206.json), [new launch](reports/policy-refinement-pilot-2026-12-01/retry-launch-budget-20261206.json), [continuation](reports/policy-refinement-pilot-2026-12-01/continuation.json).
+
+
+### Refinement job remains queued — December 6, 2026, 15:37 Eastern
+
+Requested live check confirms **7595720 is PENDING**, with no assigned node, start projection, output directory or stdout/stderr. No engineering or scientific work has begun. Current scheduler reason is `None`; the earlier `QOSGrpGRES` reason is no longer reported at this snapshot. The previous around-noon December7 test-only forecast is historical and is not an actual reservation. Results still require several hours after allocation and all unchanged gates; the project deadline remains at risk. Resources, protocol and jobs were unchanged; no new scheduling probe was run. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-7595720-20261206T203745Z.json).
+
+
+### Refinement still queued; tentative start moves later — December 6, 2026, 16:41 Eastern
+
+**Job7595720 has not started.** Live squeue/sacct/scontrol agree PENDING with `QOSGrpGRES`, no assigned node/start, zero elapsed and no output directory or logs. The reason indicates a shared QoS generic-resource limit; no numeric limit or release time is inferred. A non-submitting `sbatch --test-only` probe of the actual submission flags now estimates **December7 at17:47:33Eastern**, later than the previous near-noon forecast. Its reported identifier7597608 is a scheduling probe, not a new submitted job or allocation. Actual7595720 has no reserved start time and is unchanged.
+
+Several hours of setup/engineering/collection/audit are still needed after allocation if all gates pass. The conditional7h38m allocation cutoff would be December8 at01:25:33; it is a cap, not a completion prediction. The December7 whole-project deadline remains at risk. No scientific result, runtime gate, protocol/resource change or extra experiment occurred. [Live status and probe](reports/policy-refinement-pilot-2026-12-01/status-7595720-20261206T214131Z.json).
+
+
+### H2 full artifact handoff verified locally — December 6, 2026
+
+Prepared a self-contained560MB archive with1,536 natural rollouts,448 physical branch sources/1,920 trajectories, the original GRU and constructive/exploratory critic checkpoints, compact arrays, source snapshots/proposals, protocols, original records, DML source and frozen Can policy plus restorable pinned upstream Git bundle. Recovered missing historical raw7000/8000 banks from ICE; all4,824 downloaded files matched independent remote hashes. A separate completeness audit verified exact source/split IDs, complete candidate banks, all192 cached source bindings and bit-identical reconstruction of compact development arrays from raw records. All14,410 packaged files passed archive hash checks. The offline GRU helper authenticates2,304 train/selection files and all3checkpoints/normalizers, passed after relocation, and requires explicit training authorization/output. No training, simulation or experiment modification occurred.
+
+The guide distinguishes original natural GRUs from paired MLP data, prevents historical test/development roles from being confused, and documents causal-history compatibility work still needed for paired temporal GRUs. It supplies existing artifacts and baseline recipes, not a completed matched-cost H2 study. The unrelated2.27GB RND/logpZO checkpoint set is excluded. Automatic approval review blocked uploading this research-data archive to a draft release on the public GitHub repository because the external destination was not explicitly approved. User destination approval is pending; no release or upload was created. [Local delivery record](reports/h2-handoff-2026-12-06/delivery.json), [data audit](reports/h2-handoff-2026-12-06/data-completeness.json), [instructions](reports/h2-handoff-2026-12-06/HANDOFF.txt).
+
+
+### ICE-only partition check favors retaining both — December 6, 2026, 17:01 Eastern
+
+The user asked whether coc-only requests caused the delay. Historical receipts show the December1 original and December5 morning retry were **ice-gpu only**. The December5 resource amendment added coc-gpu alongside ice-gpu after an earlier forecast; Account=coc and QOS=coc-ice are distinct from the partition request. Job7595720 currently requests both. Its actual state remainsPENDING, with no reservedstart or node.
+
+Read-only exact-resource A/B/A probes estimated **bothpartitions:December7 18:28:37; ice-gpuonly:December10 05:35:38; bothagain:December7 18:28:37**. No request was submitted or mutated. Keepboth: removingcoc has no demonstrated placement benefit. The56GPUaggregate limit belongs to partitionQoS`coc-gpu`; ice-gpu has no partitionQoS, and the displayedQOSGrpGRESreason does not establish that the56GPUcap blocks both alternatives. Estimates remain tentative and the December7deadline remainsatrisk. [Evidence](reports/policy-refinement-pilot-2026-12-01/ice-partition-review-20261206.json).
+
+
+### H2 full bundle uploaded and download verified — December 6, 2026
+
+The user explicitly approved a GitHub draft-release attachment after clarifying that large artifacts would stay out of Git history. Uploaded the559,744,705-byte archive, SHA256SUMS, handoff guide and ready-to-forward teammate instructions to draft release `h2-artifacts-2026-12-06` onyluo5820/DML. Downloaded allfour assets back with the same authenticated GitHub CLI command supplied to the teammate; bytes, sizes and SHA256 values match local originals and GitHub asset digests. Anonymous archive access returns404, and the release remainsdraft. The earlier automatic approval rejection is resolved by explicit destination approval.
+
+Archive SHA256: `af2b1b814eff30bdad0942a1c8110d847c052f8cbf75c3f2773cf7f7a3bbdd86`. The verified14,410-file snapshot contains1,536 natural rollouts,448physical branch sources/1,920candidate trajectories, the relevant frozen models, source/provenance, pinned policy assets, and offlineCPU instructions. Existing train/selection data and checkpoint inference were verified without new training or simulation. Teammates need to accept their write-access invitation and authenticate to view/download the draft; HuangDerek had not accepted at the latest permission check. Nothing was committed as a largeGitobject, and the queued refinement job was untouched.
+
+[Draft release](https://github.com/yluo5820/DML/releases/tag/untagged-ce19959132e52f8ab11b), [forwarding instructions](reports/h2-handoff-2026-12-06/TEAMMATE_INSTRUCTIONS.txt), [download verification](reports/h2-handoff-2026-12-06/download-verification.json), [delivery](reports/h2-handoff-2026-12-06/delivery.json).
+
+
+### Latest fixes and H2 handoff integrated into main — December 6, 2026
+
+User requested merging the latest fixes, execution records and H2 documentation into main. Integrated branch `codex/mechanism-pilot` through `80cae9d6a6bc50fc01f36e4594b8c78c852e371b` into main from `e78c95905533958061c499a28c7fb59bc76b3138` using an isolated clean worktree. No conflicts occurred. The main overview and research plan now link the H2 download/instructions, distinguish the supervision work from the frozen refinement pilot, and identify the latest recorded retry and resource request; historical launch records remain intact. The job/status statements are explicitly dated to the last verified check, not presented as a new live observation.
+
+The focused regression suite passed61tests and25subtests with the existing reference environment; one optional downloaded-receipt check was skipped because its local raw archive is absent from the clean worktree, while the embedded exact failed Slurm fields passed. Launcher shell syntax and78local documentation links passed. Original scientific configuration and submitted job artifacts are unchanged. The original working checkout and its unrelated connection/presentation edits were preserved. The large H2 archive remains a verified draft-release attachment, outside Git history.

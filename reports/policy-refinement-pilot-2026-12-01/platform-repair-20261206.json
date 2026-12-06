@@ -1,0 +1,409 @@
+{
+  "state": "local_integration_verified",
+  "checked_utc": "2026-12-06T12:55:43.476859+00:00",
+  "revision": "db992ad6ba55be41f6e4769d485340aad223159d",
+  "prior_jobs": [
+    7464652,
+    7568426
+  ],
+  "prior_gpu_seconds": 1260,
+  "remaining_gpu_seconds": 27540,
+  "scientific_sources_collected": 0,
+  "submission_at_validation": false,
+  "protocol_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf",
+  "original_receipts_preserved": true,
+  "no_tolerance_or_physics_change": true,
+  "source_files": {
+    "scripts/policy_refinement_platform.py": "0a2f8b54884430940518b9234ffb18a65a91aa0d381962c79003d3d97e4bdbc5",
+    "scripts/run_policy_refinement_pilot.py": "7f5fcb48c2fc03803ee3eb96d4770e999c5abdfc742513aba5cb82cb1732e0e0",
+    "scripts/audit_policy_refinement_pilot.py": "38643d913050c2801eaa4ca9cc4f5dc13425e036e5ecec1593e5ae684da4c074",
+    "cluster/policy_refinement_pilot.sbatch": "75f56b1f4944d801e4e38f6ba60297ff2d7f0f59f1aa9ebd92a9112e040c1c73",
+    "scripts/check_policy_refinement_workflow.py": "677d89a1e89e691c9af49bc4d3b771eb3204d2736bd4ad49ea514768e272dd61"
+  },
+  "software_tests": {
+    "passed": 34,
+    "log": "runs/policy-refinement-2026-12-06-repair/unit-tests-final.log",
+    "log_sha256": "ad29bc0f20aefeacedc330215d0bcc24d4a8bec380002b645ca6bc59b7890c2e",
+    "launcher_shell_syntax_passed": true
+  },
+  "local_engineering": [
+    {
+      "source": 66990,
+      "run": "runs/policy-refinement-2026-12-06-repair/integration-66990-attempt2",
+      "all18_construction_and_three_head_audits_passed": true,
+      "native4_and8_parity_exact": true,
+      "selected_full_horizon_replays_exact": true,
+      "head_errors": {
+        "passed": true,
+        "max_abs_errors": {
+          "normalization": 0.0,
+          "native_q": 5.293697913355544e-08,
+          "foresight": 8.835144222896218e-07,
+          "fierce": 6.362195446030228e-07
+        }
+      },
+      "build_score_seconds": 268.9739332080353,
+      "continuation_seconds": 267.05439399997704,
+      "receipts": {
+        "runs/policy-refinement-2026-12-06-repair/integration-66990-attempt2/build-score-complete.json": "4f127ff5a56397046abcba23057ddc907aaae595ff95cfc214580ea6fbb2cea8",
+        "runs/policy-refinement-2026-12-06-repair/integration-66990-attempt2/integration-complete.json": "72948c0063e89a1027097ac023d5f9faccdd99b50ff9752411c19030af450a86",
+        "runs/policy-refinement-2026-12-06-repair/integration-66990-attempt2/construction-independent.json": "c6df5940aaed897100230113821a1dcdc7de81540d00f8bf670d77a90284a283",
+        "runs/policy-refinement-2026-12-06-repair/integration-66990-attempt2/head-independent.json": "038d7c15f1b01670bbcb52caafd830e38feb17c2afcbb593e2a579ce4a5c4bba",
+        "runs/policy-refinement-2026-12-06-repair/integration-66990-attempt2/native-batch-parity.json": "a66943cd473e6c33192ec0080d3b7d41a965e332c65649e97bd6c129d0ee43cd",
+        "runs/policy-refinement-2026-12-06-repair/integration-66990-independent-selected.json": "deb1af65230d4d5c10f2f4bbccd383643226d046a521f11408c2fdae1325f07f",
+        "runs/policy-refinement-2026-12-06-repair/integration-66990-final-construction-audit.json": "a89a949d131c3ede53b365166b50ce53362dcc8151eb5faf164b93d0e39b5be6"
+      }
+    },
+    {
+      "source": 66991,
+      "run": "runs/policy-refinement-2026-12-06-repair/integration-66991-attempt1",
+      "all18_construction_and_three_head_audits_passed": true,
+      "native4_and8_parity_exact": true,
+      "selected_full_horizon_replays_exact": true,
+      "head_errors": {
+        "passed": true,
+        "max_abs_errors": {
+          "normalization": 0.0,
+          "native_q": 5.7391017049823745e-08,
+          "foresight": 1.1681543623520696e-06,
+          "fierce": 5.326915713532721e-07
+        }
+      },
+      "build_score_seconds": 267.39683462504763,
+      "continuation_seconds": 241.18403966596816,
+      "receipts": {
+        "runs/policy-refinement-2026-12-06-repair/integration-66991-attempt1/build-score-complete.json": "75cb149a1225bc490fcbd5670e31e103071665a0590f3204f006622fbb5ff142",
+        "runs/policy-refinement-2026-12-06-repair/integration-66991-attempt1/integration-complete.json": "267b1cc866820461c37fffc047827efa2d0fae1e0ee44652634ffd69150a19ce",
+        "runs/policy-refinement-2026-12-06-repair/integration-66991-attempt1/construction-independent.json": "424d12ad2ac8b63b9997ca76e1b26a7cdd24ade8502303bf365c73e001ebc5bc",
+        "runs/policy-refinement-2026-12-06-repair/integration-66991-attempt1/head-independent.json": "8221d90c554d5dc47c99d2ccc4e248b2e0cef12bdd96db3b6d88903e5363445d",
+        "runs/policy-refinement-2026-12-06-repair/integration-66991-attempt1/native-batch-parity.json": "a66943cd473e6c33192ec0080d3b7d41a965e332c65649e97bd6c129d0ee43cd",
+        "runs/policy-refinement-2026-12-06-repair/integration-66991-independent-selected.json": "e45901c07c22ecefa6c6d7b2b30fbe6238f009e9307086f733c29976d7cdccc6"
+      }
+    }
+  ],
+  "scope": "Fresh prefixes and all18 constructions/three frozen evaluators audited on both excluded sources. Exact full-horizon selected-slot replay with4/8futures. Complete all18 outcome banks and allocated CUDA/full-cohort runtime gate remain required on ICE.",
+  "memory_and_queue": {
+    "checked_unix": 1796560632.760455,
+    "read_only": true,
+    "jobs_created": false,
+    "jobs_modified": false,
+    "current_user_live_jobs": 0,
+    "same_12cpu_80gb_gpu_forecast_eastern": "2026-12-07T08:32:33-05:00",
+    "broad_12cpu_forecast_eastern": "2026-12-07T01:40:11-05:00",
+    "broad_gpu_features": [
+      "H100",
+      "H200",
+      "A100-80GB",
+      "A100-40GB",
+      "L40S",
+      "A40"
+    ],
+    "same_gpu_8cpu_forecast_eastern": "2026-12-07T08:32:33-05:00",
+    "prior_memory_evidence": [
+      {
+        "job": 7235351,
+        "workload": "completed three visual baseline evaluation",
+        "sampled_gpu_max_MiB": 4830,
+        "MaxRSS_KiB": 34756252
+      },
+      {
+        "job": 7386071,
+        "workload": "completed native full candidate bank shard0",
+        "sampled_gpu_max_MiB": 1032,
+        "MaxRSS_KiB": 41648988
+      },
+      {
+        "job": 7386072,
+        "workload": "completed native full candidate bank shard1",
+        "sampled_gpu_max_MiB": 1032,
+        "MaxRSS_KiB": 42368976
+      }
+    ],
+    "memory_limitations": "Sampled Slurm accounting and prior separated workflow phases are evidence of feasible memory, not a guaranteed peak or current integrated throughput. Full unchanged engineering/replay and whole-cohort reserve gates remain mandatory.",
+    "recommendation": "After local integrated repair verification, broaden allowed GPU features to include40/48GiB NVIDIA A100-40GB/L40S/A40, retain12CPUs64GiB hostRAM and7h39m totalremaining. No CPU reduction benefit observed.",
+    "scheduler_warning": "Test-only estimates are not allocations, reservations, or completion promises.",
+    "raw_receipts": [
+      "inventory.txt",
+      "scheduler-probes.json",
+      "accounting-memory.txt"
+    ]
+  },
+  "local_full_scorer_mps_memory": {
+    "scope": "Sampled MPS allocator; not a CUDA memory measurement or exact unsampled peak",
+    "sample_period_seconds": 0.5,
+    "started_unix": 1796561143.597903,
+    "finished_unix": 1796561411.245472,
+    "executed_script_sha256": "677d89a1e89e691c9af49bc4d3b771eb3204d2736bd4ad49ea514768e272dd61",
+    "wrapper_sha256": "a28942b3579ea668b825a5c4db4275bfeee017db7261202e5efab0ed28c5b3a4",
+    "execution_failure": null,
+    "sampling_errors": [],
+    "sample_count": 533,
+    "sampled_peak_current_allocated_bytes": 6266407168,
+    "sampled_peak_driver_allocated_bytes": 10807394304,
+    "max_resident_set_bytes_macos": 8502837248,
+    "path": "runs/policy-refinement-2026-12-06-repair/integration-66991-memory.json",
+    "sha256": "cd47a0258acb8058c0c7bf55f5ef19bb3f0d32d4effad20871c9a99148dc7ec9"
+  },
+  "local_full_cohort_feasibility": "Not feasible under the remaining allowance: actual full-horizon normalization of measured native inference indicates roughly18\u201320h locally before engineering/reserves, not merely the early-success observed durations.",
+  "numpy_warning_investigation": {
+    "path": "runs/policy-refinement-2026-12-06-repair/matmul-warning-investigation.json",
+    "sha256": "45b975671c70432c983c0e2b772ab2152d0e4d5576aad1b91118b65cba2982af",
+    "data": {
+      "passed": true,
+      "raw_arrays_finite": {
+        "scores_native": true,
+        "native_q_members": true,
+        "native_normalized_commands": true,
+        "native_normalized_state": true,
+        "scores_foresight": true,
+        "scores_fierce": true,
+        "foresight_logits": true,
+        "fierce_logits": true,
+        "predicted_features": true,
+        "observed_features": true,
+        "remaining": true,
+        "predicted_steps": true,
+        "encoded_prefix": true,
+        "encoded_steps": true
+      },
+      "head_max_errors": {
+        "normalization": 0.0,
+        "native_q": 5.293697913355544e-08,
+        "foresight": 8.835144222896218e-07,
+        "fierce": 6.362195446030228e-07
+      },
+      "linear_calls": [
+        {
+          "key": "projection",
+          "input_abs_max": 17.598960876464844,
+          "weight_abs_max": 0.04645509272813797,
+          "output_abs_max": 1.4988692678147253,
+          "independent_einsum_max_error": 3.774758283725532e-15
+        },
+        {
+          "key": "layers.0.self_attn.in_proj",
+          "input_abs_max": 3.569398851747539,
+          "weight_abs_max": 0.07463181018829346,
+          "output_abs_max": 1.8500806744392047,
+          "independent_einsum_max_error": 3.3306690738754696e-15
+        },
+        {
+          "key": "layers.0.self_attn.out_proj",
+          "input_abs_max": 1.7154678258211493,
+          "weight_abs_max": 0.05994988605380058,
+          "output_abs_max": 0.8387556911989742,
+          "independent_einsum_max_error": 8.881784197001252e-16
+        },
+        {
+          "key": "layers.0.linear1",
+          "input_abs_max": 3.7824987869677256,
+          "weight_abs_max": 0.05702788755297661,
+          "output_abs_max": 1.5043373177833261,
+          "independent_einsum_max_error": 2.6645352591003757e-15
+        },
+        {
+          "key": "layers.0.linear2",
+          "input_abs_max": 1.4046790810976988,
+          "weight_abs_max": 0.02976405806839466,
+          "output_abs_max": 0.3651982092438736,
+          "independent_einsum_max_error": 7.216449660063518e-16
+        },
+        {
+          "key": "layers.1.self_attn.in_proj",
+          "input_abs_max": 3.7530375631111808,
+          "weight_abs_max": 0.07276161760091782,
+          "output_abs_max": 2.2516064220813776,
+          "independent_einsum_max_error": 3.774758283725532e-15
+        },
+        {
+          "key": "layers.1.self_attn.out_proj",
+          "input_abs_max": 1.710098180321444,
+          "weight_abs_max": 0.05823497101664543,
+          "output_abs_max": 0.7776160811066736,
+          "independent_einsum_max_error": 7.771561172376096e-16
+        },
+        {
+          "key": "layers.1.linear1",
+          "input_abs_max": 3.8119466578092496,
+          "weight_abs_max": 0.05379651114344597,
+          "output_abs_max": 1.361371651883865,
+          "independent_einsum_max_error": 2.886579864025407e-15
+        },
+        {
+          "key": "layers.1.linear2",
+          "input_abs_max": 1.243343268643058,
+          "weight_abs_max": 0.028590381145477295,
+          "output_abs_max": 0.22034561287351725,
+          "independent_einsum_max_error": 7.216449660063518e-16
+        },
+        {
+          "key": "readout",
+          "input_abs_max": 2.493490874820654,
+          "weight_abs_max": 0.06237596645951271,
+          "output_abs_max": 2.01734351648889,
+          "independent_einsum_max_error": 1.7763568394002505e-15
+        },
+        {
+          "key": "shared_adapter.1",
+          "input_abs_max": 22.696255940286168,
+          "weight_abs_max": 0.02685578726232052,
+          "output_abs_max": 1.6049729908519577,
+          "independent_einsum_max_error": 6.217248937900877e-15
+        },
+        {
+          "key": "shared_adapter.3",
+          "input_abs_max": 1.5179034077325722,
+          "weight_abs_max": 0.0009274203330278397,
+          "output_abs_max": 0.04409360077629751,
+          "independent_einsum_max_error": 9.020562075079397e-17
+        },
+        {
+          "key": "budget_embedding",
+          "input_abs_max": 0.8974999785423279,
+          "weight_abs_max": 0.9989590048789978,
+          "output_abs_max": 0.8965656854435657,
+          "independent_einsum_max_error": 0.0
+        },
+        {
+          "key": "risk.projection",
+          "input_abs_max": 16.7210043125928,
+          "weight_abs_max": 0.02741140127182007,
+          "output_abs_max": 1.8503825547769295,
+          "independent_einsum_max_error": 6.439293542825908e-15
+        },
+        {
+          "key": "risk.layers.0.self_attn.in_proj",
+          "input_abs_max": 3.5724075436567913,
+          "weight_abs_max": 0.07661033421754837,
+          "output_abs_max": 2.7164451215322156,
+          "independent_einsum_max_error": 4.440892098500626e-15
+        },
+        {
+          "key": "risk.layers.0.self_attn.out_proj",
+          "input_abs_max": 2.125559730919912,
+          "weight_abs_max": 0.06309249252080917,
+          "output_abs_max": 1.1141056247788534,
+          "independent_einsum_max_error": 1.7763568394002505e-15
+        },
+        {
+          "key": "risk.layers.0.linear1",
+          "input_abs_max": 3.6003018143002565,
+          "weight_abs_max": 0.062468599528074265,
+          "output_abs_max": 2.4548568782849403,
+          "independent_einsum_max_error": 3.3306690738754696e-15
+        },
+        {
+          "key": "risk.layers.0.linear2",
+          "input_abs_max": 2.19711360468885,
+          "weight_abs_max": 0.031804148107767105,
+          "output_abs_max": 0.6405847108543864,
+          "independent_einsum_max_error": 1.7763568394002505e-15
+        },
+        {
+          "key": "risk.layers.1.self_attn.in_proj",
+          "input_abs_max": 3.3460967452001658,
+          "weight_abs_max": 0.07659029960632324,
+          "output_abs_max": 2.923645664870316,
+          "independent_einsum_max_error": 3.552713678800501e-15
+        },
+        {
+          "key": "risk.layers.1.self_attn.out_proj",
+          "input_abs_max": 1.9158541063358077,
+          "weight_abs_max": 0.06294740736484528,
+          "output_abs_max": 1.0961950684803725,
+          "independent_einsum_max_error": 1.7763568394002505e-15
+        },
+        {
+          "key": "risk.layers.1.linear1",
+          "input_abs_max": 3.3285070384152133,
+          "weight_abs_max": 0.06256037950515747,
+          "output_abs_max": 2.373894201484298,
+          "independent_einsum_max_error": 4.218847493575595e-15
+        },
+        {
+          "key": "risk.layers.1.linear2",
+          "input_abs_max": 2.3530020415345994,
+          "weight_abs_max": 0.031965821981430054,
+          "output_abs_max": 0.5796606327875113,
+          "independent_einsum_max_error": 1.609823385706477e-15
+        },
+        {
+          "key": "risk.readout",
+          "input_abs_max": 3.499245914137504,
+          "weight_abs_max": 0.061885684728622437,
+          "output_abs_max": 0.8128501883384173,
+          "independent_einsum_max_error": 7.771561172376096e-16
+        }
+      ],
+      "warnings": [
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul",
+        "divide by zero encountered in matmul",
+        "overflow encountered in matmul",
+        "invalid value encountered in matmul"
+      ],
+      "scope": "Fresh CPU process; every NumPy head linear product checked finite and against non-BLAS einsum; no tolerance modifications to frozen audit"
+    }
+  }
+}
