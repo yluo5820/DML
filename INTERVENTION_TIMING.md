@@ -29,6 +29,12 @@ effect of choosing earlier, including any extra time available for recovery.
 
 ## PACE ICE launch
 
+The optional `--replication` runner mode freezes a separate cohort of 48
+fresh episode seeds, 70400–70447. Candidate counts, policies, future counts,
+intervention times, estimand, and replay criteria stay fixed. The job saves up
+to 12,288 candidate continuations. Report its paired result separately from
+the initial 24-episode finding.
+
 Keep the checkout or this extracted archive in personal scratch. Use a
 separate writable results parent in personal scratch with room for at least
 1 GiB after checking `pace-quota`. The batch job creates a new run directory
