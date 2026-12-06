@@ -3,8 +3,9 @@
 ## Frozen comparison
 
 Train two matched 126-feature MLP ensembles for the same 300 BCE updates per
-member. The independent-state arm uses one policy-sampled action per
-state. The paired arm uses the native action and two policy samples per
+member. The independent-state arm uses one of the three candidate actions per
+state, with candidate slots balanced in randomized three-state blocks.
+The paired arm uses the native action and two policy samples per
 state. Both use the same model initialization seeds, architecture, optimizer,
 normalization procedure, and 24,000-transition cap per fit.
 
@@ -28,6 +29,33 @@ This protocol estimates the effect of different acquisition allocations
 replayed on an existing training bank. The outcome comparison uses fresh
 simulator data. The inference interval reflects variation across test states
 conditional on the frozen fits.
+
+## Fresh Can results
+
+All four evaluation shards passed audit. Each of the 64 held-out episodes
+contributed one outcome for each of the three candidate actions at step 40.
+
+| Method | Terminal success |
+| --- | ---: |
+| Native policy | 38/64 (59.4%) |
+| Uniform candidate choice (expected) | 53.6% |
+| One training action per state | 36/64 (56.3%) |
+| Three training actions per state | 34/64 (53.1%) |
+
+The primary paired difference was **−3.1 percentage points** (three actions
+per state minus one), with a 95% episode-bootstrap interval of
+**[−9.4, +3.1] percentage points**. Three episodes favored one action per
+state and one favored three actions per state. The experiment found no clear
+selection benefit from branching at this budget on Can. The interval is
+conditional on these fitted ensembles and this candidate set.
+
+Across the three fits per arm, one-action training used 106–111 states and
+23,618–23,637 transitions. Three-action training used 37–41 states (111–123
+labels) and 22,933–23,612 transitions.
+
+[Episode-level evaluation](results.json) records each selector's choices and
+outcomes. [Frozen training allocations](model-freeze.json) records the charged
+transitions, source seeds, and model hashes.
 
 ## Run
 
