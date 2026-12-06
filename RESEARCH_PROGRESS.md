@@ -1332,3 +1332,8 @@ The launcher now checks the finite requested TimeLimit against the original rema
 Current actual state isPENDING with StartTimeUnknown and no output or scientific results. The latest same-resource test-only forecast is **December7 at11:57Eastern**; earlier in the same check it was11:09. Two-/four-hour and8CPU probes projected19:53 and did not demonstrate earlier placement, so the full remaining request is retained. These changing estimates are not reservations. Conditional results are December7 afternoon/evening, subject to every gate and independent audit; the whole-project deadline is at risk. No new automation or local scientific run was launched.
 
 [Repair](reports/policy-refinement-pilot-2026-12-01/budget-repair-20261206.json), [new launch](reports/policy-refinement-pilot-2026-12-01/retry-launch-budget-20261206.json), [continuation](reports/policy-refinement-pilot-2026-12-01/continuation.json).
+
+
+### Refinement job remains queued — December 6, 2026, 15:37 Eastern
+
+Requested live check confirms **7595720 is PENDING**, with no assigned node, start projection, output directory or stdout/stderr. No engineering or scientific work has begun. Current scheduler reason is `None`; the earlier `QOSGrpGRES` reason is no longer reported at this snapshot. The previous around-noon December7 test-only forecast is historical and is not an actual reservation. Results still require several hours after allocation and all unchanged gates; the project deadline remains at risk. Resources, protocol and jobs were unchanged; no new scheduling probe was run. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-7595720-20261206T203745Z.json).
