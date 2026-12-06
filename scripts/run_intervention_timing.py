@@ -18,6 +18,7 @@ STEPS = (36, 60)
 DEADLINE = 400
 SOURCES = tuple(range(70200, 70224))
 REPLICATION_SOURCES = tuple(range(70400, 70448))
+EXTENSION_SOURCES = tuple(range(70448, 70504))
 ENGINEERING = (70198, 70199)
 FUTURES = tuple(range(200, 208))
 CANDIDATES = 16
@@ -176,11 +177,18 @@ def main():
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--deadline-unix', type=float, required=True)
     parser.add_argument('--engineering-only', action='store_true')
-    parser.add_argument('--replication', action='store_true',
+    cohort = parser.add_mutually_exclusive_group()
+    cohort.add_argument('--replication', action='store_true',
                         help='Use the disjoint 48-episode replication cohort')
+    cohort.add_argument('--extension', action='store_true',
+                        help='Use the disjoint 56-episode extension cohort')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    sources = REPLICATION_SOURCES if args.replication else SOURCES
+    sources, cohort_name = SOURCES, 'initial_timing'
+    if args.replication:
+        sources, cohort_name = REPLICATION_SOURCES, 'fresh_replication'
+    if args.extension:
+        sources, cohort_name = EXTENSION_SOURCES, 'fresh_extension'
     protocol = {'decision_steps': STEPS, 'deadline': DEADLINE, 'sources': sources,
                 'excluded_engineering_sources': ENGINEERING, 'futures': FUTURES,
                 'candidates_including_native': CANDIDATES,
@@ -223,9 +231,9 @@ def main():
             rows.append([per_step[step] for step in STEPS])
             atomic_json(args.output / 'progress.json', {'verified_sources': len(rows), 'total': len(sources)})
         results = summarize(np.asarray(rows))
-        if args.replication:
+        if args.replication or args.extension:
             results['source_ids'] = sources
-            results['cohort'] = 'fresh_replication'
+            results['cohort'] = cohort_name
         atomic_json(args.output / 'results.json', results)
     finally:
         farm.close()

@@ -35,6 +35,12 @@ intervention times, estimand, and replay criteria stay fixed. The job saves up
 to 12,288 candidate continuations. Report its paired result separately from
 the initial 24-episode finding.
 
+The `--extension` mode freezes 56 additional fresh episode seeds, 70448–70503,
+with the same protocol and up to 14,336 candidate continuations. The total is
+128 independent episode seeds across the initial, replication, and extension
+cohorts. Keep each cohort's result and report any pooled estimate separately.
+The 56-episode allocation was fixed before reading the 48-episode result.
+
 Keep the checkout or this extracted archive in personal scratch. Use a
 separate writable results parent in personal scratch with room for at least
 1 GiB after checking `pace-quota`. The batch job creates a new run directory

@@ -5,7 +5,9 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from run_intervention_timing import ENGINEERING, REPLICATION_SOURCES, SOURCES, candidate_slots, selector_values, summarize
+from run_intervention_timing import (
+    ENGINEERING, EXTENSION_SOURCES, REPLICATION_SOURCES, SOURCES, candidate_slots, selector_values, summarize,
+)
 from preflight_mulligan import rollout
 from mulligan_runtime import seed_for
 
@@ -14,6 +16,12 @@ class TimingTests(unittest.TestCase):
     def test_replication_cohort_is_disjoint(self):
         self.assertEqual(len(set(REPLICATION_SOURCES)), 48)
         self.assertFalse(set(REPLICATION_SOURCES) & set(SOURCES + ENGINEERING))
+
+    def test_extension_brings_total_to_128_disjoint_episodes(self):
+        combined = SOURCES + REPLICATION_SOURCES + EXTENSION_SOURCES
+        self.assertEqual(len(combined), 128)
+        self.assertEqual(len(set(combined)), 128)
+        self.assertFalse(set(combined) & set(ENGINEERING))
 
     def test_native_slot_is_unique_and_first(self):
         slots = candidate_slots(11, 70200)
