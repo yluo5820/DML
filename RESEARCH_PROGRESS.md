@@ -1337,3 +1337,10 @@ Current actual state isPENDING with StartTimeUnknown and no output or scientific
 ### Refinement job remains queued — December 6, 2026, 15:37 Eastern
 
 Requested live check confirms **7595720 is PENDING**, with no assigned node, start projection, output directory or stdout/stderr. No engineering or scientific work has begun. Current scheduler reason is `None`; the earlier `QOSGrpGRES` reason is no longer reported at this snapshot. The previous around-noon December7 test-only forecast is historical and is not an actual reservation. Results still require several hours after allocation and all unchanged gates; the project deadline remains at risk. Resources, protocol and jobs were unchanged; no new scheduling probe was run. [Status receipt](reports/policy-refinement-pilot-2026-12-01/status-7595720-20261206T203745Z.json).
+
+
+### Refinement still queued; tentative start moves later — December 6, 2026, 16:41 Eastern
+
+**Job7595720 has not started.** Live squeue/sacct/scontrol agree PENDING with `QOSGrpGRES`, no assigned node/start, zero elapsed and no output directory or logs. The reason indicates a shared QoS generic-resource limit; no numeric limit or release time is inferred. A non-submitting `sbatch --test-only` probe of the actual submission flags now estimates **December7 at17:47:33Eastern**, later than the previous near-noon forecast. Its reported identifier7597608 is a scheduling probe, not a new submitted job or allocation. Actual7595720 has no reserved start time and is unchanged.
+
+Several hours of setup/engineering/collection/audit are still needed after allocation if all gates pass. The conditional7h38m allocation cutoff would be December8 at01:25:33; it is a cap, not a completion prediction. The December7 whole-project deadline remains at risk. No scientific result, runtime gate, protocol/resource change or extra experiment occurred. [Live status and probe](reports/policy-refinement-pilot-2026-12-01/status-7595720-20261206T214131Z.json).
