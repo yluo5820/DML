@@ -120,7 +120,7 @@ def bootstrap(delta, protocol):
             "scope": "Episode uncertainty conditional on these fits and allocations; exploratory, not a fresh-test confirmation"}
 
 
-def fit_predict(train, validation, test, pairs, seed, protocol):
+def fit_model(train, pairs, seed, protocol):
     torch.manual_seed(seed)
     x = train["x"][pairs[:, 0], pairs[:, 1]]
     y = train["y"][pairs[:, 0], pairs[:, 1]]
@@ -148,11 +148,17 @@ def fit_predict(train, validation, test, pairs, seed, protocol):
         loss.backward()
         optimizer.step()
     model.eval()
+    checkpoint = {"model": model.state_dict(), "mean": mean, "scale": scale,
+                  "protocol": protocol, "pairs": pairs, "initialization_seed": seed}
+    return model, checkpoint
+
+
+def fit_predict(train, validation, test, pairs, seed, protocol):
+    model, checkpoint = fit_model(train, pairs, seed, protocol)
+    mean, scale = checkpoint["mean"], checkpoint["scale"]
     with torch.inference_mode():
         predictions = [model(torch.tensor((data["x"] - mean) / scale)).squeeze(-1).numpy()
                        for data in (validation, test)]
-    checkpoint = {"model": model.state_dict(), "mean": mean, "scale": scale,
-                  "protocol": protocol, "pairs": pairs, "initialization_seed": seed}
     return predictions, checkpoint
 
 
