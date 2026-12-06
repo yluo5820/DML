@@ -187,8 +187,10 @@ class RuntimeServices:
     def __init__(self, config, bundle, device):
         from preflight_visual_baselines import VisualSquare
         from policy_refinement_scoring import FrozenRefinementScorer
+        from policy_refinement_platform import load_platform_static
         self.config, self.bundle = config, Path(bundle)
         self.path = lambda key: Path(config['paths'][key]) if Path(config['paths'][key]).is_absolute() else self.bundle / config['paths'][key]
+        self.platform = load_platform_static(self.bundle)
         self.scorer = FrozenRefinementScorer(self.path('encoder_source'), self.path('encoder_checkpoint'), self.path('frozen_bundle'), device)
         self.policy = self.scorer.native_policy
         self.env = VisualSquare()
@@ -203,6 +205,7 @@ class RuntimeServices:
         from diagnose_refinement_controller import causal_robot_metadata, static_workspace_metadata, current_controller_parity_metadata, static_passive_metadata
         from gtdynamics_refinement_backend import geometry_from_mujoco_receipt, causal_refinement_bank, DEFAULT_WEIGHTS
         from policy_refinement_constrained_inverse import CONSTRAINED_BUDGET
+        from policy_refinement_platform import verify_live_static
         cfg = self.config
         if (cfg['bridge'] != 'causal_constrained_native_dynamics_inverse'
                 or DEFAULT_WEIGHTS != cfg['planner_weights'] or CONSTRAINED_BUDGET != cfg['controller_model']['inverse_budget']):
@@ -219,16 +222,16 @@ class RuntimeServices:
         np.testing.assert_array_equal(ctrl.origin_ori, geometry_receipt['controller']['origin_ori'])
         robot = causal_robot_metadata(self.env, snapshot['source'])
         workspace = static_workspace_metadata(self.env)
-        if canonical(workspace) != canonical(read(self.path('workspace_receipt'))):
-            raise ValueError('Known static workspace differs from frozen receipt')
         passive = static_passive_metadata(self.env)
-        if canonical(passive) != canonical(read(self.path('passive_receipt'))):
-            raise ValueError('Native passive mechanics differ from frozen receipt')
         parity = current_controller_parity_metadata(self.env)
         output.mkdir()
         write_new(output / 'robot.json', robot); write_new(output / 'workspace.json', workspace)
         write_new(output / 'parity-input.json', parity)
         write_new(output / 'static-passive.json', passive)
+        # Preserve the live inputs even if identity fails, before any planner runs.
+        (output / 'native-model.xml').write_text(self.env.raw.sim.model.get_xml())
+        identity = verify_live_static(self.env, self.platform, workspace=workspace, passive=passive)
+        write_new(output / 'platform-identity.json', identity)
         write_new(output / 'snapshot-layout.json', {
             'nq': self.env.raw.sim.model.nq, 'nv': self.env.raw.sim.model.nv,
             'integration_spec': int(self.env.spec),
@@ -568,6 +571,7 @@ def prepare(run, config, bundle, allocation_start, allocation_end=None, prior_se
         for relative, digest in read(manifest)['files'].items(): bind(manifest.parent / relative, digest)
     for key in ('geometry_receipt', 'workspace_receipt', 'passive_receipt', 'local_gate_receipt', 'local_audit_receipt', 'node_gate_receipt', 'node_audit_receipt', 'gtdynamics_binary', 'encoder_checkpoint'):
         bind(_path(config, bundle, key))
+    bind(staging / 'pilot-inputs/platform-static.json')
     ignored_parts = {'.git', '.venv', '__pycache__', '.pytest_cache'}
     for tree in (staging / 'reference', _path(config, bundle, 'encoder_source')):
         if not tree.is_dir(): raise ValueError(f'Pinned executable source tree missing: {tree}')
@@ -587,7 +591,8 @@ def prepare(run, config, bundle, allocation_start, allocation_end=None, prior_se
               'scripts/audit_mulligan_pilot.py', 'src/dml_pilot/paper_baselines/numpy_visual_heads.py',
               'src/dml_pilot/paper_baselines/visual_features.py', 'src/dml_pilot/paper_baselines/visual_world_model.py',
               'src/dml_pilot/paper_baselines/foresight.py', 'src/dml_pilot/paper_baselines/fierce_adaptation.py',
-              'scripts/collect_visual_local.py', 'scripts/visual_fullbank_runtime.py']
+              'scripts/collect_visual_local.py', 'scripts/visual_fullbank_runtime.py',
+              'scripts/policy_refinement_platform.py']
     lock = {'schema': 'dml-refinement-run-v1', 'config_sha256': canonical(config),
             **budget,
             'source_hashes': {path: sha(path) for path in files}, 'local_gates': gates,

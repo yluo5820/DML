@@ -274,6 +274,7 @@ class GateTests(unittest.TestCase):
             runner.write_new(inputs / 'local-gate.json', {'screen_passed': True, 'nonzero_passed': 32, 'nonzero_required': 32})
             runner.write_new(inputs / 'local-audit.json', {'frozen_controller_screen_passed': True, 'independent_record_consistency_verified': True})
             runner.write_new(inputs / 'manifest.json', {'files': {p.name: runner.sha(p) for p in inputs.iterdir()}})
+            runner.write_new(inputs / 'platform-static.json', {'test_only': 'bound by prepare; validated by runtime and audit'})
             runner.write_new(bundle / 'submission-manifest.json', {'frozen_model_bundle_manifest_sha256': runner.sha(frozen / 'manifest.json'), 'dml_revision': '1' * 40})
             cfg = config(); cfg['paths'] = {'frozen_bundle': 'frozen', 'encoder_source': 'encoder'}
             for key in ('geometry_receipt', 'workspace_receipt', 'passive_receipt', 'gtdynamics_binary', 'encoder_checkpoint'):
@@ -284,6 +285,8 @@ class GateTests(unittest.TestCase):
             lock = runner.prepare(run, cfg, bundle, 123.)
             self.assertEqual(lock['allocation_deadline_unix'], 123. + 28800)
             self.assertIn('frozen/model', lock['staging_asset_hashes'])
+            self.assertIn('pilot-inputs/platform-static.json', lock['staging_asset_hashes'])
+            self.assertIn('scripts/policy_refinement_platform.py', lock['source_hashes'])
             self.assertIn('scripts/policy_refinement_constrained_inverse.py', lock['source_hashes'])
             self.assertIn('reference/runtime.py', lock['staging_asset_hashes'])
             self.assertIn('encoder/model.py', lock['staging_asset_hashes'])

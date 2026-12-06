@@ -255,6 +255,10 @@ cp -p "$payload/pilot-inputs/node-gate.json" "$results/receipts/node-gate.json"
 cp -p "$payload/pilot-inputs/node-audit.json" "$results/receipts/node-audit.json"
 # Preserve subsecond times used by the unchanged pre-action ordering audit.
 tar --format=pax -C "$work" -czf "$results/receipts/node-controller-gate.tar.gz" node-controller-gate
+run_bounded 120 platform-identity "$deadline" "$python" scripts/policy_refinement_platform.py \
+  --screen "$work/node-controller-gate" --audit "$work/node-controller-audit.json" \
+  --bundle "$payload" --output "$payload/pilot-inputs/platform-static.json"
+cp -p "$payload/pilot-inputs/platform-static.json" "$results/receipts/platform-static.json"
 phase=pilot
 run_bounded 28800 workflow "$deadline" "$python" scripts/run_policy_refinement_pilot.py \
   --config "$payload/pilot-config.json" --run "$results" --bundle "$payload" --device cuda --stage all \
