@@ -1,5 +1,19 @@
 # Policy-centered refinement: implementation and controller gate
 
+Updated December 6, 2026, 14:34 Eastern. **The launcher-budget repair is tested and new ICE job 7595720 is submitted, currently PENDING.** Its actual start time is unknown. The previous job7590794 started on anL40S at11:50:21 and failed two seconds later, before setup or science: Slurm reported EndTime one second beyond StartTime+TimeLimit, which the old exact-duration guard incorrectly rejected.
+
+The launcher now validates the requested TimeLimit against the original remaining budget and uses the earliest declared, reported or original-budget end, retaining the120-second shutdown reserve. It does not accept an oversized request. All46 relevant tests pass, including12 real-launcher regression tests; replaying the failed receipt under the actual ICE bootstrap Python passes, while an oversized request still fails. Scientific/runtime/model files are unchanged from the already validated platform repair. All failed artifacts are preserved.
+
+This retry uses revision `8d005843db0925ff54c25e8fca4550c6b1a4a5bb`, a new bundle/output directory, the same12CPUs/64GiB/broadGPU request, and **7h38m** after counting1,262seconds from prior attempts. Remote hashes and the3,574-file quota probe pass. No development or fresh scientific source has run.
+
+Latest same-resource **test-only** forecast: **December7 around11:57Eastern**. Actual job StartTime remainsUnknown. Shorter2h/4h and8CPU probes did not demonstrate earlier placement; forecasts shifted during the check. Results would require several hours after allocation and all unchanged gates/audits. **The December7 whole-project deadline is at risk.**
+
+[Budget repair](budget-repair-20261206.json) · [New launch](retry-launch-budget-20261206.json) · [Job status](status-7595720-20261206-submitted.json) · [Current continuation](continuation.json).
+
+## Earlier platform repair and launch (07:57 Eastern)
+
+**Latest access check (December 06, 14:19 Eastern): shared ICE connection unavailable. Current job state is unverified; the earlier pending state and scheduler forecast below are historical observations. No job failure is inferred.** See [access receipt](access-20261206T191915Z.json).
+
 Updated December 6, 2026, 07:58 Eastern. **The platform-identity repair is verified locally and ICE job 7590794 is submitted, currently PENDING for Priority.** It uses immutable code `db992ad6ba55be41f6e4769d485340aad223159d` and a new output directory. No scientific outcomes have been collected.
 
 Both excluded sources 66990–66991 passed fresh-prefix construction of all 18 candidates, independent construction/three-head scoring audits, exact native four-/eight-future parity, and selected full-horizon forward/reverse replay: 72 forward executions plus 72 exact replays. The repair retains original model XML/assets and Mac receipts, then requires exact live static metadata equality with the independently audited same-platform screen. No numerical tolerance, physics criterion, model, cohort or endpoint changed. Full all-candidate CUDA engineering and the entire-cohort runtime/storage gate still run on the allocated node.
