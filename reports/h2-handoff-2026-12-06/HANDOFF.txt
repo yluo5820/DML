@@ -1,0 +1,99 @@
+DML H2 full artifact handoff — December 6, 2026
+
+This bundle contains the existing raw rollouts, candidate branches, checkpoints,
+source code, provenance and offline training recipes needed to begin H2 work.
+H2 asks whether paired action-outcome supervision improves action selection,
+compared with natural-rollout supervision under matched conditions and cost.
+The existing results do not establish a matched-budget H2 advantage.
+
+START HERE
+
+1. Extract dml-h2-full-2026-12-06.tar.gz into a NEW directory, then cd DML-H2.
+   This is a self-contained source snapshot; do not extract over ongoing work.
+2. Run: python3 VERIFY_H2.py
+   This checks every supplied file against SHA256 hashes. No training is run.
+3. Read reports/h2-handoff-2026-12-06/TRAINING.txt for the CPU environment,
+   read-only GRU check, and optional natural-GRU and paired-MLP training commands.
+4. See handoff/DATASET_INDEX.json for data locations, counts and source roles.
+   Write new outputs to new directories. Keep the supplied originals intact.
+
+INCLUDED DATA AND MODELS
+
+* runs/presentation-detector-2026-10-29/: 1,024 natural training episodes,
+  128 selection, 128 calibration, 256 test. Includes all original prototype
+  checkpoints, especially action_gru-11.pt, action_gru-22.pt and action_gru-33.pt,
+  their training receipts, the pre-test freeze, archived collector source and
+  saved evaluation outputs. Query histories are recorded in natural.npz.
+* runs/can-training-2026-10-19/comparison/: recovered original raw Can banks,
+  7000-7063 (64 sources) and 8000-8127 (128 sources), with SIX candidates each:
+  nominal, two policy samples, translation +/-x and gripper flip. Includes
+  natural rollouts, proposals, pre-action source records, simulator snapshots,
+  all 1,152 branch trajectories, calibration records and original audits.
+* runs/ice-constructive-critic-2026-10-28/: additional train10000-10095,
+  validation11000-11031 and historical fresh test9000-9127. All 256 sources and
+  768 branches are retained, with THREE candidates per source: nominal and two
+  policy samples. Includes trained BCE/paired critics and pre-test model/gate
+  freezes, raw data, compact arrays, collection receipts and final evaluation.
+* runs/ice-cached-contexts/ and runs/ice-cached-scores/: the original cached
+  inputs and predictions used to prepare constructive development data.
+* runs/branch-supervision-pilot-2026-10-28/: all 27 exploratory H2 model files.
+* Source code, reports and requirements from DML revision
+  fcb1f7be9902bf1e10f5d1c827d2bd5660693c5e, plus separately hashed handoff helpers.
+* The frozen Can diffusion-policy checkpoint and a complete Git bundle of its
+  pinned upstream source, for optional simulation. They are not needed for
+  existing-data GRU/MLP training.
+
+SPLITS AND INFORMATION BOUNDARIES
+
+Directory names preserve their historical roles. In the later constructive
+experiment,7000-7031 and8000-8127 became training development;7032-7063 became
+validation development. Their original study outcomes had already been inspected.
+The compact development.npz merges them with the new10000/11000 sources to give
+256 training and64 validation states. Use the included protocol and seed lists.
+All historical test results are supplied for reproducibility, not as a new
+untouched test set for a method developed after looking at them.
+
+The natural GRUs use 127D causal query-history sequences and predict FAILURE.
+The compact paired MLP features are126D (two observations plus eight commands)
+and their labels are SUCCESS. Do not confuse score polarity or substitute the
+compact arrays for a GRU history. Raw branches do not automatically provide a
+complete compatible policy-query history. Inspect the recorded fields and define
+a causal adapter before paired-GRU fitting; never use post-action observations
+as inputs to a pre-action decision. No such new adapter or H2 experiment has been
+implemented or run by this handoff.
+
+Use a matched architecture/interface, keep action generation/evaluation fixed,
+and distinguish source states, labels and simulator transitions when designing
+H2. The supplied BCE versus pairwise MLP comparison changes the loss on the same
+branch dataset; it is not the natural-versus-paired matched-cost comparison.
+A new confirmatory study needs a frozen plan and fresh evaluation sources;
+historical reuse can support explicitly exploratory work.
+
+PORTABILITY AND OPTIONAL SIMULATION
+
+Aggregate episode symlinks were dereferenced. Some files therefore appear both
+under an aggregate folder and its physical shards. Count each physical source
+once; the included completeness audit uses physical shards. Archives preserve
+fractional modification times. Hashes cover contents rather than filesystem
+paths/mtimes; original provenance records may contain historical absolute paths.
+
+For optional fresh simulation, first restore the pinned upstream Git checkout:
+  python3 handoff/restore_policy_source.py
+Then install the simulator stack in requirements/ using the repository setup
+instructions. Simulation still requires an appropriate local graphics/runtime
+configuration and replay checks; cross-platform byte-identical trajectories are
+not promised. The installed environment itself is not redistributed.
+
+The 2.27GB RND/logpZO model set is not included. It is unrelated to the supplied
+H2 GRU/paired-MLP workflows; the dedicated GRU helper avoids the all-seven-method
+wrapper dependency. This bundle does not claim to reproduce that whole suite.
+No new training, simulator collection, or job changes occurred during packaging.
+
+ACCESS
+
+Hosted as a DRAFT GitHub release on yluo5820/DML, tag h2-artifacts-2026-12-06.
+Sign in with a repository account that has write access; accept the collaborator
+invitation first if pending. The draft and assets are collaborator-only.
+  gh release download h2-artifacts-2026-12-06 --repo yluo5820/DML --dir h2-download
+Verify the outer archive with: shasum -a 256 -c SHA256SUMS
+The release is an artifact handoff, not a new scientific result.

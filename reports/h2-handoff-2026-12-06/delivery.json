@@ -1,0 +1,10 @@
+{
+  "status": "verified_local_upload_pending_destination_approval",
+  "archive": "runs/h2-handoff-2026-12-06/dml-h2-full-2026-12-06.tar.gz",
+  "requested_destination": "draft GitHub release yluo5820/DML h2-artifacts-2026-12-06",
+  "uploaded": false,
+  "automatic_approval_rejection": "Research-data upload to a public repository destination was not explicitly approved, despite draft-only flag. User asked to authorize destination.",
+  "pending_question": "Approve GitHub draft release or use a different destination",
+  "new_training_or_simulation": false,
+  "current_ice_job_modified": false
+}

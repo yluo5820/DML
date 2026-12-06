@@ -1,0 +1,124 @@
+DML H2 offline training and artifact guide
+
+Run commands from the extracted DML repository root. The bundle is intended for
+the natural GRUs and paired MLP critics. It does not include the unrelated
+2.27 GB RND/logpZO model set needed by the original all-seven-method wrapper.
+Original weights, raw records, manifests, and protocols must remain unchanged.
+Use a NEW output directory for every reproduction or research experiment.
+
+1. CPU environment for existing-data work
+
+  python3.11 -m venv .venv-h2
+  .venv-h2/bin/python -m pip install numpy==1.26.4 torch==2.5.1 scipy==1.12.0 scikit-learn==1.5.2
+  export PYTHONPATH=src:scripts
+  export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+
+These versions support the offline loaders, inference, and training APIs. No
+GPU, MuJoCo instance, policy inference, or cluster allocation is needed for the
+commands below. Installation itself requires package access unless dependencies
+are already available. On Linux, the official CPU PyTorch wheel may be installed
+from its CPU wheel index. Full requirements/ retains the separate simulator stack.
+
+2. Verify original natural data and all three GRUs without training
+
+  .venv-h2/bin/python reports/h2-handoff-2026-12-06/train_natural_gru.py --check-only
+
+This is also the helper's default operation. It reads only train and selection
+outcomes, checks their original file hashes and exact seed allocations, rebuilds
+training-only normalizers, verifies the three original checkpoint hashes, and
+checks finite batched inference through step 40. Calibration, test, and paired
+branch outcomes are not loaded. No files are written in check-only mode.
+
+3. Reproduce the natural-rollout GRU fits (optional, explicitly starts training)
+
+  .venv-h2/bin/python reports/h2-handoff-2026-12-06/train_natural_gru.py --train --output runs/h2-natural-gru-reproduction
+
+The new output directory must not exist and must be outside the original input
+run. All three original seeds (11, 22, 33), architecture, loss, training-only
+normalization, optimizer, early stopping, and selection rules are preserved.
+The helper writes input/hash receipts, checkpoint files, fit metrics, and a
+completion receipt. This is natural-model reproduction, not an H2 treatment.
+It intentionally avoids presentation_detector.py's all-seven-method training
+wrapper, which also hashes unrelated RND/logpZO weights and rejects data/test.
+Do not delete or conceal the supplied original test files to defeat that guard.
+
+4. Reproduce the paired MLP comparison on existing development data
+
+  .venv-h2/bin/python scripts/train_advantage_critic.py --data runs/ice-constructive-critic-2026-10-28/development.npz --protocol configs/constructive_critic_2026-10-28.json --output runs/h2-paired-mlp-reproduction
+
+This trains matched BCE and BCE+pairwise critics with three seeds each, sharing
+training data, initialization seeds, minibatch sequences, and training budget.
+Only development train/validation arrays are accepted; test arrays and nonempty
+output directories are rejected. The declared final update is retained and the
+replacement gate is chosen on validation outcomes. Do not interpret this loss
+comparison as a matched-cost natural-versus-intervention supervision result.
+
+5. Formats and source roles
+
+Natural data: runs/presentation-detector-2026-10-29/data/{train,selection,calibration,test}.
+The original natural GRUs use query-history sequences of 127D features: two
+23D observation frames, eight 10D policy commands, and elapsed time. The history
+at a decision must include only queries made before that decision. Targets are
+eventual failure; future observation changes are auxiliary training targets.
+Natural cohorts contain 1,024 train, 128 selection, 128 calibration, 256 test
+episodes with disjoint seeds. The helper authenticates train 20000-21023 and
+selection 22000-22127 against the original freeze.
+
+Paired development.npz: train_x (256,3,126), train_y (256,3), validation_x
+(64,3,126), validation_y (64,3), and source-seed arrays. Candidate order is
+nominal, policy_sample, policy_sample_2. Targets here are SUCCESS, whereas the
+natural detector uses FAILURE; preserve this polarity when comparing scores.
+The compact 126D feature is two observation frames plus an eight-command chunk.
+It is not a temporal-GRU input sequence. Full causal policy-query-history
+compatibility must be verified before fitting a paired temporal GRU; do not
+silently invent missing queries or feed future branch observations as inputs.
+The raw artifacts and manifests let you inspect what was actually recorded.
+
+Constructive train: 7000-7031, 8000-8127, 10000-10095.
+Constructive validation: 7032-7063, 11000-11031.
+Original constructive fresh test: 9000-9127.
+The old 8000 cohort was explicitly reclassified as development. The original
+natural and constructive test results have already been inspected historically;
+they are not an untouched confirmatory test set for a newly designed H2 method.
+Keep them out of fitting/tuning. Use a frozen new evaluation plan and fresh
+sources for a new confirmatory claim, or label reuse as exploratory.
+
+6. What remains to establish H2
+
+Choose a matched architecture and decision interface for natural-only versus
+branch-supervised training. Keep action-candidate generation and evaluation
+fixed. Specify the information available at each decision before training.
+Count independent source states, branch labels, and simulator transitions
+separately; labels are nested within states, not independent source samples.
+Separate collecting paired outcomes from changing the loss function. Existing
+single-realization branch labels are not repeated success-probability estimates.
+The handoff supplies prior artifacts and reproducible baselines; it does not
+turn the previous prototype into an already-completed matched-budget H2 test.
+
+7. Optional simulation and historical provenance
+
+The frozen Can diffusion checkpoint and upstream source identity are relevant
+only for new rollouts, exact platform replay, or regenerated diffusion-loss
+scoring. The collector uses Python 3.10/3.11, MuJoCo 2.3.7, robosuite 1.4.1,
+and the pinned packages in requirements/. Follow the bundle's upstream restore
+instructions: load_policy requires a clean Git checkout at revision
+5ba07ac6661db573af695b419a7947ecb704690f, not an unversioned source directory.
+The official policy checkpoint SHA256 is
+23301e7774109a0017eee1df8b292b0f2efbff386e2a447536665d7c72d78044.
+Offline GRU/MLP training does not load that checkpoint or upstream source.
+
+Natural collector base revision:
+e86c1e96c63ac95630dbee31ce1799e359e54bc1, plus the archived added-script hashes
+in runs/presentation-detector-2026-10-29/source-receipt.json.
+Constructive collection revision:
+890478af3dd6a47a8941694a366aba112329e9a3.
+Archived source and original receipts remain authoritative for original runs.
+Current natural training logic matches the archive; its only script difference
+is an evaluation RNG-seed integer cast. Current paired trainer/critic hashes
+match the original model run identity. Cross-platform retraining need not yield
+byte-identical checkpoint files; this guide makes no such promise.
+
+Handoff validation performed without training: original checkpoints loaded;
+all three produced finite logits (2,6) and auxiliary predictions (2,6,23);
+paired data passed its training loader with the dimensions above. Full training
+is optional and has not been run as part of preparing this handoff.

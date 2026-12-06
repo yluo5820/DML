@@ -1,0 +1,184 @@
+{
+  "checked_utc": "2026-12-06T22:01:38.590246+00:00",
+  "job_id": 7595720,
+  "read_only": true,
+  "actual_job_mutated": false,
+  "job_before": "JobId=7595720 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583334 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=07:38:00 TimeMin=N/A SubmitTime=2026-12-06T14:33:11 EligibleTime=2026-12-06T14:33:11 AccrueTime=2026-12-06T14:33:13 StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-06T17:01:24 Scheduler=Main Partition=coc-gpu,ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3664988 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB|A100-40GB|L40S|A40 DelayBoot=00:00:00 Prefer=H100|H200|A100-80GB|A100-40GB|L40S|A40 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --partition=coc-gpu,ice-gpu --gres=gpu:1 --constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40 --cpus-per-task=12 --mem=64G --time=07:38:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-7595720.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-7595720.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+  "probes": [
+    {
+      "name": "both_before",
+      "checked_utc": "2026-12-06T22:01:38.672962+00:00",
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--parsable",
+        "--job-name=dml-refinement-repair",
+        "--partition=coc-gpu,ice-gpu",
+        "--gres=gpu:1",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+        "--cpus-per-task=12",
+        "--mem=64G",
+        "--time=07:38:00",
+        "--nice=0",
+        "--no-requeue",
+        "--chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm",
+        "--output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.out",
+        "--error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.err",
+        "--export=ALL",
+        "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7597988 to start at 2026-12-07T18:28:37 a using 12 processors on nodes atl1-1-01-005-11-0 in partition coc-gpu\n"
+    },
+    {
+      "name": "ice_only",
+      "checked_utc": "2026-12-06T22:01:38.708956+00:00",
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--parsable",
+        "--job-name=dml-refinement-repair",
+        "--partition=ice-gpu",
+        "--gres=gpu:1",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+        "--cpus-per-task=12",
+        "--mem=64G",
+        "--time=07:38:00",
+        "--nice=0",
+        "--no-requeue",
+        "--chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm",
+        "--output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.out",
+        "--error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.err",
+        "--export=ALL",
+        "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7597989 to start at 2026-12-10T05:35:38 a using 12 processors on nodes atl1-1-03-017-16-0 in partition ice-gpu\n"
+    },
+    {
+      "name": "both_after",
+      "checked_utc": "2026-12-06T22:01:38.748716+00:00",
+      "command": [
+        "sbatch",
+        "--test-only",
+        "--parsable",
+        "--job-name=dml-refinement-repair",
+        "--partition=coc-gpu,ice-gpu",
+        "--gres=gpu:1",
+        "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+        "--cpus-per-task=12",
+        "--mem=64G",
+        "--time=07:38:00",
+        "--nice=0",
+        "--no-requeue",
+        "--chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm",
+        "--output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.out",
+        "--error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.err",
+        "--export=ALL",
+        "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "sbatch: Job 7597990 to start at 2026-12-07T18:28:37 a using 12 processors on nodes atl1-1-01-005-11-0 in partition coc-gpu\n"
+    }
+  ],
+  "job_after": {
+    "returncode": 0,
+    "stdout": "JobId=7595720 JobName=dml-refinement-repair UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A Priority=583334 Nice=0 Account=coc QOS=coc-ice JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=07:38:00 TimeMin=N/A SubmitTime=2026-12-06T14:33:11 EligibleTime=2026-12-06T14:33:11 AccrueTime=2026-12-06T14:33:13 StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-06T17:01:24 Scheduler=Main Partition=coc-gpu,ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:3664988 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0 Features=H100|H200|A100-80GB|A100-40GB|L40S|A40 DelayBoot=00:00:00 Prefer=H100|H200|A100-80GB|A100-40GB|L40S|A40 OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch SubmitLine=sbatch --parsable --job-name=dml-refinement-repair --partition=coc-gpu,ice-gpu --gres=gpu:1 --constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40 --cpus-per-task=12 --mem=64G --time=07:38:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-%j.err --export=ALL /storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch WorkDir=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm StdErr=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-7595720.err StdIn=/dev/null StdOut=/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/policy-refinement-7595720.out TresPerNode=gres/gpu:1 TresPerTask=cpu=12\n",
+    "stderr": ""
+  },
+  "partition_coc": {
+    "returncode": 0,
+    "stdout": "PartitionName=coc-gpu AllowGroups=ALL AllowAccounts=ALL AllowQos=ice-pace-staff,coc-ice,coc-students,coc-grade AllocNodes=ALL Default=NO QoS=coc-gpu DefaultTime=01:00:00 DisableRootJobs=NO Exclusive=NO GraceTime=0 Hidden=NO MaxNodes=UNLIMITED MaxTime=16:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED NodeSets=gpu-v100,gpu-rtx6000,gpu-a40,gpu-a100,gpu-mi210,gpu-l40s Nodes=atl1-1-01-005-5-0,atl1-1-01-005-7-0,atl1-1-01-005-9-0,atl1-1-01-005-11-0,atl1-1-01-005-13-0,atl1-1-01-005-15-0,atl1-1-01-005-17-0,atl1-1-01-005-19-0,atl1-1-02-009-31-0,atl1-1-02-009-32-0,atl1-1-02-009-33-0,atl1-1-02-010-31-0,atl1-1-02-010-32-0,atl1-1-02-010-33-0,atl1-1-02-010-34-0,atl1-1-02-010-35-0,atl1-1-02-010-36-0,atl1-1-02-011-31-0,atl1-1-02-011-32-0,atl1-1-03-004-21-0,atl1-1-03-004-23-0,atl1-1-03-004-25-0,atl1-1-03-004-27-0,atl1-1-03-007-33-0,atl1-1-03-007-35-0 PriorityJobFactor=1 PriorityTier=10 RootOnly=NO ReqResv=NO OverSubscribe=NO OverTimeLimit=NONE PreemptMode=REQUEUE State=UP TotalCPUs=1080 TotalNodes=25 SelectTypeParameters=NONE JobDefaults=(null) DefMemPerCPU=4096 MaxMemPerNode=UNLIMITED TRES=cpu=1080,mem=12217000M,node=25,billing=1080,gres/gpu=78,gres/gpu:a100=8,gres/gpu:a40=4,gres/gpu:l40s=32,gres/gpu:mi210=4,gres/gpu:rtx_6000=8,gres/gpu:v100=22\n",
+    "stderr": ""
+  },
+  "partition_ice": {
+    "returncode": 0,
+    "stdout": "PartitionName=ice-gpu AllowGroups=ALL AllowAccounts=ALL AllowQos=ALL AllocNodes=ALL Default=NO QoS=N/A DefaultTime=01:00:00 DisableRootJobs=NO Exclusive=NO GraceTime=0 Hidden=NO MaxNodes=UNLIMITED MaxTime=16:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED NodeSets=gpu-v100,gpu-rtx6000,gpu-a40,gpu-a100,gpu-mi210,gpu-l40s,gpu-r9700 Nodes=atl1-1-01-005-5-0,atl1-1-01-005-7-0,atl1-1-01-005-9-0,atl1-1-01-005-11-0,atl1-1-01-005-13-0,atl1-1-01-005-15-0,atl1-1-01-005-17-0,atl1-1-01-005-19-0,atl1-1-02-009-31-0,atl1-1-02-009-32-0,atl1-1-02-009-33-0,atl1-1-02-010-31-0,atl1-1-02-010-32-0,atl1-1-02-010-33-0,atl1-1-02-010-34-0,atl1-1-02-010-35-0,atl1-1-02-010-36-0,atl1-1-02-011-31-0,atl1-1-02-011-32-0,atl1-1-03-004-21-0,atl1-1-03-004-23-0,atl1-1-03-004-25-0,atl1-1-03-004-27-0,atl1-1-03-007-33-0,atl1-1-03-007-35-0,atl1-1-03-012-18-0,atl1-1-03-012-23-0,atl1-1-03-012-28-0,atl1-1-03-013-3-0,atl1-1-03-013-8-0,atl1-1-03-013-13-0,atl1-1-03-017-2-0,atl1-1-03-017-9-0,atl1-1-03-017-16-0,atl1-1-03-017-23-0,atl1-1-03-017-30-0,atl1-1-03-018-2-0,atl1-2-03-021-36-0 PriorityJobFactor=1 PriorityTier=2 RootOnly=NO ReqResv=NO OverSubscribe=NO OverTimeLimit=NONE PreemptMode=REQUEUE State=UP TotalCPUs=1912 TotalNodes=38 SelectTypeParameters=NONE JobDefaults=(null) DefMemPerCPU=4096 MaxMemPerNode=UNLIMITED TRES=cpu=1912,mem=37100000M,node=38,billing=1912,gres/gpu=178,gres/gpu:a100=8,gres/gpu:a40=4,gres/gpu:h100=48,gres/gpu:h200=48,gres/gpu:l40s=32,gres/gpu:mi210=4,gres/gpu:r9700=4,gres/gpu:rtx_6000=8,gres/gpu:v100=22\n",
+    "stderr": ""
+  },
+  "qos_limits": {
+    "returncode": 0,
+    "stdout": "coc-gpu|gres/gpu=56|\ncoc-ice||\n",
+    "stderr": ""
+  },
+  "association": {
+    "returncode": 0,
+    "stdout": "ice-slurm|coc||coc-ice|coc-ice\n",
+    "stderr": ""
+  },
+  "historical_requests": [
+    {
+      "receipt": "reports/policy-refinement-pilot-2026-12-01/launch.json",
+      "JobId": "7464652",
+      "Nice": "0",
+      "Account": "coc",
+      "QOS": "coc-ice",
+      "Requeue": "0",
+      "TimeLimit": "08:00:00",
+      "SubmitTime": "2026-12-01T14:55:38",
+      "EligibleTime": "2026-12-01T14:55:38",
+      "AccrueTime": "Unknown",
+      "Partition": "ice-gpu",
+      "NumCPUs": "32",
+      "MinMemoryNode": "64G",
+      "Features": "(null)"
+    },
+    {
+      "receipt": "reports/policy-refinement-pilot-2026-12-01/retry-launch-20261205.json",
+      "JobId": "7568426",
+      "Nice": "0",
+      "Account": "coc",
+      "QOS": "coc-ice",
+      "Requeue": "0",
+      "TimeLimit": "07:49:00",
+      "SubmitTime": "2026-12-05T06:44:15",
+      "EligibleTime": "2026-12-05T06:44:15",
+      "AccrueTime": "Unknown",
+      "Partition": "ice-gpu",
+      "NumCPUs": "12",
+      "MinMemoryNode": "64G",
+      "Features": "H100|H200|A100-80GB"
+    }
+  ],
+  "historical_amendment": {
+    "checked_utc": "2026-12-05T16:58:34.979800+00:00",
+    "job_id": 7568426,
+    "partition_before": "ice-gpu",
+    "partitions_after": [
+      "coc-gpu",
+      "ice-gpu"
+    ],
+    "receipt": "reports/policy-refinement-pilot-2026-12-01/deadline-execution-review-20261205.json",
+    "rationale": "Added coc-gpu while retaining ice-gpu after test probes showed earlier placement."
+  },
+  "unchanged_actual_request_fields": {
+    "JobId": "7595720",
+    "Nice": "0",
+    "Account": "coc",
+    "QOS": "coc-ice",
+    "Requeue": "0",
+    "TimeLimit": "07:38:00",
+    "SubmitTime": "2026-12-06T14:33:11",
+    "EligibleTime": "2026-12-06T14:33:11",
+    "AccrueTime": "2026-12-06T14:33:13",
+    "Partition": "coc-gpu,ice-gpu",
+    "NumCPUs": "12",
+    "MinMemoryNode": "64G",
+    "Features": "H100|H200|A100-80GB|A100-40GB|L40S|A40"
+  },
+  "interpretation": {
+    "current_job_requests_both_partitions": true,
+    "original_refinement_requests_were_ice_only": true,
+    "account_coc_is_not_partition_coc_gpu": true,
+    "both_probe_start_eastern": "2026-12-07T18:28:37-05:00",
+    "ice_only_probe_start_eastern": "2026-12-10T05:35:38-05:00",
+    "both_repeat_identical": true,
+    "actual_job_has_reserved_start": false,
+    "recommendation": "Retain both eligible partitions; removing coc-gpu has no demonstrated placement benefit in this paired snapshot.",
+    "qos_scope": "56-GPU cap belongs to coc-gpu partition QoS; ice-gpu has no partition QoS. A displayed QOSGrpGRES reason does not prove ice-gpu eligibility is blocked by that coc partition cap.",
+    "limitations": "Non-submitting probes are hypothetical new-job forecasts, not reservations or guaranteed estimates for the existing job. Shared state can change. No actual job, quota, account, resources, science, or unrelated jobs changed."
+  }
+}
