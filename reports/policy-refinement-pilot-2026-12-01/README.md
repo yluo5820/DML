@@ -1,5 +1,17 @@
 # Policy-centered refinement: implementation and controller gate
 
+Updated December 6, 2026, 07:58 Eastern. **The platform-identity repair is verified locally and ICE job 7590794 is submitted, currently PENDING for Priority.** It uses immutable code `db992ad6ba55be41f6e4769d485340aad223159d` and a new output directory. No scientific outcomes have been collected.
+
+Both excluded sources 66990–66991 passed fresh-prefix construction of all 18 candidates, independent construction/three-head scoring audits, exact native four-/eight-future parity, and selected full-horizon forward/reverse replay: 72 forward executions plus 72 exact replays. The repair retains original model XML/assets and Mac receipts, then requires exact live static metadata equality with the independently audited same-platform screen. No numerical tolerance, physics criterion, model, cohort or endpoint changed. Full all-candidate CUDA engineering and the entire-cohort runtime/storage gate still run on the allocated node.
+
+The new request keeps 12 CPUs and 64 GiB RAM, broadens compatible GPU eligibility to H100/H200/A100-80GB/A100-40GB/L40S/A40, and uses the remaining **7h39m** of the original eight-hour total budget. Prior CUDA accounting and measured local inference memory support the broader hardware; runtime eligibility remains gated. Bundle SHA256 and a 3,574-file storage probe passed, leaving about 15.64 GiB and 10,074 inodes. DML is the only live user job, Nice 0.
+
+The latest **test-only** scheduler forecast is **December 6 at 15:28 Eastern**. The actual job has no start reservation. If that forecast holds, results are a conditional evening target; the allocation cutoff would be 23:07, not a promise of verified completion. Local full-cohort execution is not a timely fallback: measured full-horizon projection is about 22.15 hours before the conservative margin.
+
+[Repair verification](platform-repair-20261206.json) · [Launch receipt](retry-launch-20261206.json) · [Actual job status](status-7590794-20261206-submitted.json) · [Current continuation](continuation.json).
+
+## Previous attempt: December 6, 07:20 Eastern
+
 Updated December6,2026,07:20 Eastern. **Job7568426 failed during engineering at03:21:43 after starting at03:11 on an H100. No DML job is currently running or queued.** The repaired engineering archive passed the full independent controller audit:32/32 nonzero motions passed. The subsequent live workflow stopped at `Known static workspace differs from frozen receipt`, before any candidate construction or scientific outcomes. There are still0/8development and0/32fresh results.
 
 All63 run/submission/Slurm files (46,814,860bytes) are downloaded and SHA256-verified under `runs/policy-refinement-2026-12-05-failed-7568426/`. Comparisons between frozen and passed Linux-screen receipts show71 workspace numeric differences (maximum2.20e-15) and380 passive-metadata differences (maximum1.40e-14), with identical structures. These are portability evidence, not a completed diagnosis of the failed live metadata, which was not archived before raising. No check was relaxed and no retry submitted. The two attempts consumed1260seconds of the original28800-second budget, leaving7h39m. **Previous results ETAs are withdrawn.** See [failure diagnosis](terminal-diagnosis-20261206.json), [file inventory](failed-7568426-file-inventory.json), and [continuation](continuation.json). Earlier sections retain prior observations and attempts.
