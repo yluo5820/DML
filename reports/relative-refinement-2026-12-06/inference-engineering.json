@@ -1,0 +1,290 @@
+{
+  "passed": true,
+  "source_banks": 40,
+  "checks": [
+    {
+      "source": 69000,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69001,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69002,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69003,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69004,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69005,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69006,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69007,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69100,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69101,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69102,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69103,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69104,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69105,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69106,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69107,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69108,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69109,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69110,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69111,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69112,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69113,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69114,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69115,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69116,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69117,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69118,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69119,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69120,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69121,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69122,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69123,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69124,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69125,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69126,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69127,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69128,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69129,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69130,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    },
+    {
+      "source": 69131,
+      "reverse_non_nominal_order_exact": true,
+      "exact_duplicate_scores": true,
+      "nominal_reference_zero_exact": true,
+      "readout_uses_only_predicted_steps61_66": true
+    }
+  ],
+  "model_manifest_sha256": "cb9265596e07b01c0072a87129cf3d4e14eb22e385e7dc2dd84380b0b392ae90",
+  "scorer_sha256": "db635ed895bc7332230cfafdc40023f0653f60af586008fa3504fb7d62c623eb",
+  "new_simulator_trials": 0,
+  "fresh_evaluation_sources_read": false
+}

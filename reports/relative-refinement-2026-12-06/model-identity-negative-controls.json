@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "negative_controls": {
+    "source_identity": "Training and runtime new-scorer source identity",
+    "training_recipe": "Frozen full training recipe"
+  },
+  "model_manifest_sha256": "cb9265596e07b01c0072a87129cf3d4e14eb22e385e7dc2dd84380b0b392ae90",
+  "new_simulator_trials": 0
+}

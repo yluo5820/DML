@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "banks": 40,
+  "logits": 1440,
+  "max_absolute_error": {
+    "scores_relative": 6.938893903907228e-18,
+    "scores_absolute": 8.881784197001252e-16
+  },
+  "corrupted_score_rejected": "Independent relative/absolute readout: scores_relative",
+  "model_manifest_sha256": "cb9265596e07b01c0072a87129cf3d4e14eb22e385e7dc2dd84380b0b392ae90",
+  "auditor_sha256": "bbb25ed344f90496689e2945179808528e949dbd37acd29f2c34569bd72a49b0",
+  "new_simulator_trials": 0
+}

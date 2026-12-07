@@ -1,0 +1,385 @@
+{
+  "schema": "dml-relative-refinement-resource-check-v1",
+  "checked_eastern": "2026-12-06T21:30:40-05:00",
+  "read_only": true,
+  "job_submitted": false,
+  "selected_plan": {
+    "gpus": 1,
+    "cpus": 12,
+    "memory_GiB": 64,
+    "wall_seconds": 43200,
+    "partitions": [
+      "coc-gpu",
+      "ice-gpu"
+    ],
+    "gpu_constraint": "H100|H200|A100-80GB|A100-40GB|L40S|A40",
+    "storage_budget_bytes": 12884901888,
+    "storage_reserve_bytes": 1073741824,
+    "storage_budget_inodes": 6000,
+    "storage_reserve_inodes": 512
+  },
+  "project_headroom": {
+    "available_bytes": 13780811776,
+    "available_inodes": 7448
+  },
+  "setup_environment": "Recreate frozen Python/build/cache assets in job-owned node-temporary storage; old launcher removes them on exit. Preserve source/model archives and all scientific outputs.",
+  "projection": {
+    "basis": "Exactly the existing project_resources equations; original completed8-lane full-horizon engineering measurement; proposed allocations only",
+    "unchanged_factor": 1.5,
+    "full_horizon_scale": 1.0,
+    "projections": [
+      {
+        "source_count": 64,
+        "order_replay_sources": 2,
+        "engineering_banks_remaining": 0,
+        "declared_hours": 12,
+        "projected_seconds_including_30min_audit": 34872.4566888061,
+        "projected_hours": 9.686793524668362,
+        "projected_retained_bytes": 8235013948,
+        "projected_retained_GiB": 7.669454392045736,
+        "projected_inodes": 4262,
+        "additional_setup_or_new_scorer_time_included": false
+      },
+      {
+        "source_count": 64,
+        "order_replay_sources": 2,
+        "engineering_banks_remaining": 4,
+        "declared_hours": 12,
+        "projected_seconds_including_30min_audit": 38330.60459081955,
+        "projected_hours": 10.647390164116542,
+        "projected_retained_bytes": 8992913371,
+        "projected_retained_GiB": 8.375303233973682,
+        "projected_inodes": 4598,
+        "additional_setup_or_new_scorer_time_included": false
+      },
+      {
+        "source_count": 32,
+        "order_replay_sources": 1,
+        "engineering_banks_remaining": 4,
+        "declared_hours": 6,
+        "projected_seconds_including_30min_audit": 21794.376246416497,
+        "projected_hours": 6.0539934017823605,
+        "projected_retained_bytes": 4875406397,
+        "projected_retained_GiB": 4.540576037950814,
+        "projected_inodes": 2531,
+        "additional_setup_or_new_scorer_time_included": false
+      }
+    ],
+    "recommendation": "Single12h. Raise separate new run inodebudget to6000 (with512 reserve), keep12GiB bytebudget and1GiBreserve. Recheckquota after staging and use fresh allocated-node measurements; no old gates weakened."
+  },
+  "live_readonly_receipt": {
+    "checked_eastern": "2026-12-06T21:30:39.820622-05:00",
+    "read_only": true,
+    "job_submitted": false,
+    "commands": {
+      "project_quota": {
+        "command": [
+          "lfs",
+          "quota",
+          "-u",
+          "yluo432",
+          "/storage/ice1"
+        ],
+        "returncode": 0,
+        "stdout": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 301114976  314572800 314572800       -  992552  1000000 1000000       -\n",
+        "stderr": ""
+      },
+      "own_queue": {
+        "command": [
+          "squeue",
+          "-u",
+          "yluo432",
+          "-o",
+          "%.18i %.16j %.12P %.8T %.24R %.12M %.12l"
+        ],
+        "returncode": 0,
+        "stdout": "             JOBID             NAME    PARTITION    STATE         NODELIST(REASON)         TIME   TIME_LIMIT\n",
+        "stderr": ""
+      },
+      "partition_summary": {
+        "command": [
+          "sinfo",
+          "-p",
+          "coc-gpu,ice-gpu",
+          "-o",
+          "%P %a %l %D %G %f"
+        ],
+        "returncode": 0,
+        "stdout": "PARTITION AVAIL TIMELIMIT NODES GRES AVAIL_FEATURES\ncoc-gpu up 16:00:00 2 gpu:a40:2(S:2,5) rhel9,amd,localNVMe,core64,mhz2350,epyc7452,nvidia-gpu,cuda13,A40,gpu-a40\ncoc-gpu up 16:00:00 2 gpu:a100:2(S:2,5) rhel9,amd,localNVMe,core64,mhz2350,epyc7452,nvidia-gpu,cuda13,A100-80GB,gpu-a100\ncoc-gpu up 16:00:00 4 gpu:l40s:8(S:0-3) rhel9,intel,localNVMe,core64,mhz2500,gold6548y+,nvidia-gpu,cuda13,L40S,gpu-l40s\ncoc-gpu up 16:00:00 2 gpu:a100:2(S:2,5) rhel9,amd,localNVMe,core64,mhz2600,epyc7513,nvidia-gpu,cuda13,A100-40GB,gpu-a100\ncoc-gpu up 16:00:00 2 gpu:rtx_6000:4(S:0-1) rhel9,intel,localNVMe,core24,mhz2700,gold6226,nvidia-gpu,cuda12,RTX6000,gpu-rtx6000\ncoc-gpu up 16:00:00 2 gpu:mi210:2 rhel9,amd,localNVMe,core64,mhz2350,epyc7452,amd-gpu,MI210,gpu-mi210\ncoc-gpu up 16:00:00 11 gpu:v100:2(S:0-1) rhel9,intel,localSSD,core24,mhz2700,gold6226,nvidia-gpu,cuda12,V100-16GB,gpu-v100\nice-gpu up 16:00:00 2 gpu:a40:2(S:2,5) rhel9,amd,localNVMe,core64,mhz2350,epyc7452,nvidia-gpu,cuda13,A40,gpu-a40\nice-gpu up 16:00:00 2 gpu:a100:2(S:2,5) rhel9,amd,localNVMe,core64,mhz2350,epyc7452,nvidia-gpu,cuda13,A100-80GB,gpu-a100\nice-gpu up 16:00:00 4 gpu:l40s:8(S:0-3) rhel9,intel,localNVMe,core64,mhz2500,gold6548y+,nvidia-gpu,cuda13,L40S,gpu-l40s\nice-gpu up 16:00:00 2 gpu:a100:2(S:2,5) rhel9,amd,localNVMe,core64,mhz2600,epyc7513,nvidia-gpu,cuda13,A100-40GB,gpu-a100\nice-gpu up 16:00:00 6 gpu:h100:8(S:0,2) rhel9,intel,localNVMe,core64,mhz2800,platinum8462y+,nvidia-gpu,cuda13,H100,HX00,H100-HGX,gpu-h100\nice-gpu up 16:00:00 6 gpu:h200:8(S:0-3) rhel9,intel,localNVMe,core64,mhz2800,platinum8562y+,nvidia-gpu,cuda13,H200,HX00,H200-HGX,gpu-h200\nice-gpu up 16:00:00 2 gpu:rtx_6000:4(S:0-1) rhel9,intel,localNVMe,core24,mhz2700,gold6226,nvidia-gpu,cuda12,RTX6000,gpu-rtx6000\nice-gpu up 16:00:00 2 gpu:mi210:2 rhel9,amd,localNVMe,core64,mhz2350,epyc7452,amd-gpu,MI210,gpu-mi210\nice-gpu up 16:00:00 11 gpu:v100:2(S:0-1) rhel9,intel,localSSD,core24,mhz2700,gold6226,nvidia-gpu,cuda12,V100-16GB,gpu-v100\nice-gpu up 16:00:00 1 gpu:r9700:4 rhel9,amd,localNVMe,core64,threadripper,avx512,amd-gpu,R9700,gpu-r9700\n",
+        "stderr": ""
+      },
+      "qos": {
+        "command": [
+          "sacctmgr",
+          "-nP",
+          "show",
+          "qos",
+          "where",
+          "name=coc-ice",
+          "format=Name,MaxWall,GrpTRES,MaxTRESPJ,MaxJobsPU,MaxSubmitPU"
+        ],
+        "returncode": 0,
+        "stdout": "coc-ice|||||50\n",
+        "stderr": ""
+      }
+    },
+    "probes": [
+      {
+        "label": "single12h",
+        "checked_eastern": "2026-12-06T21:30:39.947701-05:00",
+        "command": [
+          "sbatch",
+          "--test-only",
+          "--parsable",
+          "--job-name=dml-relative-feasibility",
+          "--account=coc",
+          "--qos=coc-ice",
+          "--partition=coc-gpu,ice-gpu",
+          "--gres=gpu:1",
+          "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+          "--cpus-per-task=12",
+          "--mem=64G",
+          "--nice=0",
+          "--no-requeue",
+          "--wrap=true",
+          "--time=12:00:00"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7602858 to start at 2026-12-07T21:41:18 a using 12 processors on nodes atl1-1-01-005-13-0 in partition coc-gpu\n",
+        "allocation_created": false
+      },
+      {
+        "label": "single32state6h",
+        "checked_eastern": "2026-12-06T21:30:39.985883-05:00",
+        "command": [
+          "sbatch",
+          "--test-only",
+          "--parsable",
+          "--job-name=dml-relative-feasibility",
+          "--account=coc",
+          "--qos=coc-ice",
+          "--partition=coc-gpu,ice-gpu",
+          "--gres=gpu:1",
+          "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+          "--cpus-per-task=12",
+          "--mem=64G",
+          "--nice=0",
+          "--no-requeue",
+          "--wrap=true",
+          "--time=06:00:00"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7602859 to start at 2026-12-07T21:41:18 a using 12 processors on nodes atl1-1-01-005-13-0 in partition coc-gpu\n",
+        "allocation_created": false
+      },
+      {
+        "label": "two32state6h_array",
+        "checked_eastern": "2026-12-06T21:30:40.028957-05:00",
+        "command": [
+          "sbatch",
+          "--test-only",
+          "--parsable",
+          "--job-name=dml-relative-feasibility",
+          "--account=coc",
+          "--qos=coc-ice",
+          "--partition=coc-gpu,ice-gpu",
+          "--gres=gpu:1",
+          "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+          "--cpus-per-task=12",
+          "--mem=64G",
+          "--nice=0",
+          "--no-requeue",
+          "--wrap=true",
+          "--time=06:00:00",
+          "--array=0-1%2"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7602860 to start at 2026-12-07T21:41:18 a using 12 processors on nodes atl1-1-01-005-13-0 in partition coc-gpu\n",
+        "allocation_created": false
+      },
+      {
+        "label": "single12h_repeat",
+        "checked_eastern": "2026-12-06T21:30:40.063494-05:00",
+        "command": [
+          "sbatch",
+          "--test-only",
+          "--parsable",
+          "--job-name=dml-relative-feasibility",
+          "--account=coc",
+          "--qos=coc-ice",
+          "--partition=coc-gpu,ice-gpu",
+          "--gres=gpu:1",
+          "--constraint=H100|H200|A100-80GB|A100-40GB|L40S|A40",
+          "--cpus-per-task=12",
+          "--mem=64G",
+          "--nice=0",
+          "--no-requeue",
+          "--wrap=true",
+          "--time=12:00:00"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7602861 to start at 2026-12-07T21:41:18 a using 12 processors on nodes atl1-1-01-005-13-0 in partition coc-gpu\n",
+        "allocation_created": false
+      }
+    ],
+    "paths": {
+      "old_submission_bundle": {
+        "path": "/storage/ice1/9/8/yluo432/dml-inputs/policy-refinement-2026-12-06-budget-repair",
+        "exists": true
+      },
+      "frozen_models": {
+        "path": "/storage/ice1/9/8/yluo432/dml-inputs/visual-baselines-fresh-2026-11-21",
+        "exists": true
+      },
+      "old_results": {
+        "path": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair",
+        "exists": true
+      },
+      "old_launcher": {
+        "path": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair-slurm/pilot.sbatch",
+        "exists": true
+      }
+    },
+    "old_submission_manifest": {
+      "schema": "dml-policy-refinement-submission-bundle-v1",
+      "created_unix": 1796585365.394172,
+      "dml_revision": "8d005843db0925ff54c25e8fca4550c6b1a4a5bb",
+      "dependency_revisions": {
+        "gtsam": "43ed4c07232375d5ac8ac9399e7f0f6cc09df453",
+        "GTDynamics": "6e8347469d7619c963e9c6adfa597bd3c29f2482",
+        "reference": "bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8",
+        "vjepa2": "204698b45b3712590f06245fbfba32d3be539812"
+      },
+      "archives": {
+        "reference-source.tar.gz": {
+          "sha256": "7f9c5081b911da537c902d0d3aafb19aad0bc187c4bf7d4c4b3973f5cbc1905a",
+          "bytes": 10827104,
+          "expanded_file_bytes": 34543812,
+          "expanded_members": 1426
+        },
+        "vjepa2-source.tar.gz": {
+          "sha256": "e1f3e25d7b0dcde77f2dca4f8d833f0c5e39c4c1db9d93c54960c412bdddb337",
+          "bytes": 9240273,
+          "expanded_file_bytes": 10177126,
+          "expanded_members": 246
+        },
+        "gtsam-source.tar.gz": {
+          "sha256": "88e5c5400e3e751befd478b4e71f78189501e3ea4f6c4210942f959414c77498",
+          "bytes": 97500563,
+          "expanded_file_bytes": 191256004,
+          "expanded_members": 5478
+        },
+        "GTDynamics-source.tar.gz": {
+          "sha256": "bf6c81746d1e386adaeec628747f6a84fdc46c3fcbb75e63fcee684c93629fcf",
+          "bytes": 2005614,
+          "expanded_file_bytes": 6471155,
+          "expanded_members": 488
+        },
+        "dml-source.tar.gz": {
+          "sha256": "b60608dfff6674baf3d9de07ddce851356f9423f23cd0db76d4cba1ae86360a2",
+          "bytes": 17614309,
+          "expanded_file_bytes": 44459308,
+          "expanded_members": 1197
+        },
+        "pilot-inputs.tar.gz": {
+          "sha256": "53393fe4a714f71ff82fcf21ad6a10149ea6e38cef4517b8d0fc71c87fa3c9c3",
+          "bytes": 2186716,
+          "expanded_file_bytes": 19025662,
+          "expanded_members": 125
+        }
+      },
+      "files": {
+        "pilot-config.json": "aef995a4d92d7068f610dc02e3250939027a46926f5cee1bf20cb0c1065d5a5a",
+        "prepare_policy_refinement_bundle.py": "3834ded87234598b69a5f05093a38bdd7b09ee9d1776ab27851c8c5e0d550d34"
+      },
+      "frozen_model_bundle_manifest_sha256": "c105d8ac5b329cb9ea472e40e550acab48a71a610e85636a927a01f36e5c4c49",
+      "local_gate_sha256": "d5b04a327cbf838b7396c01d24a06417cd22879a4a44345b0604ff36e6f34476",
+      "local_audit_sha256": "74e4cd3394b2b4816b4ce6334db9da748bef2e147e2f1fba26ea3d5ecb41010c",
+      "encoder_worktree_changes_excluded_from_pinned_archive": [
+        "configs/eval_2_1/vitG-384/coin.yaml",
+        "configs/eval_2_1/vitG-384/diving48.yaml",
+        "configs/eval_2_1/vitG-384/ek100.yaml",
+        "configs/eval_2_1/vitG-384/in1k.yaml",
+        "configs/eval_2_1/vitG-384/jester.yaml",
+        "configs/eval_2_1/vitG-384/k400.yaml",
+        "configs/eval_2_1/vitG-384/ssv2.yaml",
+        "configs/train_2_1/vitG16/cooldown-256px-64f.yaml",
+        "configs/train_2_1/vitG16/pretrain-256px-16f.yaml"
+      ],
+      "persistent_staging_files": 9,
+      "archive_bytes": 139374579,
+      "expanded_file_bytes": 305933067,
+      "local_gate_passed": true,
+      "local_independent_audit_passed": true,
+      "submitted": false,
+      "scientific_states_run": false,
+      "code_only_retry": {
+        "prior_jobs": [
+          7464652,
+          7568426,
+          7590794
+        ],
+        "prior_allocation_seconds": 1262,
+        "new_slurm_limit_seconds": 27480,
+        "previous_manifest_sha256": "1d9dc81eead7da2cec8ec19cc32f5a283e5866e21a7399a6551348dc6d411051",
+        "unchanged_archives": [
+          "reference-source.tar.gz",
+          "vjepa2-source.tar.gz",
+          "gtsam-source.tar.gz",
+          "GTDynamics-source.tar.gz",
+          "pilot-inputs.tar.gz"
+        ],
+        "repair_validation_receipt_sha256": "579fe0f627b497e929ebc2eec80df16814e43a235d1cec32f2d5984cea95857b",
+        "original_inputs_models_protocol_retained": true
+      }
+    },
+    "old_submission_manifest_sha256": "93bb1a191391e2de2434a95470b3dda09455a21561d93d35dbd9aa489f9092b0",
+    "old_launcher_sha256": "3b4bd6ae915768e055a816deb3bb37f60e1202d7a114ee981bf538ee0d91b895",
+    "old_runtime_gate": {
+      "passed": true,
+      "projected_seconds_including_reserve": 22739.53433869021,
+      "remaining_seconds": 25912.28679060936,
+      "projected_retained_bytes": 5193956824,
+      "usable_quota_bytes": 11516792819,
+      "projected_inodes": 2726,
+      "usable_quota_inodes": 3168,
+      "full_horizon_scaling": 1.0,
+      "conservative_factor": 1.5,
+      "science_sources": 40,
+      "fixed_cohort_sources": 40,
+      "development_sources": 8,
+      "fresh_sources": 32,
+      "scientific_order_check_sources": 2,
+      "logical_chunks_per_source": 18,
+      "engineering_banks_in_projection": 0,
+      "includes_prefix_construction_scoring_outcomes": true,
+      "quota": {
+        "available_bytes": 16372301824,
+        "available_inodes": 9595,
+        "used_bytes": 305750245376,
+        "used_inodes": 990405,
+        "raw_lfs_quota": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 298584224  314572800 314572800       -  990405  1000000 1000000       -\n",
+        "checked_unix": 1796597826.7230804,
+        "run_used_bytes": 294367245,
+        "run_used_inodes": 320
+      },
+      "measurement": {
+        "prefix_seconds": 1.87293567834422,
+        "construction_scoring_seconds": 108.41676247492433,
+        "outcome_seconds": 12.596440149071329,
+        "outcome_executed_steps": 2720,
+        "lanes": 8,
+        "prefix_construction_bytes": 44833298,
+        "outcome_bytes": 2202250.6108202445
+      },
+      "engineering_receipt_sha256": "d9dec662ac8e27b2ac2dbf4177bd8b49c2bd19f9f908d88b864da28b87912737",
+      "config_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf"
+    },
+    "old_launcher_log": "2026-12-06T17:33:01-05:00 verify-unpack\n2026-12-06T17:33:08-05:00 build-gtdynamics\n2026-12-06T17:37:56-05:00 archive-backend-runtime\n2026-12-06T17:37:57-05:00 install-uv\n2026-12-06T17:38:07-05:00 python-environment\n2026-12-06T17:38:59-05:00 install-timm\n2026-12-06T17:38:59-05:00 stage-frozen-models\n2026-12-06T17:39:24-05:00 download-vjepa-checkpoint\n2026-12-06T17:40:02-05:00 verify-backbone\n2026-12-06T17:40:18-05:00 backend-verification\n2026-12-06T17:40:19-05:00 node-controller-gate\n2026-12-06T17:43:54-05:00 node-controller-audit\n2026-12-06T17:43:58-05:00 platform-identity\n2026-12-06T17:43:59-05:00 workflow\n"
+  },
+  "interpretation": "Twelve-hour job preserves the full-horizon gate. Six-hour32-source shards do not fit its engineering-inclusive projection and showed no scheduler forecast advantage. Test-only forecast is tentative, creates no allocation, and remains a deadline risk. Recheck quota after staging and repeat node gates before collection."
+}

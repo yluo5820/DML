@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "source_banks": 40,
+  "manifest_sha256": "cb9265596e07b01c0072a87129cf3d4e14eb22e385e7dc2dd84380b0b392ae90",
+  "model_sha256": "6cc152d920ef2c45f20135f0f46ef3b38ef123a382e1da4891cf4e19bd4b31a9",
+  "elapsed_seconds": 8.937207250040956
+}

@@ -69,15 +69,27 @@ def files_under(directory):
             if p.is_file() and p != directory/'complete.json'}
 
 
+def protocol_allocations(config):
+    if config.get('schema') == 'dml-relative-refinement-v1':
+        from audit_relative_refinement import ALLOCATIONS as relative_allocations
+        return relative_allocations
+    return ALLOCATIONS
+
+
 def validate_protocol(config):
-    require(config['sources'] == ALLOCATIONS and config['futures'] == FUTURES, 'Frozen full source/future allocations changed')
+    relative = config.get('schema') == 'dml-relative-refinement-v1'
+    require(config['sources'] == protocol_allocations(config) and config['futures'] == FUTURES, 'Frozen full source/future allocations changed')
     for key,value in {'decision_step':60,'rgb_first_step':40,'rgb_last_step':60,
                       'horizon':400,'candidates':32,'logical_slots':18}.items():
         require(config[key] == value, 'Frozen protocol changed: '+key)
     require(config['invalid_construction_policy'] == 'nominal_keep_logical_slot', 'Declared fallback policy required')
-    require(config['bootstrap_draws']==10000 and config['bootstrap_seed']==2026120101
-            and config['primary']=='foresight_minus_uniform'
-            and config['order_check_sources']==[69000,69100],'Frozen estimand/bootstrap/replay checks')
+    if relative:
+        from audit_relative_refinement import validate_protocol as validate_relative
+        validate_relative(config)
+    else:
+        require(config['bootstrap_draws']==10000 and config['bootstrap_seed']==2026120101
+                and config['primary']=='foresight_minus_uniform'
+                and config['order_check_sources']==[69000,69100],'Frozen estimand/bootstrap/replay checks')
     return canonical_hash(config)
 
 
@@ -99,7 +111,7 @@ def verify_bank(commands, representatives, construction):
     return canonical
 
 
-def choices_from_scores(scores):
+def choices_from_scores(scores, include_relative=False):
     choices={'nominal':0,'neutral_replan':1}
     for method in ('native','foresight','fierce'):
         x=np.asarray(scores['scores_'+method])
@@ -108,6 +120,9 @@ def choices_from_scores(scores):
         choices[method]=int(pick(x))
         for family,slots in {'endpoint':[0,1,*range(2,10)],'bend':[0,1,*range(10,18)]}.items():
             choices[family+'_'+method]=slots[int(pick(x[slots]))]
+    if include_relative:
+        from audit_relative_refinement import additional_choices
+        choices.update(additional_choices(scores))
     return choices
 
 
@@ -153,7 +168,11 @@ def extra_contrasts(y, scores, early):
     return result
 
 
-def summarize_cohort(ids, outcomes, scores, early, representatives, role):
+def summarize_cohort(ids, outcomes, scores, early, representatives, role, config=None):
+    if config is not None and config.get('schema') == 'dml-relative-refinement-v1':
+        from audit_relative_refinement import summarize_relative
+        require(role=='fresh', 'Only the new fresh cohort receives new evaluation statistics')
+        return summarize_relative(ids,outcomes,scores,early,representatives)
     require(list(ids)==ALLOCATIONS[role], 'Every allocated source is required in fixed order')
     y=np.asarray(outcomes);early=np.asarray(early,dtype=bool)
     result=summarize(y,scores['scores_native'],scores['scores_foresight'],scores['scores_fierce'],
@@ -209,6 +228,8 @@ class IndependentHeads:
 
     def verify(self,scores,receipt,prefix,commands,prefix_path,scorer_hash):
         from dml_pilot.paper_baselines.numpy_visual_heads import causal_head,fierce_risk
+        if hasattr(self,'numerical_references'):
+            causal_head,fierce_risk=self.numerical_references
         require(receipt['frozen_manifest_sha256']==BUNDLE_SHA256 and receipt['verified_frozen_assets']==self.hashes,
                 'Scorer frozen asset identities')
         require(receipt['scorer_source_sha256']==scorer_hash and receipt['encoder_sha256']==self.encoder_sha256
@@ -411,7 +432,7 @@ def verify_construction(directory,snapshot,nominal,commands,rows,config,bundle):
     return {'causal_input_sha256':ihash,'planner':planrows,'nominal_reconstruction':reconstruction,'constructions':evidence}
 
 
-def verify_source(directory,source,role,config,run_lock,bundle,heads):
+def verify_source(directory,source,role,config,run_lock,bundle,heads,relative_scorer=None):
     directory=Path(directory);record=read(directory/'complete.json');futures=FUTURES[role.removeprefix('engineering_')]
     require(record['complete'] and record['source']==source and record['role']==role and record['allocated']
             and record['logical_slots']==18 and record['futures']==futures
@@ -426,6 +447,8 @@ def verify_source(directory,source,role,config,run_lock,bundle,heads):
         require(lock['early_success'] and record['unique_executable_chunks']==0 and record['construction_failures']==0
                 and not list(directory.glob('outcome-*.npz')),'Early success retained without intervention')
         y=load(directory/'outcomes.npz')['success'];scores,reps=early_source_arrays(y,futures,prefix['success'])
+        if relative_scorer is not None:
+            scores.update(scores_relative=np.zeros(18,dtype=np.float64),scores_absolute=np.zeros(18,dtype=np.float64))
         evidence={'source':source,'early_success':True,'allocated':True,'step':len(prefix['commands'])}
         return y,scores,reps,evidence
     require(lock['role']==role and lock['futures']==futures and lock['logical_slots']==list(range(18))
@@ -445,9 +468,14 @@ def verify_source(directory,source,role,config,run_lock,bundle,heads):
     construction=verify_construction(directory,snapshot,nominal,commands,rows,config,bundle)
     scores=load(directory/'scores.npz');receipt=read(directory/'score-receipt.json')
     head_errors=heads.verify(scores,receipt,prefix,commands,directory/'prefix/prefix.npz',run_lock['source_hashes']['scripts/policy_refinement_scoring.py'])
-    require(lock['choices']==choices_from_scores(scores),'All earliest pre-action choices independently recomputed')
+    new_keys=()
+    if config.get('schema') == 'dml-relative-refinement-v1':
+        require(relative_scorer is not None, 'Independent new-model readout verifier required')
+        head_errors.update(relative_scorer.verify(scores,receipt,reps))
+        new_keys=('scores_relative','scores_absolute')
+    require(lock['choices']==choices_from_scores(scores,include_relative=bool(new_keys)),'All earliest pre-action choices independently recomputed')
     for slot,rep in enumerate(reps):
-        for key in ('scores_native','scores_foresight','scores_fierce','native_q_members','predicted_features'):
+        for key in ('scores_native','scores_foresight','scores_fierce','native_q_members','predicted_features')+new_keys:
             require(exact(scores[key][slot],scores[key][rep]),'Identical executable command must have identical deterministic score')
     parity=read(directory/'native-batch-parity.json')
     require(parity['passed'] and parity['lanes']==len(futures) and parity['errors']
@@ -456,7 +484,7 @@ def verify_source(directory,source,role,config,run_lock,bundle,heads):
     require(record['exact_replay_and_order']==order,'Required replay/order declaration')
     if role.startswith('engineering_'):require(record['construction_failures']==0,'Engineering cannot use nominal fallbacks')
     y,queries=verify_outcomes(directory,source,futures,commands,reps,prefix['policy_inputs'][-1],order)
-    return y,{k:scores[k] for k in ('scores_native','scores_foresight','scores_fierce')},reps,{
+    return y,{k:scores[k] for k in ('scores_native','scores_foresight','scores_fierce')+new_keys},reps,{
         'source':source,'early_success':False,'allocated':True,'unique_commands':len(set(reps)),
         'fallback_slots':[r['slot'] for r in rows if r['nominal_fallback']], 'head_max_absolute_errors':head_errors,
         'choices':lock['choices'],'native_continuation_queries':queries,'exact_replay_order_required_and_passed':order,
@@ -469,10 +497,11 @@ def verify_resource_gate(gate,config,engineering_banks):
     scale=max(1.,340*m['lanes']/max(1,m['outcome_executed_steps']))
     outcome=m['outcome_seconds']*scale;setup=m['prefix_seconds']+m['construction_scoring_seconds']
     order_sources=len(config['order_check_sources'])
-    seconds=factor*(40*(setup+18*outcome)+order_sources*19*outcome+engineering_banks*(setup+37*outcome))+config['verification_reserve_seconds']
+    count=sum(len(config['sources'][role]) for role in ('dev','fresh'))
+    seconds=factor*(count*(setup+18*outcome)+order_sources*19*outcome+engineering_banks*(setup+37*outcome))+config['verification_reserve_seconds']
     source_bytes=m['prefix_construction_bytes']+18*m['outcome_bytes']*scale
-    size=int(factor*(40*source_bytes+order_sources*19*m['outcome_bytes']*scale+engineering_banks*(m['prefix_construction_bytes']+37*m['outcome_bytes']*scale)))
-    inodes=40*64+order_sources*19+engineering_banks*84+128;q=gate['quota']
+    size=int(factor*(count*source_bytes+order_sources*19*m['outcome_bytes']*scale+engineering_banks*(m['prefix_construction_bytes']+37*m['outcome_bytes']*scale)))
+    inodes=count*64+order_sources*19+engineering_banks*84+128;q=gate['quota']
     usable_bytes=min(q['available_bytes'],config['storage_budget_bytes']-q['run_used_bytes'])-config['storage_reserve_bytes']
     usable_inodes=min(q['available_inodes'],config['storage_budget_inodes']-q['run_used_inodes'])-config['storage_reserve_inodes']
     expected={'projected_seconds_including_reserve':seconds,'projected_retained_bytes':size,'projected_inodes':inodes,
@@ -530,6 +559,8 @@ def verify(run,bundle,report):
     run,bundle,report=Path(run).resolve(),Path(bundle).resolve(),Path(report).resolve()
     if report.exists():raise FileExistsError('Preserve prior audit report: '+str(report))
     config=read(run/'protocol.json');config_hash=validate_protocol(config);run_lock=read(run/'run-lock.json')
+    allocations=protocol_allocations(config)
+    relative=config.get('schema') == 'dml-relative-refinement-v1'
     before=files_under(run)
     require(run_lock['config_sha256']==config_hash and not run_lock['scientific_sources_started'],'Frozen run lock')
     verify_allocation_budget(run_lock, config)
@@ -540,6 +571,8 @@ def verify(run,bundle,report):
         'scripts/audit_mulligan_pilot.py','src/dml_pilot/paper_baselines/numpy_visual_heads.py',
         'scripts/policy_refinement_scoring.py','scripts/collect_policy_refinement.py','scripts/run_policy_refinement_pilot.py',
         'scripts/policy_refinement_platform.py'}
+    if relative:
+        required_sources.update({'scripts/audit_relative_refinement.py','scripts/relative_refinement_scorer.py'})
     require(required_sources<=set(run_lock['source_hashes']),'All independent audit implementations must be frozen')
     require(run_lock['staging_asset_hashes'],'Frozen staging inventory required')
     for name,digest in run_lock['staging_asset_hashes'].items():require(sha(bundle/name)==digest,'Frozen staging asset: '+name)
@@ -550,6 +583,11 @@ def verify(run,bundle,report):
             and submission['dml_revision']==run_lock['dml_revision']
             and submission['frozen_model_bundle_manifest_sha256']==BUNDLE_SHA256,'Submitted source/model identities')
     heads=IndependentHeads(artifact_path(config,bundle,'frozen_bundle'))
+    relative_scorer=None
+    if relative:
+        from audit_relative_refinement import IndependentRelativeScorer,cuda_references
+        heads.numerical_references=cuda_references(run)
+        relative_scorer=IndependentRelativeScorer(bundle,config,run_lock)
     require(config['mulligan_policy_sha256']==heads.hashes['inputs/divl/seed-1/policy.pt'],'Frozen native checkpoint')
     require(sha(artifact_path(config,bundle,'encoder_checkpoint'))==heads.encoder_sha256,'Frozen visual encoder checkpoint')
     eng=read(run/'engineering/verification.json');gate=read(run/'runtime-gate.json')
@@ -577,48 +615,58 @@ def verify(run,bundle,report):
     resources=verify_resource_gate(gate,config,0)
     verify_resource_gate(read(run/'engineering/initial-runtime-gate.json'),config,4)
     engineering=[]
-    expected={(s,'engineering_'+r) for s in ALLOCATIONS['engineering'] for r in ('fresh','dev')}
+    expected={(s,'engineering_'+r) for s in allocations['engineering'] for r in ('fresh','dev')}
     require({(r['source'],r['role']) for r in eng['sources']}==expected and len(eng['sources'])==4,'All engineering sources/layouts')
     for row in eng['sources']:
         directory=run/row['relative_path'];actual=read(directory/'complete.json')
         require({k:v for k,v in row.items() if k!='relative_path'}==actual,'Engineering source receipt identity')
-        *_,ev=verify_source(directory,row['source'],row['role'],config,run_lock,bundle,heads);engineering.append(ev)
+        *_,ev=verify_source(directory,row['source'],row['role'],config,run_lock,bundle,heads,relative_scorer);engineering.append(ev)
     devlock=read(run/'development-lock.json')
-    require(devlock['config_sha256']==config_hash and devlock['sources']==ALLOCATIONS['dev']
+    require(devlock['config_sha256']==config_hash and devlock['sources']==allocations['dev']
             and devlock['settings_changed'] is False and devlock['added_methods'] is False
             and devlock['constant_selector_fitted'] is False,'Development cannot retune or add selectors')
     results={};evidence={}
     for role in ('dev','fresh'):
-        require(sorted(int(p.name) for p in (run/role).iterdir())==ALLOCATIONS[role],'All allocated '+role+' sources, without replacements')
+        actual_ids=sorted(int(p.name) for p in (run/role).iterdir()) if (run/role).exists() else []
+        require(actual_ids==allocations[role],'All allocated '+role+' sources, without replacements')
+        if not allocations[role]:
+            results[role]={'allocated_sources':0,'cohort_role':role,'evaluation_not_applicable':True,'pooled_with_other_cohort':False}
+            evidence[role]=[]
+            continue
         ys=[];ss=[];rs=[];es=[];evs=[]
-        for source in ALLOCATIONS[role]:
+        for source in allocations[role]:
             directory=run/role/str(source)
             if role=='dev':require(sha(directory/'complete.json')==devlock['completed_source_sha256'][str(source)],'Development results freeze')
             else:require(read(directory/'prefix/pre_action_lock.json')['created_unix']>=devlock['created_unix'],'Fresh cohort precedes development lock')
             require((directory/'prefix/pre_action_lock.json').stat().st_mtime>=(run/'runtime-gate.json').stat().st_mtime,
                     'Science began before measured resource gate')
-            y,s,r,ev=verify_source(directory,source,role,config,run_lock,bundle,heads)
+            y,s,r,ev=verify_source(directory,source,role,config,run_lock,bundle,heads,relative_scorer)
             ys.append(y);ss.append(s);rs.append(r);es.append(ev['early_success']);evs.append(ev)
         scores={k:np.stack([s[k] for s in ss]) for k in ss[0]}
-        results[role]=summarize_cohort(ALLOCATIONS[role],ys,scores,es,rs,role);evidence[role]=evs
+        results[role]=summarize_cohort(allocations[role],ys,scores,es,rs,role,config=config);evidence[role]=evs
     complete=read(run/'collection-complete.json')
-    require(complete['collection_complete'] and complete['all_allocated_ids']==ALLOCATIONS
+    require(complete['collection_complete'] and complete['all_allocated_ids']==allocations
             and complete['config_sha256']==config_hash and complete['independent_audit_required'],'Whole collection completion receipt')
     require(files_under(run)==before,'Raw run changed during audit')
     result={'schema':'dml-policy-refinement-independent-audit-v1','passed':True,'scientific_verification_complete':True,
             'verified_at_utc':datetime.now(timezone.utc).isoformat(),'run':str(run),'config_sha256':config_hash,
-            'allocated_sources':ALLOCATIONS,'paired_futures':FUTURES,'statistics':results,'source_evidence':evidence,
+            'allocated_sources':allocations,'paired_futures':FUTURES,'statistics':results,'source_evidence':evidence,
             'engineering_evidence':engineering,'resource_gate':resources,'raw_inventory':before,
             'frozen_model_hashes':heads.hashes,'head_atol':HEAD_ATOL,'head_rtol':HEAD_RTOL,
             'verifier_sha256':sha(__file__),'verifier_source':Path(__file__).read_text(),
             'runtime':{'python':sys.version,'numpy':np.__version__},
-            'limitations':['A 32-source pilot; paired futures are nested, not independent sources.',
+            'limitations':[f'A {len(allocations["fresh"])}-source fresh evaluation; paired futures are nested, not independent sources.',
                 'Opposite-half empirical selection is finite-label cross-evaluation, not a true oracle.',
                 'Same-bank hindsight is descriptive and optimistic; no post-hoc deployable selector is fitted.',
                 'Independent NumPy checks cover native/visual readout heads; encoder and visual predictor are frozen/hash-bound, not independently reimplemented.',
                 'Model-only trajectories are construction evidence; scientific outcomes come only from native full-environment traces.',
                 'File locks and timestamps support recorded causal ordering, not tamper-proof attestation.',
                 'Foresight is a reconstruction and FIERCE is an adaptation; native discounted critic scores are not calibrated failure probabilities.']}
+    if relative:
+        result['relative_model_manifest_sha256']=relative_scorer.manifest_sha256
+        result['relative_training_audit']=relative_scorer.training_audit
+        result['relative_model_atol']=result['relative_model_rtol']=1e-10
+        result['visual_transformer_reference']='torch_2_11_cuda_tanh_ffn; standalone FIERCE adapter remains erf'
     report.parent.mkdir(parents=True,exist_ok=True)
     with report.open('x') as stream:json.dump(result,stream,indent=2,allow_nan=False);stream.write('\n')
     return result

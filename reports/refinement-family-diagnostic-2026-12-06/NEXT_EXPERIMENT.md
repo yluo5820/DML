@@ -1,5 +1,8 @@
 # Fresh replication specification
 
+**Superseded before launch, December 6:** the user subsequently authorized a deployable relative-improvement head and matched absolute control on 64 fresh states. See the [current frozen design](../relative-refinement-2026-12-06/README.md). The proposal below remains historical; its diagnostic primary was never launched.
+
+
 Status: proposed from the verified exploratory diagnostic, December 6, 2026. No job submitted, fresh source IDs allocated, new models trained, or extra simulator trials started. This is a specification for the next execution step; the existing fixed pilot is unchanged.
 
 ## Question and predictions

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checked_unix": 1796611387.8301299,
+  "tests": 102,
+  "subtests": 18,
+  "elapsed_seconds": 10.42,
+  "scope": [
+    "new relative/absolute scorer",
+    "independent relative audit",
+    "bundle/launcher",
+    "new64-state orchestration",
+    "original collector/audit/scoring/bundle regressions",
+    "explicit CUDA tanh FFN reference"
+  ],
+  "warnings": [
+    "Python tarfile future extraction default deprecation; explicit path guards remain tested",
+    "Known macOS BLAS runtime warnings in existing NumPy visual-head reference tests; all numerical comparisons passed"
+  ],
+  "fresh_sources_executed": 0,
+  "allocated_node_replay_throughput_gate_still_required": true,
+  "final_audit_targeted_suite": {
+    "tests": 32,
+    "subtests": 3,
+    "passed": true
+  }
+}

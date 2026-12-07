@@ -84,7 +84,24 @@ def validate_protocol(config):
     if config.get('invalid_construction_policy') != 'nominal_keep_logical_slot':
         raise ValueError('Scientific fallback policy must be explicitly frozen')
     allocations = config['sources']
-    if len(allocations['dev']) != 8 or len(allocations['fresh']) != 32 or len(allocations['engineering']) < 2:
+    if config.get('schema') == 'dml-relative-refinement-v1':
+        if allocations != {'engineering': [66990, 66991], 'dev': [], 'fresh': list(range(69200, 69264))}:
+            raise ValueError('Relative scorer requires the complete fresh64 allocation and no new development cohort')
+        if (config.get('primary') != 'relative_minus_nominal' or config.get('bootstrap_seed') != 2026120604
+                or config.get('bootstrap_draws') != 10000 or config.get('order_check_sources') != [69200, 69232]):
+            raise ValueError('Frozen relative-scorer estimand/bootstrap/order checks changed')
+        digest = config.get('relative_model_manifest_sha256', '')
+        if len(digest) != 64 or any(c not in '0123456789abcdef' for c in digest):
+            raise ValueError('Freeze the trained model manifest before preparing fresh evaluation')
+        if config.get('visual_transformer_backend') != 'torch_2_11_cuda_tanh_ffn':
+            raise ValueError('Explicit verified CUDA Transformer backend required')
+        from relative_refinement_scorer import validate_training_protocol
+        validate_training_protocol(config)
+        training = config.get('relative_scorer_training', {})
+        if (training.get('development_source_ids') != list(range(69000, 69008)) + list(range(69100, 69132))
+                or training.get('evaluation_source_ids') != allocations['fresh']):
+            raise ValueError('Old pilot development and new evaluation identities must stay disjoint')
+    elif len(allocations['dev']) != 8 or len(allocations['fresh']) != 32 or len(allocations['engineering']) < 2:
         raise ValueError('Require all8dev/all32fresh and at least2excluded engineering IDs')
     ids = [source for role in ('engineering', 'dev', 'fresh') for source in allocations[role]]
     if any(type(source) is not int or source < 0 for source in ids) or len(set(ids)) != len(ids):
@@ -182,6 +199,30 @@ def _construction_worker(pipe, robot, workspace, parity, nominal, offsets, confi
         pipe.close()
 
 
+class RelativeScoringExtension:
+    """Append frozen paired and absolute heads before any outcome execution."""
+    def __init__(self, original, relative):
+        self.original, self.relative = original, relative
+
+    def score(self, prefix_path, observation, commands, **kwargs):
+        scored = self.original.score(prefix_path, observation, commands, **kwargs)
+        extra = self.relative.score(scored)
+        representatives = command_representatives(commands)
+        for name in ('relative', 'absolute'):
+            values = np.asarray(extra['scores_' + name])
+            if values.shape != (18,) or not np.isfinite(values).all():
+                raise ValueError('All finite relative-comparison score slots required')
+            for slot, rep in enumerate(representatives):
+                if values[slot].tobytes() != values[rep].tobytes():
+                    raise ValueError('Identical commands changed relative-comparison score')
+            scored['scores_' + name] = values.copy()
+            scored['choices'][name] = int(np.argmax(values))
+        if scored['scores_relative'][0] != 0:
+            raise ValueError('Nominal improvement must be exactly zero')
+        scored['receipt']['relative_scorer'] = extra['receipt']
+        return scored
+
+
 class RuntimeServices:
     """Native dependencies are lazy so orchestration tests use only doubles."""
     def __init__(self, config, bundle, device):
@@ -193,6 +234,11 @@ class RuntimeServices:
         self.platform = load_platform_static(self.bundle)
         self.scorer = FrozenRefinementScorer(self.path('encoder_source'), self.path('encoder_checkpoint'), self.path('frozen_bundle'), device)
         self.policy = self.scorer.native_policy
+        if config.get('schema') == 'dml-relative-refinement-v1':
+            from relative_refinement_scorer import FrozenRelativeScorer
+            relative = FrozenRelativeScorer(self.path('relative_model_bundle'),
+                                             config['relative_model_manifest_sha256'])
+            self.scorer = RelativeScoringExtension(self.scorer, relative)
         self.env = VisualSquare()
         self.farms = {}
 
@@ -382,10 +428,13 @@ def run_source(source, role, directory, config, identity, services, *, first_out
         np.savez_compressed(directory / 'scores.npz', **arrays)
         write_new(directory / 'score-receipt.json', scored['receipt'])
         choices = dict(scored['choices'])
+        methods = ('native', 'foresight', 'fierce')
+        if config.get('schema') == 'dml-relative-refinement-v1':
+            methods += ('relative', 'absolute')
         for family, slots in {'endpoint': [0, 1, *range(2, 10)], 'bend': [0, 1, *range(10, 18)]}.items():
-            for method in ('native', 'foresight', 'fierce'):
+            for method in methods:
                 values = np.asarray(scored['scores_' + method])[slots]
-                choices[family + '_' + method] = slots[int(values.argmax() if method == 'native' else values.argmin())]
+                choices[family + '_' + method] = slots[int(values.argmax() if method in ('native', 'relative', 'absolute') else values.argmin())]
         batch = services.policy.check_native_batch([observation] * len(futures), n=32)
         if not all(float(error) == 0 for error in batch.values()): raise ValueError('Native continuation batch parity failed')
         write_new(directory / 'native-batch-parity.json', {'lanes': len(futures), 'errors': batch, 'passed': True})
@@ -498,7 +547,8 @@ def project_resources(measurement, config, remaining_seconds, quota, *, engineer
             'projected_retained_bytes': total_bytes, 'usable_quota_bytes': usable_bytes,
             'projected_inodes': inodes, 'usable_quota_inodes': usable_inodes,
             'full_horizon_scaling': horizon_scale, 'conservative_factor': factor,
-            'science_sources': len(sources), 'fixed_cohort_sources': 40, 'development_sources': 8, 'fresh_sources': 32,
+            'science_sources': len(sources), 'fixed_cohort_sources': len(config['sources']['dev']) + len(config['sources']['fresh']),
+            'development_sources': len(config['sources']['dev']), 'fresh_sources': len(config['sources']['fresh']),
             'scientific_order_check_sources': replay_sources,
             'logical_chunks_per_source': 18, 'engineering_banks_in_projection': engineering_banks,
             'includes_prefix_construction_scoring_outcomes': True, 'quota': quota, 'measurement': measurement}
@@ -572,6 +622,22 @@ def prepare(run, config, bundle, allocation_start, allocation_end=None, prior_se
     for key in ('geometry_receipt', 'workspace_receipt', 'passive_receipt', 'local_gate_receipt', 'local_audit_receipt', 'node_gate_receipt', 'node_audit_receipt', 'gtdynamics_binary', 'encoder_checkpoint'):
         bind(_path(config, bundle, key))
     bind(staging / 'pilot-inputs/platform-static.json')
+    if config.get('schema') == 'dml-relative-refinement-v1':
+        model_root = _path(config, bundle, 'relative_model_bundle')
+        manifest = model_root / 'manifest.json'
+        bind(manifest, config['relative_model_manifest_sha256'])
+        model = read(manifest)
+        if model.get('training_protocol') != config['relative_scorer_training']:
+            raise ValueError('Execution protocol misdescribes the frozen training recipe')
+        if (not model.get('training_complete') or model.get('development_source_ids') !=
+                config['relative_scorer_training']['development_source_ids'] or
+                model.get('evaluation_source_ids') != config['sources']['fresh']):
+            raise ValueError('Trained scorer identities/freeze do not match fresh protocol')
+        for relative, digest in model['files'].items():
+            asset = (model_root / relative).resolve()
+            if not asset.is_relative_to(model_root.resolve()):
+                raise ValueError('Relative model artifact escapes its frozen bundle')
+            bind(asset, digest)
     ignored_parts = {'.git', '.venv', '__pycache__', '.pytest_cache'}
     for tree in (staging / 'reference', _path(config, bundle, 'encoder_source')):
         if not tree.is_dir(): raise ValueError(f'Pinned executable source tree missing: {tree}')
@@ -593,6 +659,8 @@ def prepare(run, config, bundle, allocation_start, allocation_end=None, prior_se
               'src/dml_pilot/paper_baselines/foresight.py', 'src/dml_pilot/paper_baselines/fierce_adaptation.py',
               'scripts/collect_visual_local.py', 'scripts/visual_fullbank_runtime.py',
               'scripts/policy_refinement_platform.py']
+    if config.get('schema') == 'dml-relative-refinement-v1':
+        files += ['scripts/relative_refinement_scorer.py', 'scripts/audit_relative_refinement.py']
     lock = {'schema': 'dml-refinement-run-v1', 'config_sha256': canonical(config),
             **budget,
             'source_hashes': {path: sha(path) for path in files}, 'local_gates': gates,
@@ -670,6 +738,7 @@ def runtime_gate(run, config, run_lock):
 
 def freeze_development(run, config):
     run = Path(run); files = {}
+    (run / 'dev').mkdir(exist_ok=True)
     for source in config['sources']['dev']:
         path = run / 'dev' / str(source)
         verified_source(path, config, source, 'dev', config['futures']['dev'])
@@ -748,7 +817,7 @@ def main():
     finally:
         services.close()
     if args.stage in ('fresh', 'all'):
-        status(args.run, 'independent_audit', completed_scientific_sources=40)
+        status(args.run, 'independent_audit', completed_scientific_sources=len(config['sources']['dev']) + len(config['sources']['fresh']))
         report = args.run / 'independent-audit.json'
         if report.exists():
             raise RuntimeError('Prior independent audit preserved; do not overwrite its report')
@@ -761,7 +830,7 @@ def main():
             'scientific_verification_complete': True, 'independent_audit_sha256': sha(report),
             'config_sha256': canonical(config), 'all_allocated_ids': config['sources'], 'created_unix': time.time()})
         status(args.run, 'complete', state='complete', passed=True, scientific_verification_complete=True,
-               independent_audit_sha256=sha(report), completed_scientific_sources=40)
+               independent_audit_sha256=sha(report), completed_scientific_sources=len(config['sources']['dev']) + len(config['sources']['fresh']))
 
 
 if __name__ == '__main__':
