@@ -1,0 +1,126 @@
+{
+  "decision_steps": [
+    36,
+    60
+  ],
+  "cohorts": [
+    {
+      "label": "initial_24",
+      "input_file": "results.json",
+      "n_sources": 24,
+      "split_half_minus_native": [
+        0.015625,
+        0.015625
+      ],
+      "primary_earlier_minus_later_lift": 0.0,
+      "primary_paired_95_interval": [
+        -0.046875,
+        0.041666666666666664
+      ]
+    },
+    {
+      "label": "replication_48",
+      "input_file": "replication-48.json",
+      "n_sources": 48,
+      "split_half_minus_native": [
+        0.0,
+        0.0
+      ],
+      "primary_earlier_minus_later_lift": 0.0,
+      "primary_paired_95_interval": [
+        -0.020833333333333332,
+        0.020833333333333332
+      ]
+    },
+    {
+      "label": "extension_56",
+      "input_file": "extension-56.json",
+      "n_sources": 56,
+      "split_half_minus_native": [
+        0.002232142857142857,
+        0.011160714285714286
+      ],
+      "primary_earlier_minus_later_lift": -0.008928571428571428,
+      "primary_paired_95_interval": [
+        -0.024553571428571428,
+        0.004464285714285714
+      ]
+    }
+  ],
+  "pooled_followup_104": {
+    "cohorts": [
+      "replication_48",
+      "extension_56"
+    ],
+    "n_sources": 104,
+    "mean_success": {
+      "native": [
+        0.8125,
+        0.8329326923076923
+      ],
+      "uniform": [
+        0.8112229567307693,
+        0.8245943509615384
+      ],
+      "split_half": [
+        0.8137019230769231,
+        0.8389423076923077
+      ]
+    },
+    "split_half_minus_native": [
+      0.0012019230769231282,
+      0.006009615384615419
+    ],
+    "primary_earlier_minus_later_lift": -0.004807692307692308,
+    "primary_paired_95_interval": [
+      -0.018028846153846152,
+      0.007211538461538462
+    ],
+    "pair_sign_counts": [
+      7,
+      8,
+      89
+    ]
+  },
+  "pooled_all_128": {
+    "cohorts": [
+      "initial_24",
+      "replication_48",
+      "extension_56"
+    ],
+    "n_sources": 128,
+    "mean_success": {
+      "native": [
+        0.8017578125,
+        0.82421875
+      ],
+      "uniform": [
+        0.79852294921875,
+        0.81878662109375
+      ],
+      "split_half": [
+        0.8056640625,
+        0.83203125
+      ]
+    },
+    "split_half_minus_native": [
+      0.00390625,
+      0.0078125
+    ],
+    "primary_earlier_minus_later_lift": -0.00390625,
+    "primary_paired_95_interval": [
+      -0.017578125,
+      0.0087890625
+    ],
+    "pair_sign_counts": [
+      11,
+      11,
+      106
+    ]
+  },
+  "bootstrap": {
+    "unit": "episode pair",
+    "draws": 10000,
+    "seed": 20261206
+  }
+}

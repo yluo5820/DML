@@ -1,0 +1,20 @@
+{
+  "transition_cap_per_fit": 24000,
+  "source_step": 40,
+  "terminal_step": 400,
+  "archived_development_ranges": [[7000, 7031], [8000, 8127]],
+  "excluded_engineering_start": 70590,
+  "fresh_test_start": 70600,
+  "fresh_test_episodes": 64,
+  "test_shards": 4,
+  "test_continuations_per_candidate": 1,
+  "allocation_seeds": [11, 22, 33],
+  "initialization_seeds": [101, 202, 303],
+  "network_hidden": [32, 32],
+  "updates": 300,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026120603
+}
