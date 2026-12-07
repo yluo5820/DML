@@ -1,0 +1,24 @@
+{
+  "verified_sources": 64,
+  "early_successes": 0,
+  "main_rollouts": 1152,
+  "comparison_counts": {
+    "seen": {
+      "centered_better": 8,
+      "absolute_better": 3,
+      "tied": 53
+    },
+    "held_out": {
+      "centered_better": 3,
+      "absolute_better": 3,
+      "tied": 58
+    }
+  },
+  "primary": {
+    "difference": -0.015625,
+    "episode_bootstrap_95pct": [
+      -0.0703125,
+      0.03125
+    ]
+  }
+}
