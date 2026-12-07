@@ -103,9 +103,9 @@
     6
   ],
   "estimate_scope": "Observed predecessor workload plus setup and node audit; independent download verification follows. Conservative full-horizon projection 10.65h before setup; actual node gate mandatory.",
-  "queue_forecast_eastern": "2026-12-07T07:24:34-05:00",
+  "queue_forecast_eastern": "2026-12-07T09:02:06-05:00",
   "queue_forecast_is_guarantee": false,
-  "deadline_risk": "Existing job now predicts Dec7 07:24:34 start; if it holds and node gates pass, observed-workload estimate gives late morning/early afternoon results plus verification. Start and completion remain conditional.",
+  "deadline_risk": "Existing job now predicts Dec7 09:02:06 start; if it holds and node gates pass, predecessor runtime gives node results13:02\u201315:02Eastern plus independent download verification. Forecast can move.",
   "monitor": [
     "squeue/sacct job7603107",
     "Slurm output/error",
@@ -130,11 +130,19 @@
   ],
   "ssh": "bash /Users/yluo/Downloads/Projects/DML/cluster/ssh.sh",
   "reconnect": "bash /Users/yluo/.local/bin/ice-connect",
-  "last_updated_unix": 1796644351.545887,
-  "last_checked_eastern": "2026-12-07T06:51:22.215224-05:00",
-  "last_status_receipt": "status-20261207-0651.json",
-  "scheduler_assigned_start": "2026-12-07T07:24:34-05:00",
+  "last_updated_unix": 1796647860.221605,
+  "last_checked_eastern": "2026-12-07T07:51:00.221605-05:00",
+  "last_status_receipt": "status-20261207-fresh64-secondary.json",
+  "scheduler_assigned_start": "2026-12-07T09:02:06-05:00",
   "pending_reason_last": "None",
   "pending_reason_observed": "QOSGrpGRES",
-  "forecast_source": "Existing queued job backfill estimate, not the hypothetical new-job test-only probe"
+  "forecast_source": "Existing queued job backfill estimate, not the hypothetical new-job test-only probe",
+  "fresh64_candidate_size_secondary": {
+    "protocol": "../candidate-set-size-fresh64-2026-12-07/protocol.json",
+    "sha256": "8ed38df41d3fb4b4f7a0021235ff160fc248ae051e24b3bf220c1d0460679028",
+    "prepared_before_outcomes": true,
+    "run_only_after_parent_verified": true,
+    "new_rollouts": 0,
+    "primary_unchanged": true
+  }
 }

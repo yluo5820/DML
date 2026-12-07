@@ -1,0 +1,36 @@
+{
+  "schema": "dml-candidate-size-fresh64-preparation-v1",
+  "prepared_utc": "2026-12-07T12:54:44.294256+00:00",
+  "preparation_checks_passed": true,
+  "scientific_evaluation_complete": false,
+  "fresh_outcomes_accessed": false,
+  "tests_passed": 66,
+  "test_seconds": 6.83,
+  "new_focused_tests": 19,
+  "full_synthetic64_producer_to_independent_audit_passed": true,
+  "synthetic_bootstrap_draws": 10000,
+  "corruption_controls": [
+    "missing_extra_sources",
+    "parent_hash",
+    "raw_hash",
+    "model_revision",
+    "training_evaluation_overlap",
+    "subset",
+    "success_mean",
+    "source_denominator"
+  ],
+  "parent_job_modified": false,
+  "new_simulator_trials": 0,
+  "new_cluster_allocations": 0,
+  "source_sha256": {
+    "scripts/analyze_candidate_set_size_fresh64.py": "e1ff7b70759f405155cbfd5bb4e37ae0431aab90c77d92f113d1acdf8acea52a",
+    "scripts/audit_candidate_set_size_fresh64.py": "3be61887d74ad85134b28330f41a789379b8fa4bf83d2f71e6dadafe850ebaff",
+    "tests/test_candidate_set_size_fresh64_audit.py": "7f2be10e88c59a25f703c1ce129f1bded7800a507da0cc5af47252b0d3ea732d",
+    "reports/candidate-set-size-fresh64-2026-12-07/protocol.json": "8ed38df41d3fb4b4f7a0021235ff160fc248ae051e24b3bf220c1d0460679028"
+  },
+  "statistical_cores_unchanged": [
+    "scripts/analyze_candidate_set_size.py",
+    "scripts/audit_candidate_set_size.py"
+  ],
+  "figure_rendering": "Deferred until actual complete parent and secondary audits pass."
+}

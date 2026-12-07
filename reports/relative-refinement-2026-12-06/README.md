@@ -1,6 +1,6 @@
 # Relative-improvement scorer and fresh comparison
 
-**Submitted:** ICE job **7603107**, December 6 at **21:46:14 Eastern**. Still pending at **06:51 Eastern on December 7**, but the existing job now has a backfill start estimate of **07:24:34 today**. No allocation or run output yet. [Latest status](status-20261207-0651.json). Code is fixed at `07adc9ba220dd510659316c40900e2f5b3a1aea5`. One compatible GPU, 12 CPUs, 64 GiB, 12 hours across `coc-gpu,ice-gpu`. Both heads and all 64 fresh states are frozen. [Launch receipt](launch.json) · [Continuation record](continuation.json).
+**Submitted:** ICE job **7603107**, December 6 at **21:46:14 Eastern**. Still pending at **07:51 Eastern on December 7**, but the existing job now has a backfill start estimate of **09:02:06 today**. No allocation or run output yet. [Latest status](status-20261207-fresh64-secondary.json). Code is fixed at `07adc9ba220dd510659316c40900e2f5b3a1aea5`. One compatible GPU, 12 CPUs, 64 GiB, 12 hours across `coc-gpu,ice-gpu`. Both heads and all 64 fresh states are frozen. [Launch receipt](launch.json) · [Continuation record](continuation.json).
 
 ## Deployable intervention
 
@@ -34,7 +34,7 @@ The exact full-horizon resource equations project 10.65 hours including engineer
 
 Storage projections are 8.38 GiB / 4,598 inodes conservatively; pre-submission quota checks found 12.83 GiB / 7,448 inodes available. Request a 12 GiB output budget and 6,000 inodes, with 1 GiB / 512 inode reserves. Reuse immutable archived dependencies; install environment/caches only in job-owned node temporary storage. Preserve all existing artifacts. After upload, live quota still had 12.70 GiB and 7,433 inodes available. No existing artifacts were deleted.
 
-At 06:51 Eastern on December 7, Slurm predicts the existing queued job will start at 07:24:34 today. This existing-job backfill estimate supersedes earlier hypothetical new-submission probes for ETA purposes; it remains subject to change. No shortened cohort or resource modification was made.
+At 07:51 Eastern on December 7, Slurm predicts the existing queued job will start at 09:02:06 today. This existing-job backfill estimate supersedes earlier hypothetical new-submission probes for ETA purposes; it remains subject to change. No shortened cohort or resource modification was made.
 
 Verification covers source/training disjointness, raw development hashes, independently reconstructed feature means/paired labels/ridge equations, portable inference, complete source IDs, pre-action locked scores/choices, native-controller conversion, exact replay/order, duplicate commands and all fresh outcome statistics. CUDA Transformer FFNs use the explicitly verified tanh GELU reference for the pinned Torch 2.11.0+cu128 path; the FIERCE adapter retains erf GELU. Original numerical/physical criteria are unchanged.
 
@@ -46,4 +46,6 @@ Both frozen heads selected lambda 1 from the prespecified grid. The relative hel
 
 [Model manifest](model-manifest.json) · [Cross-validation](cv-results.json) · [Training audit](training-independent-audit.json) · [Inference engineering](inference-engineering.json) · [Independent inference audit](inference-independent-audit.json) · [Integration tests](local-tests.json) · [Runtime/storage checks](runtime-storage.json).
 
-The observed-workload estimate is 4–6 hours after actual allocation for setup, collection and node audit, with download and independent verification afterward. The 12-hour request preserves the conservative complete-cohort gate. If the current 07:24 start forecast holds, node results are estimated around 11:25–13:25 Eastern, followed by independent download verification. This would fit the deadline, but depends on allocation and successful engineering/runtime/audit checks. No duplicate or fallback run was launched.
+The observed-workload estimate is 4–6 hours after actual allocation for setup, collection and node audit, with download and independent verification afterward. The 12-hour request preserves the conservative complete-cohort gate. If the current 09:02 start forecast holds, node results are estimated around 13:02–15:02 Eastern, followed by independent download verification. This would fit the deadline, but depends on allocation and successful engineering/runtime/audit checks. No duplicate or fallback run was launched.
+
+The [fresh64 candidate-size secondary analysis](../candidate-set-size-fresh64-2026-12-07/README.md) is fixed before outcomes. It reuses the full banks only after parent verification, adds no trials, and leaves the relative-head primary and matched-absolute comparison unchanged.

@@ -1,0 +1,362 @@
+{
+  "schema": "dml-refinement-candidate-size-fresh64-protocol-v1",
+  "created_utc": "2026-12-07T12:48:58.041865+00:00",
+  "status": "prespecified_secondary_pending_parent_verification",
+  "prior_results_seen": false,
+  "parent_audit_sha256": null,
+  "parent_revision": "07adc9ba220dd510659316c40900e2f5b3a1aea5",
+  "source_ids": [
+    69200,
+    69201,
+    69202,
+    69203,
+    69204,
+    69205,
+    69206,
+    69207,
+    69208,
+    69209,
+    69210,
+    69211,
+    69212,
+    69213,
+    69214,
+    69215,
+    69216,
+    69217,
+    69218,
+    69219,
+    69220,
+    69221,
+    69222,
+    69223,
+    69224,
+    69225,
+    69226,
+    69227,
+    69228,
+    69229,
+    69230,
+    69231,
+    69232,
+    69233,
+    69234,
+    69235,
+    69236,
+    69237,
+    69238,
+    69239,
+    69240,
+    69241,
+    69242,
+    69243,
+    69244,
+    69245,
+    69246,
+    69247,
+    69248,
+    69249,
+    69250,
+    69251,
+    69252,
+    69253,
+    69254,
+    69255,
+    69256,
+    69257,
+    69258,
+    69259,
+    69260,
+    69261,
+    69262,
+    69263
+  ],
+  "future_ids": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "excluded_development_ids": [
+    69000,
+    69001,
+    69002,
+    69003,
+    69004,
+    69005,
+    69006,
+    69007,
+    69100,
+    69101,
+    69102,
+    69103,
+    69104,
+    69105,
+    69106,
+    69107,
+    69108,
+    69109,
+    69110,
+    69111,
+    69112,
+    69113,
+    69114,
+    69115,
+    69116,
+    69117,
+    69118,
+    69119,
+    69120,
+    69121,
+    69122,
+    69123,
+    69124,
+    69125,
+    69126,
+    69127,
+    69128,
+    69129,
+    69130,
+    69131
+  ],
+  "fixed_controls": [
+    0,
+    1
+  ],
+  "candidate_counts": [
+    2,
+    6,
+    10,
+    14,
+    18
+  ],
+  "blocks": [
+    [
+      2,
+      3,
+      10,
+      11
+    ],
+    [
+      4,
+      5,
+      12,
+      13
+    ],
+    [
+      6,
+      7,
+      14,
+      15
+    ],
+    [
+      8,
+      9,
+      16,
+      17
+    ]
+  ],
+  "block_meaning": [
+    "x_2.5mm",
+    "y_2.5mm",
+    "x_5mm",
+    "y_5mm"
+  ],
+  "block_definition": "Each block contains both signs and both families at the same axis/radius. Every subset balances endpoint and bend and signs; axes/radii are balanced by averaging all subset combinations, not necessarily within an individual small subset.",
+  "nested_block_orders": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "subset_rule": "At K=2+4m include controls and first m blocks of each of all24 permutations. Average equally across24 paths within each source, then equally across64 sources. Equivalent to equally averaging all distinct m-block subsets. No subset picked by score or outcome.",
+  "scorers": {
+    "native": "maximize_minimum_Q",
+    "foresight": "minimize_risk",
+    "fierce": "minimize_risk"
+  },
+  "methods": [
+    "nominal",
+    "native",
+    "foresight",
+    "fierce",
+    "uniform_expected",
+    "opposite_half_selector"
+  ],
+  "ties": "earliest_global_logical_slot",
+  "outcome_reference": "Maximize observed success count using only futures100-103, evaluate104-107; reverse the selection/evaluation halves; average all8. Earliest global slot breaks ties. Privileged finite-label diagnostic, not oracle.",
+  "early_success": "retain every source with utility1; force choice0; excluded only from conditional diagnostics",
+  "duplicate_commands": "validate bit-exact command representatives and equal duplicate scores/outcomes; retain logical slot weights; report average distinct executable candidates",
+  "bootstrap": {
+    "unit": "source_after_averaging_subset_orders_and_futures",
+    "draws": 10000,
+    "seed": 2026120701,
+    "interval": 0.95
+  },
+  "comparisons": [
+    "each_size_versus_nominal",
+    "full18_minus_small6",
+    "adjacent_size_changes"
+  ],
+  "primary_parent_result_unchanged": true,
+  "new_simulator_trials": 0,
+  "training": false,
+  "new_relative_absolute_heads_included": false,
+  "fresh64_followup_rule": "This is the separate secondary replication; preserve the parent relative-minus-nominal primary and relative-minus-absolute key secondary. Do not pool with the earlier32 states.",
+  "figure": "Point estimates without displayed confidence intervals;64 fresh states and8 futures clearly labeled. Full paired uncertainty retained in results/report.",
+  "prior_pilot_results_seen": true,
+  "parent_audit_binding": "Require explicit SHA256 of the completed independently verified fresh64 parent audit; record it in analysis and verification receipts.",
+  "parent_job_id": 7603107,
+  "parent_bundle_manifest_sha256": "196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03",
+  "parent_relative_model_manifest_sha256": "cb9265596e07b01c0072a87129cf3d4e14eb22e385e7dc2dd84380b0b392ae90",
+  "parent_analysis_protocol_sha256": "276e00e4a744d988d426d359b3be7ce058ced9488d11b7ece47d2e984233c1eb",
+  "fixed_cohort_required": true,
+  "interim_analysis": false,
+  "optional_stopping": false,
+  "source_unit": "64 independent source states; eight futures and24 subset orders are nested measurements",
+  "scope": "Same three pre-existing scorers and three controls. New relative/absolute heads remain in parent primary analysis, not this replication curve. Secondary intervals are unadjusted across comparisons."
+}
