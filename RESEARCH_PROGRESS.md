@@ -1589,3 +1589,14 @@ Converted the approved outline into an 18-slide PowerPoint: 11 core slides timed
 The final PPTX passed package integrity, geometry, font policy, notes formatting and first-party re-import checks. All18 final re-imported slides were rendered and visually inspected; four embedded figures match their source PNG bytes exactly, and all18 notes match the source content. Native Microsoft PowerPoint rendering was not tested. Visible results retain counts/point estimates without intervals; notes and reports retain uncertainty. Local authoring was used after cloud approval review rejected exporting private project material. No project data was authored in the empty cloud artifact.
 
 [Final PowerPoint and notes](reports/final-presentation-2026-12-07/README.md) · [Delivery verification](reports/final-presentation-2026-12-07/delivery-verification.json).
+
+
+### Final presentation revised for a live talk — December 7, 2026
+
+Revised the first PowerPoint at the user’s request to use more natural wording, a simple visual style and a settled slide selection. The current deck has 10 main slides timed for 12 minutes and two optional discussion slides: the full fresh64 method table and the equal-budget scalar-search result. Repeated synthesis and conclusion material is combined. Sources, detailed experiment setup, uncertainty and most qualifications remain in native speaker notes; necessary reconstruction/adaptation and outcome-informed labels stay visible. The first 18-slide deck is preserved unchanged as the original draft.
+
+Reviewed Anthropic’s PowerPoint skill and Harvard Catalyst scientific-slide guidance; retained the local Artifact Tool workflow without installing external code. Regenerated four plots with simpler labels using the same scientific values. Corrected the optional scalar-search table’s nominal cost to the recorded one score query and labeled the uniform expectation as “uniform average.” No experiment, retraining, new statistical estimate or favorable-cohort substitution occurred.
+
+The revised PPTX passes package/layout/font/import checks with no findings or warnings. All 12 native notes match authored content; all four embedded figure hashes and displayed table values were checked. Figure preparation passed 101 source/arithmetic checks. All 12 final re-imported slides were rendered and visually reviewed. Native Microsoft PowerPoint execution was not tested.
+
+[Current PowerPoint and notes](reports/final-presentation-2026-12-07/README.md) · [Final slide selection](reports/final-presentation-2026-12-07/SLIDE_PLAN-v2.md) · [Revised delivery verification](reports/final-presentation-2026-12-07/delivery-verification-v2.json).
