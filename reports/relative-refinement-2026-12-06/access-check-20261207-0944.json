@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-07T14:44:59.348034+00:00",
+  "checked_eastern": "2026-12-07T09:44:59.348034-05:00",
+  "job_id": 7603107,
+  "access": "unavailable",
+  "reason": "Configured shared ICE control socket is absent; no alternate authenticated DML/VLM/ICE socket was found.",
+  "remote_status_observed": false,
+  "last_verified_status_receipt": "status-20261207-0814.json",
+  "reconnect": "bash /Users/yluo/.local/bin/ice-connect",
+  "job_or_protocol_changed": false
+}

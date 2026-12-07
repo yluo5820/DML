@@ -1,6 +1,8 @@
 # Relative-improvement scorer and fresh comparison
 
-**Submitted:** ICE job **7603107**, December 6 at **21:46:14 Eastern**. Still pending at **08:14 Eastern on December 7**, but the existing job now has a backfill start estimate of **08:51:52 today**. No allocation or run output yet. [Latest status](status-20261207-0814.json). Code is fixed at `07adc9ba220dd510659316c40900e2f5b3a1aea5`. One compatible GPU, 12 CPUs, 64 GiB, 12 hours across `coc-gpu,ice-gpu`. Both heads and all 64 fresh states are frozen. [Launch receipt](launch.json) · [Continuation record](continuation.json).
+**Current access:** unavailable at approximately **09:44 Eastern on December 7** because the shared SSH control socket has expired. The job's current state and ETA cannot be verified. Last verified at08:14: job **7603107** was pending, with an08:51:52 backfill forecast; that forecast is now stale. Lost access does not imply job failure. Reconnect in the user's terminal with `bash /Users/yluo/.local/bin/ice-connect`. [Access check](access-check-20261207-0944.json) · [Last verified scheduler receipt](status-20261207-0814.json).
+
+**Submitted:** December6 at21:46:14Eastern. Code is fixed at `07adc9ba220dd510659316c40900e2f5b3a1aea5`. One compatible GPU,12 CPUs,64 GiB,12 hours across `coc-gpu,ice-gpu`. Both heads and all64 fresh states are frozen. [Launch receipt](launch.json) · [Continuation record](continuation.json).
 
 ## Deployable intervention
 
@@ -46,6 +48,6 @@ Both frozen heads selected lambda 1 from the prespecified grid. The relative hel
 
 [Model manifest](model-manifest.json) · [Cross-validation](cv-results.json) · [Training audit](training-independent-audit.json) · [Inference engineering](inference-engineering.json) · [Independent inference audit](inference-independent-audit.json) · [Integration tests](local-tests.json) · [Runtime/storage checks](runtime-storage.json).
 
-The observed-workload estimate is 4–6 hours after actual allocation for setup, collection and node audit, with download and independent verification afterward. The 12-hour request preserves the conservative complete-cohort gate. If the current 08:52 start forecast holds, node results are estimated around 12:52–14:52 Eastern, followed by independent download verification. This would fit the deadline, but depends on allocation and successful engineering/runtime/audit checks. No duplicate or fallback run was launched.
+The observed-workload estimate is 4–6 hours after actual allocation for setup, collection and node audit, with download and independent verification afterward. The 12-hour request preserves the conservative complete-cohort gate. The08:14 scheduler snapshot implied12:52–14:52Eastern node results if its forecast held, but access was lost before that start could be verified. Do not treat this as a current ETA; actual allocation and engineering/runtime/audit checks must be confirmed after reconnection. No duplicate or fallback run was launched.
 
 The [fresh64 candidate-size secondary analysis](../candidate-set-size-fresh64-2026-12-07/README.md) is fixed before outcomes. It reuses the full banks only after parent verification, adds no trials, and leaves the relative-head primary and matched-absolute comparison unchanged.

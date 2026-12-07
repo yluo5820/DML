@@ -1,6 +1,6 @@
 {
   "schema": "dml-relative-refinement-continuation-v1",
-  "state": "pending_expected_start",
+  "state": "access_unavailable_current_job_state_unknown",
   "job_id": 7603107,
   "submitted_eastern": "2026-12-06T21:46:14.290692-05:00",
   "source_revision": "07adc9ba220dd510659316c40900e2f5b3a1aea5",
@@ -105,7 +105,7 @@
   "estimate_scope": "Observed predecessor workload plus setup and node audit; independent download verification follows. Conservative full-horizon projection 10.65h before setup; actual node gate mandatory.",
   "queue_forecast_eastern": "2026-12-07T08:51:52-05:00",
   "queue_forecast_is_guarantee": false,
-  "deadline_risk": "Existing job predicts Dec7 08:51:52 start. If this holds and allocated-node gates pass, predecessor runtime suggests node results12:52\u201314:52Eastern plus independent download verification. Still pending; estimate can move.",
+  "deadline_risk": "Current job state and ETA unverified because the shared SSH socket is unavailable. Last verified at08:14Eastern: pending with an08:51:52 forecast, now stale. Retain4\u20136hours after actual allocation as historical estimate, not a current wall-clock ETA.",
   "monitor": [
     "squeue/sacct job7603107",
     "Slurm output/error",
@@ -130,7 +130,7 @@
   ],
   "ssh": "bash /Users/yluo/Downloads/Projects/DML/cluster/ssh.sh",
   "reconnect": "bash /Users/yluo/.local/bin/ice-connect",
-  "last_updated_unix": 1796649262.421589,
+  "last_updated_unix": 1796654699.348034,
   "last_checked_eastern": "2026-12-07T08:14:22.421589-05:00",
   "last_status_receipt": "status-20261207-0814.json",
   "scheduler_assigned_start": "2026-12-07T08:51:52-05:00",
@@ -144,5 +144,8 @@
     "run_only_after_parent_verified": true,
     "new_rollouts": 0,
     "primary_unchanged": true
-  }
+  },
+  "last_access_attempt_eastern": "2026-12-07T09:44:59.348034-05:00",
+  "last_access_receipt": "access-check-20261207-0944.json",
+  "access_required": "User runs bash /Users/yluo/.local/bin/ice-connect in their own terminal and replies connected."
 }
