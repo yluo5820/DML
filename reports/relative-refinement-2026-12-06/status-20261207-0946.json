@@ -1,0 +1,577 @@
+{
+  "checked_utc": "2026-12-07T14:45:59.157034+00:00",
+  "commands": {
+    "squeue": {
+      "stdout": "             JOBID        STATE         TIME          START_TIME NODELIST(REASON)\n           7603107      RUNNING      1:20:03 2026-12-07T08:25:56 atl1-1-03-004-21-0\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "squeue_start": {
+      "stdout": "             JOBID PARTITION     NAME     USER ST          START_TIME  NODES SCHEDNODES           NODELIST(REASON)\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "sacct": {
+      "stdout": "JobID|State|Start|End|Elapsed|ExitCode|NodeList\n7603107|RUNNING|2026-12-07T08:25:56|Unknown|01:20:03|0:0|atl1-1-03-004-21-0\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "scontrol": {
+      "stdout": "JobId=7603107 JobName=dml-relative-refinement\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583339 Nice=0 Account=coc QOS=coc-ice\n   JobState=RUNNING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=01:20:03 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-12-06T21:46:14 EligibleTime=2026-12-06T21:46:14\n   AccrueTime=2026-12-06T21:46:15\n   StartTime=2026-12-07T08:25:56 EndTime=2026-12-07T20:25:57 Deadline=N/A\n   PreemptEligibleTime=2026-12-07T08:55:56 PreemptTime=None\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T08:25:56 Scheduler=Backfill\n   Partition=coc-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:815064\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=atl1-1-03-004-21-0\n   BatchHost=atl1-1-03-004-21-0\n   NumNodes=1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1\n   AllocTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1,gres/gpu:l40s=1\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0\n   Features=H100|H200|A100-80GB|A100-40GB|L40S|A40 DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   SubmitLine=sbatch --parsable --chdir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.err --export=ALL,DML_BUNDLE=/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06,DML_BUNDLE_MANIFEST_SHA256=196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03,DML_RESULTS=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06,DML_PRIOR_ALLOCATION_SECONDS=0 /storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm\n   StdErr=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.out\n   TresPerNode=gres/gpu:1\n   TresPerTask=cpu=12\n\n",
+      "stderr": "",
+      "returncode": 0
+    }
+  },
+  "files": {
+    "supervisor_status.json": null,
+    "workflow_status.json": {
+      "size": 384,
+      "mtime": 1796654669.0,
+      "tail": "{\n  \"state\": \"running\",\n  \"passed\": false,\n  \"phase\": \"collection\",\n  \"allocation_start_unix\": 1796649956.0,\n  \"allocation_end_unix\": 1796693156.0,\n  \"updated_unix\": 1796654669.71233,\n  \"config_sha256\": \"17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272\",\n  \"source\": 69218,\n  \"role\": \"fresh\",\n  \"completed_engineering_banks\": 3,\n  \"completed_scientific_sources\": 18\n}\n"
+    },
+    "failure-status.json": null,
+    "engineering/verification.json": {
+      "size": 29009,
+      "mtime": 1796651391.0,
+      "tail": "son\": \"537ba54b98523071ae09da867743844ecef2b2fb2107e29be4727188e56f3889\",\n        \"construction/snapshot-layout.json\": \"99da269fc96ef5ab623386ef41b492b76ec9fb0866f5e914d49799ed5d1ab7aa\",\n        \"construction/static-passive.json\": \"26194c08534a773092e85693050ea9240224e780a9e4a2984589fc4e53afd4f3\",\n        \"construction/workspace.json\": \"fc511924110a8d12cca5e6e030f10298c6b5d82a968aee743d8a788f67eda372\",\n        \"construction-receipts.json\": \"8a3ab731e2878326a55457418e3ebfeb2c40e9b2f68ee3d9dec06511f8abc39c\",\n        \"executable-bank.npz\": \"1d708f1c995fad144bd5e5983a1934202eb38b9a1bb7ba94c64218c76ecc2a98\",\n        \"native-batch-parity.json\": \"86b6969cfc9a0d6faadbc31773e81ebe4b7af6b418b0e0af418d5105641998ce\",\n        \"nominal-repeat.npz\": \"e9457cba5137ba518304c3e6bd06ce84fcc5ba11372fe7ef4429960c5ccd4115\",\n        \"outcome-00.npz\": \"e448ef6f6c1aa9d8e546956ba52782c7ce9980f17786b7761324429d7d7c0594\",\n        \"outcome-02.npz\": \"7b7a4e78f82a1d2efda2d2450e46fa94f6e64aac216a31f02aaff4745bcce218\",\n        \"outcome-03.npz\": \"b6a1de1e366b9ecefe20bc9608c996b9466c13dea04c215b31c8e8b54106b958\",\n        \"outcome-04.npz\": \"fe7462df5022143d781f434fd014f997689f04e7738b7d969b34c1c6ffc107c4\",\n        \"outcome-05.npz\": \"52bd618f2168a3d95c3d336419450d8c823c973c84d31c8a1724dd1efcd3328f\",\n        \"outcome-06.npz\": \"d13cf145360d2c1bed649af2604aadf090e3115f5f8e65936259af7b4ce47b6e\",\n        \"outcome-07.npz\": \"f93255aad7f4eb8f0628c3082125f8480a84fb42bb6681f23ce19a934569bf66\",\n        \"outcome-08.npz\": \"6e96d6ddbf69b8e1458e67eab60759c0e123026e5a438f7b3b4cb644e0bdd96b\",\n        \"outcome-09.npz\": \"6548cf0e8e87a4319ba2fdc130c7b8e62d12dcd41eed6448ab1faac5e7a51681\",\n        \"outcome-10.npz\": \"91327857d0dd8001bb0e81af7375676e54f63017d9a880e29c3e603eef58f963\",\n        \"outcome-11.npz\": \"0a7ad43d4b99d4565fa7ad7a77b531b5dbe4d1e1ccc9c9cfd1826b6cac74b951\",\n        \"outcome-12.npz\": \"e292ad41b87c6fbd8ba56568425976ff3685bb41b16242d2e28b0d4fb4bee41d\",\n        \"outcome-13.npz\": \"091dc00e4da5112d72968575052e41d5b9ebaa7997d76124754dee1619a6cdcf\",\n        \"outcome-14.npz\": \"ceb96b9d8e39fddaf24f4d402215efe22e3965e0f9c78266c20f7f8dc36e3efc\",\n        \"outcome-15.npz\": \"cf0aa0a3854f003a78ebee24617072cbde2de56a9128054c2dda7fdf243e0650\",\n        \"outcome-16.npz\": \"cf55511411bb85532413046e9a64b67ed9f366d8fdabbc188c2d587b9bba441f\",\n        \"outcome-17.npz\": \"f2566b76cdb7a02392b44db5aa9479dcd64782678b1a6e7aff62848766cd26fd\",\n        \"outcomes.npz\": \"12fdfee8fac68855ea061fe8ec241b2cc7b8bc8eefdbb76a562c7f7d02ef1204\",\n        \"prefix/bank.npz\": \"4fb8b3493238db47f184a4c90e7a0ace5f76cf9da3b27db4808d355a20f91d5b\",\n        \"prefix/complete.json\": \"3e3796514c3d034477d3fedd1ee84c066de7f29b3ea0b1e2cdbc3f7f02faf046\",\n        \"prefix/nominal.npz\": \"4598c6c974c6f3a8cda18c155a0e39f3d2c8f3204c85fe4ced910809c72504c4\",\n        \"prefix/policy_queries.json\": \"3dd70824557d992553b75434954dab3f981e64f1da956703b2d5317b81c79c1f\",\n        \"prefix/pre_action_lock.json\": \"b7032a72889579cee9c8a9a24e4e4ac39c332dacecb1240e8076135df564bf1e\",\n        \"prefix/prefix.npz\": \"eeb842fd2815e34f914cc7564479131e2dc89ad0969496ee5006e6579a050871\",\n        \"prefix/snapshot.pkl\": \"fbb2410fc3f3893b40a472db87ddca562b435e7fa4ba207384538ff2ab7479ab\",\n        \"reverse-00.npz\": \"c890f2b188d0ae433b9b9efa2d3b9084ad2dcc31782c54ef53f79f60f516a421\",\n        \"reverse-02.npz\": \"fca1acf70b1876564f2573957f2ef706eb6d0f8535290864ac34e1ab83c4b8cb\",\n        \"reverse-03.npz\": \"ae27fb3a8651d416b6184d02db0f9c3b3030a144ce5bda95e73e4e5e06b9f7bf\",\n        \"reverse-04.npz\": \"0f8101c0bb3263990caac8407a0977fa47e8491a61e4ec7395725cc60350ebde\",\n        \"reverse-05.npz\": \"9183fbc5665cef5ebe4a774ac1ad543ed2bae6fd9444eba16a6b3ea5d3c61b53\",\n        \"reverse-06.npz\": \"e8ad084a963742b54bfbe532813700c0ee087c711f23aaba8a970b5d5bd29e11\",\n        \"reverse-07.npz\": \"026b706d0172daffcee92711fc7bb885a7c3ea7ae31041fa448d2fbc6be95769\",\n        \"reverse-08.npz\": \"6702aedc988accb431715c7adf1fbadf79afbb1c9c41abccc74a603522bec95f\",\n        \"reverse-09.npz\": \"26c70f8983028a582b183dceb2a9c81ea1c835c49e354ea9f16024b9d061e048\",\n        \"reverse-10.npz\": \"5fd3240b51a3b7e7da152d38233ec31c996207da52b489567dfe25f27c1287a2\",\n        \"reverse-11.npz\": \"4390263c9d718bdc0c81c1d6501795b34723ad75045045094ee6bc448671d7a0\",\n        \"reverse-12.npz\": \"40d0ca980f6970866bd01d9856e19abd12d3ff5a84984b2223b49585fbb269ec\",\n        \"reverse-13.npz\": \"1d43a63e477f205a292867cd4fd92f534c2db13d827b370406760d2312a35eae\",\n        \"reverse-14.npz\": \"d70a5c2ff7c2bb4112850991839042cedb64051ac57eff9ecbfa6b3dbc8ef936\",\n        \"reverse-15.npz\": \"d3e4d91426304b2ac9428ffcc12ae45e82cf6c3e635102fdb6ae7f519e0ae979\",\n        \"reverse-16.npz\": \"42faee4cbf0def58bee5bf4942e0fb26aa97700248eaa3ed94e1459d6918e828\",\n        \"reverse-17.npz\": \"3a73c4383a5aa1ccf4e14405efa2f85055a571e9064d0ebe0f1e27adf3228041\",\n        \"score-receipt.json\": \"6a51943d4a78f1fff714f307c924fffce8fd70d76895c20635e7378195615fb3\",\n        \"scores.npz\": \"e0f5ca04e5f4a092f9c1b9ecd8ebd61cd780649af7065a74cef09d71eccf3cde\",\n        \"throughput.json\": \"7a3911c21b14965572ab00ebab8c53680533fea6257b14847d2868b777b9f076\"\n      },\n      \"relative_path\": \"engineering/66990-dev\"\n    },\n    {\n      \"complete\": true,\n      \"source\": 66991,\n      \"role\": \"engineering_fresh\",\n      \"futures\": [\n        100,\n        101,\n        102,\n        103,\n        104,\n        105,\n        106,\n        107\n      ],\n      \"config_sha256\": \"17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272\",\n      \"early_success\": false,\n      \"allocated\": true,\n      \"construction_failures\": 0,\n      \"unique_executable_chunks\": 17,\n      \"logical_slots\": 18,\n      \"exact_replay_and_order\": true,\n      \"replay_status\": \"passed\",\n      \"timings\": {\n        \"prefix_seconds\": 1.4213288738392293,\n        \"construction_scoring_seconds\": 114.7052789782174,\n        \"outcome_seconds\": 71.62694134563208\n      },\n      \"elapsed_seconds\": 187.76025003986433,\n      \"files\": {\n        \"choice-lock.json\": \"3b0169e5dce8f804841bc45e9f4bd1f155e3d47667d7559b27a10036ecd2224a\",\n        \"construction/controller-model.xml\": \"999f6993e636b1f4adcd938bb4a7652c155c5ec7156ca87923b68521bed4366c\",\n        \"construction/conversions.jsonl\": \"d1cbc9e7852618ef35f06f2856b3ba4d8c69fa583ab2ad561425550ef4a54acf\",\n        \"construction/current-parity.json\": \"c95aef15d9f5d5e9c8bfefdab5d1e0b607670818d6baee2882000eabee80d133\",\n        \"construction/native-model.xml\": \"e567e4ecddbcd9b0a015ed011990bca61ea4d950a38f9b90cec00364be18a448\",\n        \"construction/parity-input.json\": \"798adbb79d7dfe79f1569a5e514dfc840d29994ce8ddcec4badef707bc45fbf1\",\n        \"construction/planned-offsets.npz\": \"9f7399721e6c0e25c03f71ca855b73eedbce6b787567739cbba609887aa0b180\",\n        \"construction/planner.json\": \"db64e48327b55aee224bdf477c82ca254d278656a98f90bd277402da2aed8703\",\n        \"construction/platform-identity.json\": \"323cb1bd4e92fd6802587ba7109032f6f09e4d5f48eef8c6c3522a2134c85373\",\n        \"construction/proposed-bank.npz\": \"76c83b96fc69eda1584d57f61086302d74eb53306fd77fc522c9b9511c27d532\",\n        \"construction/robot.json\": \"cf584403121361d90cbb547a9492987888686f56ffc8f568c3da671cf34351f6\",\n        \"construction/snapshot-layout.json\": \"a0b4b756203311deadb90f376d17c8fd85cec2d15167aa25fbb355eb0a209dac\",\n        \"construction/static-passive.json\": \"26194c08534a773092e85693050ea9240224e780a9e4a2984589fc4e53afd4f3\",\n        \"construction/workspace.json\": \"fc511924110a8d12cca5e6e030f10298c6b5d82a968aee743d8a788f67eda372\",\n        \"construction-receipts.json\": \"723143727d3395df126327571d4cda7349a18c3f110832ae9f576637e6fb59df\",\n        \"executable-bank.npz\": \"92a5f3790e5268ff8c08e0964c589286e3a485e8b74ae5276a1824e912b9fda3\",\n        \"native-batch-parity.json\": \"19c649643b7420174fd441a555acb94de698e9a00aac4edbc475bcff79e64b4c\",\n        \"nominal-repeat.npz\": \"21cc35fb4e870e751507f93ac6dac54a9c8f09a0d54672348e779205eff37ed8\",\n        \"outcome-00.npz\": \"121314ca95bce6b8187a0b3a9c70d71510f88abc535282d0207ead74afd7c853\",\n        \"outcome-02.npz\": \"bdf3e672ab576e07b85b6e660c2eefce98bde630154e20249c11c89f0aef2147\",\n        \"outcome-03.npz\": \"2e7dab6265bff254e195ef8fbe906767044ff49400b6836d2a5b846debe69b44\",\n        \"outcome-04.npz\": \"2e8f8b32cca4f801c7a1939e845cb9291544ed2afc41e279bf02b0779e2de4ea\",\n        \"outcome-05.npz\": \"53b7ba497f3d50e8872384274bcd7951e4003d5e115fdd86a1f23ea3717836b7\",\n        \"outcome-06.npz\": \"f87c0b1840ca6435f60bec353f2b98fa451965f146c34807a5002e10156ad1d2\",\n        \"outcome-07.npz\": \"e1a0bf31d50903773550bf6f53f14f71a757d12f5318ab0dc2d076dffe022229\",\n        \"outcome-08.npz\": \"a2be11a271f891a58d9e5d651d0c939403e25234015914807377fcb94a8119f2\",\n        \"outcome-09.npz\": \"5cc51ff5f329a36ef9063b12224a538e117a7ad5a3bd0b8945c9a8285e0441fb\",\n        \"outcome-10.npz\": \"2a865e04d298dd386c3317dfd604b86bd460339aea6a1a37746047866e7fa84a\",\n        \"outcome-11.npz\": \"5c7c142850f3168fb3dee95df46d79e72628077f49867b849bc0e136538ae3bf\",\n        \"outcome-12.npz\": \"041313344e76ae0412692cf3b0e4a543fe8c34859b37dd02ac5035de6d9839f1\",\n        \"outcome-13.npz\": \"ca56df8b86005194194c21dff4e4e198a5383bcc95aa4a05ee1c339267d36913\",\n        \"outcome-14.npz\": \"ec15ac39c9a995143906a35957eb8b2334faa625c5445eee33c1a3e67e775f3e\",\n        \"outcome-15.npz\": \"0882c3039ddb4c259bedb70df3a849a2f10319c698653f9aaea00c123dce1584\",\n        \"outcome-16.npz\": \"77e476a6ffe5380dc5a96469fdf55e7b7b4390ec7dc681b153a025920b5a4943\",\n        \"outcome-17.npz\": \"c2e4e349e1d2656268e713d97d6fc49fb984970ebdc537758e9ae9c5246cc7e1\",\n        \"outcomes.npz\": \"0557506cf0065d35233e347bef58d3cae1d3142715877c83de1b9fdc2334af69\",\n        \"prefix/bank.npz\": \"f2b4475a146baa4b9eba907e0c2603e94dca2783da6d9b33f5372debdd850162\",\n        \"prefix/complete.json\": \"67f45abb548cd55e05c8c325031703df625d353fed3888e3e0858999784383d5\",\n        \"prefix/nominal.npz\": \"d932b0449e0d75df9ca07978b8048e278c370a4c6f3b323f504495fc18ecdf79\",\n        \"prefix/policy_queries.json\": \"3d13ccc903043d3f341718e8164639e24ed9f809d2a4fd9ffd4b648284da9985\",\n        \"prefix/pre_action_lock.json\": \"6e58d16b58d7bfd941e9e32ec7e41fa4c6686a2b6cfaa97ecd20d9f1675e17b5\",\n        \"prefix/prefix.npz\": \"2b7081286e213406eef5b27a3bc28507708c1ac25f0ce3de95f449f0c6b41114\",\n        \"prefix/snapshot.pkl\": \"b11154e49a2ff4404c45e92a12986f4587c19894d81fb257e2ba774df0038456\",\n        \"reverse-00.npz\": \"51a86fd51269bd81ca9236cd02c58e9b2f33f0b18f5fff33b3baa615846bf5ea\",\n        \"reverse-02.npz\": \"5b523602841a5f3c3155ab6bbe8ce0ed876818b6fa20b8763912086a6303d5d9\",\n        \"reverse-03.npz\": \"6d0ca4a93a4ba241739143df0c9eba0aeb70ad7c953d342409b3a0a5238b23aa\",\n        \"reverse-04.npz\": \"76a8f8068b4e52b62803abf1fd15344d9877448e3eec119291f5af0543a67b64\",\n        \"reverse-05.npz\": \"fe539bad4298f5acccc82aef576f3c6f1d4753764dea269175b5d0d6ec295f94\",\n        \"reverse-06.npz\": \"87e028ae8b0c9bdf2b240a8a0bf036a404bdf5ef290b601f7944bcc74dc4f60e\",\n        \"reverse-07.npz\": \"1db4290bc9430bdb219af0cb239c7ea319b98a4bafa5e3bbef509911f0ae9a40\",\n        \"reverse-08.npz\": \"2cd7abf630f72ebc392d6f2e0099176f8c3c310496bdfbbfd62bdf639a1521cd\",\n        \"reverse-09.npz\": \"beb7be9746c30ee2f19a82bf1fcea11628dfa6f0ffdbabea3ca79b93937ccf9c\",\n        \"reverse-10.npz\": \"12769e680699b45c03f905a16930f14642b88072193516bdea959437c06c0ad7\",\n        \"reverse-11.npz\": \"b92733ce245317c5b4378515ff2cd0020c6ec16935f15d0cbfea4938d68d1230\",\n        \"reverse-12.npz\": \"530c233db221ab10c43755a315caf8431e4e7186c309cd3dd07fd588c84d1fa8\",\n        \"reverse-13.npz\": \"5a02909ea9a97db7c6878c0e6e378b9343c22695f09121266940deb908c371cc\",\n        \"reverse-14.npz\": \"839ddd23df04479933d693b95722257be4df509d34b1d08d2b4933f13b9b8e55\",\n        \"reverse-15.npz\": \"edbfbf4c3569c329ada06916f395c08e9e86a001c32b083e4f298ef11b527da8\",\n        \"reverse-16.npz\": \"1428de39fa215ef19e02e357665a105769a6d475b7d9628e50a2bfbc13a38bec\",\n        \"reverse-17.npz\": \"afdb42421d2aabd549db7eb5aaf7c0aaf1546d636a74562a43e3e0f3a83ddb1d\",\n        \"score-receipt.json\": \"8955bf8a66244d834d2626d0b8b505c49a7e8c92c50265f0eaf9efe8c5eaaa44\",\n        \"scores.npz\": \"5a0f495247dc6b9578d10c2191f7143a1661bca25143b6a1b7a9e6b753675d32\",\n        \"throughput.json\": \"25cd03a1bea84d257c5924ca2514113f98db5288798b12613275abfe22139270\"\n      },\n      \"relative_path\": \"engineering/66991-fresh\"\n    },\n    {\n      \"complete\": true,\n      \"source\": 66991,\n      \"role\": \"engineering_dev\",\n      \"futures\": [\n        100,\n        101,\n        102,\n        103\n      ],\n      \"config_sha256\": \"17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272\",\n      \"early_success\": false,\n      \"allocated\": true,\n      \"construction_failures\": 0,\n      \"unique_executable_chunks\": 17,\n      \"logical_slots\": 18,\n      \"exact_replay_and_order\": true,\n      \"replay_status\": \"passed\",\n      \"timings\": {\n        \"prefix_seconds\": 1.429590605199337,\n        \"construction_scoring_seconds\": 112.0374759202823,\n        \"outcome_seconds\": 63.38579798908904\n      },\n      \"elapsed_seconds\": 176.88078525988385,\n      \"files\": {\n        \"choice-lock.json\": \"9efa4ad655543d308c8b0ffa591b34f44d6673104f617144d08a974090085fa4\",\n        \"construction/controller-model.xml\": \"999f6993e636b1f4adcd938bb4a7652c155c5ec7156ca87923b68521bed4366c\",\n        \"construction/conversions.jsonl\": \"9d7e8992314560730428535ba1284f7bb64dcdc80733e59184d7513a0baba025\",\n        \"construction/current-parity.json\": \"c95aef15d9f5d5e9c8bfefdab5d1e0b607670818d6baee2882000eabee80d133\",\n        \"construction/native-model.xml\": \"e567e4ecddbcd9b0a015ed011990bca61ea4d950a38f9b90cec00364be18a448\",\n        \"construction/parity-input.json\": \"798adbb79d7dfe79f1569a5e514dfc840d29994ce8ddcec4badef707bc45fbf1\",\n        \"construction/planned-offsets.npz\": \"9f7399721e6c0e25c03f71ca855b73eedbce6b787567739cbba609887aa0b180\",\n        \"construction/planner.json\": \"156a62b293034c188170630ad9db8df4e0a0f4c67663dd3a1915c8f93349d787\",\n        \"construction/platform-identity.json\": \"323cb1bd4e92fd6802587ba7109032f6f09e4d5f48eef8c6c3522a2134c85373\",\n        \"construction/proposed-bank.npz\": \"76c83b96fc69eda1584d57f61086302d74eb53306fd77fc522c9b9511c27d532\",\n        \"construction/robot.json\": \"cf584403121361d90cbb547a9492987888686f56ffc8f568c3da671cf34351f6\",\n        \"construction/snapshot-layout.json\": \"a0b4b756203311deadb90f376d17c8fd85cec2d15167aa25fbb355eb0a209dac\",\n        \"construction/static-passive.json\": \"26194c08534a773092e85693050ea9240224e780a9e4a2984589fc4e53afd4f3\",\n        \"construction/workspace.json\": \"fc511924110a8d12cca5e6e030f10298c6b5d82a968aee743d8a788f67eda372\",\n        \"construction-receipts.json\": \"6c78a9ad885b37bd5d0fb57631b6650946065372df8717d3cb9b4b3a4155d933\",\n        \"executable-bank.npz\": \"92a5f3790e5268ff8c08e0964c589286e3a485e8b74ae5276a1824e912b9fda3\",\n        \"native-batch-parity.json\": \"86b6969cfc9a0d6faadbc31773e81ebe4b7af6b418b0e0af418d5105641998ce\",\n        \"nominal-repeat.npz\": \"f76b78b11b9c5fb9aeca64be97da62e70d139e5c91a3695e5b42d556efb8eb2a\",\n        \"outcome-00.npz\": \"2fea871295fc23206c2f8fa0643e1146c069c67939f6d2d8b76dce945dfb9f15\",\n        \"outcome-02.npz\": \"948f086a2bcbe8fe56c5f0db7477be6eb007e50e5b15cef6a4042a8dbe06b735\",\n        \"outcome-03.npz\": \"5f6681cb089884ff09f36de306a33e71a6cb7166fcf0749351f71163d1ed1aca\",\n        \"outcome-04.npz\": \"2d3e5ae798e4b7e4d9757bbfbc013d7d60ee5ea69fe42e957bb30ad527348f19\",\n        \"outcome-05.npz\": \"91d16144db2e6f019223ddff122d2defa7611066e09f628ecd7ce6b04cf9dee4\",\n        \"outcome-06.npz\": \"b783b62feb27137b4e0f98df03be3ea742f22b4701d39a8e2e0257592ba9b1e9\",\n        \"outcome-07.npz\": \"89f12846df14d945157127837cb90664798544845e9e03b2fd62e5b478950c44\",\n        \"outcome-08.npz\": \"4e9ed147b5fda0ba2039f926957421ae0b5b579322c0f82b0edf89c9ce4eb074\",\n        \"outcome-09.npz\": \"4617391fe561ab12e393959598c03181a252bd0adef37a4eec83d5eb0d996a39\",\n        \"outcome-10.npz\": \"edc611970cc7adb8e1f392f164adb856b1b9804b5ca121272a9308fdd0ab573e\",\n        \"outcome-11.npz\": \"ab0377fd0701ec2dfd229ed496b1ee76c50067c27e3f9baa3f1d55257f720d4f\",\n        \"outcome-12.npz\": \"8e9ba5a63cb0e1838205128b0111a94d28c57fbe3e465835bf20c0cbf0388ce8\",\n        \"outcome-13.npz\": \"f18e76f7683d6fb400d932eb55052eb96ff6f2844cb1b90c9d9a3a84e40ed7be\",\n        \"outcome-14.npz\": \"23ce2ec89a39b407d3aeed378893b640852f648682b54b6c6a349e730e5b0a4c\",\n        \"outcome-15.npz\": \"9b2b318eaf6bcaee5d81f68ccfd891e9f3732e36623b472b712cb708267db784\",\n        \"outcome-16.npz\": \"1a20d3b6f1f7bd4e67ef49b6e4ea6c2e8d35dd4384d5b864e2692db5701b898f\",\n        \"outcome-17.npz\": \"3447eebf306d2bb94cff6a4a0b8f960f59d27f4a2c15218567f9182fc3e38186\",\n        \"outcomes.npz\": \"12fdfee8fac68855ea061fe8ec241b2cc7b8bc8eefdbb76a562c7f7d02ef1204\",\n        \"prefix/bank.npz\": \"f2b4475a146baa4b9eba907e0c2603e94dca2783da6d9b33f5372debdd850162\",\n        \"prefix/complete.json\": \"1ddf01d1d5ddc5d2a56f3463a280b79a943f1d43521fd5381467385bac691594\",\n        \"prefix/nominal.npz\": \"d932b0449e0d75df9ca07978b8048e278c370a4c6f3b323f504495fc18ecdf79\",\n        \"prefix/policy_queries.json\": \"3d13ccc903043d3f341718e8164639e24ed9f809d2a4fd9ffd4b648284da9985\",\n        \"prefix/pre_action_lock.json\": \"b8bc4094a4b0d444faf01426930314caa036599723a74b4fbb807186f52cad93\",\n        \"prefix/prefix.npz\": \"2b7081286e213406eef5b27a3bc28507708c1ac25f0ce3de95f449f0c6b41114\",\n        \"prefix/snapshot.pkl\": \"b11154e49a2ff4404c45e92a12986f4587c19894d81fb257e2ba774df0038456\",\n        \"reverse-00.npz\": \"d0e07f697e41b93d2c6c168303a7a0536002f3aafeff55bf7151f041b0b174b3\",\n        \"reverse-02.npz\": \"f86ebbc6fae186d2e8576f7b4824e8ae1da4fb64ef440eb653ea019be70e6cde\",\n        \"reverse-03.npz\": \"287351b33a9e824da27053250639c655f302f09c9e17e58875b54ca8e77325f7\",\n        \"reverse-04.npz\": \"8b7e5ac00465d7fde85ef8af114fd918256c6778c600349a0b965562954a83a0\",\n        \"reverse-05.npz\": \"6d8a8f619f9d9140ca87f6c2809656d2ff01f5e2ab05be548ce92b05ebd1d8c1\",\n        \"reverse-06.npz\": \"fc316876efc46d8b0909f956cde2fc02a6fe4334fb9cbeb3b01ed1eb73e7a1f4\",\n        \"reverse-07.npz\": \"b912ffb5848bd2ceb26dc88024ad347f4f5fbb6c8e57cbbc518728459d76c245\",\n        \"reverse-08.npz\": \"368a2eff4d31c8e036e9cb9552bd31e1ee3a895cacfc2239272ba688359e7ebc\",\n        \"reverse-09.npz\": \"2d4f7074081890f8550713583cb6a2f5d8b9af3abd01e3eb5c63b5eeac85b35b\",\n        \"reverse-10.npz\": \"44d1f444da3298bcfd975a45b91c4dbae01be6e80df6149c8536a5ea6001f8c5\",\n        \"reverse-11.npz\": \"9693034475b5279f04e3d3b47826503f356b1200e2c7903e4f4da50c11ee04fb\",\n        \"reverse-12.npz\": \"c891f45872ae0db8b91c09e5ddbae73bb5224d60f2aa7942e71f39744a64e7b6\",\n        \"reverse-13.npz\": \"514d72eb0e04a26de9a69df8498befa5e3bc50a2bd55305572b5b572ae578143\",\n        \"reverse-14.npz\": \"4b7dde74f3b76152a6c9bc493dceca8b5485e328ee29029f50dace512413b3c7\",\n        \"reverse-15.npz\": \"ebfffc682f6480b4d64daed328e57a1fa9da2c47e5e63a7fcd2c96ec626ebef0\",\n        \"reverse-16.npz\": \"76e1990e26d39b81725a3d0f6056368dd36c4076255e7773f7e2ec252a3e2b89\",\n        \"reverse-17.npz\": \"df2737b2a4a88f5506da5b2e2e3cc6a70412cf6e98a210bd4fb3b97243f9519b\",\n        \"score-receipt.json\": \"8955bf8a66244d834d2626d0b8b505c49a7e8c92c50265f0eaf9efe8c5eaaa44\",\n        \"scores.npz\": \"5a0f495247dc6b9578d10c2191f7143a1661bca25143b6a1b7a9e6b753675d32\",\n        \"throughput.json\": \"6c1e6cfc297e74a35787672cee63cc90f163ac2ea401d1c22d6fbe2f57a9ba04\"\n      },\n      \"relative_path\": \"engineering/66991-dev\"\n    }\n  ],\n  \"node_controller_gate_hashes\": {\n    \"node_gate_receipt\": \"cb9fe7c078f704f1c67b6a767162cc2d1cb0236e829da52c0ee7cf66951b8340\",\n    \"node_audit_receipt\": \"7f8e880e337f591f2503ca2616137de994d1c5857b0fd089e302d315ad1d25ea\"\n  },\n  \"native_batch_layouts\": [\n    4,\n    8\n  ],\n  \"exact_full_horizon_replay_order\": true,\n  \"whole_bank_profile\": [\n    {\n      \"prefix_seconds\": 1.8623634544201195,\n      \"construction_scoring_seconds\": 109.34248488489538,\n      \"outcome_seconds\": 2.2123653860762715,\n      \"outcome_executed_steps\": 914,\n      \"lanes\": 8,\n      \"prefix_construction_bytes\": 41543629,\n      \"outcome_bytes\": 734047\n    }\n  ],\n  \"source_identity_note\": \"Runtime prefixes generated natively on this node; saved-state controller validation is the separate node gate.\",\n  \"scientific_sources_collected\": 0\n}\n"
+    },
+    "runtime-gate.json": {
+      "size": 1569,
+      "mtime": 1796651391.0,
+      "tail": "{\n  \"passed\": true,\n  \"projected_seconds_including_reserve\": 35398.05555690061,\n  \"remaining_seconds\": 41644.64405584335,\n  \"projected_retained_bytes\": 8235183054,\n  \"usable_quota_bytes\": 11506914878,\n  \"projected_inodes\": 4262,\n  \"usable_quota_inodes\": 5162,\n  \"full_horizon_scaling\": 1.0,\n  \"conservative_factor\": 1.5,\n  \"science_sources\": 64,\n  \"fixed_cohort_sources\": 64,\n  \"development_sources\": 0,\n  \"fresh_sources\": 64,\n  \"scientific_order_check_sources\": 2,\n  \"logical_chunks_per_source\": 18,\n  \"engineering_banks_in_projection\": 0,\n  \"includes_prefix_construction_scoring_outcomes\": true,\n  \"quota\": {\n    \"available_bytes\": 13324689408,\n    \"available_inodes\": 6865,\n    \"used_bytes\": 308797857792,\n    \"used_inodes\": 993135,\n    \"raw_lfs_quota\": \"Disk quotas for usr yluo432 (uid 3184198):\\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\\n   /storage/ice1 301560408  314572800 314572800       -  993135  1000000 1000000       -\\n\",\n    \"checked_unix\": 1796651391.379601,\n    \"run_used_bytes\": 304245186,\n    \"run_used_inodes\": 326\n  },\n  \"measurement\": {\n    \"prefix_seconds\": 1.8623634544201195,\n    \"construction_scoring_seconds\": 114.7052789782174,\n    \"outcome_seconds\": 12.553255957068574,\n    \"outcome_executed_steps\": 2720,\n    \"lanes\": 8,\n    \"prefix_construction_bytes\": 44834883,\n    \"outcome_bytes\": 2202260.104712042\n  },\n  \"engineering_receipt_sha256\": \"6f93fe47313045401d293e547a5018808b17c8a5b246b96cf19ca7896c1f0227\",\n  \"config_sha256\": \"17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272\"\n}\n"
+    },
+    "collection-complete.json": null,
+    "independent-audit.json": null,
+    "completion.json": null,
+    "logs/launcher.log": {
+      "size": 706,
+      "mtime": 1796650634.0,
+      "tail": "2026-12-07T08:26:01-05:00 verify-unpack\n2026-12-07T08:26:07-05:00 build-gtdynamics\n2026-12-07T08:31:16-05:00 archive-backend-runtime\n2026-12-07T08:31:17-05:00 install-uv\n2026-12-07T08:31:23-05:00 python-environment\n2026-12-07T08:32:11-05:00 install-timm\n2026-12-07T08:32:11-05:00 pinned-runtime\n2026-12-07T08:32:19-05:00 stage-frozen-models\n2026-12-07T08:32:45-05:00 download-vjepa-checkpoint\n2026-12-07T08:33:12-05:00 verify-backbone\n2026-12-07T08:33:26-05:00 relative-model-contract\n2026-12-07T08:33:28-05:00 backend-verification\n2026-12-07T08:33:29-05:00 node-controller-gate\n2026-12-07T08:37:06-05:00 node-controller-audit\n2026-12-07T08:37:11-05:00 platform-identity\n2026-12-07T08:37:14-05:00 workflow\n"
+    },
+    "logs/workflow.log": {
+      "size": 28866,
+      "mtime": 1796654724.0,
+      "tail": "nstalled...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\n{\"phase\": \"engineering\", \"source\": 66990, \"role\": \"engineering_dev\", \"completed_engineering_banks\": 1}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n/tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/__init__.py:48: SyntaxWarning: invalid escape sequence '\\ '\n  /[_]\\  [~]\\/    |//  |\n/tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/__init__.py:48: SyntaxWarning: invalid escape sequence '\\ '\n  /[_]\\  [~]\\/    |//  |\n/tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/__init__.py:48: SyntaxWarning: invalid escape sequence '\\ '\n  /[_]\\  [~]\\/    |//  |\n/tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/__init__.py:48: SyntaxWarning: invalid escape sequence '\\ '\n  /[_]\\  [~]\\/    |//  |\n[robosuite WARNING] No private macro file found! (macros.py:57)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)\n[robosuite WARNING] To setup, run: python /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)\n[robosuite WARNING] No private macro file found! (macros.py:57)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)\n[robosuite WARNING] To setup, run: python /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)\n[robosuite WARNING] No private macro file found! (macros.py:57)\n[robosuite WARNING] No private macro file found! (macros.py:57)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)\n[robosuite WARNING] To setup, run: python /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)\n[robosuite WARNING] To setup, run: python /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...\nGot error: No module named 'robosuite_task_zoo'\n[robosuite INFO] Loading controller configuration from: /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\n{\"phase\": \"engineering\", \"source\": 66991, \"role\": \"engineering_fresh\", \"completed_engineering_banks\": 2}\n{\"phase\": \"engineering\", \"source\": 66991, \"role\": \"engineering_dev\", \"completed_engineering_banks\": 3}\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69200, \"completed_scientific_sources\": 0}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69201, \"completed_scientific_sources\": 1}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69202, \"completed_scientific_sources\": 2}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69203, \"completed_scientific_sources\": 3}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69204, \"completed_scientific_sources\": 4}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69205, \"completed_scientific_sources\": 5}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69206, \"completed_scientific_sources\": 6}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69207, \"completed_scientific_sources\": 7}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69208, \"completed_scientific_sources\": 8}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69209, \"completed_scientific_sources\": 9}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69210, \"completed_scientific_sources\": 10}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69211, \"completed_scientific_sources\": 11}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69212, \"completed_scientific_sources\": 12}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69213, \"completed_scientific_sources\": 13}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69214, \"completed_scientific_sources\": 14}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69215, \"completed_scientific_sources\": 15}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69216, \"completed_scientific_sources\": 16}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69217, \"completed_scientific_sources\": 17}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69218, \"completed_scientific_sources\": 18}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n"
+    },
+    "slurm_out": {
+      "size": 324,
+      "mtime": 1796649965.0,
+      "tail": "---------------------------------------\nBegin Slurm Prolog: Dec-07-2026 08:26:00\nJob ID:    7603107\nUser ID:   yluo432\nAccount:   coc\nJob name:  dml-relative-refinement\nPartition: coc-gpu\nQOS:       coc-ice\n---------------------------------------\nHost: atl1-1-03-004-21-0; Slurm job: 7603107; GPUs: 7\nNVIDIA L40S, 46068 MiB\n"
+    },
+    "slurm_err": {
+      "size": 86,
+      "mtime": 1796650331.0,
+      "tail": "Using Python 3.12.13 environment at: /tmp/dml-relative-refinement-7603107.q2B21G/venv\n"
+    }
+  },
+  "sources": [
+    "engineering/66990-dev/complete.json",
+    "engineering/66990-dev/prefix/complete.json",
+    "engineering/66991-dev/complete.json",
+    "engineering/66991-dev/prefix/complete.json",
+    "engineering/66991-fresh/complete.json",
+    "engineering/66991-fresh/prefix/complete.json",
+    "engineering/66990-fresh/complete.json",
+    "engineering/66990-fresh/prefix/complete.json",
+    "fresh/69207/complete.json",
+    "fresh/69207/prefix/complete.json",
+    "fresh/69213/complete.json",
+    "fresh/69213/prefix/complete.json",
+    "fresh/69202/complete.json",
+    "fresh/69202/prefix/complete.json",
+    "fresh/69206/complete.json",
+    "fresh/69206/prefix/complete.json",
+    "fresh/69210/complete.json",
+    "fresh/69210/prefix/complete.json",
+    "fresh/69208/complete.json",
+    "fresh/69208/prefix/complete.json",
+    "fresh/69215/complete.json",
+    "fresh/69215/prefix/complete.json",
+    "fresh/69217/complete.json",
+    "fresh/69217/prefix/complete.json",
+    "fresh/69218/prefix/complete.json",
+    "fresh/69209/complete.json",
+    "fresh/69209/prefix/complete.json",
+    "fresh/69216/complete.json",
+    "fresh/69216/prefix/complete.json",
+    "fresh/69201/complete.json",
+    "fresh/69201/prefix/complete.json",
+    "fresh/69204/complete.json",
+    "fresh/69204/prefix/complete.json",
+    "fresh/69211/complete.json",
+    "fresh/69211/prefix/complete.json",
+    "fresh/69205/complete.json",
+    "fresh/69205/prefix/complete.json",
+    "fresh/69212/complete.json",
+    "fresh/69212/prefix/complete.json",
+    "fresh/69203/complete.json",
+    "fresh/69203/prefix/complete.json",
+    "fresh/69200/complete.json",
+    "fresh/69200/prefix/complete.json",
+    "fresh/69214/complete.json",
+    "fresh/69214/prefix/complete.json"
+  ],
+  "top_level": [
+    "run-lock.json",
+    "logs",
+    "protocol.json",
+    "engineering",
+    "development-lock.json",
+    "receipts",
+    "workflow_status.json",
+    "runtime-gate.json",
+    "dev",
+    "fresh"
+  ],
+  "runtime_detail": {
+    "checked_utc": "2026-12-07T14:46:25.777466+00:00",
+    "engineering_summary": {
+      "passed": true,
+      "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272",
+      "node_controller_gate_hashes": {
+        "node_gate_receipt": "cb9fe7c078f704f1c67b6a767162cc2d1cb0236e829da52c0ee7cf66951b8340",
+        "node_audit_receipt": "7f8e880e337f591f2503ca2616137de994d1c5857b0fd089e302d315ad1d25ea"
+      },
+      "native_batch_layouts": [
+        4,
+        8
+      ],
+      "exact_full_horizon_replay_order": true,
+      "whole_bank_profile": [
+        {
+          "prefix_seconds": 1.8623634544201195,
+          "construction_scoring_seconds": 109.34248488489538,
+          "outcome_seconds": 2.2123653860762715,
+          "outcome_executed_steps": 914,
+          "lanes": 8,
+          "prefix_construction_bytes": 41543629,
+          "outcome_bytes": 734047
+        }
+      ],
+      "source_identity_note": "Runtime prefixes generated natively on this node; saved-state controller validation is the separate node gate.",
+      "scientific_sources_collected": 0
+    },
+    "engineering_keys": [
+      "passed",
+      "config_sha256",
+      "sources",
+      "node_controller_gate_hashes",
+      "native_batch_layouts",
+      "exact_full_horizon_replay_order",
+      "whole_bank_profile",
+      "source_identity_note",
+      "scientific_sources_collected"
+    ],
+    "runtime_gate": {
+      "passed": true,
+      "projected_seconds_including_reserve": 35398.05555690061,
+      "remaining_seconds": 41644.64405584335,
+      "projected_retained_bytes": 8235183054,
+      "usable_quota_bytes": 11506914878,
+      "projected_inodes": 4262,
+      "usable_quota_inodes": 5162,
+      "full_horizon_scaling": 1.0,
+      "conservative_factor": 1.5,
+      "science_sources": 64,
+      "fixed_cohort_sources": 64,
+      "development_sources": 0,
+      "fresh_sources": 64,
+      "scientific_order_check_sources": 2,
+      "logical_chunks_per_source": 18,
+      "engineering_banks_in_projection": 0,
+      "includes_prefix_construction_scoring_outcomes": true,
+      "quota": {
+        "available_bytes": 13324689408,
+        "available_inodes": 6865,
+        "used_bytes": 308797857792,
+        "used_inodes": 993135,
+        "raw_lfs_quota": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 301560408  314572800 314572800       -  993135  1000000 1000000       -\n",
+        "checked_unix": 1796651391.379601,
+        "run_used_bytes": 304245186,
+        "run_used_inodes": 326
+      },
+      "measurement": {
+        "prefix_seconds": 1.8623634544201195,
+        "construction_scoring_seconds": 114.7052789782174,
+        "outcome_seconds": 12.553255957068574,
+        "outcome_executed_steps": 2720,
+        "lanes": 8,
+        "prefix_construction_bytes": 44834883,
+        "outcome_bytes": 2202260.104712042
+      },
+      "engineering_receipt_sha256": "6f93fe47313045401d293e547a5018808b17c8a5b246b96cf19ca7896c1f0227",
+      "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272"
+    },
+    "fresh_timing": [
+      {
+        "source": 69200,
+        "complete": true,
+        "elapsed_seconds": 180.9124152092263,
+        "timings": {
+          "prefix_seconds": 1.4236953281797469,
+          "construction_scoring_seconds": 125.35229624109343,
+          "outcome_seconds": 54.12994884792715
+        },
+        "mtime": 1796651572.0
+      },
+      {
+        "source": 69201,
+        "complete": true,
+        "elapsed_seconds": 164.6132951551117,
+        "timings": {
+          "prefix_seconds": 1.4060490080155432,
+          "construction_scoring_seconds": 112.99372938787565,
+          "outcome_seconds": 50.2073235581629
+        },
+        "mtime": 1796651737.0
+      },
+      {
+        "source": 69202,
+        "complete": true,
+        "elapsed_seconds": 121.99750558938831,
+        "timings": {
+          "prefix_seconds": 2.029092339333147,
+          "construction_scoring_seconds": 85.08278982294723,
+          "outcome_seconds": 34.876269763335586
+        },
+        "mtime": 1796651859.0
+      },
+      {
+        "source": 69203,
+        "complete": true,
+        "elapsed_seconds": 200.4421124556102,
+        "timings": {
+          "prefix_seconds": 1.3995621837675571,
+          "construction_scoring_seconds": 83.9018059624359,
+          "outcome_seconds": 115.1343273948878
+        },
+        "mtime": 1796652059.0
+      },
+      {
+        "source": 69204,
+        "complete": true,
+        "elapsed_seconds": 269.33419950818643,
+        "timings": {
+          "prefix_seconds": 1.4588231248781085,
+          "construction_scoring_seconds": 232.0296774902381,
+          "outcome_seconds": 35.8395960777998
+        },
+        "mtime": 1796652329.0
+      },
+      {
+        "source": 69205,
+        "complete": true,
+        "elapsed_seconds": 149.57386823324487,
+        "timings": {
+          "prefix_seconds": 1.421822942327708,
+          "construction_scoring_seconds": 111.94778980081901,
+          "outcome_seconds": 36.176598757039756
+        },
+        "mtime": 1796652479.0
+      },
+      {
+        "source": 69206,
+        "complete": true,
+        "elapsed_seconds": 212.97051503928378,
+        "timings": {
+          "prefix_seconds": 1.443392847198993,
+          "construction_scoring_seconds": 182.2713854080066,
+          "outcome_seconds": 29.249318049754947
+        },
+        "mtime": 1796652692.0
+      },
+      {
+        "source": 69207,
+        "complete": true,
+        "elapsed_seconds": 208.64224956184626,
+        "timings": {
+          "prefix_seconds": 1.4355080160312355,
+          "construction_scoring_seconds": 143.43526157783344,
+          "outcome_seconds": 63.7653484698385
+        },
+        "mtime": 1796652901.0
+      },
+      {
+        "source": 69208,
+        "complete": true,
+        "elapsed_seconds": 183.23694015061483,
+        "timings": {
+          "prefix_seconds": 1.4234183318912983,
+          "construction_scoring_seconds": 81.27054951200262,
+          "outcome_seconds": 100.53677324485034
+        },
+        "mtime": 1796653084.0
+      },
+      {
+        "source": 69209,
+        "complete": true,
+        "elapsed_seconds": 292.7975836340338,
+        "timings": {
+          "prefix_seconds": 1.3837830722332,
+          "construction_scoring_seconds": 180.36095550796017,
+          "outcome_seconds": 111.04643351398408
+        },
+        "mtime": 1796653377.0
+      },
+      {
+        "source": 69210,
+        "complete": true,
+        "elapsed_seconds": 169.0399094959721,
+        "timings": {
+          "prefix_seconds": 1.4150472893379629,
+          "construction_scoring_seconds": 140.52406486868858,
+          "outcome_seconds": 27.09486073302105
+        },
+        "mtime": 1796653546.0
+      },
+      {
+        "source": 69211,
+        "complete": true,
+        "elapsed_seconds": 144.38192552281544,
+        "timings": {
+          "prefix_seconds": 1.3857166059315205,
+          "construction_scoring_seconds": 106.85835471609607,
+          "outcome_seconds": 36.13180899294093
+        },
+        "mtime": 1796653691.0
+      },
+      {
+        "source": 69212,
+        "complete": true,
+        "elapsed_seconds": 145.2404911732301,
+        "timings": {
+          "prefix_seconds": 1.3905195388942957,
+          "construction_scoring_seconds": 82.99329974129796,
+          "outcome_seconds": 60.85048059374094
+        },
+        "mtime": 1796653836.0
+      },
+      {
+        "source": 69213,
+        "complete": true,
+        "elapsed_seconds": 252.1520347688347,
+        "timings": {
+          "prefix_seconds": 1.399160125758499,
+          "construction_scoring_seconds": 209.05143223004416,
+          "outcome_seconds": 41.69529623212293
+        },
+        "mtime": 1796654088.0
+      },
+      {
+        "source": 69214,
+        "complete": true,
+        "elapsed_seconds": 146.33671629428864,
+        "timings": {
+          "prefix_seconds": 1.408622497227043,
+          "construction_scoring_seconds": 110.41071984916925,
+          "outcome_seconds": 34.51060666330159
+        },
+        "mtime": 1796654235.0
+      },
+      {
+        "source": 69215,
+        "complete": true,
+        "elapsed_seconds": 210.24542758706957,
+        "timings": {
+          "prefix_seconds": 1.4289530371315777,
+          "construction_scoring_seconds": 130.8682586979121,
+          "outcome_seconds": 77.94206911697984
+        },
+        "mtime": 1796654445.0
+      },
+      {
+        "source": 69216,
+        "complete": true,
+        "elapsed_seconds": 105.66624489380047,
+        "timings": {
+          "prefix_seconds": 1.3988883700221777,
+          "construction_scoring_seconds": 83.12938442034647,
+          "outcome_seconds": 21.132017598953098
+        },
+        "mtime": 1796654551.0
+      },
+      {
+        "source": 69217,
+        "complete": true,
+        "elapsed_seconds": 117.85303178709,
+        "timings": {
+          "prefix_seconds": 1.404035328887403,
+          "construction_scoring_seconds": 85.96836161520332,
+          "outcome_seconds": 30.474531746003777
+        },
+        "mtime": 1796654669.0
+      },
+      {
+        "source": 69218,
+        "complete": true,
+        "elapsed_seconds": 108.89246305683628,
+        "timings": {
+          "prefix_seconds": 1.4140161890536547,
+          "construction_scoring_seconds": 81.37584738712758,
+          "outcome_seconds": 26.096434057224542
+        },
+        "mtime": 1796654778.0
+      }
+    ],
+    "engineering_checks": [
+      {
+        "source": 66990,
+        "role": "engineering_dev",
+        "complete": true,
+        "exact_replay_and_order": true,
+        "replay_status": "passed"
+      },
+      {
+        "source": 66990,
+        "role": "engineering_fresh",
+        "complete": true,
+        "exact_replay_and_order": true,
+        "replay_status": "passed"
+      },
+      {
+        "source": 66991,
+        "role": "engineering_dev",
+        "complete": true,
+        "exact_replay_and_order": true,
+        "replay_status": "passed"
+      },
+      {
+        "source": 66991,
+        "role": "engineering_fresh",
+        "complete": true,
+        "exact_replay_and_order": true,
+        "replay_status": "passed"
+      }
+    ],
+    "workflow_status": {
+      "state": "running",
+      "passed": false,
+      "phase": "collection",
+      "allocation_start_unix": 1796649956.0,
+      "allocation_end_unix": 1796693156.0,
+      "updated_unix": 1796654778.7556756,
+      "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272",
+      "source": 69219,
+      "role": "fresh",
+      "completed_engineering_banks": 3,
+      "completed_scientific_sources": 19
+    },
+    "log_files": [
+      {
+        "path": "logs/pinned-runtime.log",
+        "size": 0,
+        "mtime": 1796650331.0
+      },
+      {
+        "path": "logs/workflow.log",
+        "size": 28960,
+        "mtime": 1796654778.0
+      },
+      {
+        "path": "logs/install-timm.log",
+        "size": 228,
+        "mtime": 1796650331.0
+      },
+      {
+        "path": "logs/launcher.log",
+        "size": 706,
+        "mtime": 1796650634.0
+      },
+      {
+        "path": "logs/python-environment.log",
+        "size": 9629,
+        "mtime": 1796650331.0
+      },
+      {
+        "path": "logs/node-controller-audit.log",
+        "size": 1142,
+        "mtime": 1796650630.0
+      },
+      {
+        "path": "logs/stage-frozen-models.log",
+        "size": 0,
+        "mtime": 1796650339.0
+      },
+      {
+        "path": "logs/backend-verification.log",
+        "size": 827,
+        "mtime": 1796650409.0
+      },
+      {
+        "path": "logs/download-vjepa-checkpoint.log",
+        "size": 2371,
+        "mtime": 1796650391.0
+      },
+      {
+        "path": "logs/platform-identity.log",
+        "size": 1298,
+        "mtime": 1796650633.0
+      },
+      {
+        "path": "logs/relative-model-contract.log",
+        "size": 208,
+        "mtime": 1796650408.0
+      },
+      {
+        "path": "logs/build-gtdynamics.log",
+        "size": 0,
+        "mtime": 1796649967.0
+      },
+      {
+        "path": "logs/node-controller-gate.log",
+        "size": 3672,
+        "mtime": 1796650626.0
+      },
+      {
+        "path": "logs/archive-backend-runtime.log",
+        "size": 0,
+        "mtime": 1796650276.0
+      },
+      {
+        "path": "logs/verify-unpack.log",
+        "size": 128,
+        "mtime": 1796649965.0
+      },
+      {
+        "path": "logs/install-uv.log",
+        "size": 0,
+        "mtime": 1796650277.0
+      },
+      {
+        "path": "logs/verify-backbone.log",
+        "size": 0,
+        "mtime": 1796650392.0
+      }
+    ],
+    "quota": {
+      "stdout": "Disk quotas for user yluo432 (uid 3184198): \n     Filesystem   space   quota   limit   grace   files   quota   limit   grace\n172.27.5.33:/ice/ice_home/.snapshot/daily.2026-12-02_0010\n                 29235M  30720M  30720M            335k   4295m   4295m        \n172.27.5.33:/ice/ice_home/.snapshot/daily.2026-12-03_0010\n                 29235M  30720M  30720M            335k   4295m   4295m        \n172.27.5.33:/ice/ice_home/.snapshot/daily.2026-12-04_0010\n                 29235M  30720M  30720M            335k   4295m   4295m        \n172.27.5.33:/ice/ice_home/.snapshot/daily.2026-12-05_0010\n                 29235M  30720M  30720M            335k   4295m   4295m        \n172.27.5.33:/ice/ice_home/.snapshot/daily.2026-12-06_0010\n                 29235M  30720M  30720M            335k   4295m   4295m        \n",
+      "stderr": "quota: Cannot resolve mountpoint path /home/hice1/stagoe3/.snapshot/daily.2026-11-03_0010: Permission denied\n",
+      "returncode": 0
+    },
+    "usage": {
+      "stdout": "1470713\t/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06\n",
+      "stderr": "",
+      "returncode": 0
+    }
+  },
+  "live_project_quota": {
+    "checked_eastern": "2026-12-07T09:47:00-05:00",
+    "used_kib": 302735692,
+    "limit_kib": 314572800,
+    "used_inodes": 994107,
+    "limit_inodes": 1000000,
+    "available_gib": 11.288745880126953,
+    "available_inodes": 5893
+  },
+  "eta_summary": {
+    "completed_sources": 19,
+    "mean_source_seconds": 178.12257521665705,
+    "median_source_seconds": 169.0399094959721,
+    "collection_eta_mean_eastern": "2026-12-07T12:00:01.293351-05:00",
+    "verified_results_planning_window_eastern": [
+      "2026-12-07T12:30:00-05:00",
+      "2026-12-07T14:00:00-05:00"
+    ],
+    "caveat": "Collection projection uses measured pace; audit/download durations remain unmeasured. Verification window is tentative, not a guarantee."
+  }
+}

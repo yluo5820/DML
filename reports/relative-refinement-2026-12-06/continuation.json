@@ -1,6 +1,6 @@
 {
   "schema": "dml-relative-refinement-continuation-v1",
-  "state": "access_unavailable_current_job_state_unknown",
+  "state": "running_collection",
   "job_id": 7603107,
   "submitted_eastern": "2026-12-06T21:46:14.290692-05:00",
   "source_revision": "07adc9ba220dd510659316c40900e2f5b3a1aea5",
@@ -95,17 +95,17 @@
   "key_secondary": "relative_minus_absolute",
   "new_total_allocation_seconds": 43200,
   "prior_allocation_seconds": 0,
-  "start_notified": false,
+  "start_notified": true,
   "completion_delivered": false,
   "periodic_automation_created": false,
   "runtime_estimate_after_allocation_hours": [
     4,
     6
   ],
-  "estimate_scope": "Observed predecessor workload plus setup and node audit; independent download verification follows. Conservative full-horizon projection 10.65h before setup; actual node gate mandatory.",
-  "queue_forecast_eastern": "2026-12-07T08:51:52-05:00",
+  "estimate_scope": "Collection ETA uses19 observed source durations,178.1seconds mean. Audit/download and final analysis timing unmeasured; earlier4\u20136hours allocation estimate retained as history.",
+  "queue_forecast_eastern": null,
   "queue_forecast_is_guarantee": false,
-  "deadline_risk": "Current job state and ETA unverified because the shared SSH socket is unavailable. Last verified at08:14Eastern: pending with an08:51:52 forecast, now stale. Retain4\u20136hours after actual allocation as historical estimate, not a current wall-clock ETA.",
+  "deadline_risk": "Job running,19/64 complete at09:46Eastern. Measured pace suggests collection around noon; verified results tentatively12:30\u201314:00 if audits/download proceed normally. Audit/download durations unmeasured; full-cohort verification remains mandatory.",
   "monitor": [
     "squeue/sacct job7603107",
     "Slurm output/error",
@@ -130,13 +130,13 @@
   ],
   "ssh": "bash /Users/yluo/Downloads/Projects/DML/cluster/ssh.sh",
   "reconnect": "bash /Users/yluo/.local/bin/ice-connect",
-  "last_updated_unix": 1796654699.348034,
-  "last_checked_eastern": "2026-12-07T08:14:22.421589-05:00",
-  "last_status_receipt": "status-20261207-0814.json",
-  "scheduler_assigned_start": "2026-12-07T08:51:52-05:00",
-  "pending_reason_last": "None",
+  "last_updated_unix": 1796654785.777466,
+  "last_checked_eastern": "2026-12-07T09:46:25.777466-05:00",
+  "last_status_receipt": "status-20261207-0946.json",
+  "scheduler_assigned_start": "2026-12-07T08:25:56-05:00",
+  "pending_reason_last": null,
   "pending_reason_observed": "QOSGrpGRES",
-  "forecast_source": "Existing queued job backfill estimate, not the hypothetical new-job test-only probe",
+  "forecast_source": "Actual allocation and measured source timings supersede pending backfill forecasts.",
   "fresh64_candidate_size_secondary": {
     "protocol": "../candidate-set-size-fresh64-2026-12-07/protocol.json",
     "sha256": "8ed38df41d3fb4b4f7a0021235ff160fc248ae051e24b3bf220c1d0460679028",
@@ -147,5 +147,20 @@
   },
   "last_access_attempt_eastern": "2026-12-07T09:44:59.348034-05:00",
   "last_access_receipt": "access-check-20261207-0944.json",
-  "access_required": "User runs bash /Users/yluo/.local/bin/ice-connect in their own terminal and replies connected."
+  "actual_start_eastern": "2026-12-07T08:25:56-05:00",
+  "start_notified_eastern": "2026-12-07T09:47:49.071488-05:00",
+  "allocated_node": "atl1-1-03-004-21-0",
+  "allocated_gpu": "L40S",
+  "completed_fresh_sources": 19,
+  "current_source": 69219,
+  "engineering_gate_passed": true,
+  "runtime_storage_gate_passed": true,
+  "access_restored": true,
+  "access_restored_eastern": "2026-12-07T09:46:25.777466-05:00",
+  "measured_mean_source_seconds": 178.12257521665705,
+  "collection_eta_mean_eastern": "2026-12-07T12:00:01.293351-05:00",
+  "verified_results_planning_window_eastern": [
+    "2026-12-07T12:30:00-05:00",
+    "2026-12-07T14:00:00-05:00"
+  ]
 }
