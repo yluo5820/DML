@@ -1,0 +1,798 @@
+{
+  "diagnostic_only": true,
+  "hypothesis": "CUDA transformer fused activation approximates GELU with tanh while independent reference uses erf",
+  "sources": [
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69000",
+      "tanh_transformer_foresight": {
+        "max_error": 5.781266867455059e-07,
+        "violations": 0,
+        "max_ratio": 0.0074895219606794395
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 7.31763891259618e-07,
+        "violations": 0,
+        "max_ratio": 0.012226238291190204
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2724968730948305e-06,
+        "violations": 0,
+        "max_ratio": 0.022381957836809085
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69001",
+      "tanh_transformer_foresight": {
+        "max_error": 3.763857650274094e-07,
+        "violations": 0,
+        "max_ratio": 0.007453682069349954
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.1453402165573223e-06,
+        "violations": 0,
+        "max_ratio": 0.018516140694018534
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2222052550026063e-06,
+        "violations": 0,
+        "max_ratio": 0.020639725044137046
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69002",
+      "tanh_transformer_foresight": {
+        "max_error": 5.167328022137596e-07,
+        "violations": 0,
+        "max_ratio": 0.007994700906773643
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.441339764964084e-07,
+        "violations": 0,
+        "max_ratio": 0.013841080912864054
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0354593795725009e-06,
+        "violations": 0,
+        "max_ratio": 0.017550514869080363
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69003",
+      "tanh_transformer_foresight": {
+        "max_error": 3.366974161700398e-07,
+        "violations": 0,
+        "max_ratio": 0.005021785924386698
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 7.972249009835508e-07,
+        "violations": 0,
+        "max_ratio": 0.012896037243432822
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2231264880924186e-06,
+        "violations": 0,
+        "max_ratio": 0.020205589715459552
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69004",
+      "tanh_transformer_foresight": {
+        "max_error": 3.964245311460779e-07,
+        "violations": 0,
+        "max_ratio": 0.007296285060255087
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.117449984322505e-06,
+        "violations": 0,
+        "max_ratio": 0.01808924761636838
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2967945526298763e-06,
+        "violations": 0,
+        "max_ratio": 0.02085255511927994
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69005",
+      "tanh_transformer_foresight": {
+        "max_error": 4.7073124243013353e-07,
+        "violations": 0,
+        "max_ratio": 0.006783031788886393
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.10240452277921e-06,
+        "violations": 0,
+        "max_ratio": 0.017860725274086744
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0906888210371335e-06,
+        "violations": 0,
+        "max_ratio": 0.018429972014972883
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69006",
+      "tanh_transformer_foresight": {
+        "max_error": 4.153190107381022e-07,
+        "violations": 0,
+        "max_ratio": 0.007164497287660234
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 6.559728641386542e-07,
+        "violations": 0,
+        "max_ratio": 0.010270300060598628
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.1232311533104777e-06,
+        "violations": 0,
+        "max_ratio": 0.018951987156317233
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/dev/69007",
+      "tanh_transformer_foresight": {
+        "max_error": 4.393133402058602e-07,
+        "violations": 0,
+        "max_ratio": 0.007422022811377717
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 7.453126633638618e-07,
+        "violations": 0,
+        "max_ratio": 0.01209235525287626
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0609334177846819e-06,
+        "violations": 0,
+        "max_ratio": 0.0177287161031637
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/engineering/66990-dev",
+      "tanh_transformer_foresight": {
+        "max_error": 6.867839716928614e-07,
+        "violations": 0,
+        "max_ratio": 0.009009815375515982
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.264226618066473e-07,
+        "violations": 0,
+        "max_ratio": 0.01545479324252955
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2405149635297263e-06,
+        "violations": 0,
+        "max_ratio": 0.01976612904930078
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/engineering/66990-fresh",
+      "tanh_transformer_foresight": {
+        "max_error": 6.867839716928614e-07,
+        "violations": 0,
+        "max_ratio": 0.009009815375515982
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.264226618066473e-07,
+        "violations": 0,
+        "max_ratio": 0.01545479324252955
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2405149635297263e-06,
+        "violations": 0,
+        "max_ratio": 0.01976612904930078
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/engineering/66991-dev",
+      "tanh_transformer_foresight": {
+        "max_error": 3.882397917598368e-07,
+        "violations": 0,
+        "max_ratio": 0.006744650382939179
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.941524486967168e-07,
+        "violations": 0,
+        "max_ratio": 0.01616168131576673
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.1847351442106913e-06,
+        "violations": 0,
+        "max_ratio": 0.01960664716618998
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/engineering/66991-fresh",
+      "tanh_transformer_foresight": {
+        "max_error": 3.882397917598368e-07,
+        "violations": 0,
+        "max_ratio": 0.006744650382939179
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.941524486967168e-07,
+        "violations": 0,
+        "max_ratio": 0.01616168131576673
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.1847351442106913e-06,
+        "violations": 0,
+        "max_ratio": 0.01960664716618998
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69100",
+      "tanh_transformer_foresight": {
+        "max_error": 4.722298183601481e-07,
+        "violations": 0,
+        "max_ratio": 0.007355821869327039
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.2163671676557186e-06,
+        "violations": 0,
+        "max_ratio": 0.019751277870728452
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0969436141650135e-06,
+        "violations": 0,
+        "max_ratio": 0.01827834740807157
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69101",
+      "tanh_transformer_foresight": {
+        "max_error": 3.8512347477759334e-07,
+        "violations": 0,
+        "max_ratio": 0.006473945934012605
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.226131229527311e-07,
+        "violations": 0,
+        "max_ratio": 0.013631767308134873
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2777444967637663e-06,
+        "violations": 0,
+        "max_ratio": 0.02167180834756398
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69102",
+      "tanh_transformer_foresight": {
+        "max_error": 3.748795815994299e-07,
+        "violations": 0,
+        "max_ratio": 0.006674121776922981
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 7.082869786234625e-07,
+        "violations": 0,
+        "max_ratio": 0.01174051755894042
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.3075575049370514e-06,
+        "violations": 0,
+        "max_ratio": 0.02167399000575539
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69103",
+      "tanh_transformer_foresight": {
+        "max_error": 5.932185149770675e-07,
+        "violations": 0,
+        "max_ratio": 0.008363079066304555
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.438311074916328e-07,
+        "violations": 0,
+        "max_ratio": 0.01577274957701099
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.133781333817474e-06,
+        "violations": 0,
+        "max_ratio": 0.0169842834740437
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69104",
+      "tanh_transformer_foresight": {
+        "max_error": 7.513389814750582e-07,
+        "violations": 0,
+        "max_ratio": 0.0106865429234201
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.284247278751323e-07,
+        "violations": 0,
+        "max_ratio": 0.01693645431396924
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.1503149299763038e-06,
+        "violations": 0,
+        "max_ratio": 0.01910377472164253
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69105",
+      "tanh_transformer_foresight": {
+        "max_error": 4.5029423356712783e-07,
+        "violations": 0,
+        "max_ratio": 0.007696253265943769
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.578319543595114e-07,
+        "violations": 0,
+        "max_ratio": 0.01421315094575887
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2922029205553187e-06,
+        "violations": 0,
+        "max_ratio": 0.021397547275811887
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69106",
+      "tanh_transformer_foresight": {
+        "max_error": 5.152146912990041e-07,
+        "violations": 0,
+        "max_ratio": 0.008928361353490583
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.196045868658075e-07,
+        "violations": 0,
+        "max_ratio": 0.014620862721780297
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2387268615299263e-06,
+        "violations": 0,
+        "max_ratio": 0.019804230927598053
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69107",
+      "tanh_transformer_foresight": {
+        "max_error": 5.032416634520587e-07,
+        "violations": 0,
+        "max_ratio": 0.007204034514839289
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 7.771629935149349e-07,
+        "violations": 0,
+        "max_ratio": 0.012517909401582442
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2145935039953315e-06,
+        "violations": 0,
+        "max_ratio": 0.02125342468476311
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69108",
+      "tanh_transformer_foresight": {
+        "max_error": 5.758285874790658e-07,
+        "violations": 0,
+        "max_ratio": 0.007557332355086735
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.964461166189764e-07,
+        "violations": 0,
+        "max_ratio": 0.016953324905400177
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.5087440469740976e-06,
+        "violations": 0,
+        "max_ratio": 0.025669458749152375
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69109",
+      "tanh_transformer_foresight": {
+        "max_error": 5.16420456619926e-07,
+        "violations": 0,
+        "max_ratio": 0.0075659980041148924
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0040388792598165e-06,
+        "violations": 0,
+        "max_ratio": 0.016747060488399825
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0845773525947067e-06,
+        "violations": 0,
+        "max_ratio": 0.018083512747904693
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69110",
+      "tanh_transformer_foresight": {
+        "max_error": 3.183064301581773e-07,
+        "violations": 0,
+        "max_ratio": 0.006050749461971168
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.252651948613348e-06,
+        "violations": 0,
+        "max_ratio": 0.020273931278334278
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.3515107806227888e-06,
+        "violations": 0,
+        "max_ratio": 0.022363423914216807
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69111",
+      "tanh_transformer_foresight": {
+        "max_error": 3.583709911048061e-07,
+        "violations": 0,
+        "max_ratio": 0.005870107783704105
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.2813384260290661e-06,
+        "violations": 0,
+        "max_ratio": 0.020903134778858606
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.5119124036067078e-06,
+        "violations": 0,
+        "max_ratio": 0.025854468151308957
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69112",
+      "tanh_transformer_foresight": {
+        "max_error": 4.622466036607875e-07,
+        "violations": 0,
+        "max_ratio": 0.007857501661205003
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.016834374922837e-06,
+        "violations": 0,
+        "max_ratio": 0.016491094379437014
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.158363210684854e-06,
+        "violations": 0,
+        "max_ratio": 0.019320496449886725
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69113",
+      "tanh_transformer_foresight": {
+        "max_error": 4.5621737221335223e-07,
+        "violations": 0,
+        "max_ratio": 0.007284551486637452
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.1442332601419025e-06,
+        "violations": 0,
+        "max_ratio": 0.018598309392553147
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2694466420271056e-06,
+        "violations": 0,
+        "max_ratio": 0.02160476359250949
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69114",
+      "tanh_transformer_foresight": {
+        "max_error": 7.419793551788345e-07,
+        "violations": 0,
+        "max_ratio": 0.010934910107170143
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.462912462510076e-07,
+        "violations": 0,
+        "max_ratio": 0.015345449289057492
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.130391627857108e-06,
+        "violations": 0,
+        "max_ratio": 0.019165254725587565
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69115",
+      "tanh_transformer_foresight": {
+        "max_error": 5.061433769881774e-07,
+        "violations": 0,
+        "max_ratio": 0.008106747958230806
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0364167417620251e-06,
+        "violations": 0,
+        "max_ratio": 0.01684914354573823
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2380320292271207e-06,
+        "violations": 0,
+        "max_ratio": 0.021096577651679025
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69116",
+      "tanh_transformer_foresight": {
+        "max_error": 3.676170128863454e-07,
+        "violations": 0,
+        "max_ratio": 0.00698221843013052
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.250475723199258e-07,
+        "violations": 0,
+        "max_ratio": 0.015103475813779072
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.1590550080819995e-06,
+        "violations": 0,
+        "max_ratio": 0.019340437885675986
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69117",
+      "tanh_transformer_foresight": {
+        "max_error": 4.3373665203905176e-07,
+        "violations": 0,
+        "max_ratio": 0.007082259373630029
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.1503095356246718e-06,
+        "violations": 0,
+        "max_ratio": 0.018702132331070726
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2604386634418319e-06,
+        "violations": 0,
+        "max_ratio": 0.021062641741495074
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69118",
+      "tanh_transformer_foresight": {
+        "max_error": 5.708687462746553e-07,
+        "violations": 0,
+        "max_ratio": 0.007949407268990112
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0901273485020013e-06,
+        "violations": 0,
+        "max_ratio": 0.01764568029050736
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2944395175740198e-06,
+        "violations": 0,
+        "max_ratio": 0.021342224062591824
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69119",
+      "tanh_transformer_foresight": {
+        "max_error": 4.6293882094428085e-07,
+        "violations": 0,
+        "max_ratio": 0.006891256206423002
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0906978258340416e-06,
+        "violations": 0,
+        "max_ratio": 0.017705655885960774
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2986838545114843e-06,
+        "violations": 0,
+        "max_ratio": 0.0220940313525951
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69120",
+      "tanh_transformer_foresight": {
+        "max_error": 4.4029678136769945e-07,
+        "violations": 0,
+        "max_ratio": 0.006442387979854907
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.966746053440389e-07,
+        "violations": 0,
+        "max_ratio": 0.014545048920011051
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0732356723330838e-06,
+        "violations": 0,
+        "max_ratio": 0.017773775661883272
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69121",
+      "tanh_transformer_foresight": {
+        "max_error": 4.1638638581531495e-07,
+        "violations": 0,
+        "max_ratio": 0.006005636836256921
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0950013509258838e-06,
+        "violations": 0,
+        "max_ratio": 0.01786903945741579
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.4780920029044964e-06,
+        "violations": 0,
+        "max_ratio": 0.025240070899797216
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69122",
+      "tanh_transformer_foresight": {
+        "max_error": 5.779779590486811e-07,
+        "violations": 0,
+        "max_ratio": 0.008218382067693783
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.525728044661562e-07,
+        "violations": 0,
+        "max_ratio": 0.01517737173716107
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2830996753976365e-06,
+        "violations": 0,
+        "max_ratio": 0.021225219225020554
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69123",
+      "tanh_transformer_foresight": {
+        "max_error": 4.803455668778156e-07,
+        "violations": 0,
+        "max_ratio": 0.009487688280247477
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0270465764516956e-06,
+        "violations": 0,
+        "max_ratio": 0.016627955408020936
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.3054578028026675e-06,
+        "violations": 0,
+        "max_ratio": 0.02207070851741742
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69124",
+      "tanh_transformer_foresight": {
+        "max_error": 7.904409149439573e-07,
+        "violations": 0,
+        "max_ratio": 0.009730955350071758
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0564663803780405e-06,
+        "violations": 0,
+        "max_ratio": 0.017691471445141823
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.209633362198037e-06,
+        "violations": 0,
+        "max_ratio": 0.02212683124066813
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69125",
+      "tanh_transformer_foresight": {
+        "max_error": 6.973304818025383e-07,
+        "violations": 0,
+        "max_ratio": 0.009106456699685087
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.671328475262641e-07,
+        "violations": 0,
+        "max_ratio": 0.014045753012788513
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.1429532918993957e-06,
+        "violations": 0,
+        "max_ratio": 0.02013213085909516
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69126",
+      "tanh_transformer_foresight": {
+        "max_error": 3.936935639714534e-07,
+        "violations": 0,
+        "max_ratio": 0.006203727331955029
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.223813393604118e-07,
+        "violations": 0,
+        "max_ratio": 0.01333158360532409
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.170481510603949e-06,
+        "violations": 0,
+        "max_ratio": 0.019391417585023253
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69127",
+      "tanh_transformer_foresight": {
+        "max_error": 6.351172701091201e-07,
+        "violations": 0,
+        "max_ratio": 0.008391088443914172
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 8.830278184213114e-07,
+        "violations": 0,
+        "max_ratio": 0.014442027896636053
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0743783647182426e-06,
+        "violations": 0,
+        "max_ratio": 0.01777412818304613
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69128",
+      "tanh_transformer_foresight": {
+        "max_error": 6.010304380854592e-07,
+        "violations": 0,
+        "max_ratio": 0.008795300496879675
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 9.215600028089632e-07,
+        "violations": 0,
+        "max_ratio": 0.015513606113729863
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.2879841148061288e-06,
+        "violations": 0,
+        "max_ratio": 0.02134629512893338
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69129",
+      "tanh_transformer_foresight": {
+        "max_error": 4.756682675521873e-07,
+        "violations": 0,
+        "max_ratio": 0.009012908912036554
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 1.0389784322328843e-06,
+        "violations": 0,
+        "max_ratio": 0.018904738757221807
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.0943618700132163e-06,
+        "violations": 0,
+        "max_ratio": 0.018616334921618738
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69130",
+      "tanh_transformer_foresight": {
+        "max_error": 4.152867539852778e-07,
+        "violations": 0,
+        "max_ratio": 0.0067060286169936725
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 7.495285803127416e-07,
+        "violations": 0,
+        "max_ratio": 0.013449100566129354
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.1163688082294065e-06,
+        "violations": 0,
+        "max_ratio": 0.019025570630093195
+      }
+    },
+    {
+      "source": "runs/policy-refinement-2026-12-06-download-7595720/run/fresh/69131",
+      "tanh_transformer_foresight": {
+        "max_error": 3.7474645553370323e-07,
+        "violations": 0,
+        "max_ratio": 0.007082125253084087
+      },
+      "tanh_transformer_fierce": {
+        "max_error": 7.74045409657198e-07,
+        "violations": 0,
+        "max_ratio": 0.013240939300780834
+      },
+      "tanh_all_fierce": {
+        "max_error": 1.275898534380815e-06,
+        "violations": 0,
+        "max_ratio": 0.021825719444308268
+      }
+    }
+  ]
+}

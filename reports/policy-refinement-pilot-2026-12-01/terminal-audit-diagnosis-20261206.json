@@ -1,0 +1,80 @@
+{
+  "checked_utc": "2026-12-07T01:26:47.295433+00:00",
+  "producer_job": 7595720,
+  "scheduler_state": "FAILED",
+  "exit_code": "1:0",
+  "start_eastern": "2026-12-06T17:32:59-05:00",
+  "end_eastern": "2026-12-06T20:09:48-05:00",
+  "elapsed_seconds": 9409,
+  "completed_development": 8,
+  "completed_fresh": 32,
+  "collected_all_fixed_sources": true,
+  "failure_phase": "independent_audit",
+  "failure": "Independent NumPy fierce head",
+  "original_head_atol": 5e-05,
+  "original_head_rtol": 2e-05,
+  "diagnosis": "Frozen CUDA fused Transformer FFN uses tanh GELU; NumPy auditor assumed erf GELU. Standalone FIERCE adapter remains erf.",
+  "pytorch_producer": "2.11.0+cu128",
+  "cuda_device": "NVIDIA L40S",
+  "all_head_banks_checked": 44,
+  "all_head_logits_checked": 41184,
+  "corrected_reference_max_absolute_error": {
+    "foresight": 7.904409149439573e-07,
+    "fierce": 1.2813384260290661e-06
+  },
+  "corrected_reference_violations": 0,
+  "download_verification": {
+    "passed": true,
+    "downloaded_files": 2180,
+    "bytes": 2863022040,
+    "all_remote_sha256_matched": true,
+    "all_archive_fractional_mtimes_preserved": true,
+    "original_remote_outputs_modified": false,
+    "checked_utc": "2026-12-07T01:18:32.255889+00:00"
+  },
+  "local_raw_directory": "runs/policy-refinement-2026-12-06-download-7595720/run",
+  "local_diagnostic_directory": "runs/policy-refinement-2026-12-06-failed-audit-7595720",
+  "independent_torch_and_corruption_tests_passed": 2,
+  "raw_data_models_choices_and_tolerances_changed": false,
+  "full_scientific_verification_complete": false,
+  "cpu_audit_launch": {
+    "submitted": true,
+    "job_id": 7601622,
+    "submitted_utc": "2026-12-07T01:25:35.601537+00:00",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=dml-refinement-audit",
+      "--partition=coc-cpu,ice-cpu",
+      "--cpus-per-task=2",
+      "--mem=16G",
+      "--time=00:45:00",
+      "--nice=0",
+      "--no-requeue",
+      "--chdir=/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06",
+      "--output=/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06/audit-%j.out",
+      "--error=/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06/audit-%j.err",
+      "/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06/audit.sbatch"
+    ],
+    "uploaded_sha256": {
+      "audit.sbatch": "f1eeb169850e5aa54eefeb4df53ac560aaf880b04b48535f5a9961ab6f00ca63",
+      "audit_policy_refinement_cuda.py": "3ba0445c8def7e89b3f8541612eb28f003a3ee15a4781470bfc22c9d752e331d"
+    },
+    "cpu_only": true,
+    "scientific_trials_added": 0,
+    "producer_job": 7595720,
+    "original_gpu_seconds_consumed": 10671,
+    "head_tolerances_unchanged": true,
+    "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-cpu-audit-7601622"
+  },
+  "cumulative_gpu_seconds": 10671,
+  "remaining_original_gpu_seconds": 18129,
+  "local_audit_limitations": [
+    "macOS case-insensitive extraction aliases distinct upstream vitG/vitg YAML paths; immutable archive is retained and Linux extraction is required.",
+    "Exact Linux planner hashes also require the matching Linux NumPy2.2.6 stack."
+  ],
+  "upstream_sources": [
+    "https://github.com/pytorch/pytorch/blob/v2.11.0/aten/src/ATen/native/transformers/transformer.cpp",
+    "https://github.com/pytorch/pytorch/blob/v2.11.0/aten/src/ATen/native/cuda/Blas.cpp"
+  ]
+}
