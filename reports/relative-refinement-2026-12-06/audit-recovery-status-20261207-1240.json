@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-12-07T17:40:17.622159+00:00",
+  "commands": {
+    "squeue": {
+      "stdout": "             JOBID        STATE         TIME          START_TIME NODELIST(REASON)\n           7619371      RUNNING         0:13 2026-12-07T12:40:04 atl1-1-03-003-16-1\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "sacct": {
+      "stdout": "JobID|State|Start|End|Elapsed|ExitCode|NodeList\n7619371|RUNNING|2026-12-07T12:40:04|Unknown|00:00:13|0:0|atl1-1-03-003-16-1\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "scontrol": {
+      "stdout": "JobId=7619371 JobName=dml-relative-audit\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583333 Nice=0 Account=coc QOS=coc-ice\n   JobState=RUNNING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:13 TimeLimit=00:45:00 TimeMin=N/A\n   SubmitTime=2026-12-07T12:39:51 EligibleTime=2026-12-07T12:39:51\n   AccrueTime=2026-12-07T12:39:54\n   StartTime=2026-12-07T12:40:04 EndTime=2026-12-07T13:25:04 Deadline=N/A\n   PreemptEligibleTime=2026-12-07T13:10:04 PreemptTime=None\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T12:40:04 Scheduler=Backfill\n   Partition=coc-cpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:1823241\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=atl1-1-03-003-16-1\n   BatchHost=atl1-1-03-003-16-1\n   NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=2,mem=16G,node=1,billing=2\n   AllocTRES=cpu=2,mem=16G,node=1,billing=2\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=2 MinMemoryNode=16G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit.sbatch\n   SubmitLine=sbatch --parsable --job-name=dml-relative-audit --partition=coc-cpu,ice-cpu --cpus-per-task=2 --mem=16G --time=00:45:00 --nice=0 --no-requeue --chdir=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07 --output=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit-%j.out --error=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit-%j.err /storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07\n   StdErr=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit-7619371.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit-7619371.out\n   TresPerTask=cpu=2\n\n",
+      "stderr": "",
+      "returncode": 0
+    }
+  },
+  "files": {
+    "workflow.log": {
+      "bytes": 0,
+      "tail": ""
+    }
+  }
+}

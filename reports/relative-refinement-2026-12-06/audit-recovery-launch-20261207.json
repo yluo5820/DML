@@ -1,0 +1,26 @@
+{
+  "submitted_utc": "2026-12-07T17:39:51.265717+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=dml-relative-audit",
+    "--partition=coc-cpu,ice-cpu",
+    "--cpus-per-task=2",
+    "--mem=16G",
+    "--time=00:45:00",
+    "--nice=0",
+    "--no-requeue",
+    "--chdir=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07",
+    "--output=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit-%j.out",
+    "--error=/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit-%j.err",
+    "/storage/ice1/9/8/yluo432/dml-submissions/relative-refinement-audit-2026-12-07/audit.sbatch"
+  ],
+  "stdout": "7619371\n",
+  "stderr": "",
+  "returncode": 0,
+  "launcher_sha256": "ba644f5d7179e014c8ff3e6b22922784480637afea24e7ecce3f4a9629213797",
+  "source_job": 7603107,
+  "cpu_only": true,
+  "scientific_trials_added": 0,
+  "original_auditor_unchanged": true
+}

@@ -1,0 +1,13 @@
+{
+  "shell_syntax_passed": true,
+  "python_heredocs_compile": 4,
+  "frozen_inventory_functions_reproduced": true,
+  "internal_log_causes_guard_failure": true,
+  "changed_files_in_reproduction": [
+    "logs/workflow.log"
+  ],
+  "external_log_keeps_exact_guard_passed": true,
+  "auditor_sha256": "846e61aa794c14d2c8c850a233b8526e2ca0c3be9367a5874deea7662b301515",
+  "launcher_sha256": "ba644f5d7179e014c8ff3e6b22922784480637afea24e7ecce3f4a9629213797",
+  "caveat": "Reproduces the logging failure mechanism; original before-inventory was not saved so it does not prove no other original root-file change."
+}

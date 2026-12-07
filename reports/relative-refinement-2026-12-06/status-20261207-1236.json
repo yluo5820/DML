@@ -1,0 +1,392 @@
+{
+  "checked_utc": "2026-12-07T17:36:44.086720+00:00",
+  "commands": {
+    "squeue": {
+      "stdout": "",
+      "stderr": "slurm_load_jobs error: Invalid job id specified\n",
+      "returncode": 1
+    },
+    "sacct": {
+      "stdout": "JobID|State|Start|End|Elapsed|ExitCode|NodeList\n7603107|FAILED|2026-12-07T08:25:56|2026-12-07T12:10:29|03:44:33|1:0|atl1-1-03-004-21-0\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "scontrol": {
+      "stdout": "",
+      "stderr": "slurm_load_jobs error: Invalid job id specified\n",
+      "returncode": 1
+    }
+  },
+  "files": {
+    "workflow_status.json": {
+      "mtime": 1796663425.0,
+      "size": 517,
+      "content": {
+        "state": "failed",
+        "passed": false,
+        "phase": "independent_audit",
+        "allocation_start_unix": 1796649956.0,
+        "allocation_end_unix": 1796693156.0,
+        "updated_unix": 1796663425.3867476,
+        "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272",
+        "source": 69263,
+        "role": "fresh",
+        "completed_engineering_banks": 3,
+        "completed_scientific_sources": 64,
+        "exit_code": 1,
+        "last_launcher_phase": "relative_comparison",
+        "signal": null,
+        "local_download_audit_pending": false
+      }
+    },
+    "supervisor_status.json": {
+      "mtime": 1796663425.0,
+      "size": 206,
+      "content": {
+        "state": "failed",
+        "passed": false,
+        "exit_code": 1,
+        "last_launcher_phase": "relative_comparison",
+        "signal": null,
+        "updated_unix": 1796663425.3867476,
+        "local_download_audit_pending": false
+      }
+    },
+    "failure-status.json": {
+      "mtime": 1796663425.0,
+      "size": 206,
+      "content": {
+        "state": "failed",
+        "passed": false,
+        "exit_code": 1,
+        "last_launcher_phase": "relative_comparison",
+        "signal": null,
+        "updated_unix": 1796663425.3867476,
+        "local_download_audit_pending": false
+      }
+    },
+    "runtime-gate.json": {
+      "mtime": 1796651391.0,
+      "size": 1569,
+      "content": {
+        "passed": true,
+        "projected_seconds_including_reserve": 35398.05555690061,
+        "remaining_seconds": 41644.64405584335,
+        "projected_retained_bytes": 8235183054,
+        "usable_quota_bytes": 11506914878,
+        "projected_inodes": 4262,
+        "usable_quota_inodes": 5162,
+        "full_horizon_scaling": 1.0,
+        "conservative_factor": 1.5,
+        "science_sources": 64,
+        "fixed_cohort_sources": 64,
+        "development_sources": 0,
+        "fresh_sources": 64,
+        "scientific_order_check_sources": 2,
+        "logical_chunks_per_source": 18,
+        "engineering_banks_in_projection": 0,
+        "includes_prefix_construction_scoring_outcomes": true,
+        "quota": {
+          "available_bytes": 13324689408,
+          "available_inodes": 6865,
+          "used_bytes": 308797857792,
+          "used_inodes": 993135,
+          "raw_lfs_quota": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 301560408  314572800 314572800       -  993135  1000000 1000000       -\n",
+          "checked_unix": 1796651391.379601,
+          "run_used_bytes": 304245186,
+          "run_used_inodes": 326
+        },
+        "measurement": {
+          "prefix_seconds": 1.8623634544201195,
+          "construction_scoring_seconds": 114.7052789782174,
+          "outcome_seconds": 12.553255957068574,
+          "outcome_executed_steps": 2720,
+          "lanes": 8,
+          "prefix_construction_bytes": 44834883,
+          "outcome_bytes": 2202260.104712042
+        },
+        "engineering_receipt_sha256": "6f93fe47313045401d293e547a5018808b17c8a5b246b96cf19ca7896c1f0227",
+        "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272"
+      }
+    },
+    "collection-complete.json": {
+      "mtime": 1796663217.0,
+      "size": 1192,
+      "content": {
+        "collection_complete": true,
+        "all_allocated_ids": {
+          "engineering": [
+            66990,
+            66991
+          ],
+          "dev": [],
+          "fresh": [
+            69200,
+            69201,
+            69202,
+            69203,
+            69204,
+            69205,
+            69206,
+            69207,
+            69208,
+            69209,
+            69210,
+            69211,
+            69212,
+            69213,
+            69214,
+            69215,
+            69216,
+            69217,
+            69218,
+            69219,
+            69220,
+            69221,
+            69222,
+            69223,
+            69224,
+            69225,
+            69226,
+            69227,
+            69228,
+            69229,
+            69230,
+            69231,
+            69232,
+            69233,
+            69234,
+            69235,
+            69236,
+            69237,
+            69238,
+            69239,
+            69240,
+            69241,
+            69242,
+            69243,
+            69244,
+            69245,
+            69246,
+            69247,
+            69248,
+            69249,
+            69250,
+            69251,
+            69252,
+            69253,
+            69254,
+            69255,
+            69256,
+            69257,
+            69258,
+            69259,
+            69260,
+            69261,
+            69262,
+            69263
+          ]
+        },
+        "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272",
+        "scientific_verification_complete": false,
+        "independent_audit_required": true,
+        "created_unix": 1796663217.7811787
+      }
+    },
+    "independent-audit.json": null,
+    "completion.json": null,
+    "workflow.log": {
+      "mtime": 1796663423.0,
+      "size": 52617,
+      "tail": "ent-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69256, \"completed_scientific_sources\": 56}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69257, \"completed_scientific_sources\": 57}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69258, \"completed_scientific_sources\": 58}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69259, \"completed_scientific_sources\": 59}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69260, \"completed_scientific_sources\": 60}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69261, \"completed_scientific_sources\": 61}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69262, \"completed_scientific_sources\": 62}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69263, \"completed_scientific_sources\": 63}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"independent_audit\", \"completed_scientific_sources\": 64}\n/tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/__init__.py:48: SyntaxWarning: invalid escape sequence '\\ '\n  /[_]\\  [~]\\/    |//  |\n[robosuite WARNING] No private macro file found! (macros.py:57)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)\n[robosuite WARNING] To setup, run: python /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\nTraceback (most recent call last):\n  File \"/tmp/dml-relative-refinement-7603107.q2B21G/payload/source/scripts/audit_policy_refinement_pilot.py\", line 683, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/tmp/dml-relative-refinement-7603107.q2B21G/payload/source/scripts/audit_policy_refinement_pilot.py\", line 679, in main\n    result=verify(args.run,args.bundle,args.report)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/dml-relative-refinement-7603107.q2B21G/payload/source/scripts/audit_policy_refinement_pilot.py\", line 650, in verify\n    require(files_under(run)==before,'Raw run changed during audit')\n  File \"/tmp/dml-relative-refinement-7603107.q2B21G/payload/source/scripts/audit_policy_refinement_pilot.py\", line 36, in require\n    raise ValueError(message)\nValueError: Raw run changed during audit\nTraceback (most recent call last):\n  File \"/tmp/dml-relative-refinement-7603107.q2B21G/payload/source/scripts/run_policy_refinement_pilot.py\", line 837, in <module>\n    main()\n  File \"/tmp/dml-relative-refinement-7603107.q2B21G/payload/source/scripts/run_policy_refinement_pilot.py\", line 824, in main\n    subprocess.run([sys.executable, 'scripts/audit_policy_refinement_pilot.py', '--run', str(args.run),\n  File \"/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/tmp/dml-relative-refinement-7603107.q2B21G/venv/bin/python', 'scripts/audit_policy_refinement_pilot.py', '--run', '/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06', '--bundle', '/tmp/dml-relative-refinement-7603107.q2B21G/payload', '--report', '/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06/independent-audit.json']' returned non-zero exit status 1.\n"
+    },
+    "launcher.log": {
+      "mtime": 1796650634.0,
+      "size": 706,
+      "tail": "2026-12-07T08:26:01-05:00 verify-unpack\n2026-12-07T08:26:07-05:00 build-gtdynamics\n2026-12-07T08:31:16-05:00 archive-backend-runtime\n2026-12-07T08:31:17-05:00 install-uv\n2026-12-07T08:31:23-05:00 python-environment\n2026-12-07T08:32:11-05:00 install-timm\n2026-12-07T08:32:11-05:00 pinned-runtime\n2026-12-07T08:32:19-05:00 stage-frozen-models\n2026-12-07T08:32:45-05:00 download-vjepa-checkpoint\n2026-12-07T08:33:12-05:00 verify-backbone\n2026-12-07T08:33:26-05:00 relative-model-contract\n2026-12-07T08:33:28-05:00 backend-verification\n2026-12-07T08:33:29-05:00 node-controller-gate\n2026-12-07T08:37:06-05:00 node-controller-audit\n2026-12-07T08:37:11-05:00 platform-identity\n2026-12-07T08:37:14-05:00 workflow\n"
+    },
+    "slurm_out": {
+      "mtime": 1796663429.0,
+      "size": 766,
+      "tail": "---------------------------------------\nBegin Slurm Prolog: Dec-07-2026 08:26:00\nJob ID:    7603107\nUser ID:   yluo432\nAccount:   coc\nJob name:  dml-relative-refinement\nPartition: coc-gpu\nQOS:       coc-ice\n---------------------------------------\nHost: atl1-1-03-004-21-0; Slurm job: 7603107; GPUs: 7\nNVIDIA L40S, 46068 MiB\n---------------------------------------\nBegin Slurm Epilog: Dec-07-2026 12:10:29\nJob ID:        7603107\nUser ID:       yluo432\nAccount:       coc\nJob name:      dml-relative-refinement\nResources:     cpu=12,gres/gpu:l40s=1,mem=64G,node=1\nRsrc Used:     cput=1-20:54:36,vmem=0,walltime=03:44:33,mem=51770960K,energy_used=0\nPartition:     coc-gpu\nQOS:           coc-ice\nNodes:         atl1-1-03-004-21-0\n---------------------------------------\n"
+    },
+    "slurm_err": {
+      "mtime": 1796650331.0,
+      "size": 86,
+      "tail": "Using Python 3.12.13 environment at: /tmp/dml-relative-refinement-7603107.q2B21G/venv\n"
+    },
+    "logs/node-controller-audit.log": {
+      "mtime": 1796650630.0,
+      "size": 1142,
+      "tail": "/tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/__init__.py:48: SyntaxWarning: invalid escape sequence '\\ '\n  /[_]\\  [~]\\/    |//  |\n[robosuite WARNING] No private macro file found! (macros.py:57)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:58)\n[robosuite WARNING] To setup, run: python /tmp/dml-relative-refinement-7603107.q2B21G/venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:59)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly (e.g. pip install mink==0.0.5), otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n{\"independent_record_consistency_verified\": true, \"frozen_controller_screen_passed\": true, \"nonzero_physical_passed\": 32, \"nonzero_required\": 32}\n"
+    }
+  },
+  "completed_fresh": [
+    69200,
+    69201,
+    69202,
+    69203,
+    69204,
+    69205,
+    69206,
+    69207,
+    69208,
+    69209,
+    69210,
+    69211,
+    69212,
+    69213,
+    69214,
+    69215,
+    69216,
+    69217,
+    69218,
+    69219,
+    69220,
+    69221,
+    69222,
+    69223,
+    69224,
+    69225,
+    69226,
+    69227,
+    69228,
+    69229,
+    69230,
+    69231,
+    69232,
+    69233,
+    69234,
+    69235,
+    69236,
+    69237,
+    69238,
+    69239,
+    69240,
+    69241,
+    69242,
+    69243,
+    69244,
+    69245,
+    69246,
+    69247,
+    69248,
+    69249,
+    69250,
+    69251,
+    69252,
+    69253,
+    69254,
+    69255,
+    69256,
+    69257,
+    69258,
+    69259,
+    69260,
+    69261,
+    69262,
+    69263
+  ],
+  "top_level": [
+    "run-lock.json",
+    "logs",
+    "protocol.json",
+    "engineering",
+    "development-lock.json",
+    "supervisor_status.json",
+    "receipts",
+    "workflow_status.json",
+    "runtime-gate.json",
+    "collection-complete.json",
+    "failure-status.json",
+    "dev",
+    "fresh"
+  ],
+  "log_files": [
+    {
+      "path": "logs/pinned-runtime.log",
+      "mtime": 1796650331.0,
+      "size": 0
+    },
+    {
+      "path": "logs/workflow.log",
+      "mtime": 1796663423.0,
+      "size": 52617
+    },
+    {
+      "path": "logs/install-timm.log",
+      "mtime": 1796650331.0,
+      "size": 228
+    },
+    {
+      "path": "logs/launcher.log",
+      "mtime": 1796650634.0,
+      "size": 706
+    },
+    {
+      "path": "logs/python-environment.log",
+      "mtime": 1796650331.0,
+      "size": 9629
+    },
+    {
+      "path": "logs/node-controller-audit.log",
+      "mtime": 1796650630.0,
+      "size": 1142
+    },
+    {
+      "path": "logs/stage-frozen-models.log",
+      "mtime": 1796650339.0,
+      "size": 0
+    },
+    {
+      "path": "logs/backend-verification.log",
+      "mtime": 1796650409.0,
+      "size": 827
+    },
+    {
+      "path": "logs/download-vjepa-checkpoint.log",
+      "mtime": 1796650391.0,
+      "size": 2371
+    },
+    {
+      "path": "logs/platform-identity.log",
+      "mtime": 1796650633.0,
+      "size": 1298
+    },
+    {
+      "path": "logs/relative-model-contract.log",
+      "mtime": 1796650408.0,
+      "size": 208
+    },
+    {
+      "path": "logs/build-gtdynamics.log",
+      "mtime": 1796649967.0,
+      "size": 0
+    },
+    {
+      "path": "logs/node-controller-gate.log",
+      "mtime": 1796650626.0,
+      "size": 3672
+    },
+    {
+      "path": "logs/archive-backend-runtime.log",
+      "mtime": 1796650276.0,
+      "size": 0
+    },
+    {
+      "path": "logs/verify-unpack.log",
+      "mtime": 1796649965.0,
+      "size": 128
+    },
+    {
+      "path": "logs/install-uv.log",
+      "mtime": 1796650277.0,
+      "size": 0
+    },
+    {
+      "path": "logs/verify-backbone.log",
+      "mtime": 1796650392.0,
+      "size": 0
+    }
+  ]
+}
