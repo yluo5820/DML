@@ -1,5 +1,15 @@
 # Final presentation
 
+[Present the revised PowerPoint](output/DML-final-talk-revised-10min.pptx) · [Print the read-aloud script](output/DML-final-talk-revised-read-aloud.pdf) · [Read the editable script](TALK_SCRIPT-revised.md)
+
+The talk runs about ten minutes. Presenter 1 covers slides 1–7. Presenter 2 starts with the geometry transfer experiment on slide 8. Both appendix introductions fit in the final 16 seconds. Each slide’s PowerPoint notes match the script.
+
+On slide 5, explain the branching diagram, then click the Can replay in Slide Show. Both branches start from the same saved state. The 1 cm sideways correction changes only the first 0.4 seconds. The clip was selected for its outcome. The audience can see the [original replay](media/can-replay.mp4) separately as well.
+
+Slides 6, 7 and 11 report the paired intervals beside the primary estimates. Slide 8 reports how much the object-centered advantage declined on held-out bends and gives the bend-only comparison separately.
+
+## Earlier 10-minute version
+
 [Present the 10-minute PowerPoint](output/DML-final-talk-10min.pptx) · [Printable script](output/DML-final-talk-read-aloud.pdf) · [Editable script](TALK_SCRIPT.md)
 
 Presenter 1 covers slides 1–7 and hands over at approximately 5:00. Presenter 2 covers slides 8–15, including the two brief appendix introductions in the final 16 seconds. Presenter View and the printable script use the same wording. For the technical questions and paper references, see the [longer preparation notes](SPEAKER_NOTES-v7.md).

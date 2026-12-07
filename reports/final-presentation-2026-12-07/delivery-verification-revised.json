@@ -1,0 +1,35 @@
+{
+  "slides": 15,
+  "slides_visually_changed": [
+    5,
+    6,
+    7,
+    8,
+    11
+  ],
+  "matched_script_and_note_entries": 15,
+  "presenter_word_counts": [
+    598,
+    602
+  ],
+  "presenter_handoff": "5:00",
+  "visible_paired_intervals": {
+    "6": "+2.34 pp [−0.29, +5.08]",
+    "7": "−3.1 pp [−9.4, +3.1]",
+    "8": "8.20 pp [2.34, 14.26]",
+    "11": "−1.17 pp [−6.45, +3.52]"
+  },
+  "slide_5_replay": {
+    "seconds": 13.05,
+    "pixel_size": [
+      1280,
+      720
+    ],
+    "native_click_to_play": true,
+    "full_screen_enabled": true,
+    "byte_identical_to_original": true,
+    "sha256": "f48b0601f692e476dbbe5a37442e15b9c530c4efe0e97c513c560140fca80a7c"
+  },
+  "powerpoint_sha256": "d120fa8774bf522e83b5ceedc7f81126f44917bd31a0aeab693f1045a356d7b3",
+  "read_aloud_pdf_sha256": "0052ff2e71e18d4697a26b27c909e68c70204927bae295a889c78bd0b9548306"
+}

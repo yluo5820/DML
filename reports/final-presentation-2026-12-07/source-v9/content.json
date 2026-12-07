@@ -1,0 +1,256 @@
+[
+  {
+    "number": 1,
+    "title": "Failure prediction for robot action selection",
+    "subtitle": "A matched-state evaluation of learned policies for manipulation",
+    "kind": "core",
+    "duration_seconds": 18,
+    "cues": [
+      "When a robot is about to miss a grasp, an alarm might give us time to step in. Our project asks whether the same detector can help the robot choose a better action on its own."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PLAN.md",
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PROGRESS.md#relationship-to-the-original-proposal"
+    ],
+    "speaker": 1
+  },
+  {
+    "number": 2,
+    "title": "Background and motivation",
+    "subtitle": "Failure monitors can warn a robot before a grasp or placement goes wrong",
+    "kind": "core",
+    "duration_seconds": 44,
+    "cues": [
+      "Imagine the robot on its way to pick up a can. The fingers are starting to close, but the can is a little off-center. A detector might recognize that this looks like the start of a failed grasp. That’s useful if all we want is an alarm.",
+      "Now suppose the robot has three options. It can keep reaching, shift its wrist sideways, or try a different approach. All three start from the same awkward position. Which one gives the robot the best chance of finishing the task?"
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/presentation-detector-2026-10-29/README.md",
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PLAN.md#main-question-and-chosen-direction"
+    ],
+    "speaker": 1
+  },
+  {
+    "title": "Related work and experimental baselines",
+    "subtitle": "Prior work uses learned scores to request help, monitor failures, train a policy, or select an action",
+    "kind": "core",
+    "duration_seconds": 47,
+    "cues": [
+      "Diff-DAgger uses a diffusion policy’s denoising loss to decide when to ask an expert for help. FAIL-Detect learns what successful demonstrations look like and flags unfamiliar behavior. We adapted three of those scores and added four networks of our own for pick-and-place.",
+      "For assembly, we used Mulligan’s released controller, reconstructed Foresight’s visual failure scorer, and built a FIERCE-inspired scorer that learns progress and failure risk.",
+      "Mulligan already uses a critic to rank proposed actions. We test whether a score picks actions that actually work by restoring the same simulator state and executing each alternative."
+    ],
+    "sources": [
+      "Lee, Kang and Kuo. Diff-DAgger: Uncertainty Estimation with Diffusion Policy for Robotic Manipulation. ICRA 2025. https://arxiv.org/abs/2410.14868",
+      "Xu et al. Can We Detect Failures Without Failure Data? Uncertainty-Aware Runtime Failure Detection for Imitation Learning Policies. 2025. https://arxiv.org/abs/2503.08558",
+      "Ankile et al. Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning. 2026. https://arxiv.org/abs/2610.05882",
+      "Zhang et al. Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents. 2026. https://arxiv.org/abs/2606.23085",
+      "Tan et al. FIERCE: From Generalist Robot Policies to Fast Specialists via Progress-Failure Feedback. 2026. https://arxiv.org/abs/2609.18651",
+      "https://github.com/yluo5820/DML/blob/main/reports/paper-baselines-local-2026-11-06/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/presentation-action-utility-2026-10-29/RESULTS.md"
+    ],
+    "number": 3,
+    "speaker": 1
+  },
+  {
+    "number": 4,
+    "title": "Problem statement",
+    "subtitle": "Does a detector that predicts failure also choose a better action?",
+    "kind": "core",
+    "duration_seconds": 35,
+    "cues": [
+      "We evaluate each detector in two ways. First, across ordinary episodes, does it give a higher risk score to runs that eventually fail? That’s what we measure with A-U-R-O-C. Then we hold the starting state fixed and let the detector rank several proposed actions. The test that matters for the robot is whether its chosen action finishes the task more often than the action its policy was already going to take."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PROGRESS.md#relationship-to-the-original-proposal",
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PROGRESS.md#broader-mechanistic-problem-statement--november-3-2026",
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PLAN.md#main-question-and-chosen-direction"
+    ],
+    "speaker": 1
+  },
+  {
+    "number": 5,
+    "title": "Experimental approach",
+    "subtitle": "We replay alternative actions from the same decision point in simulation",
+    "kind": "core",
+    "duration_seconds": 53,
+    "cues": [
+      "At the dot in the diagram, we pause the simulator and save the robot and controller state. The scorer chooses before we see any outcomes. Then we run every option, matching the random seeds and deadline across branches.",
+      "Here’s the replay. Both branches start from the same saved state. On the left, the robot uses the original action and the can slips. On the right, we shift the wrist one centimeter sideways. That changes only the first zero point four seconds. The same policy continues afterward, and the can reaches the bin. We selected this example for its outcome. The results count every starting state."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/presentation-action-utility-2026-10-29/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/h3-held-out-bend-replication-2026-12-07/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/relative-refinement-2026-12-06/RESULTS.md"
+    ],
+    "speaker": 1
+  },
+  {
+    "number": 6,
+    "title": "Results of the detector benchmark",
+    "subtitle": "Seven frozen scores were tested on 1,024 new can pick-and-place episodes",
+    "kind": "core",
+    "duration_seconds": 52,
+    "cues": [
+      "In pick-and-place, the state-only network had the highest failure-detection score, about zero point six five. But each candidate gave it exactly the same input. All three tied, so it kept the policy’s original action in every episode.",
+      "The predictive G-R-U could see the action. It gained almost six percentage points over the policy in the first study. On just over a thousand new episodes, the gain was two point three four points. The ninety-five percent paired interval ran from minus zero point two nine to plus five point zero eight, so the gain was uncertain. The history G-R-U reached the same success rate."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/presentation-detector-2026-10-29/RESULTS.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/presentation-action-utility-2026-10-29/RESULTS.md",
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PROGRESS.md#seven-score-fresh-replication-verified--november-3-2026"
+    ],
+    "speaker": 1
+  },
+  {
+    "number": 7,
+    "title": "Intervention timing and training data",
+    "subtitle": "Two controls test whether a modest selection gain can be explained by timing or supervision",
+    "kind": "core",
+    "duration_seconds": 51,
+    "cues": [
+      "We tried moving the decision earlier in assembly. Even with separate rollout outcomes to guide the choice, the gain stayed below one point at both times.",
+      "For pick-and-place, we compared training on three actions per state with training on one action in more states, under the same simulator budget. Three actions minus one gave minus three point one percentage points. The ninety-five percent paired interval ran from minus nine point four to plus three point one. We saw no clear advantage from collecting more branches per state.",
+      "What happens if we change the actions themselves? My teammate will take it from here."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/intervention-timing-2026-12-06/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/h2-matched-budget-2026-12-06/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/branch-supervision-pilot-2026-10-28/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/teammate-results-integration-2026-12-07/README.md"
+    ],
+    "speaker": 1
+  },
+  {
+    "number": 8,
+    "title": "Generalization to a new action family",
+    "subtitle": "Can a scorer trained on lateral corrections also rank a bend in the approach path?",
+    "kind": "core",
+    "duration_seconds": 57,
+    "cues": [
+      "We tested whether the advantage of object-centered geometry transfers to a different kind of correction. Both scorers used the same branch supervision. One described the wrist in world coordinates. The other measured its position relative to the can.",
+      "On familiar sideways pulses, the object-centered scorer led by six and a half points. On held-out S-bends, it trailed by nearly two. Our primary result is the change between those comparisons. The advantage declined by eight point two zero percentage points. The ninety-five percent paired interval was two point three four to fourteen point two six points of decline.",
+      "The bend-only comparison remained inconclusive. What we can say is that the geometry advantage was smaller on bends."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/h3-held-out-bend-replication-2026-12-07/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/teammate-results-integration-2026-12-07/README.md#later-h3-replication-reviewed--december7"
+    ],
+    "speaker": 2
+  },
+  {
+    "number": 9,
+    "title": "Policy-generated candidates",
+    "subtitle": "We evaluated all 32 proposals from the assembly policy at each of 128 starting states",
+    "kind": "core",
+    "duration_seconds": 48,
+    "cues": [
+      "We then looked at what the assembly policy itself proposed. At each of a hundred and twenty-eight starting states, we ran all thirty-two candidates with matched continuations. At eighty-nine states, every rollout succeeded. At twelve, every rollout failed. That left only twenty-seven states where we observed a difference in success rates between candidates.",
+      "That helps explain the graph on the right. Even a selector that picked on half the rollouts and was tested on the other half gained less than one point over Mulligan’s critic. So we tried changing the way we generated the alternatives."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/paper-baselines-local-2026-11-06/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/visual-fullbank-2026-11-27/INTERPRETATION.md"
+    ],
+    "speaker": 2
+  },
+  {
+    "number": 10,
+    "title": "Policy-centered refinement",
+    "subtitle": "We change the policy’s next action and estimate whether the change will help",
+    "kind": "core",
+    "duration_seconds": 50,
+    "cues": [
+      "Both drawings start with the policy’s own path. On the left, we shift the endpoint sideways. On the right, we bend the middle of the path and return to the original target. G-T-Dynamics fits a joint trajectory for each edit. We convert it back to commands the same controller can execute, keeping the gripper command and timing fixed.",
+      "On forty development states, we trained two scorers using the same visual features. One predicts whether a candidate will succeed. The other predicts how much better it will do than the original action. That second model switches only when it predicts a gain."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/policy-refinement-pilot-2026-12-01/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/policy-refinement-pilot-2026-12-01/RESULTS.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/relative-refinement-2026-12-06/README.md"
+    ],
+    "speaker": 2
+  },
+  {
+    "number": 11,
+    "title": "Results of the refinement experiment",
+    "subtitle": "On 64 new assembly episodes, each candidate was tested with eight continuation seeds",
+    "kind": "core",
+    "duration_seconds": 48,
+    "cues": [
+      "In the first pilot, a selector that could consult separate rollout outcomes reached about seventy-nine percent success, versus sixty-nine percent for the original action. The learned visual scorer reached about seventy-one percent.",
+      "On sixty-four new states, the relative scorer switched actions in fifty-three. It rescued fourteen failures and lost twenty successes across the paired trials. Its success rate was one point one seven percentage points below the original policy’s. The ninety-five percent paired interval for that difference ran from minus six point four five to plus three point five two. We couldn’t establish a gain from switching."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/relative-refinement-2026-12-06/RESULTS.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/candidate-set-size-fresh64-2026-12-07/RESULTS.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/candidate-set-size-fresh64-2026-12-07/protocol.json"
+    ],
+    "speaker": 2
+  },
+  {
+    "number": 12,
+    "title": "Discussion and limitations",
+    "subtitle": "Does giving a scorer more alternatives improve its choices?",
+    "kind": "core",
+    "duration_seconds": 39,
+    "cues": [
+      "We also gave the three original assembly scorers more choices from the same set. From six candidates to eighteen, none showed a clear improvement. The dashed green line is the reference that gets to use rollout outcomes. It improved by less than one point.",
+      "Running eight trials per action helps us estimate what happens at each starting state. We still have only sixty-four independent states, and these findings apply to the particular policies and actions we tested."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PLAN.md#what-the-completed-work-tells-us",
+      "https://github.com/yluo5820/DML/blob/main/reports/teammate-results-integration-2026-12-07/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/relative-refinement-2026-12-06/RESULTS.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/candidate-set-size-fresh64-2026-12-07/README.md"
+    ],
+    "speaker": 2
+  },
+  {
+    "number": 13,
+    "title": "Conclusions and future work",
+    "subtitle": "What separates a useful alarm from a useful action selector?",
+    "kind": "core",
+    "duration_seconds": 42,
+    "cues": [
+      "What we take away is that we need to test a failure detector on the decision we want it to make. A good alarm can tie every action. Even a scorer that finds useful corrections can lose its advantage when the shape of those corrections changes.",
+      "The next test we’d run is to train one scorer on pulses alone and another on both pulses and bends, with the same label budget. Testing both on identical new actions would tell us whether broader training coverage helps."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/RESEARCH_PLAN.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/h3-held-out-bend-replication-2026-12-07/README.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/final-presentation-2026-12-07/OUTLINE.md"
+    ],
+    "speaker": 2
+  },
+  {
+    "number": 14,
+    "title": "Appendix A. Assembly results by method",
+    "subtitle": "All methods used the same 18 candidate slots in the fresh 64-episode comparison",
+    "kind": "appendix",
+    "duration_seconds": 7,
+    "cues": [
+      "This appendix gives the full assembly comparison, including the references that use rollout outcomes."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/relative-refinement-2026-12-06/RESULTS.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/relative-refinement-2026-12-06/results.json"
+    ],
+    "speaker": 2
+  },
+  {
+    "number": 15,
+    "title": "Appendix B. Adaptive action search",
+    "subtitle": "A separate Can experiment compares two ways to search the same one-dimensional range",
+    "kind": "appendix",
+    "duration_seconds": 9,
+    "cues": [
+      "This last slide compares adaptive search with a grid at the same budget. We’re happy to take questions."
+    ],
+    "sources": [
+      "https://github.com/yluo5820/DML/blob/main/reports/continuous-geometry-2026-11-01/INTERPRETATION.md",
+      "https://github.com/yluo5820/DML/blob/main/reports/continuous-geometry-2026-11-01/RESULTS.md"
+    ],
+    "speaker": 2
+  }
+]
