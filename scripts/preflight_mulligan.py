@@ -9,11 +9,13 @@ import numpy as np
 from mulligan_runtime import ReferencePolicy,SquareState,Farm,seed_for,placement,atomic_json,trace_arrays,digest
 
 
-def prefix(policy,farm,source):
+def prefix(policy,farm,source,decision_step=60):
+    if decision_step <= 0 or decision_step % 6:
+        raise ValueError('Decision must be on a positive six-command boundary')
     b=len(farm.pipes);obs=farm.call('reset',[(source,placement(source)) for _ in range(b)])
     recorded=[]
     # One reference source; cloning its complete snapshot ensures identical branches.
-    for chunk in range(10):
+    for chunk in range(decision_step // 6):
         bank=policy.bank([obs[0]],[seed_for('prefix',source,chunk)])
         commands=bank['commands'][0,int(bank['choices'][0])]
         rows=farm.call('commands',[(commands,False)]*b);obs=[r['obs'] for r in rows]
@@ -26,18 +28,22 @@ def prefix(policy,farm,source):
     return snapshots[0],obs[0]
 
 
-def rollout(policy,farm,snapshot,commands,futures,end_step=400,full=True):
+def rollout(policy,farm,snapshot,commands,futures,end_step=400,full=True,absolute_seeds=False):
     b=len(farm.pipes);assert b==len(futures)
+    start_step=snapshot['env']['timestep']
+    if end_step <= start_step:
+        raise ValueError('Rollout must end after the snapshot')
     obs=farm.call('restore',[(snapshot,)]*b)
     traces=[[] for _ in range(b)];states=[[] for _ in range(b)];started=time.perf_counter();inference=0.;physics=0.;queries=0
     rows=None
-    for chunk in range((end_step-60+5)//6):
+    for chunk in range((end_step-start_step+5)//6):
         if chunk==0:actions=np.repeat(commands[None],b,axis=0)
         else:
             before=time.perf_counter()
-            bank=policy.bank(obs,[seed_for('continuation',snapshot['source'],int(f),chunk) for f in futures])
+            seed_chunk=start_step//6+chunk if absolute_seeds else chunk
+            bank=policy.bank(obs,[seed_for('continuation',snapshot['source'],int(f),seed_chunk) for f in futures])
             actions=bank['commands'][np.arange(b),bank['choices']];inference+=time.perf_counter()-before;queries+=1
-        step=min(6,end_step-(60+6*chunk));before=time.perf_counter()
+        step=min(6,end_step-(start_step+6*chunk));before=time.perf_counter()
         rows=farm.call('commands',[(a[:step],full) for a in actions]);physics+=time.perf_counter()-before
         obs=[r['obs'] for r in rows]
         for j,r in enumerate(rows):traces[j].extend(r['trace']);states[j].extend(r['integration'])

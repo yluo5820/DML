@@ -3,3 +3,5 @@
 *.npz binary
 *.pth binary
 *.pkl binary
+cluster/guard.sh text eol=lf
+cluster/intervention_timing.sbatch text eol=lf
