@@ -1,6 +1,12 @@
 # Final presentation
 
-[Download the current PowerPoint](output/DML-final-presentation-v4-2026-12-07.pptx) · [Speaker notes](SPEAKER_NOTES-v4.md)
+[Download the current PowerPoint](output/DML-final-presentation-v5-2026-12-07.pptx) · [Speaker notes](SPEAKER_NOTES-v5.md)
+
+Version 5 uses technical-report headings for background, methods, three numbered experiments, results, secondary analysis, and discussion. The two optional slides are Appendix A and Appendix B. The main talk is timed for 12 minutes. [Editable deck source](source-v5/build.mjs)
+
+## Version 4
+
+[Version 4 PowerPoint](output/DML-final-presentation-v4-2026-12-07.pptx) · [Version 4 notes](SPEAKER_NOTES-v4.md)
 
 The talk runs about 12 minutes across 10 main slides. Two additional slides answer questions about the full method comparison and adaptive search. The slides follow a decision from the policy’s original action through candidate generation, scoring and execution. The notes explain the result on each figure and the question it leads to.
 
