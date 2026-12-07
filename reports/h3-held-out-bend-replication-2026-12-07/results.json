@@ -1,0 +1,9053 @@
+{
+  "test_sources": 128,
+  "early_successes": 0,
+  "order_audit_sources": [
+    70900,
+    70932,
+    70964,
+    70996
+  ],
+  "primary": {
+    "difference": -0.08203125,
+    "episode_bootstrap_95pct": [
+      -0.142578125,
+      -0.0234375
+    ]
+  },
+  "families": {
+    "seen": {
+      "native_success": 0.6640625,
+      "uniform_expected": 0.625,
+      "success": {
+        "absolute": 0.69140625,
+        "object_centered": 0.755859375
+      },
+      "object_centered_minus_absolute": {
+        "difference": 0.064453125,
+        "episode_bootstrap_95pct": [
+          0.025390625,
+          0.107421875
+        ]
+      },
+      "object_centered_minus_native": {
+        "difference": 0.091796875,
+        "episode_bootstrap_95pct": [
+          0.03125,
+          0.15234375
+        ]
+      },
+      "mixed_outcome_sources": 113,
+      "sources_with_empirically_better_candidate": 61
+    },
+    "held_out": {
+      "native_success": 0.6640625,
+      "uniform_expected": 0.646875,
+      "success": {
+        "absolute": 0.654296875,
+        "object_centered": 0.63671875
+      },
+      "object_centered_minus_absolute": {
+        "difference": -0.017578125,
+        "episode_bootstrap_95pct": [
+          -0.060546875,
+          0.0234375
+        ]
+      },
+      "object_centered_minus_native": {
+        "difference": -0.02734375,
+        "episode_bootstrap_95pct": [
+          -0.078125,
+          0.021484375
+        ]
+      },
+      "mixed_outcome_sources": 94,
+      "sources_with_empirically_better_candidate": 47
+    }
+  },
+  "held_out_minus_seen_advantage": {
+    "difference": -0.08203125,
+    "episode_bootstrap_95pct": [
+      -0.142578125,
+      -0.0234375
+    ]
+  },
+  "sources": [
+    {
+      "seed": 70900,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70901,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70902,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70903,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70904,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70905,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70906,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70907,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70908,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70909,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70910,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70911,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70912,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70913,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70914,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70915,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70916,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 1,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70917,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70918,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 1,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70919,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70920,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70921,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70922,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70923,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 3
+        }
+      }
+    },
+    {
+      "seed": 70924,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70925,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 3,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70926,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70927,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70928,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70929,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70930,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70931,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 3
+        }
+      }
+    },
+    {
+      "seed": 70932,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70933,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70934,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70935,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 2
+        }
+      }
+    },
+    {
+      "seed": 70936,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70937,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70938,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70939,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70940,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 1,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70941,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70942,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70943,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70944,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70945,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70946,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70947,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 1,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70948,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 2,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70949,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70950,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70951,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70952,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70953,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70954,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70955,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70956,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70957,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70958,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70959,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70960,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70961,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70962,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70963,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70964,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70965,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70966,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70967,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70968,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70969,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70970,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70971,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 3
+        }
+      }
+    },
+    {
+      "seed": 70972,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70973,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70974,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 3
+        }
+      }
+    },
+    {
+      "seed": 70975,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70976,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70977,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70978,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70979,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70980,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70981,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 3
+        }
+      }
+    },
+    {
+      "seed": 70982,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70983,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70984,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70985,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 1,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70986,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70987,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70988,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70989,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70990,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70991,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 2
+        }
+      }
+    },
+    {
+      "seed": 70992,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70993,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70994,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 70995,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 2
+        }
+      }
+    },
+    {
+      "seed": 70996,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 2
+        }
+      }
+    },
+    {
+      "seed": 70997,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70998,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 70999,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71000,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 0
+        }
+      }
+    },
+    {
+      "seed": 71001,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71002,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71003,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71004,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71005,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71006,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71007,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71008,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71009,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71010,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71011,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71012,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71013,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71014,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 0
+        }
+      }
+    },
+    {
+      "seed": 71015,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71016,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71017,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 2
+        },
+        "held_out": {
+          "absolute": 1,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71018,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71019,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71020,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 3,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71021,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71022,
+      "early_success": false,
+      "outcomes": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 1,
+          "object_centered": 1
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71023,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 4
+        }
+      }
+    },
+    {
+      "seed": 71024,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 4,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71025,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 3
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71026,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 2,
+          "object_centered": 0
+        },
+        "held_out": {
+          "absolute": 4,
+          "object_centered": 1
+        }
+      }
+    },
+    {
+      "seed": 71027,
+      "early_success": false,
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "choices": {
+        "seen": {
+          "absolute": 0,
+          "object_centered": 4
+        },
+        "held_out": {
+          "absolute": 1,
+          "object_centered": 4
+        }
+      }
+    }
+  ],
+  "primary_contrast": "held_out_minus_seen_advantage",
+  "split_half_simulator_opportunity": {
+    "seen": {
+      "gain_over_native": 0.08333333333333334,
+      "episode_bootstrap_95pct": [
+        0.039713541666666664,
+        0.1328125
+      ]
+    },
+    "held_out": {
+      "gain_over_native": 0.03515625,
+      "episode_bootstrap_95pct": [
+        0.0078125,
+        0.06510416666666666
+      ]
+    }
+  }
+}
