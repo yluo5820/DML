@@ -97,3 +97,12 @@ The immediate execution priority stays the authorized fresh 64 relative-improvem
 For the project story, organize evidence as: **failure prediction alone does not specify useful action comparisons; interventions must offer opportunity, training must resolve the relevant alternatives, and the evaluator must remain useful on the motions supplied by search.** Our experiments test these requirements and expose limits. They do not yet establish a general adaptive-search advantage or one proven explanation for all null findings. The next result can refine this story whether positive, negative or inconclusive.
 
 No new experiment, model, queued-job change or message to collaborators was made during this integration. Historical reports, original primaries and all attempted work remain preserved.
+
+
+## Later H3 replication reviewed — December7
+
+After the original three-PR review, main also gained a separate128-episode Can H3 replication. We ran its committed `verify_results.py` against committed configuration and outcomes at commit `e6ca07d`, using the pinned local Python and one BLAS/OpenMP thread. It passed, reproducing128source IDs and4,608 outcomes. The object-centered advantage over absolute is+6.4453pp[2.5391,10.7422] on familiar pulses and−1.7578pp[−6.0547,2.3438] on held-out bends; the primary paired change is−8.2031pp[−14.2578,−2.3438]. Centered selection exceeds nominal by9.1797pp[3.125,15.2344] on familiar motions. These are separate fresh data; the old64cohort is not pooled.
+
+Privileged opposite-half improvement over nominal is8.3333pp on familiar motions and3.5156pp on bends, a paired change−4.8177pp[−8.9193,−1.2370]. Thus both the relative learned advantage and measured candidate opportunity change. The experiment establishes a motion-family interaction for these frozen pipelines, not that representation alone caused the transfer loss. It retains the original different selected training updates. Independent review verifies arithmetic and published-record consistency; raw trajectories, model execution and order replays were not available for independent recertification.
+
+[Replication protocol and findings](../h3-held-out-bend-replication-2026-12-07/README.md) · [Committed outcomes](../h3-held-out-bend-replication-2026-12-07/results.json) · [Teammate verification receipt](../h3-held-out-bend-replication-2026-12-07/verification.json). The current agenda now incorporates this additional evidence alongside the completed fresh64 Square-Narrow experiment.
