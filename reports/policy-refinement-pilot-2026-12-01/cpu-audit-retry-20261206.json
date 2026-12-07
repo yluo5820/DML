@@ -1,0 +1,32 @@
+{
+  "submitted": true,
+  "job_id": 7601711,
+  "submitted_utc": "2026-12-07T01:31:19.672975+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=dml-refinement-audit",
+    "--partition=coc-cpu,ice-cpu",
+    "--cpus-per-task=2",
+    "--mem=16G",
+    "--time=00:45:00",
+    "--nice=0",
+    "--no-requeue",
+    "--chdir=/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06-v2",
+    "--output=/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06-v2/audit-%j.out",
+    "--error=/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06-v2/audit-%j.err",
+    "/storage/ice1/9/8/yluo432/dml-submissions/refinement-audit-2026-12-06-v2/audit.sbatch"
+  ],
+  "uploaded_sha256": {
+    "audit.sbatch": "c20d4be84ccc4f190dd605aa3412bb4fb3adbd7f2ffeb5b6c2f59b62d698fac6",
+    "audit_policy_refinement_cuda.py": "3ba0445c8def7e89b3f8541612eb28f003a3ee15a4781470bfc22c9d752e331d"
+  },
+  "cpu_only": true,
+  "scientific_trials_added": 0,
+  "producer_job": 7595720,
+  "prior_cpu_audit_job": 7601622,
+  "prior_cpu_failure": "Missing robosuite import when reading archived snapshot; restored original frozen uv environment.",
+  "original_gpu_seconds_consumed": 10671,
+  "head_tolerances_unchanged": true,
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-cpu-audit-7601711"
+}

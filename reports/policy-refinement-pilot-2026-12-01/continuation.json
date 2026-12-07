@@ -63,11 +63,11 @@
   "status": "collection_complete_audit_repair_pending",
   "submitted": true,
   "slurm_job_id": 7595720,
-  "updated_at": "2026-12-07T01:26:47.295433+00:00",
+  "updated_at": "2026-12-07T01:32:03.654373+00:00",
   "last_checked_utc": "2026-12-07T01:26:47.295433+00:00",
   "current_stage": "cpu_independent_audit",
   "blocker": "Original node audit failed on the independent CUDA-head reference; a documented activation-only auditor repair is undergoing full verification.",
-  "next_required": "Follow CPU-only audit7601622; preserve all original outputs/failure receipts, download and verify the new audit before interpreting results.",
+  "next_required": "Follow CPU-only audit7601711, then download and independently cross-check its results. First CPU audit failed before science verification because its minimal environment lacked robosuite for unpickling; original frozen full environment restored.",
   "fixed_revision": "8d005843db0925ff54c25e8fca4550c6b1a4a5bb",
   "bundle_manifest_sha256": "93bb1a191391e2de2434a95470b3dda09455a21561d93d35dbd9aa489f9092b0",
   "bundle_remote": "/storage/ice1/9/8/yluo432/dml-inputs/policy-refinement-2026-12-06-budget-repair",
@@ -154,7 +154,7 @@
   "start_estimate": null,
   "test_only_start_estimate_eastern": "2026-12-07T18:28:37-05:00",
   "test_only_start_estimate_is_actual_job_estimate": false,
-  "verified_results_eta": "Full collection is local and hash-verified. CPU audit7601622 has a45-minute cap; timing is conditional on allocation and audit success.",
+  "verified_results_eta": "CPU audit7601711 has a45-minute allocation cap; full experiment collection is preserved and no simulation rerun is needed for the identified activation-reference issue.",
   "runtime_estimate": {
     "gate_origin_eastern": "2026-12-06T17:57:06.713209-05:00",
     "uninflated_node_completion_eastern": "2026-12-06T22:19:46.402769-05:00",
@@ -177,7 +177,7 @@
   "actual_start_eastern": "2026-12-06T17:32:59-05:00",
   "actual_end_eastern": "2026-12-06T20:09:48-05:00",
   "node_controller_screen_passed": true,
-  "active_job_id": 7601622,
+  "active_job_id": 7601711,
   "cumulative_gpu_seconds": 10671,
   "remaining_original_gpu_budget_seconds": 18129,
   "repair_workdir": "runs/policy-refinement-2026-12-06-budget-repair",
@@ -213,8 +213,14 @@
     "audit_not_complete": true,
     "unchanged_initial_conservative_projection_preserved": true
   },
-  "cpu_audit_job_id": 7601622,
+  "cpu_audit_job_id": 7601711,
   "original_producer_state": "FAILED_AT_FINAL_AUDIT",
   "full_scientific_verification_complete": false,
-  "all_head_reference_checks_passed": true
+  "all_head_reference_checks_passed": true,
+  "prior_cpu_audit_job": {
+    "job_id": 7601622,
+    "status": "FAILED",
+    "failure": "Missing robosuite for archived snapshot unpickling",
+    "scientific_trials_added": 0
+  }
 }
