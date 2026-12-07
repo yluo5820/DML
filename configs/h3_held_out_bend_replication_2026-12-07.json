@@ -1,0 +1,22 @@
+{
+  "engineering_seeds": [
+    70790,
+    70791
+  ],
+  "test_start": 70900,
+  "test_count": 128,
+  "workers": 4,
+  "evaluation_streams": [
+    110,
+    111,
+    112,
+    113
+  ],
+  "rng_root": 942168,
+  "decision_step": 40,
+  "deadline": 400,
+  "translation_limit_m": 0.01,
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026120605,
+  "geometry_manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049"
+}

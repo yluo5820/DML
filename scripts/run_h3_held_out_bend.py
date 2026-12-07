@@ -198,7 +198,7 @@ def analyze(output, cfg, starts):
 
 
 def workflow(args):
-    cfg = base.read(CONFIG)
+    cfg = base.read(args.protocol)
     assert cfg["test_count"] % cfg["workers"] == 0
     assert not set(cfg["engineering_seeds"]).intersection(range(cfg["test_start"], cfg["test_start"] + cfg["test_count"]))
     bundle, assets, policy = (path.resolve() for path in (args.geometry_bundle, args.assets, args.policy_source))
@@ -241,6 +241,7 @@ def workflow(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--protocol", type=Path, default=CONFIG)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--geometry-bundle", type=Path)
     parser.add_argument("--assets", type=Path)

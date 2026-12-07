@@ -1,0 +1,18 @@
+{
+  "sources": 128,
+  "main_rollouts": 4608,
+  "primary_contrast": {
+    "difference": -0.08203125,
+    "episode_bootstrap_95pct": [
+      -0.142578125,
+      -0.0234375
+    ]
+  },
+  "held_out_minus_seen_simulator_opportunity": {
+    "difference": -0.04817708333333333,
+    "episode_bootstrap_95pct": [
+      -0.08919270833333334,
+      -0.012369791666666668
+    ]
+  }
+}

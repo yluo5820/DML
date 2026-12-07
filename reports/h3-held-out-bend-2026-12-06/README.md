@@ -1,5 +1,8 @@
 # Can H3 transfer to a held-out translation profile
 
+See the separate [128-episode replication](../h3-held-out-bend-replication-2026-12-07/README.md)
+for the primary held-out versus seen contrast on the larger fresh cohort.
+
 Compare the frozen absolute-coordinate and object-centered selectors from
 the November 1 Can study at step 40. The seen bank contains the original
 world-x pulses. The held-out bank uses an S-shaped world-x command that first
