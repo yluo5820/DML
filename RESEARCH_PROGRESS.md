@@ -1472,3 +1472,10 @@ An unchanged-request test-only probe now forecasts December 7 at 21:06 Eastern; 
 ### Relative experiment still pending; scheduling forecast slipped — December 7, 2026, 01:51 Eastern
 
 Actual job 7603107 remains pending after about four hours in queue. Slurm accounting shows zero allocation time and no assigned start; no run directory, Slurm output or fresh result exists. The current reason is `None`, which does not indicate an execution failure. An unchanged-request test-only probe now estimates December 8 at 02:11:48 Eastern, later than the preceding December 7 evening estimate. This creates no allocation and is not a reservation for the existing job. Observed predecessor runtime remains 4–6 hours after allocation plus verification; if the new forecast holds, results would arrive December 8 morning. The December 7 midnight deliverable should therefore rely on verified existing evidence. No job or protocol change was made. [Status receipt](reports/relative-refinement-2026-12-06/status-20261207-0151.json).
+
+
+### Existing refinement job receives a morning start estimate — December 7, 2026, 06:51 Eastern
+
+Job 7603107 is still pending with zero allocation time and no scientific output, but both `squeue --start` and `scontrol` now give the existing job a backfill start estimate of **December 7 at 07:24:34 Eastern**, on `atl1-1-03-004-21-0`. This is materially better than the preceding hypothetical submission forecasts, though it can still move. A test-only new-submission probe forecasts much later and is not used to estimate this already-queued job's start. No job or protocol was changed.
+
+If the existing-job start estimate holds and allocated-node gates pass, the predecessor-based 4–6-hour runtime estimate gives node results around **11:25–13:25 Eastern today**, followed by independent download/verification. Actual throughput for this new run remains unmeasured. All 64 states and original validation requirements remain intact. [Scheduler/status receipt](reports/relative-refinement-2026-12-06/status-20261207-0651.json).

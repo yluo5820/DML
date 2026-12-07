@@ -1,6 +1,6 @@
 {
   "schema": "dml-relative-refinement-continuation-v1",
-  "state": "pending_no_assigned_start",
+  "state": "pending_expected_start",
   "job_id": 7603107,
   "submitted_eastern": "2026-12-06T21:46:14.290692-05:00",
   "source_revision": "07adc9ba220dd510659316c40900e2f5b3a1aea5",
@@ -103,9 +103,9 @@
     6
   ],
   "estimate_scope": "Observed predecessor workload plus setup and node audit; independent download verification follows. Conservative full-horizon projection 10.65h before setup; actual node gate mandatory.",
-  "queue_forecast_eastern": "2026-12-08T02:11:48-05:00",
+  "queue_forecast_eastern": "2026-12-07T07:24:34-05:00",
   "queue_forecast_is_guarantee": false,
-  "deadline_risk": "Latest unchanged-request test-only forecast is after the December7 midnight deadline. Actual job has no assigned start. Prepare deliverables from verified existing evidence.",
+  "deadline_risk": "Existing job now predicts Dec7 07:24:34 start; if it holds and node gates pass, observed-workload estimate gives late morning/early afternoon results plus verification. Start and completion remain conditional.",
   "monitor": [
     "squeue/sacct job7603107",
     "Slurm output/error",
@@ -130,10 +130,11 @@
   ],
   "ssh": "bash /Users/yluo/Downloads/Projects/DML/cluster/ssh.sh",
   "reconnect": "bash /Users/yluo/.local/bin/ice-connect",
-  "last_updated_unix": 1796626312.146131,
-  "last_checked_eastern": "2026-12-07T01:51:18.157933-05:00",
-  "last_status_receipt": "status-20261207-0151.json",
-  "scheduler_assigned_start": null,
+  "last_updated_unix": 1796644351.545887,
+  "last_checked_eastern": "2026-12-07T06:51:22.215224-05:00",
+  "last_status_receipt": "status-20261207-0651.json",
+  "scheduler_assigned_start": "2026-12-07T07:24:34-05:00",
   "pending_reason_last": "None",
-  "pending_reason_observed": "QOSGrpGRES"
+  "pending_reason_observed": "QOSGrpGRES",
+  "forecast_source": "Existing queued job backfill estimate, not the hypothetical new-job test-only probe"
 }
