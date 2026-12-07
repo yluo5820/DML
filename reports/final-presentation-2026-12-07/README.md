@@ -1,6 +1,14 @@
 # Final presentation
 
-[Download the revised PowerPoint](output/DML-final-presentation-v2-2026-12-07.pptx). This is the current presentation: **10 main slides timed for 12 minutes, followed by 2 optional discussion slides**. Stop after slide 10 for the main talk. The optional slides contain the complete 64-state method comparison and the equal-budget adaptive-search result.
+[Download the current PowerPoint](output/DML-final-presentation-v3-2026-12-07.pptx) · [Speaker notes](SPEAKER_NOTES-v3.md)
+
+**From failure prediction to action selection** is a 12-minute talk with 10 main slides and two optional slides for questions. The opening uses the 1,024-episode state-only detector to explain how predicting failure across episodes differs from ranking action chunks within a single state. The talk then compares scorer performance across lateral pulses and held-out bends, measures the opportunity available in policy proposals, and tests a scorer trained to predict improvement over the original policy.
+
+The four result figures identify the actions, coordinate representations and training targets used in the experiments. The six-of-eight rollout example on slide 7 illustrates the two training labels. Presenter notes give the estimates and uncertainty for the actual experiments. All 12 slides were re-imported, rendered and reviewed. [Authoring source](source-v3/build.mjs) · [Plotted data](figures-v3/chart-data.json) · [Verification](delivery-verification-v3.json)
+
+## Previous version
+
+[Download the revised PowerPoint](output/DML-final-presentation-v2-2026-12-07.pptx). This version contains **10 main slides timed for 12 minutes, followed by 2 optional discussion slides**. Stop after slide 10 for the main talk. The optional slides contain the complete 64-state method comparison and the equal-budget adaptive-search result.
 
 The deck asks whether failure prediction can help refine a learned policy. It keeps four pieces of evidence: the teammate’s positive result on familiar motions and its transfer limit, the proposal-bank diagnosis, the fresh relative-improvement test, and the candidate-size analysis on that same fresh cohort. The final test did not establish an improvement, and that result remains in the main talk.
 
@@ -22,4 +30,4 @@ The teammate’s latest 128-episode H3 replication is included. The [teammate up
 
 ## Original draft
 
-The [first PowerPoint](output/DML-final-presentation-2026-12-07.pptx) remains available unchanged as the original draft, with 11 main slides and 7 backups. Its [notes](SPEAKER_NOTES.md), [outline](OUTLINE.md), [original figure pack](figures/chart-data.json) and [delivery receipt](delivery-verification.json) are preserved for reference. Use the revised version linked at the top for the presentation.
+The [first PowerPoint](output/DML-final-presentation-2026-12-07.pptx) remains available unchanged as the original draft, with 11 main slides and 7 backups. Its [notes](SPEAKER_NOTES.md), [outline](OUTLINE.md), [original figure pack](figures/chart-data.json) and [delivery receipt](delivery-verification.json) are preserved for reference. Use version 3 linked at the top for the presentation.
