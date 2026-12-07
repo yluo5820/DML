@@ -1,6 +1,6 @@
 # Relative-improvement scorer and fresh comparison
 
-**Submitted:** ICE job **7603107**, December 6 at **21:46:14 Eastern**; pending at submission. Code is fixed at `07adc9ba220dd510659316c40900e2f5b3a1aea5`. One compatible GPU, 12 CPUs, 64 GiB, 12 hours across `coc-gpu,ice-gpu`. Both heads and all 64 fresh states are frozen. [Launch receipt](launch.json) · [Continuation record](continuation.json).
+**Submitted:** ICE job **7603107**, December 6 at **21:46:14 Eastern**. Still pending at **22:50 Eastern**, with no allocation, run output or assigned start time. [Latest status](status-20261206-2250.json). Code is fixed at `07adc9ba220dd510659316c40900e2f5b3a1aea5`. One compatible GPU, 12 CPUs, 64 GiB, 12 hours across `coc-gpu,ice-gpu`. Both heads and all 64 fresh states are frozen. [Launch receipt](launch.json) · [Continuation record](continuation.json).
 
 ## Deployable intervention
 
@@ -34,7 +34,7 @@ The exact full-horizon resource equations project 10.65 hours including engineer
 
 Storage projections are 8.38 GiB / 4,598 inodes conservatively; pre-submission quota checks found 12.83 GiB / 7,448 inodes available. Request a 12 GiB output budget and 6,000 inodes, with 1 GiB / 512 inode reserves. Reuse immutable archived dependencies; install environment/caches only in job-owned node temporary storage. Preserve all existing artifacts. After upload, live quota still had 12.70 GiB and 7,433 inodes available. No existing artifacts were deleted.
 
-The final test-only projection at submission was December 7 at 21:32 Eastern, with no demonstrated advantage from shorter shards; it is not a reservation. If that forecast holds, the whole-project deadline is at risk. No completion promise is based on the historical shorter actual wait.
+The latest test-only projection at 22:50 Eastern was December 7 at 21:06 Eastern, with no demonstrated advantage from shorter shards; it is not a reservation. If that forecast holds, the whole-project deadline is at risk. No completion promise is based on the historical shorter actual wait.
 
 Verification covers source/training disjointness, raw development hashes, independently reconstructed feature means/paired labels/ridge equations, portable inference, complete source IDs, pre-action locked scores/choices, native-controller conversion, exact replay/order, duplicate commands and all fresh outcome statistics. CUDA Transformer FFNs use the explicitly verified tanh GELU reference for the pinned Torch 2.11.0+cu128 path; the FIERCE adapter retains erf GELU. Original numerical/physical criteria are unchanged.
 
