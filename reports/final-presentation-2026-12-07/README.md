@@ -1,5 +1,13 @@
 # Final presentation
 
+[Download the full-project PowerPoint](output/DML-final-presentation-v6-2026-12-07.pptx) · [Speaker notes and Q&A](SPEAKER_NOTES-v6.md)
+
+Version 6 follows the original project from failure monitoring to action selection. The opening introduces the motivating grasp example, the research questions and the matched-state evaluation in two manipulation tasks. The early seven-score pilot and its larger replication lead into experiments on supervision, action-family transfer, policy proposals and trajectory refinement. The discussion explains what the results establish, their limitations and a controlled test of training coverage.
+
+The talk is timed for 12 minutes across 12 main slides. Two appendices give the full assembly comparison and the equal-budget search results. [Editable source](source-v6/build.mjs) · [Scientific figures](figures-v4) · [Verification](delivery-verification-v6.json)
+
+## Version 5
+
 [Download the current PowerPoint](output/DML-final-presentation-v5-2026-12-07.pptx) · [Speaker notes](SPEAKER_NOTES-v5.md)
 
 Version 5 uses technical-report headings for background, methods, three numbered experiments, results, secondary analysis, and discussion. The two optional slides are Appendix A and Appendix B. The main talk is timed for 12 minutes. [Editable deck source](source-v5/build.mjs)

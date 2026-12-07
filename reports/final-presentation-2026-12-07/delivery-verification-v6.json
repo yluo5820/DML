@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "presentation_sha256": "45e8d75066e5c27d8c04ac36992d0ddecf60cae20f08e6920335528ad3c6f8d1",
+  "bytes": 303050,
+  "slides": 14,
+  "core_slides": 12,
+  "optional_slides": 2,
+  "core_seconds": 720,
+  "notes": [
+    {
+      "slide": 1,
+      "cue_count": 1,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 2,
+      "cue_count": 3,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 3,
+      "cue_count": 3,
+      "source_count": 3,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 4,
+      "cue_count": 4,
+      "source_count": 3,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 5,
+      "cue_count": 5,
+      "source_count": 3,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 6,
+      "cue_count": 4,
+      "source_count": 4,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 7,
+      "cue_count": 5,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 8,
+      "cue_count": 5,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 9,
+      "cue_count": 4,
+      "source_count": 3,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 10,
+      "cue_count": 4,
+      "source_count": 3,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 11,
+      "cue_count": 4,
+      "source_count": 4,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 12,
+      "cue_count": 3,
+      "source_count": 3,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 13,
+      "cue_count": 4,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 14,
+      "cue_count": 5,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    }
+  ],
+  "embedded_figures": 4,
+  "exact_source_image_bytes": true,
+  "no_visible_source_urls_or_source_footers": true,
+  "tables_rounded_values_checked": true,
+  "figure_value_checks": 104,
+  "native_powerpoint_application_tested": false,
+  "early_seven_score_table_checked": true,
+  "package_integrity": "pass",
+  "geometry_findings": 0,
+  "reimport_validated": true,
+  "rendered_slides_visually_reviewed": 14
+}
