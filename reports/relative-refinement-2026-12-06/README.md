@@ -1,6 +1,6 @@
 # Relative-improvement scorer and fresh comparison
 
-Status: both heads trained and frozen; local integration and independent training checks passed. Preparing the immutable ICE submission. Authorized December 6, 2026. No new scientific outcomes have been collected or inspected. Launch and verification receipts will supersede this status.
+**Submitted:** ICE job **7603107**, December 6 at **21:46:14 Eastern**; pending at submission. Code is fixed at `07adc9ba220dd510659316c40900e2f5b3a1aea5`. One compatible GPU, 12 CPUs, 64 GiB, 12 hours across `coc-gpu,ice-gpu`. Both heads and all 64 fresh states are frozen. [Launch receipt](launch.json) · [Continuation record](continuation.json).
 
 ## Deployable intervention
 
@@ -30,11 +30,11 @@ Privileged opposite-half outcome selection and same-bank hindsight remain separa
 
 ## Execution and verification
 
-The exact full-horizon resource equations project 10.65 hours including engineering and a 30-minute audit reserve, before setup, using the prior allocated-node profile. A new 12-hour ceiling is planned; the prior experiment's eight-hour budget and outputs are separate and unchanged. Observed old science averaged 205.55 seconds/source, suggesting 3.65 science hours for 64 states, but that average does not replace the conservative launch gate. Node engineering must remeasure the complete new pipeline and fit the full cohort plus reserve before science.
+The exact full-horizon resource equations project 10.65 hours including engineering and a 30-minute audit reserve, before setup, using the prior allocated-node profile. The new 12-hour allocation ceiling includes setup; the prior experiment's eight-hour budget and outputs are separate and unchanged. Observed old science averaged 205.55 seconds/source, suggesting 3.65 science hours for 64 states, but that average does not replace the conservative launch gate. Node engineering must remeasure the complete new pipeline and fit the full cohort plus reserve before science.
 
-Storage projections are 8.38 GiB / 4,598 inodes conservatively; pre-submission quota checks found 12.83 GiB / 7,448 inodes available. Request a 12 GiB output budget and 6,000 inodes, with 1 GiB / 512 inode reserves. Reuse immutable archived dependencies; install environment/caches only in job-owned node temporary storage. Preserve all existing artifacts. Live checks will be recorded at submission.
+Storage projections are 8.38 GiB / 4,598 inodes conservatively; pre-submission quota checks found 12.83 GiB / 7,448 inodes available. Request a 12 GiB output budget and 6,000 inodes, with 1 GiB / 512 inode reserves. Reuse immutable archived dependencies; install environment/caches only in job-owned node temporary storage. Preserve all existing artifacts. After upload, live quota still had 12.70 GiB and 7,433 inodes available. No existing artifacts were deleted.
 
-The scheduler's current non-submitting projection is late December 7, with no demonstrated advantage from shorter shards; it is not a reservation. If that forecast holds, the whole-project deadline is at risk. No completion promise is based on the historical shorter actual wait.
+The final test-only projection at submission was December 7 at 21:32 Eastern, with no demonstrated advantage from shorter shards; it is not a reservation. If that forecast holds, the whole-project deadline is at risk. No completion promise is based on the historical shorter actual wait.
 
 Verification covers source/training disjointness, raw development hashes, independently reconstructed feature means/paired labels/ridge equations, portable inference, complete source IDs, pre-action locked scores/choices, native-controller conversion, exact replay/order, duplicate commands and all fresh outcome statistics. CUDA Transformer FFNs use the explicitly verified tanh GELU reference for the pinned Torch 2.11.0+cu128 path; the FIERCE adapter retains erf GELU. Original numerical/physical criteria are unchanged.
 
@@ -45,3 +45,5 @@ Verification covers source/training disjointness, raw development hashes, indepe
 Both frozen heads selected lambda 1 from the prespecified grid. The relative heldout MSE is 0.034809 versus 0.034821 for predicting zero improvement: a weak development signal, not evidence of a fresh utility gain. Training took 8.94 seconds. The independent audit reconstructs raw training features, paired labels, source weights, scaling and ridge normal equations. All 40 development banks pass candidate-order, duplicate-command, nominal-zero and declared-input checks.
 
 [Model manifest](model-manifest.json) · [Cross-validation](cv-results.json) · [Training audit](training-independent-audit.json) · [Inference engineering](inference-engineering.json) · [Independent inference audit](inference-independent-audit.json) · [Integration tests](local-tests.json) · [Runtime/storage checks](runtime-storage.json).
+
+The observed-workload estimate is 4–6 hours after actual allocation for setup, collection and node audit, with download and independent verification afterward. The 12-hour request preserves the conservative complete-cohort gate. If the late-December-7 queue forecast holds, final results will miss the December 7 midnight project deadline; the forecast can move and is not a promised start. No duplicate or fallback run was launched.

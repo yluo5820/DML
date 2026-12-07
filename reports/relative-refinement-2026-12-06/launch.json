@@ -1,0 +1,134 @@
+{
+  "submitted": true,
+  "job_id": 7603107,
+  "submitted_eastern": "2026-12-06T21:46:14.290692-05:00",
+  "revision": "07adc9ba220dd510659316c40900e2f5b3a1aea5",
+  "bundle_manifest_sha256": "196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03",
+  "launcher_sha256": "d1fda6dd8b2a10930c87f6467a26115085cd1ec24833bd664b5bf4573b1c4139",
+  "remote_bundle": "/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06",
+  "remote_output": "/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06",
+  "remote_slurm": "/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm",
+  "resources": {
+    "cpus": 12,
+    "memory_gib": 64,
+    "gpus": 1,
+    "time_limit_hours": 12,
+    "partitions": [
+      "coc-gpu",
+      "ice-gpu"
+    ],
+    "compatible_gpu_features": [
+      "H100",
+      "H200",
+      "A100-80GB",
+      "A100-40GB",
+      "L40S",
+      "A40"
+    ],
+    "nice": 0
+  },
+  "preflight": {
+    "passed": true,
+    "checked_eastern": "2026-12-06T21:46:14.245937-05:00",
+    "available_bytes": 13631516672,
+    "available_inodes": 7433,
+    "config": {
+      "bundle": "/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06",
+      "output": "/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06",
+      "logs": "/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm",
+      "bundle_sha256": "196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03",
+      "launcher_sha256": "d1fda6dd8b2a10930c87f6467a26115085cd1ec24833bd664b5bf4573b1c4139",
+      "revision": "07adc9ba220dd510659316c40900e2f5b3a1aea5"
+    },
+    "checks": {
+      "bundle": {
+        "command": [
+          "/home/hice1/yluo432/anaconda3/bin/python3.11",
+          "/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06/prepare_relative_refinement_bundle.py",
+          "verify",
+          "--bundle",
+          "/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06"
+        ],
+        "returncode": 0,
+        "stdout": "{\"passed\": true, \"revision\": \"07adc9ba220dd510659316c40900e2f5b3a1aea5\"}\n",
+        "stderr": ""
+      },
+      "syntax": {
+        "command": [
+          "bash",
+          "-n",
+          "/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "quota": {
+        "command": [
+          "lfs",
+          "quota",
+          "-u",
+          "yluo432",
+          "/storage/ice1"
+        ],
+        "returncode": 0,
+        "stdout": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 301260772  314572800 314572800       -  992567  1000000 1000000       -\n",
+        "stderr": ""
+      },
+      "scheduler_probe": {
+        "command": [
+          "sbatch",
+          "--test-only",
+          "--parsable",
+          "--chdir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm",
+          "--output=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.out",
+          "--error=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.err",
+          "--export=ALL,DML_BUNDLE=/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06,DML_BUNDLE_MANIFEST_SHA256=196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03,DML_RESULTS=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06,DML_PRIOR_ALLOCATION_SECONDS=0",
+          "/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "sbatch: Job 7603106 to start at 2026-12-07T21:32:18 a using 12 processors on nodes atl1-1-01-005-13-0 in partition coc-gpu\n"
+      }
+    },
+    "science_sources": 64,
+    "prior_artifacts_deleted": false
+  },
+  "submission": {
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--chdir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm",
+      "--output=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.out",
+      "--error=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.err",
+      "--export=ALL,DML_BUNDLE=/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06,DML_BUNDLE_MANIFEST_SHA256=196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03,DML_RESULTS=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06,DML_PRIOR_ALLOCATION_SECONDS=0",
+      "/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch"
+    ],
+    "returncode": 0,
+    "stdout": "7603107\n",
+    "stderr": ""
+  },
+  "scontrol": {
+    "command": [
+      "scontrol",
+      "show",
+      "job",
+      "7603107"
+    ],
+    "returncode": 0,
+    "stdout": "JobId=7603107 JobName=dml-relative-refinement\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583333 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-12-06T21:46:14 EligibleTime=2026-12-06T21:46:14\n   AccrueTime=Unknown\n   StartTime=Unknown EndTime=Unknown Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-06T21:46:14 Scheduler=Main\n   Partition=coc-gpu,ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:815064\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=\n   NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0\n   Features=H100|H200|A100-80GB|A100-40GB|L40S|A40 DelayBoot=00:00:00\n   Prefer=H100|H200|A100-80GB|A100-40GB|L40S|A40\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   SubmitLine=sbatch --parsable --chdir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.err --export=ALL,DML_BUNDLE=/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06,DML_BUNDLE_MANIFEST_SHA256=196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03,DML_RESULTS=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06,DML_PRIOR_ALLOCATION_SECONDS=0 /storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm\n   StdErr=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.out\n   TresPerNode=gres/gpu:1\n   TresPerTask=cpu=12\n\n",
+    "stderr": ""
+  },
+  "squeue": {
+    "command": [
+      "squeue",
+      "-j",
+      "7603107",
+      "-o",
+      "%.18i %.22j %.10P %.9T %.12M %.19S %R"
+    ],
+    "returncode": 0,
+    "stdout": "             JOBID                   NAME  PARTITION     STATE         TIME          START_TIME NODELIST(REASON)\n           7603107 dml-relative-refinemen coc-gpu,ic   PENDING         0:00                 N/A (None)\n",
+    "stderr": ""
+  }
+}
