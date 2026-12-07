@@ -1,0 +1,4336 @@
+{
+  "protocol_sha256": "ea97cada85dd34f3ea14656f70582faa3ba2a9588729b42f73b25369b7ca0b02",
+  "archived_inputs_sha256": {
+    "runs/ice-cached-contexts/source_contexts.json": "2a90a9222b53050e1fac18ec1f8b942e48188cb2b0b37b3aad7a81d441ecdbb5",
+    "runs/ice-cached-scores/validation-scores-600/raw_scores.json": "8544cf9192e624bbb6f2939d0a5fd7e972d4a6679f169f931d2a11d29c792b3b",
+    "runs/ice-cached-scores/test-scores-600/raw_scores.json": "1281de7b54ac83002a26c3ff9fe8b57910d0f5e59953a148fecd1aeee01d57f0"
+  },
+  "members": {
+    "one_per_state": [
+      {
+        "file": "one_per_state-101.npz",
+        "sha256": "3a5f926ade3a1357ac5619a79230ddc0d704c69d046361006ad1e03985fb5fa1",
+        "initialization_seed": 101,
+        "allocation_seed": 11,
+        "budget": {
+          "transition_cap": 24000,
+          "transitions_charged": 23629,
+          "unused_transitions": 371,
+          "source_count": 109,
+          "label_count": 109,
+          "groups": [
+            {
+              "state_index": 128,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8096
+            },
+            {
+              "state_index": 60,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 62,
+              "source_seed": 8028
+            },
+            {
+              "state_index": 72,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8040
+            },
+            {
+              "state_index": 159,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8127
+            },
+            {
+              "state_index": 37,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8005
+            },
+            {
+              "state_index": 106,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8074
+            },
+            {
+              "state_index": 23,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7023
+            },
+            {
+              "state_index": 110,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8078
+            },
+            {
+              "state_index": 58,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 72,
+              "source_seed": 8026
+            },
+            {
+              "state_index": 129,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8097
+            },
+            {
+              "state_index": 43,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8011
+            },
+            {
+              "state_index": 100,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8068
+            },
+            {
+              "state_index": 70,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8038
+            },
+            {
+              "state_index": 147,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 65,
+              "source_seed": 8115
+            },
+            {
+              "state_index": 134,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8102
+            },
+            {
+              "state_index": 36,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8004
+            },
+            {
+              "state_index": 69,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8037
+            },
+            {
+              "state_index": 45,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 83,
+              "source_seed": 8013
+            },
+            {
+              "state_index": 52,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8020
+            },
+            {
+              "state_index": 146,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 67,
+              "source_seed": 8114
+            },
+            {
+              "state_index": 113,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 8081
+            },
+            {
+              "state_index": 135,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 81,
+              "source_seed": 8103
+            },
+            {
+              "state_index": 30,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 55,
+              "source_seed": 7030
+            },
+            {
+              "state_index": 152,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 8120
+            },
+            {
+              "state_index": 38,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 59,
+              "source_seed": 8006
+            },
+            {
+              "state_index": 96,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8064
+            },
+            {
+              "state_index": 115,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 80,
+              "source_seed": 8083
+            },
+            {
+              "state_index": 18,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7018
+            },
+            {
+              "state_index": 102,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8070
+            },
+            {
+              "state_index": 47,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 63,
+              "source_seed": 8015
+            },
+            {
+              "state_index": 21,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 88,
+              "source_seed": 7021
+            },
+            {
+              "state_index": 112,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8080
+            },
+            {
+              "state_index": 32,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 67,
+              "source_seed": 8000
+            },
+            {
+              "state_index": 143,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 44,
+              "source_seed": 8111
+            },
+            {
+              "state_index": 34,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 71,
+              "source_seed": 8002
+            },
+            {
+              "state_index": 93,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8061
+            },
+            {
+              "state_index": 63,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 81,
+              "source_seed": 8031
+            },
+            {
+              "state_index": 13,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 7013
+            },
+            {
+              "state_index": 48,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 88,
+              "source_seed": 8016
+            },
+            {
+              "state_index": 15,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7015
+            },
+            {
+              "state_index": 90,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8058
+            },
+            {
+              "state_index": 68,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 8036
+            },
+            {
+              "state_index": 142,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 8110
+            },
+            {
+              "state_index": 105,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8073
+            },
+            {
+              "state_index": 157,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 8125
+            },
+            {
+              "state_index": 116,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8084
+            },
+            {
+              "state_index": 39,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8007
+            },
+            {
+              "state_index": 71,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 55,
+              "source_seed": 8039
+            },
+            {
+              "state_index": 9,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 48,
+              "source_seed": 7009
+            },
+            {
+              "state_index": 73,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8041
+            },
+            {
+              "state_index": 62,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 8030
+            },
+            {
+              "state_index": 1,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 75,
+              "source_seed": 7001
+            },
+            {
+              "state_index": 130,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8098
+            },
+            {
+              "state_index": 120,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8088
+            },
+            {
+              "state_index": 20,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 7020
+            },
+            {
+              "state_index": 31,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 7031
+            },
+            {
+              "state_index": 155,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8123
+            },
+            {
+              "state_index": 6,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7006
+            },
+            {
+              "state_index": 74,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8042
+            },
+            {
+              "state_index": 137,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8105
+            },
+            {
+              "state_index": 131,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8099
+            },
+            {
+              "state_index": 24,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7024
+            },
+            {
+              "state_index": 140,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 56,
+              "source_seed": 8108
+            },
+            {
+              "state_index": 158,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 8126
+            },
+            {
+              "state_index": 85,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8053
+            },
+            {
+              "state_index": 153,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 73,
+              "source_seed": 8121
+            },
+            {
+              "state_index": 139,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8107
+            },
+            {
+              "state_index": 33,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8001
+            },
+            {
+              "state_index": 88,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 68,
+              "source_seed": 8056
+            },
+            {
+              "state_index": 109,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8077
+            },
+            {
+              "state_index": 56,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 50,
+              "source_seed": 8024
+            },
+            {
+              "state_index": 107,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 50,
+              "source_seed": 8075
+            },
+            {
+              "state_index": 64,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8032
+            },
+            {
+              "state_index": 82,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8050
+            },
+            {
+              "state_index": 41,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 73,
+              "source_seed": 8009
+            },
+            {
+              "state_index": 79,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8047
+            },
+            {
+              "state_index": 111,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8079
+            },
+            {
+              "state_index": 11,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7011
+            },
+            {
+              "state_index": 77,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 73,
+              "source_seed": 8045
+            },
+            {
+              "state_index": 145,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8113
+            },
+            {
+              "state_index": 127,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8095
+            },
+            {
+              "state_index": 3,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 7003
+            },
+            {
+              "state_index": 75,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8043
+            },
+            {
+              "state_index": 94,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8062
+            },
+            {
+              "state_index": 26,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7026
+            },
+            {
+              "state_index": 35,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 55,
+              "source_seed": 8003
+            },
+            {
+              "state_index": 101,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8069
+            },
+            {
+              "state_index": 108,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 65,
+              "source_seed": 8076
+            },
+            {
+              "state_index": 97,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8065
+            },
+            {
+              "state_index": 4,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 56,
+              "source_seed": 7004
+            },
+            {
+              "state_index": 29,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7029
+            },
+            {
+              "state_index": 7,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 79,
+              "source_seed": 7007
+            },
+            {
+              "state_index": 123,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 8091
+            },
+            {
+              "state_index": 25,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7025
+            },
+            {
+              "state_index": 125,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8093
+            },
+            {
+              "state_index": 28,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 79,
+              "source_seed": 7028
+            },
+            {
+              "state_index": 5,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7005
+            },
+            {
+              "state_index": 44,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8012
+            },
+            {
+              "state_index": 95,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 46,
+              "source_seed": 8063
+            },
+            {
+              "state_index": 133,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 8101
+            },
+            {
+              "state_index": 65,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8033
+            },
+            {
+              "state_index": 49,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 8017
+            },
+            {
+              "state_index": 122,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8090
+            },
+            {
+              "state_index": 54,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 63,
+              "source_seed": 8022
+            },
+            {
+              "state_index": 150,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8118
+            },
+            {
+              "state_index": 17,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7017
+            },
+            {
+              "state_index": 114,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8082
+            },
+            {
+              "state_index": 14,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 7014
+            },
+            {
+              "state_index": 46,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 68,
+              "source_seed": 8014
+            }
+          ]
+        }
+      },
+      {
+        "file": "one_per_state-202.npz",
+        "sha256": "8c6bed4945abbc875f4172cb933b923b488cac38010793a9e068f348ea7dc4a7",
+        "initialization_seed": 202,
+        "allocation_seed": 22,
+        "budget": {
+          "transition_cap": 24000,
+          "transitions_charged": 23618,
+          "unused_transitions": 382,
+          "source_count": 111,
+          "label_count": 111,
+          "groups": [
+            {
+              "state_index": 52,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8020
+            },
+            {
+              "state_index": 137,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8105
+            },
+            {
+              "state_index": 7,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7007
+            },
+            {
+              "state_index": 106,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 63,
+              "source_seed": 8074
+            },
+            {
+              "state_index": 122,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8090
+            },
+            {
+              "state_index": 3,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 71,
+              "source_seed": 7003
+            },
+            {
+              "state_index": 72,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8040
+            },
+            {
+              "state_index": 31,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 7031
+            },
+            {
+              "state_index": 87,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 72,
+              "source_seed": 8055
+            },
+            {
+              "state_index": 34,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 72,
+              "source_seed": 8002
+            },
+            {
+              "state_index": 6,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7006
+            },
+            {
+              "state_index": 130,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 67,
+              "source_seed": 8098
+            },
+            {
+              "state_index": 126,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 62,
+              "source_seed": 8094
+            },
+            {
+              "state_index": 158,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8126
+            },
+            {
+              "state_index": 159,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 58,
+              "source_seed": 8127
+            },
+            {
+              "state_index": 39,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8007
+            },
+            {
+              "state_index": 19,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7019
+            },
+            {
+              "state_index": 40,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 49,
+              "source_seed": 8008
+            },
+            {
+              "state_index": 75,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 83,
+              "source_seed": 8043
+            },
+            {
+              "state_index": 83,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 49,
+              "source_seed": 8051
+            },
+            {
+              "state_index": 60,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 62,
+              "source_seed": 8028
+            },
+            {
+              "state_index": 48,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 88,
+              "source_seed": 8016
+            },
+            {
+              "state_index": 18,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 7018
+            },
+            {
+              "state_index": 30,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 7030
+            },
+            {
+              "state_index": 2,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 7002
+            },
+            {
+              "state_index": 136,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8104
+            },
+            {
+              "state_index": 79,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8047
+            },
+            {
+              "state_index": 102,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8070
+            },
+            {
+              "state_index": 32,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8000
+            },
+            {
+              "state_index": 132,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 78,
+              "source_seed": 8100
+            },
+            {
+              "state_index": 133,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8101
+            },
+            {
+              "state_index": 1,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 75,
+              "source_seed": 7001
+            },
+            {
+              "state_index": 24,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 59,
+              "source_seed": 7024
+            },
+            {
+              "state_index": 100,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8068
+            },
+            {
+              "state_index": 37,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8005
+            },
+            {
+              "state_index": 23,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7023
+            },
+            {
+              "state_index": 38,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 59,
+              "source_seed": 8006
+            },
+            {
+              "state_index": 17,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 69,
+              "source_seed": 7017
+            },
+            {
+              "state_index": 29,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7029
+            },
+            {
+              "state_index": 21,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 81,
+              "source_seed": 7021
+            },
+            {
+              "state_index": 99,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8067
+            },
+            {
+              "state_index": 45,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8013
+            },
+            {
+              "state_index": 93,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8061
+            },
+            {
+              "state_index": 117,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8085
+            },
+            {
+              "state_index": 12,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 72,
+              "source_seed": 7012
+            },
+            {
+              "state_index": 128,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 55,
+              "source_seed": 8096
+            },
+            {
+              "state_index": 55,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8023
+            },
+            {
+              "state_index": 81,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8049
+            },
+            {
+              "state_index": 109,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8077
+            },
+            {
+              "state_index": 107,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 58,
+              "source_seed": 8075
+            },
+            {
+              "state_index": 58,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 72,
+              "source_seed": 8026
+            },
+            {
+              "state_index": 68,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 8036
+            },
+            {
+              "state_index": 96,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8064
+            },
+            {
+              "state_index": 28,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 79,
+              "source_seed": 7028
+            },
+            {
+              "state_index": 112,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 67,
+              "source_seed": 8080
+            },
+            {
+              "state_index": 85,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8053
+            },
+            {
+              "state_index": 88,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 8056
+            },
+            {
+              "state_index": 92,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 69,
+              "source_seed": 8060
+            },
+            {
+              "state_index": 149,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8117
+            },
+            {
+              "state_index": 71,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 55,
+              "source_seed": 8039
+            },
+            {
+              "state_index": 142,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 8110
+            },
+            {
+              "state_index": 89,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8057
+            },
+            {
+              "state_index": 5,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 75,
+              "source_seed": 7005
+            },
+            {
+              "state_index": 134,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8102
+            },
+            {
+              "state_index": 95,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 46,
+              "source_seed": 8063
+            },
+            {
+              "state_index": 110,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 58,
+              "source_seed": 8078
+            },
+            {
+              "state_index": 91,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8059
+            },
+            {
+              "state_index": 16,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 55,
+              "source_seed": 7016
+            },
+            {
+              "state_index": 15,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 68,
+              "source_seed": 7015
+            },
+            {
+              "state_index": 151,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 69,
+              "source_seed": 8119
+            },
+            {
+              "state_index": 143,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 44,
+              "source_seed": 8111
+            },
+            {
+              "state_index": 61,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 75,
+              "source_seed": 8029
+            },
+            {
+              "state_index": 97,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8065
+            },
+            {
+              "state_index": 62,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 79,
+              "source_seed": 8030
+            },
+            {
+              "state_index": 156,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8124
+            },
+            {
+              "state_index": 4,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 7004
+            },
+            {
+              "state_index": 49,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8017
+            },
+            {
+              "state_index": 57,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8025
+            },
+            {
+              "state_index": 82,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8050
+            },
+            {
+              "state_index": 27,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 67,
+              "source_seed": 7027
+            },
+            {
+              "state_index": 104,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 90,
+              "source_seed": 8072
+            },
+            {
+              "state_index": 116,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8084
+            },
+            {
+              "state_index": 65,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 75,
+              "source_seed": 8033
+            },
+            {
+              "state_index": 94,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8062
+            },
+            {
+              "state_index": 9,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 48,
+              "source_seed": 7009
+            },
+            {
+              "state_index": 119,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 81,
+              "source_seed": 8087
+            },
+            {
+              "state_index": 33,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8001
+            },
+            {
+              "state_index": 25,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7025
+            },
+            {
+              "state_index": 120,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8088
+            },
+            {
+              "state_index": 129,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8097
+            },
+            {
+              "state_index": 66,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8034
+            },
+            {
+              "state_index": 47,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 63,
+              "source_seed": 8015
+            },
+            {
+              "state_index": 22,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7022
+            },
+            {
+              "state_index": 115,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 82,
+              "source_seed": 8083
+            },
+            {
+              "state_index": 125,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8093
+            },
+            {
+              "state_index": 147,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 8115
+            },
+            {
+              "state_index": 140,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 56,
+              "source_seed": 8108
+            },
+            {
+              "state_index": 157,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 8125
+            },
+            {
+              "state_index": 145,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8113
+            },
+            {
+              "state_index": 139,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8107
+            },
+            {
+              "state_index": 155,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8123
+            },
+            {
+              "state_index": 138,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8106
+            },
+            {
+              "state_index": 0,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 7000
+            },
+            {
+              "state_index": 74,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8042
+            },
+            {
+              "state_index": 141,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 71,
+              "source_seed": 8109
+            },
+            {
+              "state_index": 44,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8012
+            },
+            {
+              "state_index": 148,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 84,
+              "source_seed": 8116
+            },
+            {
+              "state_index": 113,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 8081
+            },
+            {
+              "state_index": 90,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8058
+            },
+            {
+              "state_index": 121,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8089
+            },
+            {
+              "state_index": 10,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 90,
+              "source_seed": 7010
+            }
+          ]
+        }
+      },
+      {
+        "file": "one_per_state-303.npz",
+        "sha256": "e824bf1bc58ffcab5a60f599b34a12466d4022893bd35c471b77aec65366c223",
+        "initialization_seed": 303,
+        "allocation_seed": 33,
+        "budget": {
+          "transition_cap": 24000,
+          "transitions_charged": 23637,
+          "unused_transitions": 363,
+          "source_count": 106,
+          "label_count": 106,
+          "groups": [
+            {
+              "state_index": 66,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8034
+            },
+            {
+              "state_index": 51,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8019
+            },
+            {
+              "state_index": 137,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 73,
+              "source_seed": 8105
+            },
+            {
+              "state_index": 138,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8106
+            },
+            {
+              "state_index": 1,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7001
+            },
+            {
+              "state_index": 156,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8124
+            },
+            {
+              "state_index": 128,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 56,
+              "source_seed": 8096
+            },
+            {
+              "state_index": 93,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8061
+            },
+            {
+              "state_index": 150,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 8118
+            },
+            {
+              "state_index": 114,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8082
+            },
+            {
+              "state_index": 94,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8062
+            },
+            {
+              "state_index": 142,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 79,
+              "source_seed": 8110
+            },
+            {
+              "state_index": 20,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 71,
+              "source_seed": 7020
+            },
+            {
+              "state_index": 121,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8089
+            },
+            {
+              "state_index": 57,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8025
+            },
+            {
+              "state_index": 60,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8028
+            },
+            {
+              "state_index": 31,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 7031
+            },
+            {
+              "state_index": 17,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 69,
+              "source_seed": 7017
+            },
+            {
+              "state_index": 139,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8107
+            },
+            {
+              "state_index": 82,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8050
+            },
+            {
+              "state_index": 95,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 46,
+              "source_seed": 8063
+            },
+            {
+              "state_index": 126,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 62,
+              "source_seed": 8094
+            },
+            {
+              "state_index": 43,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8011
+            },
+            {
+              "state_index": 105,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 54,
+              "source_seed": 8073
+            },
+            {
+              "state_index": 65,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8033
+            },
+            {
+              "state_index": 115,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8083
+            },
+            {
+              "state_index": 103,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 59,
+              "source_seed": 8071
+            },
+            {
+              "state_index": 58,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 72,
+              "source_seed": 8026
+            },
+            {
+              "state_index": 88,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 68,
+              "source_seed": 8056
+            },
+            {
+              "state_index": 73,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8041
+            },
+            {
+              "state_index": 113,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 65,
+              "source_seed": 8081
+            },
+            {
+              "state_index": 40,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 49,
+              "source_seed": 8008
+            },
+            {
+              "state_index": 86,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 64,
+              "source_seed": 8054
+            },
+            {
+              "state_index": 7,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 76,
+              "source_seed": 7007
+            },
+            {
+              "state_index": 75,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 83,
+              "source_seed": 8043
+            },
+            {
+              "state_index": 36,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8004
+            },
+            {
+              "state_index": 54,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8022
+            },
+            {
+              "state_index": 26,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7026
+            },
+            {
+              "state_index": 33,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8001
+            },
+            {
+              "state_index": 0,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 7000
+            },
+            {
+              "state_index": 15,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 68,
+              "source_seed": 7015
+            },
+            {
+              "state_index": 64,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8032
+            },
+            {
+              "state_index": 2,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 7002
+            },
+            {
+              "state_index": 41,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 73,
+              "source_seed": 8009
+            },
+            {
+              "state_index": 35,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 55,
+              "source_seed": 8003
+            },
+            {
+              "state_index": 116,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8084
+            },
+            {
+              "state_index": 81,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8049
+            },
+            {
+              "state_index": 42,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8010
+            },
+            {
+              "state_index": 19,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7019
+            },
+            {
+              "state_index": 106,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8074
+            },
+            {
+              "state_index": 9,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 48,
+              "source_seed": 7009
+            },
+            {
+              "state_index": 111,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8079
+            },
+            {
+              "state_index": 155,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8123
+            },
+            {
+              "state_index": 22,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 7022
+            },
+            {
+              "state_index": 98,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8066
+            },
+            {
+              "state_index": 104,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 90,
+              "source_seed": 8072
+            },
+            {
+              "state_index": 79,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 84,
+              "source_seed": 8047
+            },
+            {
+              "state_index": 56,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 50,
+              "source_seed": 8024
+            },
+            {
+              "state_index": 32,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8000
+            },
+            {
+              "state_index": 14,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7014
+            },
+            {
+              "state_index": 143,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 44,
+              "source_seed": 8111
+            },
+            {
+              "state_index": 132,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 78,
+              "source_seed": 8100
+            },
+            {
+              "state_index": 90,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8058
+            },
+            {
+              "state_index": 29,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7029
+            },
+            {
+              "state_index": 67,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 61,
+              "source_seed": 8035
+            },
+            {
+              "state_index": 96,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 56,
+              "source_seed": 8064
+            },
+            {
+              "state_index": 10,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 90,
+              "source_seed": 7010
+            },
+            {
+              "state_index": 62,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 79,
+              "source_seed": 8030
+            },
+            {
+              "state_index": 8,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7008
+            },
+            {
+              "state_index": 11,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 7011
+            },
+            {
+              "state_index": 24,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 59,
+              "source_seed": 7024
+            },
+            {
+              "state_index": 53,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 59,
+              "source_seed": 8021
+            },
+            {
+              "state_index": 108,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8076
+            },
+            {
+              "state_index": 61,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 75,
+              "source_seed": 8029
+            },
+            {
+              "state_index": 27,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 67,
+              "source_seed": 7027
+            },
+            {
+              "state_index": 37,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 70,
+              "source_seed": 8005
+            },
+            {
+              "state_index": 148,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 84,
+              "source_seed": 8116
+            },
+            {
+              "state_index": 16,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 7016
+            },
+            {
+              "state_index": 135,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 82,
+              "source_seed": 8103
+            },
+            {
+              "state_index": 87,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8055
+            },
+            {
+              "state_index": 74,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8042
+            },
+            {
+              "state_index": 63,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 81,
+              "source_seed": 8031
+            },
+            {
+              "state_index": 110,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 58,
+              "source_seed": 8078
+            },
+            {
+              "state_index": 39,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 57,
+              "source_seed": 8007
+            },
+            {
+              "state_index": 147,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 66,
+              "source_seed": 8115
+            },
+            {
+              "state_index": 130,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 67,
+              "source_seed": 8098
+            },
+            {
+              "state_index": 85,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8053
+            },
+            {
+              "state_index": 18,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 7018
+            },
+            {
+              "state_index": 145,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8113
+            },
+            {
+              "state_index": 3,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 7003
+            },
+            {
+              "state_index": 149,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 60,
+              "source_seed": 8117
+            },
+            {
+              "state_index": 112,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8080
+            },
+            {
+              "state_index": 124,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 53,
+              "source_seed": 8092
+            },
+            {
+              "state_index": 12,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 72,
+              "source_seed": 7012
+            },
+            {
+              "state_index": 76,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 74,
+              "source_seed": 8044
+            },
+            {
+              "state_index": 99,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8067
+            },
+            {
+              "state_index": 159,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8127
+            },
+            {
+              "state_index": 47,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 63,
+              "source_seed": 8015
+            },
+            {
+              "state_index": 78,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8046
+            },
+            {
+              "state_index": 102,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8070
+            },
+            {
+              "state_index": 117,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 56,
+              "source_seed": 8085
+            },
+            {
+              "state_index": 129,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 77,
+              "source_seed": 8097
+            },
+            {
+              "state_index": 152,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 65,
+              "source_seed": 8120
+            },
+            {
+              "state_index": 38,
+              "candidate_indices": [
+                1
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 59,
+              "source_seed": 8006
+            },
+            {
+              "state_index": 50,
+              "candidate_indices": [
+                0
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 360,
+              "source_seed": 8018
+            },
+            {
+              "state_index": 154,
+              "candidate_indices": [
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 63,
+              "source_seed": 8122
+            }
+          ]
+        }
+      }
+    ],
+    "paired_branches": [
+      {
+        "file": "paired_branches-101.npz",
+        "sha256": "63e0e13ea8d5860561b63042f5e5a2031182c47897d099f489470be11b84057f",
+        "initialization_seed": 101,
+        "allocation_seed": 11,
+        "budget": {
+          "transition_cap": 24000,
+          "transitions_charged": 23612,
+          "unused_transitions": 388,
+          "source_count": 41,
+          "label_count": 123,
+          "groups": [
+            {
+              "state_index": 128,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 168,
+              "source_seed": 8096
+            },
+            {
+              "state_index": 60,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 782,
+              "source_seed": 8028
+            },
+            {
+              "state_index": 72,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8040
+            },
+            {
+              "state_index": 159,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 778,
+              "source_seed": 8127
+            },
+            {
+              "state_index": 37,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 500,
+              "source_seed": 8005
+            },
+            {
+              "state_index": 106,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 493,
+              "source_seed": 8074
+            },
+            {
+              "state_index": 23,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 7023
+            },
+            {
+              "state_index": 110,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 486,
+              "source_seed": 8078
+            },
+            {
+              "state_index": 58,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 217,
+              "source_seed": 8026
+            },
+            {
+              "state_index": 129,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 797,
+              "source_seed": 8097
+            },
+            {
+              "state_index": 43,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8011
+            },
+            {
+              "state_index": 100,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 171,
+              "source_seed": 8068
+            },
+            {
+              "state_index": 70,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 777,
+              "source_seed": 8038
+            },
+            {
+              "state_index": 147,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 188,
+              "source_seed": 8115
+            },
+            {
+              "state_index": 134,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 177,
+              "source_seed": 8102
+            },
+            {
+              "state_index": 36,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 806,
+              "source_seed": 8004
+            },
+            {
+              "state_index": 69,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 776,
+              "source_seed": 8037
+            },
+            {
+              "state_index": 45,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 526,
+              "source_seed": 8013
+            },
+            {
+              "state_index": 52,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 174,
+              "source_seed": 8020
+            },
+            {
+              "state_index": 146,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 787,
+              "source_seed": 8114
+            },
+            {
+              "state_index": 113,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 491,
+              "source_seed": 8081
+            },
+            {
+              "state_index": 135,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 252,
+              "source_seed": 8103
+            },
+            {
+              "state_index": 30,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 164,
+              "source_seed": 7030
+            },
+            {
+              "state_index": 152,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 194,
+              "source_seed": 8120
+            },
+            {
+              "state_index": 38,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 177,
+              "source_seed": 8006
+            },
+            {
+              "state_index": 96,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 169,
+              "source_seed": 8064
+            },
+            {
+              "state_index": 115,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 522,
+              "source_seed": 8083
+            },
+            {
+              "state_index": 18,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 794,
+              "source_seed": 7018
+            },
+            {
+              "state_index": 102,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8070
+            },
+            {
+              "state_index": 47,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 486,
+              "source_seed": 8015
+            },
+            {
+              "state_index": 21,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 250,
+              "source_seed": 7021
+            },
+            {
+              "state_index": 112,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 489,
+              "source_seed": 8080
+            },
+            {
+              "state_index": 32,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 787,
+              "source_seed": 8000
+            },
+            {
+              "state_index": 143,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 134,
+              "source_seed": 8111
+            },
+            {
+              "state_index": 34,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 205,
+              "source_seed": 8002
+            },
+            {
+              "state_index": 93,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8061
+            },
+            {
+              "state_index": 63,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 522,
+              "source_seed": 8031
+            },
+            {
+              "state_index": 13,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 492,
+              "source_seed": 7013
+            },
+            {
+              "state_index": 48,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 265,
+              "source_seed": 8016
+            },
+            {
+              "state_index": 15,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 496,
+              "source_seed": 7015
+            },
+            {
+              "state_index": 90,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8058
+            }
+          ]
+        }
+      },
+      {
+        "file": "paired_branches-202.npz",
+        "sha256": "bf7438f31868e9df39be3b22b5c1725f898af72f3a08cfb21b26afa0b8b8cccf",
+        "initialization_seed": 202,
+        "allocation_seed": 22,
+        "budget": {
+          "transition_cap": 24000,
+          "transitions_charged": 23063,
+          "unused_transitions": 937,
+          "source_count": 40,
+          "label_count": 120,
+          "groups": [
+            {
+              "state_index": 52,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 174,
+              "source_seed": 8020
+            },
+            {
+              "state_index": 137,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 793,
+              "source_seed": 8105
+            },
+            {
+              "state_index": 7,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 515,
+              "source_seed": 7007
+            },
+            {
+              "state_index": 106,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 493,
+              "source_seed": 8074
+            },
+            {
+              "state_index": 122,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8090
+            },
+            {
+              "state_index": 3,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 208,
+              "source_seed": 7003
+            },
+            {
+              "state_index": 72,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8040
+            },
+            {
+              "state_index": 31,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 235,
+              "source_seed": 7031
+            },
+            {
+              "state_index": 87,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 504,
+              "source_seed": 8055
+            },
+            {
+              "state_index": 34,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 205,
+              "source_seed": 8002
+            },
+            {
+              "state_index": 6,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 779,
+              "source_seed": 7006
+            },
+            {
+              "state_index": 130,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 204,
+              "source_seed": 8098
+            },
+            {
+              "state_index": 126,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 190,
+              "source_seed": 8094
+            },
+            {
+              "state_index": 158,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 190,
+              "source_seed": 8126
+            },
+            {
+              "state_index": 159,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 778,
+              "source_seed": 8127
+            },
+            {
+              "state_index": 39,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 174,
+              "source_seed": 8007
+            },
+            {
+              "state_index": 19,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 7019
+            },
+            {
+              "state_index": 40,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 147,
+              "source_seed": 8008
+            },
+            {
+              "state_index": 75,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 526,
+              "source_seed": 8043
+            },
+            {
+              "state_index": 83,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 147,
+              "source_seed": 8051
+            },
+            {
+              "state_index": 60,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 782,
+              "source_seed": 8028
+            },
+            {
+              "state_index": 48,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 265,
+              "source_seed": 8016
+            },
+            {
+              "state_index": 18,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 794,
+              "source_seed": 7018
+            },
+            {
+              "state_index": 30,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 164,
+              "source_seed": 7030
+            },
+            {
+              "state_index": 2,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 231,
+              "source_seed": 7002
+            },
+            {
+              "state_index": 136,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 508,
+              "source_seed": 8104
+            },
+            {
+              "state_index": 79,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 804,
+              "source_seed": 8047
+            },
+            {
+              "state_index": 102,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8070
+            },
+            {
+              "state_index": 32,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 787,
+              "source_seed": 8000
+            },
+            {
+              "state_index": 132,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 426,
+              "source_seed": 8100
+            },
+            {
+              "state_index": 133,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 784,
+              "source_seed": 8101
+            },
+            {
+              "state_index": 1,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 510,
+              "source_seed": 7001
+            },
+            {
+              "state_index": 24,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 779,
+              "source_seed": 7024
+            },
+            {
+              "state_index": 100,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 171,
+              "source_seed": 8068
+            },
+            {
+              "state_index": 37,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 500,
+              "source_seed": 8005
+            },
+            {
+              "state_index": 23,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 7023
+            },
+            {
+              "state_index": 38,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 177,
+              "source_seed": 8006
+            },
+            {
+              "state_index": 17,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 789,
+              "source_seed": 7017
+            },
+            {
+              "state_index": 29,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 7029
+            },
+            {
+              "state_index": 21,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 250,
+              "source_seed": 7021
+            }
+          ]
+        }
+      },
+      {
+        "file": "paired_branches-303.npz",
+        "sha256": "690ef6ed366f23527a7d8279ad26297a33d892302d14099a86fd0463c4057e44",
+        "initialization_seed": 303,
+        "allocation_seed": 33,
+        "budget": {
+          "transition_cap": 24000,
+          "transitions_charged": 22933,
+          "unused_transitions": 1067,
+          "source_count": 37,
+          "label_count": 111,
+          "groups": [
+            {
+              "state_index": 66,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 794,
+              "source_seed": 8034
+            },
+            {
+              "state_index": 51,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8019
+            },
+            {
+              "state_index": 137,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 793,
+              "source_seed": 8105
+            },
+            {
+              "state_index": 138,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 171,
+              "source_seed": 8106
+            },
+            {
+              "state_index": 1,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 510,
+              "source_seed": 7001
+            },
+            {
+              "state_index": 156,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8124
+            },
+            {
+              "state_index": 128,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 168,
+              "source_seed": 8096
+            },
+            {
+              "state_index": 93,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8061
+            },
+            {
+              "state_index": 150,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 498,
+              "source_seed": 8118
+            },
+            {
+              "state_index": 114,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 776,
+              "source_seed": 8082
+            },
+            {
+              "state_index": 94,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8062
+            },
+            {
+              "state_index": 142,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 513,
+              "source_seed": 8110
+            },
+            {
+              "state_index": 20,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 209,
+              "source_seed": 7020
+            },
+            {
+              "state_index": 121,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 793,
+              "source_seed": 8089
+            },
+            {
+              "state_index": 57,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 781,
+              "source_seed": 8025
+            },
+            {
+              "state_index": 60,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 782,
+              "source_seed": 8028
+            },
+            {
+              "state_index": 31,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 235,
+              "source_seed": 7031
+            },
+            {
+              "state_index": 17,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 789,
+              "source_seed": 7017
+            },
+            {
+              "state_index": 139,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 474,
+              "source_seed": 8107
+            },
+            {
+              "state_index": 82,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8050
+            },
+            {
+              "state_index": 95,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 138,
+              "source_seed": 8063
+            },
+            {
+              "state_index": 126,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 190,
+              "source_seed": 8094
+            },
+            {
+              "state_index": 43,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8011
+            },
+            {
+              "state_index": 105,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 168,
+              "source_seed": 8073
+            },
+            {
+              "state_index": 65,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 235,
+              "source_seed": 8033
+            },
+            {
+              "state_index": 115,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 522,
+              "source_seed": 8083
+            },
+            {
+              "state_index": 103,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 480,
+              "source_seed": 8071
+            },
+            {
+              "state_index": 58,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 217,
+              "source_seed": 8026
+            },
+            {
+              "state_index": 88,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 502,
+              "source_seed": 8056
+            },
+            {
+              "state_index": 73,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 1080,
+              "source_seed": 8041
+            },
+            {
+              "state_index": 113,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 491,
+              "source_seed": 8081
+            },
+            {
+              "state_index": 40,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 147,
+              "source_seed": 8008
+            },
+            {
+              "state_index": 86,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 184,
+              "source_seed": 8054
+            },
+            {
+              "state_index": 7,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 515,
+              "source_seed": 7007
+            },
+            {
+              "state_index": 75,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 526,
+              "source_seed": 8043
+            },
+            {
+              "state_index": 36,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 806,
+              "source_seed": 8004
+            },
+            {
+              "state_index": 54,
+              "candidate_indices": [
+                0,
+                1,
+                2
+              ],
+              "prefix_transitions": 40,
+              "continuation_transitions": 486,
+              "source_seed": 8022
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
