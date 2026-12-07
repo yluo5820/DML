@@ -1,5 +1,11 @@
 # Final presentation
 
+[Present the 10-minute PowerPoint](output/DML-final-talk-10min.pptx) · [Printable script](output/DML-final-talk-read-aloud.pdf) · [Editable script](TALK_SCRIPT.md)
+
+Presenter 1 covers slides 1–7 and hands over at approximately 5:00. Presenter 2 covers slides 8–15, including the two brief appendix introductions in the final 16 seconds. Presenter View and the printable script use the same wording. For the technical questions and paper references, see the [longer preparation notes](SPEAKER_NOTES-v7.md).
+
+## Version 7
+
 [Download the final PowerPoint](output/DML-final-presentation-v7-2026-12-07.pptx) · [Speaker notes and Q&A](SPEAKER_NOTES-v7.md)
 
 Slide 3 introduces Diff-DAgger, FAIL-Detect, Mulligan, Foresight and FIERCE. It connects each paper’s original use of its score to the baseline evaluated in pick-and-place or assembly. The speaker notes contain the paper references and explain which components were adapted, reconstructed or used directly. The main talk runs 12 minutes across 13 slides, followed by two optional appendices. [Editable source](source-v7/build.mjs) · [Verification](delivery-verification-v7.json)
