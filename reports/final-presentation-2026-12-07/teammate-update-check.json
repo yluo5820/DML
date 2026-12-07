@@ -1,0 +1,75 @@
+{
+  "checked_at_eastern": "2026-12-07T13:48:09.894627-05:00",
+  "repository": "yluo5820/DML",
+  "evidence_snapshot": "fbfa1d60f33f60fc74cd366d70365b5919ea9622",
+  "remote_branches": {
+    "origin/codex/h2-matched-cost-fresh-test": "e66c3453c759249ee7f080d8822648fac730579f",
+    "origin/codex/mechanism-pilot": "80cae9d6a6bc50fc01f36e4594b8c78c852e371b",
+    "origin/codex/pr-h2-matched-budget": "6610dac2a8a1b37dc45074bedc980225f9ae7964",
+    "origin/codex/pr-h3-held-out-bend": "1c7a088514e24fadbebda4182476db7868c60b50",
+    "origin/codex/pr-square-narrow-timing": "638967acf3df8611110de1ce63f76d9bd1f07659",
+    "origin/codex/timing-128-same-bank": "3b71457cf560c9fa1d8f3a27d45263c322f4165e",
+    "origin/main": "fbfa1d60f33f60fc74cd366d70365b5919ea9622"
+  },
+  "latest_teammate_scientific_commits": [
+    {
+      "revision": "f8767ac0618546d9e0d6acdc152af7742876b718",
+      "subject": "Report the verified 128-episode Can H3 replication"
+    },
+    {
+      "revision": "99c9c15480dc1bc91e25b091d6abe31a33b88a4b",
+      "subject": "Document and reproduce the H3 replication summary"
+    }
+  ],
+  "github_pr_review": "Connected GitHub PR search found no open or newer unreviewed PR; PRs 2, 3, and 4 were already merged.",
+  "old_branch_report_json_identity_checks": [
+    {
+      "branch": "origin/codex/h2-matched-cost-fresh-test",
+      "path": "reports/h2-matched-budget-2026-12-06/model-freeze.json",
+      "main_and_branch_blob": "3919ab5c5fd8aa751305c02f22f501b2b45525a2"
+    },
+    {
+      "branch": "origin/codex/h2-matched-cost-fresh-test",
+      "path": "reports/h2-matched-budget-2026-12-06/results.json",
+      "main_and_branch_blob": "8553fa8c2937a2edbf82963c921d03624cd19704"
+    },
+    {
+      "branch": "origin/codex/timing-128-same-bank",
+      "path": "reports/intervention-timing-2026-12-06/combined-summary.json",
+      "main_and_branch_blob": "e7cb6cbc50c0c7471b8dd4775474531c3489a180"
+    },
+    {
+      "branch": "origin/codex/timing-128-same-bank",
+      "path": "reports/intervention-timing-2026-12-06/extension-56.json",
+      "main_and_branch_blob": "84a2a33fbb0d5929b33659eec554d55d3e9d9dbc"
+    },
+    {
+      "branch": "origin/codex/timing-128-same-bank",
+      "path": "reports/intervention-timing-2026-12-06/local-preflight.json",
+      "main_and_branch_blob": "2152f1eb171026582f1f72daa1e2cf60916d8499"
+    },
+    {
+      "branch": "origin/codex/timing-128-same-bank",
+      "path": "reports/intervention-timing-2026-12-06/replication-48.json",
+      "main_and_branch_blob": "9e2ccfd948562fdf6f0d99c23c9f656a9494eb23"
+    },
+    {
+      "branch": "origin/codex/timing-128-same-bank",
+      "path": "reports/intervention-timing-2026-12-06/results.json",
+      "main_and_branch_blob": "db76002c63808ceb8d39a5b0e7621d764ed6d828"
+    }
+  ],
+  "conclusion": "Latest H3 replication already integrated; no additional unmerged scientific result found in reviewed remote branches.",
+  "verification_scope": "Teammate committed episode results and arithmetic checked; external raw rollout/model execution not independently recertified. See integration review.",
+  "new_experiments": false,
+  "figures": {
+    "source_checks_passed": 187,
+    "copied_artifacts_sha256_verified": true,
+    "source_hashes_verified": true,
+    "root_visually_inspected": [
+      "h3-motion-transfer.png",
+      "actor-bank-diagnostic.png",
+      "fresh64-relative-comparison.png"
+    ]
+  }
+}

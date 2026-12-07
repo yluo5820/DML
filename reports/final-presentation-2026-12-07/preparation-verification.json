@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "relative_links_resolve": 39,
+  "artifact_and_source_hash_checks": 14,
+  "figure_arithmetic_checks": 187,
+  "core_talk_seconds": 705,
+  "scientific_claim_review": "Passed after narrowing H3 title to shrinkage, clarifying future training-family support, and adding ordering evidence to slide5 narration.",
+  "visual_inspection": [
+    "figures/h3-motion-transfer.png",
+    "figures/actor-bank-diagnostic.png",
+    "figures/fresh64-relative-comparison.png",
+    "../candidate-set-size-fresh64-2026-12-07/candidate-size-curve.png"
+  ],
+  "deliverable": "outline_and_figures_not_slide_deck",
+  "no_new_experiments": true
+}

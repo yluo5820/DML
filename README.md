@@ -2,6 +2,8 @@
 
 **Current research direction:** learned policies, structured action refinement, and failure-related evaluation. Start with the [research plan](RESEARCH_PLAN.md) for the chosen direction, evidence, verified refinement pilot and future alternatives; see the [progress log](RESEARCH_PROGRESS.md) for the chronological record. The sections below retain the original development-pilot setup and early experiments.
 
+**Final presentation:** [12-minute outline and selected figures](reports/final-presentation-2026-12-07/README.md), including the latest teammate H3 replication, claim boundaries and backup answers.
+
 **Fresh64 refinement comparison verified (December7):** the relative-improvement selector achieves84.57% versus85.74% nominal, with no established gain over nominal or the matched absolute head. The independently verified candidate-size replication also finds no learned-selector benefit from expanding6→18slots. [Results](reports/relative-refinement-2026-12-06/RESULTS.md) · [Candidate-size replication](reports/candidate-set-size-fresh64-2026-12-07/RESULTS.md).
 
 **Merged teammate experiments:** [timing, H2 data allocation, and H3 motion-family transfer](reports/teammate-results-integration-2026-12-07/README.md) are now integrated into the agenda, with their findings and verification limits.

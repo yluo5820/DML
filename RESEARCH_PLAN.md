@@ -2,6 +2,9 @@
 
 Updated December 7, 2026. This is the current entry point for the project's direction, evidence, next decisions and deferred alternatives. The [research progress log](RESEARCH_PROGRESS.md) preserves the chronological record; the [detailed mechanism plan](reports/contribution-decision-2026-11-01/MECHANISM_PLAN.md) preserves the original proposals, mechanism cards and literature links.
 
+
+The [final presentation outline](reports/final-presentation-2026-12-07/OUTLINE.md) organizes the completed evidence into a 10–15 minute talk, with the latest teammate replication and explicit claim limits. No further experiments are planned for this deadline.
+
 ## Main question and chosen direction
 
 **When does failure-related information help action search improve a learned policy, and how does the search process change what the evaluator needs to know?**
