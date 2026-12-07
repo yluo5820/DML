@@ -1,0 +1,23 @@
+{
+  "completed_utc": "2026-12-07T01:46:32.923162+00:00",
+  "scientific_verification_complete": true,
+  "producer_job": 7595720,
+  "producer_exit": "FAILED_AT_ORIGINAL_AUDIT",
+  "audit_job": 7601711,
+  "audit_job_state": "COMPLETED",
+  "audit_sha256": "0c0669eb528c34ed69c7bde1fc11b6238e4ac15e6b66e24a9506ff8a35b21876",
+  "development_sources": 8,
+  "fresh_sources": 32,
+  "local_statistical_checks_passed": 198,
+  "local_concordance_diagnostics_passed": 30,
+  "new_scientific_trials_after_collection": 0,
+  "report_sha256": {
+    "RESULTS.md": "6db74fa69f9fdef958e025f8c5433c2118393270d4151aaa3db6e4745df9ae5d",
+    "results.json": "a755e9d2eae490fb2f59276b806f2e15676494d719b0f205314a003c3ee8edfe",
+    "raw_predictions.json": "d530e5677dd459fa8d991bd723e6ec611d8b8e71697ee9e8eec49ac1688874fa",
+    "verification.json": "40b6eeac571a6fd0c00b7a5041fec9e680d30db1430078f555c2caaf92b7b7ab",
+    "comparison.png": "c7adc01986de73faef8274a63247f039adc14de2fa0dc527ddf4a29c533a2172"
+  },
+  "raw_records_preserved": true,
+  "original_failed_status_files_preserved": true
+}

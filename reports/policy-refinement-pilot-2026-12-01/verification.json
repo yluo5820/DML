@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "scientific_verification_complete": true,
+  "producer_job": 7595720,
+  "producer_terminal_state": "FAILED_AT_ORIGINAL_FINAL_AUDIT",
+  "verification_job": 7601711,
+  "verification_terminal_state": "COMPLETED",
+  "verification_exit_code": "0:0",
+  "verification_end_eastern": "2026-12-06T20:40:22-05:00",
+  "audit_sha256": "0c0669eb528c34ed69c7bde1fc11b6238e4ac15e6b66e24a9506ff8a35b21876",
+  "frozen_checks_sha256": "0462a9cc4add42a20403b641887710a6ca68f878372080acb00d16769e0a625c",
+  "audit_wrapper_sha256": "3ba0445c8def7e89b3f8541612eb28f003a3ee15a4781470bfc22c9d752e331d",
+  "head_atol": 5e-05,
+  "head_rtol": 2e-05,
+  "raw_run_files_matched_to_passed_audit": 2174,
+  "all_raw_files_rehashed_locally": true,
+  "preservation": {
+    "passed": true,
+    "downloaded_files": 2180,
+    "bytes": 2863022040,
+    "all_remote_sha256_matched": true,
+    "all_archive_fractional_mtimes_preserved": true,
+    "original_remote_outputs_modified": false,
+    "checked_utc": "2026-12-07T01:18:32.255889+00:00"
+  },
+  "local_statistics_crosscheck": {
+    "passed": true,
+    "checks": 198,
+    "audit_sha256": "0c0669eb528c34ed69c7bde1fc11b6238e4ac15e6b66e24a9506ff8a35b21876",
+    "script_sha256": "2774210b245ffcf3f2a87543aa15939fbefdced68047ce9197ba079e4af55818",
+    "scope": "Both complete cohorts, all three banks, all selectors, exact choices, denominators, gains, source-bootstrap intervals, rescues/losses and improved/worsened/tied counts independently recomputed from raw records. No new simulation.",
+    "floating_statistic_comparison_atol": 1e-14
+  },
+  "all_scientific_source_ids": {
+    "engineering": [
+      66990,
+      66991
+    ],
+    "dev": [
+      69000,
+      69001,
+      69002,
+      69003,
+      69004,
+      69005,
+      69006,
+      69007
+    ],
+    "fresh": [
+      69100,
+      69101,
+      69102,
+      69103,
+      69104,
+      69105,
+      69106,
+      69107,
+      69108,
+      69109,
+      69110,
+      69111,
+      69112,
+      69113,
+      69114,
+      69115,
+      69116,
+      69117,
+      69118,
+      69119,
+      69120,
+      69121,
+      69122,
+      69123,
+      69124,
+      69125,
+      69126,
+      69127,
+      69128,
+      69129,
+      69130,
+      69131
+    ]
+  },
+  "paired_futures": {
+    "dev": [
+      100,
+      101,
+      102,
+      103
+    ],
+    "fresh": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ]
+  },
+  "engineering_sources_excluded": true,
+  "protocol_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf",
+  "full_audit_local": "/Users/yluo/Downloads/Projects/DML/runs/policy-refinement-2026-12-06-verified-audit-7601711/independent-audit.json",
+  "raw_run_local": "/Users/yluo/Downloads/Projects/DML/runs/policy-refinement-2026-12-06-download-7595720/run",
+  "audit_remote": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-cpu-audit-7601711/independent-audit.json",
+  "repair_scope": "independent_reference_backend_activation_correction",
+  "producer_models_choices_outputs_and_tolerances_changed": false,
+  "new_scientific_trials": 0,
+  "cumulative_gpu_seconds": 10671,
+  "fresh_construction_fallbacks": 9,
+  "fresh_sources_with_fallbacks": 4,
+  "local_concordance_crosscheck": {
+    "passed": true,
+    "diagnostics_checked": 30,
+    "scope": "Manual candidate-pair comparisons for learned scores and both split directions, all banks and both cohorts; exact informative-source/tie denominators and independently resampled source intervals.",
+    "audit_sha256": "0c0669eb528c34ed69c7bde1fc11b6238e4ac15e6b66e24a9506ff8a35b21876",
+    "script_sha256": "4d445184e8d04f2a1aca6ca12addbf95eec8ededf8828e2c0b28020d06e5aa90"
+  }
+}

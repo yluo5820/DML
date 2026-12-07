@@ -30,6 +30,7 @@ The contribution target is an experimentally supported explanation of the intera
 | Seven-score Can experiments, original 256-source pilot and independent 1,024-episode replication | Failure discrimination on natural rollouts and success after choosing among actions are distinct evaluation questions. Auxiliary future prediction has no established advantage over the matched temporal GRU. | Keep natural prediction and within-state action utility separate; preserve both cohort results. |
 | Three paper-based implementations and common Square-Narrow evaluation | Released Mulligan actor/critic, Foresight reconstruction and FIERCE-inspired adaptation are runnable and locally tested. Neither visual selector established an advantage over native Mulligan in the initial 128-source selected-candidate evaluation. | These are concrete reference implementations with different inputs, targets and training histories, not three full paper reproductions or a causal ranking of paradigms. |
 | Full candidate bank, verified December 1 | All 128 sources × 32 actor proposals × 16 paired futures were evaluated. Native selection succeeded at 80.86%, Foresight at 80.47%, and FIERCE-inspired at 79.39%. Candidate-average outcomes varied in 27/128 states; the other 101 had identical observed outcomes throughout their banks. | Small average gains can coexist with useful action effects in a minority of states. Candidate coverage, timing, continuation recovery and evaluator limitations remain competing explanations. |
+| Structured policy-refinement pilot, verified December 6 | All 32 fresh states and 18 logical candidates are verified. Foresight minus uniform is +2.13 pp [−1.82, +6.73]; privileged opposite-half selection exceeds nominal by +9.77 pp [0.78, 20.31]. A secondary native-critic/path-bend signal appears. | The bank contains useful alternatives; investigate learned ranking and family/selector interactions without replacing the original inconclusive primary. |
 | Earlier scalar continuous-correction pilot on Can | CEM37 minus Grid5 was +2.34 percentage points, with a paired 95% interval of [−1.17, +6.64]; CEM37 minus equal-budget Uniform37 was +0.20 [−1.95, +2.15]. All three improved over nominal in that setting. | Useful corrections do not establish an adaptive-search advantage. Compare adaptation against equal-budget nonadaptive coverage, not just a smaller grid. |
 | Custom geometry score | Object-centered encoding improved over absolute encoding in its fresh paired Can experiment. | Retain it as a secondary representation case study and inspectable instrument. It does not explain the Square-Narrow results or demonstrate task transfer. |
 
@@ -41,7 +42,7 @@ The full bank expands the previously inspected 128-source comparison; it is a me
 
 ## The current refinement pilot
 
-**Latest verified status, December 6 at 19:58 Eastern:** retry **7595720** is running, with all 8 development states and 29 of 32 fresh states complete. Allocated-node engineering, exact replay/order and full-cohort runtime/storage gates passed. Collection is expected around 20:10, followed by node audit and independent downloaded-data verification. No final scientific finding is claimed. The [continuation record](reports/policy-refinement-pilot-2026-12-01/continuation.json) records the latest evidence.
+**Verified complete, December 6 at 20:40 Eastern:** all 8 development and 32 fresh states passed the independent audit, followed by local hash/statistical cross-checks. Foresight reaches 70.70% versus 69.14% nominal; its primary gain over uniform is +2.13 pp [−1.82, +6.73], inconclusive. Privileged opposite-half selection reaches 78.91%, +9.77 pp [0.78, 20.31] over nominal. Useful alternatives exist in the tested bank, while learned selection remains the unresolved part. [Verified report](reports/policy-refinement-pilot-2026-12-01/RESULTS.md) · [verification](reports/policy-refinement-pilot-2026-12-01/verification.json).
 
 | Element | Frozen design |
 |---|---|
@@ -55,7 +56,7 @@ The full bank expands the previously inspected 128-source comparison; it is a me
 | Cohorts | Excluded engineering 66990–66991; development 69000–69007 with four futures; fresh 69100–69131 with eight futures |
 | Primary contrast | Frozen Foresight reconstruction minus uniform expected selection over the same 18 logical slots, averaged within source then across 32 fresh sources |
 | Other comparisons | Nominal, native critic, FIERCE-inspired, each refinement family, privileged opposite-half selection and optimistic same-bank hindsight |
-| Compute and checks | Current retry: one compatible GPU, 12 CPUs, 64 GiB, 7h38m; 1,262 seconds from earlier attempts count toward the original eight-hour total. Node replay/controller audit and measured whole-cohort runtime/storage gates still precede science. |
+| Compute and checks | Completed on one L40S, 12 CPUs and 64 GiB; cumulative GPU allocation including prior attempts was 10,671 seconds of 28,800. All node gates passed before science. A separate CPU audit corrected the reference GELU implementation, preserved the original failure, and passed all unchanged checks. |
 
 The planner constructs a kinematic reference, not a contact-rich object plan. It does not receive actual future motion, task outcomes or detector scores. The conversion uses current robot state and fixed robot/table/controller properties; it excludes object state and measured contact forces. A converged trajectory solver is not enough: the original controller must realize the intended displacement. Local verification now passes all **32 nonzero refinements and four controls**, including exact replay/order and an independent audit, under the unchanged thresholds. Earlier failed bridges remain preserved.
 
@@ -76,11 +77,11 @@ Exact implementation, failed attempts and receipts: [refinement report](reports/
 | Higher optimized scores accompany flat or worse execution | Possible score exploitation, limited headroom or noisy measurement | Measure score-optimization gaps and selected-action optimism over fixed budgets before attributing the pattern to exploitation |
 | Construction fails or motions collapse to nominal | The interface limits the intended comparison | Preserve failures and repair engineering with the same motion criteria before expanding scientific claims |
 
-First finish and audit the submitted pilot, then choose the smallest test that separates the remaining explanations. No follow-up launch or automatic resource expansion is implied by this roadmap. More states improve precision but cannot by themselves identify why the effect is small. Negative and inconclusive results remain part of the evidence.
+The verified pilot most directly supports the first and fourth rows: useful alternatives appear, learned selection remains inconclusive, and a secondary family/selector interaction is visible. First separate within-family ranking errors from across-family selection errors using the frozen records; then choose a matched input/target or family contrast that distinguishes the remaining explanations. No follow-up launch or automatic resource expansion is implied by this roadmap. More states improve precision but cannot by themselves identify why the effect is small. Negative and inconclusive results remain part of the evidence.
 
 ## Future directions discussed but not selected for this pilot
 
-These remain available branches of the research program. They are not changes to the queued experiment.
+These remain available branches of the research program. They do not change the completed experiment.
 
 | Direction | Intuition and reason to revisit | What a useful comparison needs |
 |---|---|---|
