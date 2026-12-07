@@ -1580,3 +1580,12 @@ Fetched GitHub and checked PRs and all remote branches. Latest teammate H3 commi
 Created three simplified PNG/SVG figures from committed reports. All187 source/arithmetic checks pass; source and copied artifact hashes were checked and the figures visually inspected. Visible charts retain the requested counts/point estimates without intervals; uncertainty and limits stay in the notes/data. The outline preserves the Can positive case, the motion-family transfer boundary, finite-label privileged controls and the null fresh primary rather than replacing them with favorable older results. This is an outline and figure pack, not a newly authored slide deck.
 
 [Final outline and figures](reports/final-presentation-2026-12-07/README.md) · [Slide-by-slide claims and speaker notes](reports/final-presentation-2026-12-07/OUTLINE.md) · [Teammate update check](reports/final-presentation-2026-12-07/teammate-update-check.json).
+
+
+### Final PowerPoint assembled and verified — December 7, 2026
+
+Converted the approved outline into an 18-slide PowerPoint: 11 core slides timed for11:45 and7 backups. The four prepared scientific figures are embedded; native editable text, diagrams and tables accompany them. Every slide contains speaker notes with cues, sources, uncertainty and claim limits. The teammate's latest128-source H3 comparison, the actor-bank opportunity diagnosis, the fresh64 null primary and same-cohort candidate-size secondary remain the core evidence. No experiment, fitting, new statistical estimate or favorable-cohort substitution occurred.
+
+The final PPTX passed package integrity, geometry, font policy, notes formatting and first-party re-import checks. All18 final re-imported slides were rendered and visually inspected; four embedded figures match their source PNG bytes exactly, and all18 notes match the source content. Native Microsoft PowerPoint rendering was not tested. Visible results retain counts/point estimates without intervals; notes and reports retain uncertainty. Local authoring was used after cloud approval review rejected exporting private project material. No project data was authored in the empty cloud artifact.
+
+[Final PowerPoint and notes](reports/final-presentation-2026-12-07/README.md) · [Delivery verification](reports/final-presentation-2026-12-07/delivery-verification.json).
