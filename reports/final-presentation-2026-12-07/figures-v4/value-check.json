@@ -1,0 +1,202 @@
+{
+  "schema": "dml-chart-only-v4-value-check-v1",
+  "passed": true,
+  "scope": "Source byte identity and exact arithmetic of plotted means; no new statistics, models or experiment.",
+  "source_files": {
+    "reports/final-presentation-2026-12-07/figures/chart-data.json": {
+      "sha256": "b0f521a6c93bf3d6602e47f7499cdc6a678e4d2c777b00690f898651403b615c",
+      "bytes": 45051,
+      "commit": "783488c1e59f2ea3cd258e63b5f830c7c2d288d4"
+    },
+    "reports/final-presentation-2026-12-07/figures/build_figures.py": {
+      "sha256": "ea4f41b909115b5e0991950c6c3631e25c7e25f006e939bf148edd31f2e2c541",
+      "bytes": 28050,
+      "commit": "783488c1e59f2ea3cd258e63b5f830c7c2d288d4"
+    },
+    "reports/candidate-set-size-fresh64-2026-12-07/results.json": {
+      "sha256": "f222a8415fc049eb21a76501ec020f03082589b67119359bf5cf7add7fabfc2e",
+      "bytes": 1977085,
+      "commit": "783488c1e59f2ea3cd258e63b5f830c7c2d288d4"
+    },
+    "reports/h3-held-out-bend-2026-12-06/README.md": {
+      "sha256": "bb3d404af2689298b50497ebf9f900b9f63929164b1c1874a69b896bc620a9fe",
+      "bytes": 4186,
+      "commit": "783488c1e59f2ea3cd258e63b5f830c7c2d288d4"
+    },
+    "scripts/run_h3_held_out_bend.py": {
+      "sha256": "3509a08878d7cee1c5f01f7c85403715149e742c93d4360720574808587df2ea",
+      "bytes": 13292,
+      "commit": "783488c1e59f2ea3cd258e63b5f830c7c2d288d4"
+    },
+    "scripts/geometry_aware_pilot.py": {
+      "sha256": "c81eb09168efccb565e39ce5589c6446f2c8a28443eab5acefdc4e8eff34f7ed",
+      "bytes": 9283,
+      "commit": "783488c1e59f2ea3cd258e63b5f830c7c2d288d4"
+    }
+  },
+  "checks_passed": [
+    "prepared_data matches committed bytes",
+    "prepared_builder matches committed bytes",
+    "candidate_size matches committed bytes",
+    "h3_family_description matches committed bytes",
+    "h3_family_constructor matches committed bytes",
+    "h3_representation_definition matches committed bytes",
+    "H3 seen/nominal: source means",
+    "H3 seen/nominal: success counts",
+    "H3 seen/absolute: source means",
+    "H3 seen/absolute: success counts",
+    "H3 seen/object_centered: source means",
+    "H3 seen/object_centered: success counts",
+    "H3 held_out/nominal: source means",
+    "H3 held_out/nominal: success counts",
+    "H3 held_out/absolute: source means",
+    "H3 held_out/absolute: success counts",
+    "H3 held_out/object_centered: source means",
+    "H3 held_out/object_centered: success counts",
+    "Actor composition from retained source IDs",
+    "Actor source total",
+    "Actor native: exact success count",
+    "Actor foresight: exact success count",
+    "Actor fierce: exact success count",
+    "Actor privileged: exact success count",
+    "Fresh64 nominal: source means",
+    "Fresh64 nominal: paired success count",
+    "Fresh64 absolute: source means",
+    "Fresh64 absolute: paired success count",
+    "Fresh64 relative: source means",
+    "Fresh64 relative: paired success count",
+    "Candidate-size sources and futures",
+    "Candidate-size original primary unchanged",
+    "Candidate-size no new trials or training",
+    "Candidate-size K=2 nominal: aggregate numerator arithmetic",
+    "Candidate-size K=2 nominal: probability-to-percentage",
+    "Candidate-size K=2 native: aggregate numerator arithmetic",
+    "Candidate-size K=2 native: probability-to-percentage",
+    "Candidate-size K=2 foresight: aggregate numerator arithmetic",
+    "Candidate-size K=2 foresight: probability-to-percentage",
+    "Candidate-size K=2 fierce: aggregate numerator arithmetic",
+    "Candidate-size K=2 fierce: probability-to-percentage",
+    "Candidate-size K=2 uniform_expected: aggregate numerator arithmetic",
+    "Candidate-size K=2 uniform_expected: probability-to-percentage",
+    "Candidate-size K=2 opposite_half_selector: aggregate numerator arithmetic",
+    "Candidate-size K=2 opposite_half_selector: probability-to-percentage",
+    "Candidate-size K=6 nominal: aggregate numerator arithmetic",
+    "Candidate-size K=6 nominal: probability-to-percentage",
+    "Candidate-size K=6 native: aggregate numerator arithmetic",
+    "Candidate-size K=6 native: probability-to-percentage",
+    "Candidate-size K=6 foresight: aggregate numerator arithmetic",
+    "Candidate-size K=6 foresight: probability-to-percentage",
+    "Candidate-size K=6 fierce: aggregate numerator arithmetic",
+    "Candidate-size K=6 fierce: probability-to-percentage",
+    "Candidate-size K=6 uniform_expected: aggregate numerator arithmetic",
+    "Candidate-size K=6 uniform_expected: probability-to-percentage",
+    "Candidate-size K=6 opposite_half_selector: aggregate numerator arithmetic",
+    "Candidate-size K=6 opposite_half_selector: probability-to-percentage",
+    "Candidate-size K=10 nominal: aggregate numerator arithmetic",
+    "Candidate-size K=10 nominal: probability-to-percentage",
+    "Candidate-size K=10 native: aggregate numerator arithmetic",
+    "Candidate-size K=10 native: probability-to-percentage",
+    "Candidate-size K=10 foresight: aggregate numerator arithmetic",
+    "Candidate-size K=10 foresight: probability-to-percentage",
+    "Candidate-size K=10 fierce: aggregate numerator arithmetic",
+    "Candidate-size K=10 fierce: probability-to-percentage",
+    "Candidate-size K=10 uniform_expected: aggregate numerator arithmetic",
+    "Candidate-size K=10 uniform_expected: probability-to-percentage",
+    "Candidate-size K=10 opposite_half_selector: aggregate numerator arithmetic",
+    "Candidate-size K=10 opposite_half_selector: probability-to-percentage",
+    "Candidate-size K=14 nominal: aggregate numerator arithmetic",
+    "Candidate-size K=14 nominal: probability-to-percentage",
+    "Candidate-size K=14 native: aggregate numerator arithmetic",
+    "Candidate-size K=14 native: probability-to-percentage",
+    "Candidate-size K=14 foresight: aggregate numerator arithmetic",
+    "Candidate-size K=14 foresight: probability-to-percentage",
+    "Candidate-size K=14 fierce: aggregate numerator arithmetic",
+    "Candidate-size K=14 fierce: probability-to-percentage",
+    "Candidate-size K=14 uniform_expected: aggregate numerator arithmetic",
+    "Candidate-size K=14 uniform_expected: probability-to-percentage",
+    "Candidate-size K=14 opposite_half_selector: aggregate numerator arithmetic",
+    "Candidate-size K=14 opposite_half_selector: probability-to-percentage",
+    "Candidate-size K=18 nominal: aggregate numerator arithmetic",
+    "Candidate-size K=18 nominal: probability-to-percentage",
+    "Candidate-size K=18 native: aggregate numerator arithmetic",
+    "Candidate-size K=18 native: probability-to-percentage",
+    "Candidate-size K=18 foresight: aggregate numerator arithmetic",
+    "Candidate-size K=18 foresight: probability-to-percentage",
+    "Candidate-size K=18 fierce: aggregate numerator arithmetic",
+    "Candidate-size K=18 fierce: probability-to-percentage",
+    "Candidate-size K=18 uniform_expected: aggregate numerator arithmetic",
+    "Candidate-size K=18 uniform_expected: probability-to-percentage",
+    "Candidate-size K=18 opposite_half_selector: aggregate numerator arithmetic",
+    "Candidate-size K=18 opposite_half_selector: probability-to-percentage",
+    "Candidate-size K=2 nominal: duplicate baseline",
+    "Candidate-size K=2 native: duplicate baseline",
+    "Candidate-size K=2 foresight: duplicate baseline",
+    "Candidate-size K=2 fierce: duplicate baseline",
+    "Candidate-size K=2 uniform_expected: duplicate baseline",
+    "Candidate-size K=2 opposite_half_selector: duplicate baseline",
+    "K=2 is one distinct executable",
+    "K=18 nominal: matches fresh64 union",
+    "K=18 native: matches fresh64 union",
+    "K=18 foresight: matches fresh64 union",
+    "K=18 fierce: matches fresh64 union"
+  ],
+  "check_count": 104,
+  "artifacts": {
+    "build_figures.py": {
+      "sha256": "ee94ff431953bd9ce41f1f54f6416f461539f3d9335148cc72325663952aa7ae",
+      "bytes": 18170
+    },
+    "chart-data.json": {
+      "sha256": "dd2deebe32b54833e48f811abbec0f540b53bbb22969a353b6dd6b3e37546e1a",
+      "bytes": 332351
+    },
+    "h3-motion-transfer.png": {
+      "sha256": "70d4872c2a4b4a53962291ec8eee1ef7cff5e021b92acffba4d0786ea0d10ad2",
+      "bytes": 47347
+    },
+    "h3-motion-transfer.svg": {
+      "sha256": "81adad6afdf48b7e16620dd33c41eac5ece40885806fe70e93ea3fb14abf941d",
+      "bytes": 14940
+    },
+    "actor-bank-diagnostic.png": {
+      "sha256": "91642f6db76b019d8dd8552819774ac86a4f66d8c48542e6bc03b4381aa5fb43",
+      "bytes": 71246
+    },
+    "actor-bank-diagnostic.svg": {
+      "sha256": "e62608262b2a0cff24e23dd1657e210315cb938b631e526eacfc1bdc6266cf3d",
+      "bytes": 13171
+    },
+    "fresh64-relative-comparison.png": {
+      "sha256": "13473eab2476cda35fa3e8328f2c9d196d84f88e3b27a05d8d2dbc8f4ba168d1",
+      "bytes": 32839
+    },
+    "fresh64-relative-comparison.svg": {
+      "sha256": "ef9fe42cdec34cd07c4009f5e1675ce9c1a012811621650a06357823c1fed2bd",
+      "bytes": 8087
+    },
+    "candidate-set-size.png": {
+      "sha256": "1d897e549df3d6d138333655c72e90b46ee0a383de9e098ff01a4c1f4eeb911e",
+      "bytes": 73417
+    },
+    "candidate-set-size.svg": {
+      "sha256": "5d02aa0b37f7d984de4e23c21fa0b4f80635aef0d0fbc3b13d2275ffd29492fb",
+      "bytes": 20089
+    }
+  },
+  "canvas_pixels": [
+    1152,
+    420
+  ],
+  "font": {
+    "family": "Arial",
+    "resolved_file": "/System/Library/Fonts/Supplemental/Arial.ttf"
+  },
+  "runtime": {
+    "python": "3.12.2",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.9",
+    "blas_threads": 1
+  },
+  "visible_confidence_intervals": false,
+  "intervals_retained_in_data": true
+}

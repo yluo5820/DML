@@ -1,12 +1,20 @@
 # Final presentation
 
-[Download the current PowerPoint](output/DML-final-presentation-v3-2026-12-07.pptx) · [Speaker notes](SPEAKER_NOTES-v3.md)
+[Download the current PowerPoint](output/DML-final-presentation-v4-2026-12-07.pptx) · [Speaker notes](SPEAKER_NOTES-v4.md)
+
+The talk runs about 12 minutes across 10 main slides. Two additional slides answer questions about the full method comparison and adaptive search. The slides follow a decision from the policy’s original action through candidate generation, scoring and execution. The notes explain the result on each figure and the question it leads to.
+
+For the editorial pass we used the public [Humanize Presentations checklist](https://github.com/dmmdea/humanize-presentations) and consulted [Academic Slides](https://github.com/EvoScientist/EvoSkills/blob/main/skills/academic-slides/SKILL.md). Both were read as guidance. The presentation and its figures were built locally. [Authoring source](source-v4/build.mjs) · [Exact figure data](figures-v4/chart-data.json) · [Delivery verification](delivery-verification-v4.json)
+
+## Version 3
+
+[Download version 3 of the PowerPoint](output/DML-final-presentation-v3-2026-12-07.pptx) · [Speaker notes](SPEAKER_NOTES-v3.md)
 
 **From failure prediction to action selection** is a 12-minute talk with 10 main slides and two optional slides for questions. The opening uses the 1,024-episode state-only detector to explain how predicting failure across episodes differs from ranking action chunks within a single state. The talk then compares scorer performance across lateral pulses and held-out bends, measures the opportunity available in policy proposals, and tests a scorer trained to predict improvement over the original policy.
 
 The four result figures identify the actions, coordinate representations and training targets used in the experiments. The six-of-eight rollout example on slide 7 illustrates the two training labels. Presenter notes give the estimates and uncertainty for the actual experiments. All 12 slides were re-imported, rendered and reviewed. [Authoring source](source-v3/build.mjs) · [Plotted data](figures-v3/chart-data.json) · [Verification](delivery-verification-v3.json)
 
-## Previous version
+## Version 2
 
 [Download the revised PowerPoint](output/DML-final-presentation-v2-2026-12-07.pptx). This version contains **10 main slides timed for 12 minutes, followed by 2 optional discussion slides**. Stop after slide 10 for the main talk. The optional slides contain the complete 64-state method comparison and the equal-budget adaptive-search result.
 
@@ -30,4 +38,4 @@ The teammate’s latest 128-episode H3 replication is included. The [teammate up
 
 ## Original draft
 
-The [first PowerPoint](output/DML-final-presentation-2026-12-07.pptx) remains available unchanged as the original draft, with 11 main slides and 7 backups. Its [notes](SPEAKER_NOTES.md), [outline](OUTLINE.md), [original figure pack](figures/chart-data.json) and [delivery receipt](delivery-verification.json) are preserved for reference. Use version 3 linked at the top for the presentation.
+The [first PowerPoint](output/DML-final-presentation-2026-12-07.pptx) remains available unchanged as the original draft, with 11 main slides and 7 backups. Its [notes](SPEAKER_NOTES.md), [outline](OUTLINE.md), [original figure pack](figures/chart-data.json) and [delivery receipt](delivery-verification.json) are preserved for reference. Use the current version linked at the top for the presentation.

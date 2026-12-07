@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "presentation_sha256": "051018bbe73494530cf34259fa5236aa2d41b62129c489a4bf8e0e51910d8646",
+  "bytes": 289137,
+  "slides": 12,
+  "core_slides": 10,
+  "optional_slides": 2,
+  "core_seconds": 720,
+  "notes": [
+    {
+      "slide": 1,
+      "cue_count": 2,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 2,
+      "cue_count": 3,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 3,
+      "cue_count": 5,
+      "source_count": 4,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 4,
+      "cue_count": 6,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 5,
+      "cue_count": 5,
+      "source_count": 4,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 6,
+      "cue_count": 5,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 7,
+      "cue_count": 3,
+      "source_count": 1,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 8,
+      "cue_count": 5,
+      "source_count": 3,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 9,
+      "cue_count": 4,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 10,
+      "cue_count": 3,
+      "source_count": 6,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 11,
+      "cue_count": 5,
+      "source_count": 7,
+      "exact_note_text_and_structure": true
+    },
+    {
+      "slide": 12,
+      "cue_count": 5,
+      "source_count": 2,
+      "exact_note_text_and_structure": true
+    }
+  ],
+  "embedded_figures": 4,
+  "exact_source_image_bytes": true,
+  "no_visible_source_urls_or_source_footers": true,
+  "tables_rounded_values_checked": true,
+  "figure_value_checks": 104,
+  "native_powerpoint_application_tested": false,
+  "visual_reviewed_slides": 12,
+  "package_findings": 0,
+  "layout_findings": 0,
+  "layout_warnings": 0
+}
