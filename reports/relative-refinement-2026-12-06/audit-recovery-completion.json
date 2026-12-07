@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "independent_audit_sha256": "dbfedac9a5189f6f8b49a11ede3c8a4957bdda3d492207de5d62e1230b6d2f56",
+  "raw_files_unchanged": true,
+  "raw_file_count": 3285,
+  "original_workflow_failure_retained": true,
+  "scientific_trials_added": 0
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "created_utc": "2026-12-07T18:08:00.638604+00:00",
+  "parent_audit_sha256": "dbfedac9a5189f6f8b49a11ede3c8a4957bdda3d492207de5d62e1230b6d2f56",
+  "results_sha256": "f222a8415fc049eb21a76501ec020f03082589b67119359bf5cf7add7fabfc2e",
+  "visual_inspection_passed": true,
+  "new_scientific_trials": 0,
+  "original_parent_primary_preserved": true,
+  "published_files": {
+    "results.json": "f222a8415fc049eb21a76501ec020f03082589b67119359bf5cf7add7fabfc2e",
+    "verification.json": "235e9ca19579472c3e4c46f29a7591af08e6e0ce6bb81c01deb1176e70fe7d42",
+    "RESULTS.md": "41c0b223f3c5fd142362260e97bce1c68bf76c8b9913501366681e871e166f50",
+    "candidate-size-curve.png": "6407f0fbf410e9959f82a0d88a3bfc38866cc2b6ea7258fcd1c9d9f49e9c4acb",
+    "candidate-size-curve.svg": "1a7828cde3b8911c54d3b27497bf175c47d81b5566589dff437682e142d0a015",
+    "candidate-size-curve.pdf": "fc4547a719a480393bc46fa11262469f361f4d5a837f7c35294d9299373a3e06"
+  }
+}

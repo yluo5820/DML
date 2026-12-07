@@ -1,0 +1,13 @@
+{
+  "artifacts": {
+    "build_report.py": "36f3da72b907f0686058258692c423408b65e911dd92c3bb03f8e9c16bc6d122",
+    "results.json": "75e52b555bb54fde8b1b04dbee8957d7ee3794a7fe87a4c84e1afef42c1faf91",
+    "raw_predictions.json": "4456971e01c0d8918ccb77e3065e6cdb2d20006da595ec3ad6fae3a8870524de",
+    "verification.json": "65e128ab467a217315c84868afa87bafb8328ae1ee855560ca87c65ce7c3bb03",
+    "RESULTS.md": "57a9b38f0b058b9f5496621ebf32ae3d7cfe5e776a46f4c71cfe0c6e9d2e4e42",
+    "comparison.png": "c650a00d767f4c73e9439ebba29e2bf0b84657587e7bff0622cde83c66aa9dd2",
+    "comparison.svg": "b0f0c7e51b1826740b20f9a09962d395d75a95543cbfeeb6c7a2903d6349e501"
+  },
+  "parent_audit_sha256": "dbfedac9a5189f6f8b49a11ede3c8a4957bdda3d492207de5d62e1230b6d2f56",
+  "publication_ready": true
+}

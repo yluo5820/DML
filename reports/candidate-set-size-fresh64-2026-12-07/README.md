@@ -1,6 +1,6 @@
 # Fresh64 candidate-size secondary replication
 
-**Prepared before any fresh outcomes; waiting for the complete parent experiment and independent audit.** This is the authorized replication of the old exploratory candidate-size curve, with the same three pre-existing scorers and controls. It adds no simulation, fitting, extra cluster allocation or interim evaluation. It does not change the submitted job.
+**Verified complete on December 7, 2026.** The parent audit and independent secondary audit passed. [Findings and figure](RESULTS.md) · [Verification](verification.json). The protocol below was prepared before fresh outcomes. This is the authorized replication of the old exploratory candidate-size curve, with the same three pre-existing scorers and controls. It adds no simulation, fitting, extra cluster allocation or interim evaluation. It does not change the submitted job.
 
 The parent [relative-improvement comparison](../relative-refinement-2026-12-06/README.md) retains its relative-minus-nominal primary and relative-minus-absolute key secondary. Its 64 sources also supply this secondary curve; this is not a second independent cohort. The old 32-state results remain separate. All 40 development/training sources are excluded here.
 
@@ -22,7 +22,7 @@ The parent [relative-improvement comparison](../relative-refinement-2026-12-06/R
 3. Run the producer, then the independent all 24-path auditor. Require exact reproduction of all six parent K18 source utility vectors and original learned choices, source denominators, duplicates, opposite-half choices, rescue/loss counts and paired intervals.
 4. Only after the secondary audit passes, render and visually inspect the figure and publish results. Preserve the original 32-state report and report both cohorts separately, including null/negative results.
 
-The following commands are templates for the final verified download, not commands to use on partial collection. Set `FRESH_RUN`, `PARENT_AUDIT`, `PARENT_AUDIT_SHA256` from the independently verified parent receipt and choose a new `OUT` directory:
+The following commands reproduce the completed analysis on the verified download. Set `FRESH_RUN`, `PARENT_AUDIT`, `PARENT_AUDIT_SHA256` from the independently verified parent receipt and choose a new `OUT` directory:
 
 ```sh
 export PYTHONPATH=src:scripts
@@ -47,4 +47,4 @@ PYTHON
 
 No 128/256-state expansion has been submitted. Additional sampling would need a fixed cohort/resource plan; the current 64-state study is completed and interpreted first.
 
-Preparation validation: **66 focused/regression tests passed**, including19 fresh-cohort tests and a complete synthetic64 producer-to-independent-auditor roundtrip. [Preparation receipt](preparation-verification.json). This validates the analysis implementation, not the pending scientific result.
+Preparation validation: **66 focused/regression tests passed**, including19 fresh-cohort tests and a complete synthetic64 producer-to-independent-auditor roundtrip. [Preparation receipt](preparation-verification.json). These preparation checks are separate from the now-passed [actual-result independent audit](verification.json).

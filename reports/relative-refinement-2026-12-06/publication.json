@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verified_utc": "2026-12-07T18:13:55.027104+00:00",
+  "artifact_manifest_sha256": "b5504f39235f5ad08e757e3e2e71cb9e09081336a24c660afa9190f58b4f55c3",
+  "independent_statistics_sha256": "bf93ac1f42cac4509c75a6fb6f4c9dfef63471a84a53bb663d05532aa2faea4d",
+  "supplemental_statistics_sha256": "a162e37ff9bd1c96881099b0094017d3b7f8af0b351222eeed8c88e6277809ef",
+  "all_18_supplemental_contrasts_verified": true,
+  "supplemental_statistical_assertions": 162,
+  "supplemental_raw_source_checks": 64,
+  "visual_inspection_passed": true,
+  "original_failure_preserved": true,
+  "raw_files_unchanged": true,
+  "new_scientific_trials": 0,
+  "note": "Performance intervals use base seed2026120604; conditional concordance uses documented bank/method offsets from this base seed, reproduced independently."
+}
