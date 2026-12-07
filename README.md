@@ -4,6 +4,10 @@
 
 **Merged teammate experiments:** [timing, H2 data allocation, and H3 motion-family transfer](reports/teammate-results-integration-2026-12-07/README.md) are now integrated into the agenda, with their findings and verification limits.
 
+**Fresh H3 replication:** On 128 Can episodes, the object-centered selector's
+advantage declined by 8.20 percentage points on held-out bends compared with
+seen lateral pulses. See the [replication protocol and results](reports/h3-held-out-bend-replication-2026-12-07/README.md).
+
 **H2 teammate handoff:** [download, verification and training instructions](reports/h2-handoff-2026-12-06/README.md) cover the existing natural rollouts, raw candidate branches and frozen checkpoints. The large dataset is a collaborator-accessible release attachment; it is not downloaded by `git clone`.
 
 This repository implements the **development pilot** for the proposal. The first

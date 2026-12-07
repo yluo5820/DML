@@ -35,14 +35,31 @@ or to learned scoring.
 
 ## Reproduction
 
-Use the [frozen replication config](../../configs/h3_held_out_bend_replication_2026-12-07.json)
-with `scripts/run_h3_held_out_bend.py --protocol CONFIG` and the asset
-arguments documented in the [original study](../h3-held-out-bend-2026-12-06/README.md#reproduction).
+From the repository root, set `GEOMETRY_BUNDLE`, `H2_ASSETS`, and
+`DIFFUSION_POLICY_SOURCE` to the paths documented in the
+[original study](../h3-held-out-bend-2026-12-06/README.md#reproduction).
+Pass the [frozen replication config](../../configs/h3_held_out_bend_replication_2026-12-07.json)
+to the runner, then build the replication summary from its episode results.
+
+```bash
+protocol=configs/h3_held_out_bend_replication_2026-12-07.json
+report=reports/h3-held-out-bend-replication-2026-12-07
+run=runs/h3-held-out-bend-replication
+
+mkdir -p runs
+python scripts/run_h3_held_out_bend.py --protocol "$protocol" --output "$run" \
+  --geometry-bundle "$GEOMETRY_BUNDLE" --assets "$H2_ASSETS" \
+  --policy-source "$DIFFUSION_POLICY_SOURCE"
+python "$report/verify_results.py" "$protocol" "$run/results.json" \
+  --write-results "$run/replication-results.json"
+```
+
 The run was collected with the original runner at local revision `cc3d490`,
 using the replication config through a workspace launcher. The repo option
 passes the same config through the public runner interface.
 
 [Episode-level results](results.json) contain the frozen choices and
-terminal outcomes. Run `verify_results.py CONFIG results.json` to recompute
-the primary and secondary estimates. The [verification receipt](verification.json)
-records those checks. Raw trajectories and model assets are retained outside Git.
+terminal outcomes. Run `python "$report/verify_results.py" "$protocol" "$report/results.json"`
+to check the published replication estimates directly. The
+[verification receipt](verification.json) records those checks. Raw
+trajectories and model assets are retained outside Git.
