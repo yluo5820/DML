@@ -1501,3 +1501,18 @@ Separate producer/auditor entrypoints now reject a missing/failed parent audit, 
 Live status at07:51Eastern confirms7603107 remainsPENDING with zero allocation time and no output/log files. The existing-job start estimate has moved to09:02:06Eastern, with scheduled nodeatl1-1-03-004-25-0. If it holds and allocated-node gates pass, predecessor throughput suggests node results13:02–15:02, followed by download/independent verification. This is conditional, not a guaranteed reservation or measured fresh-run throughput. No128/256-state expansion or new automation was submitted.
 
 [Prepared secondary analysis](reports/candidate-set-size-fresh64-2026-12-07/README.md), [frozen protocol](reports/candidate-set-size-fresh64-2026-12-07/protocol.json), [preparation checks](reports/candidate-set-size-fresh64-2026-12-07/preparation-verification.json), [live scheduler receipt](reports/relative-refinement-2026-12-06/status-20261207-fresh64-secondary.json).
+
+
+### Three merged teammate experiments reviewed and integrated — December 7, 2026
+
+Fetched current main and confirmed HuangDerek’s PRs #2/#3/#4 were already merged into it at 23:08 Eastern on December 6. They add completed timing, training-data allocation and motion-family-transfer experiments. The current agenda and entry-point README now link a consolidated review; prior source reports and frozen experiments remain unchanged.
+
+PR #2 uses 128 new Square-Narrow episode pairs across 24/48/56 cohorts, native plus 15 sampled actor alternatives and eight futures at each of steps 36/60. Privileged gain over native is +0.39/+0.78 pp; earlier-minus-later is −0.39 pp [−1.76,+0.88]. It does not establish benefit from this earlier intervention and does not test our visual scorers or GTDynamics bank. Separate cohorts and their documented allocation history remain visible.
+
+PR #3 compares one versus three action labels per state under a 24,000-transition cap using matched 126→32→32→1 MLP ensembles and the same absolute-success BCE. On 64 fresh Can episodes, success is 56.25% versus 53.125%; three-minus-one −3.125 pp [−9.375,+3.125]. The intended tradeoff is state breadth versus branch depth. This is not a paired-loss/relative-target experiment and does not supersede the queued relative-improvement comparison.
+
+PR #4 tests the original frozen geometry ensembles on64 different Can episodes, familiar pulses versus held-out S-bends, with two paired futures/action. Centered-minus-absolute is +6.25 pp [0,+13.28] on familiar motions and −1.56 pp [−7.03,+3.13] on held-out motions. The direct paired change −7.81 pp [−17.19,+0.78] is also inconclusive. It adds a concrete transfer limitation; it does not prove a universal representation failure, and those Can S-bends are not our Square-Narrow planner bends.
+
+Independent reviews reproduced the committed primary/pooled statistics, H3 interaction/controls/opportunity counts and all 444 H2 training-ledger groups against hash-authenticated archived costs and seeded allocations. Eight focused timing/H2 tests passed locally. Raw fresh-run trajectories/checkpoints were not available for this review, so the teammate’s recorded execution audits were not independently recertified; this verification boundary is explicit. No new simulation, fitting, collaborator message or queued-job modification occurred. The immediate priority remains the frozen fresh 64 study and its already-fixed candidate-size secondary analysis.
+
+[Integrated review](reports/teammate-results-integration-2026-12-07/README.md), [PR receipts](reports/teammate-results-integration-2026-12-07/merged-pr-receipts.json), [verification scope](reports/teammate-results-integration-2026-12-07/review-verification.json), [updated agenda](RESEARCH_PLAN.md).

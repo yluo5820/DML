@@ -1,0 +1,45 @@
+{
+  "reviewed_utc": "2026-12-07T13:07:30.410580+00:00",
+  "repository": "yluo5820/DML",
+  "pull_requests": [
+    {
+      "number": 2,
+      "title": "Report the 128-episode Square-Narrow timing study",
+      "url": "https://github.com/yluo5820/DML/pull/2",
+      "author": "HuangDerek",
+      "merged": true,
+      "merged_at": "2026-12-07T04:08:16Z",
+      "base": "main",
+      "head_sha": "638967acf3df8611110de1ce63f76d9bd1f07659",
+      "merge_commit_sha": "dcf68d4ebd05c680a5500e9ae809c7d0c57bba90",
+      "changed_files": 13,
+      "body": "## Experiment\n\nCompare the gain over native action choice at step 36 versus step 60 on 128 distinct Square-Narrow episodes across three cohorts. The simulator-informed selector chooses an action on one half of the continuations and is evaluated on the other half.\n\n## Result\n\nEarlier minus later gain was **\u22120.39 percentage points** (95% paired interval **[\u22121.76, +0.88]**). We found no clear gain from intervening earlier under the tested policy and candidate-bank design.\n\nThe [experiment report](https://github.com/yluo5820/DML/blob/codex/pr-square-narrow-timing/reports/intervention-timing-2026-12-06/README.md) includes the frozen protocol, cohort summaries, and comparison figure. Six focused timing tests passed.\n"
+    },
+    {
+      "number": 3,
+      "title": "Report the fresh Can matched-budget H2 experiment",
+      "url": "https://github.com/yluo5820/DML/pull/3",
+      "author": "HuangDerek",
+      "merged": true,
+      "merged_at": "2026-12-07T04:08:29Z",
+      "base": "main",
+      "head_sha": "6610dac2a8a1b37dc45074bedc980225f9ae7964",
+      "merge_commit_sha": "a1883ba7f4457d88514d4c20ffea5cdd7c727fa1",
+      "changed_files": 7,
+      "body": "## Experiment\n\nCompare training with one candidate action per Can state versus three under the same 24,000-transition cap per fit. Evaluate both frozen selectors on the same 64 fresh Can episodes and candidate outcomes.\n\n## Result\n\nThree actions per state achieved **53.1%** success versus **56.3%** for one action per state. The paired difference was **\u22123.1 percentage points** (95% interval **[\u22129.4, +3.1]**). We found no clear benefit from branching at the tested budget.\n\nThe [experiment report](https://github.com/yluo5820/DML/blob/codex/pr-h2-matched-budget/reports/h2-matched-budget-2026-12-06/README.md) includes the frozen training allocations, audited episode results, and reproduction instructions. Both focused H2 tests passed.\n"
+    },
+    {
+      "number": 4,
+      "title": "Report Can H3 transfer to a held-out bend profile",
+      "url": "https://github.com/yluo5820/DML/pull/4",
+      "author": "HuangDerek",
+      "merged": true,
+      "merged_at": "2026-12-07T04:08:41Z",
+      "base": "main",
+      "head_sha": "1c7a088514e24fadbebda4182476db7868c60b50",
+      "merge_commit_sha": "7b75c176626de0d344de0febea31710f4eb14afa",
+      "changed_files": 6,
+      "body": "## Experiment\n\nEvaluate the frozen object-centered and absolute-coordinate Can selectors on the original lateral pulses and a held-out S-bend profile. Both banks use the same 64 fresh Can episodes and paired continuation streams.\n\n## Result\n\nOn the held-out bank, object-centered minus absolute-coordinate success was **\u22121.56 percentage points** (95% paired interval **[\u22127.03, +3.13]**). The corresponding estimate on the original bank was **+6.25 points** (95% interval **[0.00, +13.28]**). We found no clear evidence that the object-centered advantage transferred to the held-out profile.\n\nThe [experiment report](https://github.com/yluo5820/DML/blob/codex/pr-h3-held-out-bend/reports/h3-held-out-bend-2026-12-06/README.md) includes the frozen design, per-episode outcomes, and independent verification of all 64 episodes and 1,152 main continuations.\n"
+    }
+  ]
+}

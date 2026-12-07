@@ -2,6 +2,8 @@
 
 **Current research direction:** learned policies, structured action refinement, and failure-related evaluation. Start with the [research plan](RESEARCH_PLAN.md) for the chosen direction, evidence, verified refinement pilot and future alternatives; see the [progress log](RESEARCH_PROGRESS.md) for the chronological record. The sections below retain the original development-pilot setup and early experiments.
 
+**Merged teammate experiments:** [timing, H2 data allocation, and H3 motion-family transfer](reports/teammate-results-integration-2026-12-07/README.md) are now integrated into the agenda, with their findings and verification limits.
+
 **H2 teammate handoff:** [download, verification and training instructions](reports/h2-handoff-2026-12-06/README.md) cover the existing natural rollouts, raw candidate branches and frozen checkpoints. The large dataset is a collaborator-accessible release attachment; it is not downloaded by `git clone`.
 
 This repository implements the **development pilot** for the proposal. The first

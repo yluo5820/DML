@@ -1,0 +1,68 @@
+{
+  "schema": "dml-teammate-results-review-v1",
+  "reviewed_utc": "2026-12-07T13:10:32.276368+00:00",
+  "all_three_prs_merged_into_main": true,
+  "reviewed_main_revision": "e31039a0e2125a3d0df04e47a7d57703b377c057",
+  "artifact_sha256": {
+    "reports/intervention-timing-2026-12-06/README.md": "6514da36445dd1ef65e55e3299f9d64c47a2d7178838c91cafe04b0d7f33f680",
+    "reports/intervention-timing-2026-12-06/PROTOCOL.md": "997013cc585bac9f2761b2c9263cdf6f9808c1bedbb04e28a506d6c7394ba3a6",
+    "reports/intervention-timing-2026-12-06/results.json": "2485f7172b9ef3db3aeb62cdbdfb5eda9517cb99fb9e73f2381b68eb4e88a37f",
+    "reports/intervention-timing-2026-12-06/replication-48.json": "d1c19d25d23c96d71744f4d6c93837b48b3d5ac160470df72e14a13b23c67574",
+    "reports/intervention-timing-2026-12-06/extension-56.json": "b89eb6a3c1db4e5b80067b1485ca86ac90609303b61aabf220fcc21763c1ff75",
+    "reports/intervention-timing-2026-12-06/combined-summary.json": "2b522e7ab3c7a4a942f9752e9358f1bf552078ae339ebbcfb6078aa1b9cdff76",
+    "reports/h2-matched-budget-2026-12-06/README.md": "8b7fedfd66eaa0e28fcb6097356e5aeff8a2c706d709192079a14a7195c4e132",
+    "reports/h2-matched-budget-2026-12-06/results.json": "2f71933d803b52025be8379eac78157a692f9a07f4f65597e479b57a31dcab0d",
+    "reports/h2-matched-budget-2026-12-06/model-freeze.json": "1232b73ffea7e904eba7af449f6778104db1bc7cdaf08e361394866811f388db",
+    "configs/h2_matched_budget_2026-12-06.json": "ea97cada85dd34f3ea14656f70582faa3ba2a9588729b42f73b25369b7ca0b02",
+    "reports/h3-held-out-bend-2026-12-06/README.md": "080a649d15894474bd63b250dc77ab23c2056d82bc92c5f69e18719269dc7cea",
+    "reports/h3-held-out-bend-2026-12-06/results.json": "5aeac539b0ba4c565d33f2bc08621dc37d662832b255a7c8f4c469bcc27d943d",
+    "reports/h3-held-out-bend-2026-12-06/verification.json": "04b292322e67743e110323b8858bde33662e8b5ba3f1105000c0cf27459f423e",
+    "configs/h3_held_out_bend_2026-12-06.json": "135b85a84463fc9c50327f2192b06370c4f9712c51781f0e463d8e2d9816d777"
+  },
+  "focused_tests": {
+    "passed": 8,
+    "seconds": 0.93,
+    "files": [
+      "tests/test_intervention_timing.py",
+      "tests/test_h2_fresh.py"
+    ]
+  },
+  "independent_summary_recomputations": {
+    "timing": {
+      "cohort_primary_means_and_intervals": true,
+      "pooled_success_weighting": true,
+      "paired_source_sign_counts": true,
+      "independent_episode_units": 128,
+      "staged_cohorts": [
+        24,
+        48,
+        56
+      ],
+      "prospective_extension_statement": "Recorded in protocol; not independently timestamp-certified by the final reporting commit."
+    },
+    "h2": {
+      "selected_outcome_counts_and_primary_interval": true,
+      "training_ledger_groups_checked": 444,
+      "archived_training_input_hashes_checked": true,
+      "transition_caps_and_seeded_acquisition_checked": true,
+      "independent_episode_units": 64,
+      "raw_test_AUROC_and_pair_concordance_recomputed": false
+    },
+    "h3": {
+      "recorded_choices_and_outcomes_to_statistics": true,
+      "primary_and_paired_interaction_intervals": true,
+      "uniform_and_opportunity_counts": true,
+      "pure_candidate_RMS_and_shape_check": true,
+      "independent_episode_units": 64
+    }
+  },
+  "scope_limitations": {
+    "new_end_to_end_simulator_audit": false,
+    "fresh_raw_rollouts_available_for_this_review": false,
+    "fresh_checkpoint_inference_reexecuted": false,
+    "source_reports_execution_audits": "Retained as reported; not independently recertified here."
+  },
+  "new_simulator_trials": 0,
+  "new_training": false,
+  "queued_experiment_modified": false
+}
