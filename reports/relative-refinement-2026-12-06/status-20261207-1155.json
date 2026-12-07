@@ -1,0 +1,564 @@
+{
+  "checked_utc": "2026-12-07T16:55:52.075514+00:00",
+  "commands": {
+    "squeue": {
+      "stdout": "             JOBID        STATE         TIME          START_TIME NODELIST(REASON)\n           7603107      RUNNING      3:29:56 2026-12-07T08:25:56 atl1-1-03-004-21-0\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "sacct": {
+      "stdout": "JobID|State|Start|End|Elapsed|ExitCode|NodeList\n7603107|RUNNING|2026-12-07T08:25:56|Unknown|03:29:56|0:0|atl1-1-03-004-21-0\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    "scontrol": {
+      "stdout": "JobId=7603107 JobName=dml-relative-refinement\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583339 Nice=0 Account=coc QOS=coc-ice\n   JobState=RUNNING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=03:29:56 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-12-06T21:46:14 EligibleTime=2026-12-06T21:46:14\n   AccrueTime=2026-12-06T21:46:15\n   StartTime=2026-12-07T08:25:56 EndTime=2026-12-07T20:25:57 Deadline=N/A\n   PreemptEligibleTime=2026-12-07T08:55:56 PreemptTime=None\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T08:25:56 Scheduler=Backfill\n   Partition=coc-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:815064\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=atl1-1-03-004-21-0\n   BatchHost=atl1-1-03-004-21-0\n   NumNodes=1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1\n   AllocTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1,gres/gpu:l40s=1\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0\n   Features=H100|H200|A100-80GB|A100-40GB|L40S|A40 DelayBoot=00:00:00\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   SubmitLine=sbatch --parsable --chdir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.err --export=ALL,DML_BUNDLE=/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06,DML_BUNDLE_MANIFEST_SHA256=196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03,DML_RESULTS=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06,DML_PRIOR_ALLOCATION_SECONDS=0 /storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm\n   StdErr=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.out\n   TresPerNode=gres/gpu:1\n   TresPerTask=cpu=12\n\n",
+      "stderr": "",
+      "returncode": 0
+    }
+  },
+  "files": {
+    "workflow_status.json": {
+      "mtime": 1796662451.0,
+      "size": 386,
+      "content": {
+        "state": "running",
+        "passed": false,
+        "phase": "collection",
+        "allocation_start_unix": 1796649956.0,
+        "allocation_end_unix": 1796693156.0,
+        "updated_unix": 1796662451.7285905,
+        "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272",
+        "source": 69260,
+        "role": "fresh",
+        "completed_engineering_banks": 3,
+        "completed_scientific_sources": 60
+      }
+    },
+    "supervisor_status.json": null,
+    "failure-status.json": null,
+    "runtime-gate.json": {
+      "mtime": 1796651391.0,
+      "size": 1569,
+      "content": {
+        "passed": true,
+        "projected_seconds_including_reserve": 35398.05555690061,
+        "remaining_seconds": 41644.64405584335,
+        "projected_retained_bytes": 8235183054,
+        "usable_quota_bytes": 11506914878,
+        "projected_inodes": 4262,
+        "usable_quota_inodes": 5162,
+        "full_horizon_scaling": 1.0,
+        "conservative_factor": 1.5,
+        "science_sources": 64,
+        "fixed_cohort_sources": 64,
+        "development_sources": 0,
+        "fresh_sources": 64,
+        "scientific_order_check_sources": 2,
+        "logical_chunks_per_source": 18,
+        "engineering_banks_in_projection": 0,
+        "includes_prefix_construction_scoring_outcomes": true,
+        "quota": {
+          "available_bytes": 13324689408,
+          "available_inodes": 6865,
+          "used_bytes": 308797857792,
+          "used_inodes": 993135,
+          "raw_lfs_quota": "Disk quotas for usr yluo432 (uid 3184198):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n   /storage/ice1 301560408  314572800 314572800       -  993135  1000000 1000000       -\n",
+          "checked_unix": 1796651391.379601,
+          "run_used_bytes": 304245186,
+          "run_used_inodes": 326
+        },
+        "measurement": {
+          "prefix_seconds": 1.8623634544201195,
+          "construction_scoring_seconds": 114.7052789782174,
+          "outcome_seconds": 12.553255957068574,
+          "outcome_executed_steps": 2720,
+          "lanes": 8,
+          "prefix_construction_bytes": 44834883,
+          "outcome_bytes": 2202260.104712042
+        },
+        "engineering_receipt_sha256": "6f93fe47313045401d293e547a5018808b17c8a5b246b96cf19ca7896c1f0227",
+        "config_sha256": "17fd209c8a972530a8f495b212d3358ed28cb42e17a3fcc7adc832678914b272"
+      }
+    },
+    "collection-complete.json": null,
+    "independent-audit.json": null,
+    "completion.json": null,
+    "workflow.log": {
+      "mtime": 1796662525.0,
+      "size": 48270,
+      "tail": "ext manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69246, \"completed_scientific_sources\": 46}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69247, \"completed_scientific_sources\": 47}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69248, \"completed_scientific_sources\": 48}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69249, \"completed_scientific_sources\": 49}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69250, \"completed_scientific_sources\": 50}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69251, \"completed_scientific_sources\": 51}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69252, \"completed_scientific_sources\": 52}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69253, \"completed_scientific_sources\": 53}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69254, \"completed_scientific_sources\": 54}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69255, \"completed_scientific_sources\": 55}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69256, \"completed_scientific_sources\": 56}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69257, \"completed_scientific_sources\": 57}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69258, \"completed_scientific_sources\": 58}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69259, \"completed_scientific_sources\": 59}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n{\"phase\": \"collection\", \"role\": \"fresh\", \"source\": 69260, \"completed_scientific_sources\": 60}\n/tmp/dml-relative-refinement-7603107.q2B21G/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n"
+    },
+    "launcher.log": {
+      "mtime": 1796650634.0,
+      "size": 706,
+      "tail": "2026-12-07T08:26:01-05:00 verify-unpack\n2026-12-07T08:26:07-05:00 build-gtdynamics\n2026-12-07T08:31:16-05:00 archive-backend-runtime\n2026-12-07T08:31:17-05:00 install-uv\n2026-12-07T08:31:23-05:00 python-environment\n2026-12-07T08:32:11-05:00 install-timm\n2026-12-07T08:32:11-05:00 pinned-runtime\n2026-12-07T08:32:19-05:00 stage-frozen-models\n2026-12-07T08:32:45-05:00 download-vjepa-checkpoint\n2026-12-07T08:33:12-05:00 verify-backbone\n2026-12-07T08:33:26-05:00 relative-model-contract\n2026-12-07T08:33:28-05:00 backend-verification\n2026-12-07T08:33:29-05:00 node-controller-gate\n2026-12-07T08:37:06-05:00 node-controller-audit\n2026-12-07T08:37:11-05:00 platform-identity\n2026-12-07T08:37:14-05:00 workflow\n"
+    },
+    "slurm_out": {
+      "mtime": 1796649965.0,
+      "size": 324,
+      "tail": "---------------------------------------\nBegin Slurm Prolog: Dec-07-2026 08:26:00\nJob ID:    7603107\nUser ID:   yluo432\nAccount:   coc\nJob name:  dml-relative-refinement\nPartition: coc-gpu\nQOS:       coc-ice\n---------------------------------------\nHost: atl1-1-03-004-21-0; Slurm job: 7603107; GPUs: 7\nNVIDIA L40S, 46068 MiB\n"
+    },
+    "slurm_err": {
+      "mtime": 1796650331.0,
+      "size": 86,
+      "tail": "Using Python 3.12.13 environment at: /tmp/dml-relative-refinement-7603107.q2B21G/venv\n"
+    }
+  },
+  "fresh_timing": [
+    {
+      "source": 69200,
+      "complete": true,
+      "elapsed_seconds": 180.9124152092263,
+      "mtime": 1796651572.0
+    },
+    {
+      "source": 69201,
+      "complete": true,
+      "elapsed_seconds": 164.6132951551117,
+      "mtime": 1796651737.0
+    },
+    {
+      "source": 69202,
+      "complete": true,
+      "elapsed_seconds": 121.99750558938831,
+      "mtime": 1796651859.0
+    },
+    {
+      "source": 69203,
+      "complete": true,
+      "elapsed_seconds": 200.4421124556102,
+      "mtime": 1796652059.0
+    },
+    {
+      "source": 69204,
+      "complete": true,
+      "elapsed_seconds": 269.33419950818643,
+      "mtime": 1796652329.0
+    },
+    {
+      "source": 69205,
+      "complete": true,
+      "elapsed_seconds": 149.57386823324487,
+      "mtime": 1796652479.0
+    },
+    {
+      "source": 69206,
+      "complete": true,
+      "elapsed_seconds": 212.97051503928378,
+      "mtime": 1796652692.0
+    },
+    {
+      "source": 69207,
+      "complete": true,
+      "elapsed_seconds": 208.64224956184626,
+      "mtime": 1796652901.0
+    },
+    {
+      "source": 69208,
+      "complete": true,
+      "elapsed_seconds": 183.23694015061483,
+      "mtime": 1796653084.0
+    },
+    {
+      "source": 69209,
+      "complete": true,
+      "elapsed_seconds": 292.7975836340338,
+      "mtime": 1796653377.0
+    },
+    {
+      "source": 69210,
+      "complete": true,
+      "elapsed_seconds": 169.0399094959721,
+      "mtime": 1796653546.0
+    },
+    {
+      "source": 69211,
+      "complete": true,
+      "elapsed_seconds": 144.38192552281544,
+      "mtime": 1796653691.0
+    },
+    {
+      "source": 69212,
+      "complete": true,
+      "elapsed_seconds": 145.2404911732301,
+      "mtime": 1796653836.0
+    },
+    {
+      "source": 69213,
+      "complete": true,
+      "elapsed_seconds": 252.1520347688347,
+      "mtime": 1796654088.0
+    },
+    {
+      "source": 69214,
+      "complete": true,
+      "elapsed_seconds": 146.33671629428864,
+      "mtime": 1796654235.0
+    },
+    {
+      "source": 69215,
+      "complete": true,
+      "elapsed_seconds": 210.24542758706957,
+      "mtime": 1796654445.0
+    },
+    {
+      "source": 69216,
+      "complete": true,
+      "elapsed_seconds": 105.66624489380047,
+      "mtime": 1796654551.0
+    },
+    {
+      "source": 69217,
+      "complete": true,
+      "elapsed_seconds": 117.85303178709,
+      "mtime": 1796654669.0
+    },
+    {
+      "source": 69218,
+      "complete": true,
+      "elapsed_seconds": 108.89246305683628,
+      "mtime": 1796654778.0
+    },
+    {
+      "source": 69219,
+      "complete": true,
+      "elapsed_seconds": 116.3119083372876,
+      "mtime": 1796654895.0
+    },
+    {
+      "source": 69220,
+      "complete": true,
+      "elapsed_seconds": 279.6838693777099,
+      "mtime": 1796655175.0
+    },
+    {
+      "source": 69221,
+      "complete": true,
+      "elapsed_seconds": 113.92334366217256,
+      "mtime": 1796655289.0
+    },
+    {
+      "source": 69222,
+      "complete": true,
+      "elapsed_seconds": 297.7147527989,
+      "mtime": 1796655587.0
+    },
+    {
+      "source": 69223,
+      "complete": true,
+      "elapsed_seconds": 112.28365365695208,
+      "mtime": 1796655699.0
+    },
+    {
+      "source": 69224,
+      "complete": true,
+      "elapsed_seconds": 252.2255720058456,
+      "mtime": 1796655951.0
+    },
+    {
+      "source": 69225,
+      "complete": true,
+      "elapsed_seconds": 118.9529368286021,
+      "mtime": 1796656071.0
+    },
+    {
+      "source": 69226,
+      "complete": true,
+      "elapsed_seconds": 165.2912878249772,
+      "mtime": 1796656236.0
+    },
+    {
+      "source": 69227,
+      "complete": true,
+      "elapsed_seconds": 115.82225955883041,
+      "mtime": 1796656352.0
+    },
+    {
+      "source": 69228,
+      "complete": true,
+      "elapsed_seconds": 269.1318952003494,
+      "mtime": 1796656621.0
+    },
+    {
+      "source": 69229,
+      "complete": true,
+      "elapsed_seconds": 181.6858444758691,
+      "mtime": 1796656803.0
+    },
+    {
+      "source": 69230,
+      "complete": true,
+      "elapsed_seconds": 211.31250568805262,
+      "mtime": 1796657015.0
+    },
+    {
+      "source": 69231,
+      "complete": true,
+      "elapsed_seconds": 203.71645835042,
+      "mtime": 1796657219.0
+    },
+    {
+      "source": 69232,
+      "complete": true,
+      "elapsed_seconds": 251.93164327042177,
+      "mtime": 1796657471.0
+    },
+    {
+      "source": 69233,
+      "complete": true,
+      "elapsed_seconds": 257.132177925203,
+      "mtime": 1796657728.0
+    },
+    {
+      "source": 69234,
+      "complete": true,
+      "elapsed_seconds": 175.9092430737801,
+      "mtime": 1796657904.0
+    },
+    {
+      "source": 69235,
+      "complete": true,
+      "elapsed_seconds": 130.83662422886118,
+      "mtime": 1796658035.0
+    },
+    {
+      "source": 69236,
+      "complete": true,
+      "elapsed_seconds": 223.0161210927181,
+      "mtime": 1796658258.0
+    },
+    {
+      "source": 69237,
+      "complete": true,
+      "elapsed_seconds": 201.1840003109537,
+      "mtime": 1796658460.0
+    },
+    {
+      "source": 69238,
+      "complete": true,
+      "elapsed_seconds": 232.81239448301494,
+      "mtime": 1796658693.0
+    },
+    {
+      "source": 69239,
+      "complete": true,
+      "elapsed_seconds": 172.32970298314467,
+      "mtime": 1796658865.0
+    },
+    {
+      "source": 69240,
+      "complete": true,
+      "elapsed_seconds": 292.8629730879329,
+      "mtime": 1796659159.0
+    },
+    {
+      "source": 69241,
+      "complete": true,
+      "elapsed_seconds": 182.90875411778688,
+      "mtime": 1796659342.0
+    },
+    {
+      "source": 69242,
+      "complete": true,
+      "elapsed_seconds": 175.09131712140515,
+      "mtime": 1796659517.0
+    },
+    {
+      "source": 69243,
+      "complete": true,
+      "elapsed_seconds": 153.3484218819067,
+      "mtime": 1796659671.0
+    },
+    {
+      "source": 69244,
+      "complete": true,
+      "elapsed_seconds": 113.09615259664133,
+      "mtime": 1796659784.0
+    },
+    {
+      "source": 69245,
+      "complete": true,
+      "elapsed_seconds": 123.2159852818586,
+      "mtime": 1796659907.0
+    },
+    {
+      "source": 69246,
+      "complete": true,
+      "elapsed_seconds": 239.1048590443097,
+      "mtime": 1796660147.0
+    },
+    {
+      "source": 69247,
+      "complete": true,
+      "elapsed_seconds": 216.89787297928706,
+      "mtime": 1796660364.0
+    },
+    {
+      "source": 69248,
+      "complete": true,
+      "elapsed_seconds": 253.40127252507955,
+      "mtime": 1796660618.0
+    },
+    {
+      "source": 69249,
+      "complete": true,
+      "elapsed_seconds": 129.68873075582087,
+      "mtime": 1796660748.0
+    },
+    {
+      "source": 69250,
+      "complete": true,
+      "elapsed_seconds": 166.21021560393274,
+      "mtime": 1796660914.0
+    },
+    {
+      "source": 69251,
+      "complete": true,
+      "elapsed_seconds": 133.29958563810214,
+      "mtime": 1796661048.0
+    },
+    {
+      "source": 69252,
+      "complete": true,
+      "elapsed_seconds": 128.36970825493336,
+      "mtime": 1796661176.0
+    },
+    {
+      "source": 69253,
+      "complete": true,
+      "elapsed_seconds": 186.5246331160888,
+      "mtime": 1796661363.0
+    },
+    {
+      "source": 69254,
+      "complete": true,
+      "elapsed_seconds": 270.9580064918846,
+      "mtime": 1796661634.0
+    },
+    {
+      "source": 69255,
+      "complete": true,
+      "elapsed_seconds": 190.839987100102,
+      "mtime": 1796661825.0
+    },
+    {
+      "source": 69256,
+      "complete": true,
+      "elapsed_seconds": 125.71355315530673,
+      "mtime": 1796661951.0
+    },
+    {
+      "source": 69257,
+      "complete": true,
+      "elapsed_seconds": 113.23149962816387,
+      "mtime": 1796662065.0
+    },
+    {
+      "source": 69258,
+      "complete": true,
+      "elapsed_seconds": 117.12008896516636,
+      "mtime": 1796662182.0
+    },
+    {
+      "source": 69259,
+      "complete": true,
+      "elapsed_seconds": 268.78779887687415,
+      "mtime": 1796662451.0
+    }
+  ],
+  "log_files": [
+    {
+      "path": "logs/pinned-runtime.log",
+      "mtime": 1796650331.0,
+      "size": 0
+    },
+    {
+      "path": "logs/workflow.log",
+      "mtime": 1796662525.0,
+      "size": 48270
+    },
+    {
+      "path": "logs/install-timm.log",
+      "mtime": 1796650331.0,
+      "size": 228
+    },
+    {
+      "path": "logs/launcher.log",
+      "mtime": 1796650634.0,
+      "size": 706
+    },
+    {
+      "path": "logs/python-environment.log",
+      "mtime": 1796650331.0,
+      "size": 9629
+    },
+    {
+      "path": "logs/node-controller-audit.log",
+      "mtime": 1796650630.0,
+      "size": 1142
+    },
+    {
+      "path": "logs/stage-frozen-models.log",
+      "mtime": 1796650339.0,
+      "size": 0
+    },
+    {
+      "path": "logs/backend-verification.log",
+      "mtime": 1796650409.0,
+      "size": 827
+    },
+    {
+      "path": "logs/download-vjepa-checkpoint.log",
+      "mtime": 1796650391.0,
+      "size": 2371
+    },
+    {
+      "path": "logs/platform-identity.log",
+      "mtime": 1796650633.0,
+      "size": 1298
+    },
+    {
+      "path": "logs/relative-model-contract.log",
+      "mtime": 1796650408.0,
+      "size": 208
+    },
+    {
+      "path": "logs/build-gtdynamics.log",
+      "mtime": 1796649967.0,
+      "size": 0
+    },
+    {
+      "path": "logs/node-controller-gate.log",
+      "mtime": 1796650626.0,
+      "size": 3672
+    },
+    {
+      "path": "logs/archive-backend-runtime.log",
+      "mtime": 1796650276.0,
+      "size": 0
+    },
+    {
+      "path": "logs/verify-unpack.log",
+      "mtime": 1796649965.0,
+      "size": 128
+    },
+    {
+      "path": "logs/install-uv.log",
+      "mtime": 1796650277.0,
+      "size": 0
+    },
+    {
+      "path": "logs/verify-backbone.log",
+      "mtime": 1796650392.0,
+      "size": 0
+    }
+  ],
+  "eta_summary": {
+    "completed_sources": 60,
+    "mean_source_seconds": 184.13680900788555,
+    "collection_eta_mean_eastern": "2026-12-07T12:08:08.622750-05:00",
+    "final_audit_started": false,
+    "caveat": "Collection ETA uses completed-bank mean; current source partly elapsed. Full64 required; audit/download durations remain unmeasured."
+  }
+}

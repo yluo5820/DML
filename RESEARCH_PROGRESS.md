@@ -1533,3 +1533,8 @@ Observed complete-bank durations average178.1seconds (median169.0; range105.7–
 ### Fresh64 collection passes halfway — December 7, 2026, 10:48 Eastern
 
 Job7603107 remains RUNNING on the same L40S allocation.38/64fresh states are complete,26remain, and69238is in progress; no failure receipt or fatal log error is present. Collection has progressed by19states since09:46. Mean source duration is185.9seconds (recent19:193.6seconds), projecting collection around12:09–12:13Eastern. The tentative12:30–14:00 verified-results planning window remains conditional on the still-pending node audit, download and independent verification. No partial efficacy analysis or experiment change occurred. [Status receipt](reports/relative-refinement-2026-12-06/status-20261207-1048.json).
+
+
+### Fresh64 collection reaches60/64 — December 7, 2026, 11:55 Eastern
+
+Job7603107 remains RUNNING with60/64 fresh states complete and source69260 underway. Fourstates remain; all prior gates are still passed and no failure receipt or fatal log error is present. Mean complete-bank time is184.1seconds, suggesting collection around12:05–12:10Eastern. The final audit has not started, and no result is yet independently verified. The12:30–14:00 verified-results window remains tentative, contingent on successful node audit, download and independent checks. No partial efficacy analysis or experiment change occurred. [Status receipt](reports/relative-refinement-2026-12-06/status-20261207-1155.json).
