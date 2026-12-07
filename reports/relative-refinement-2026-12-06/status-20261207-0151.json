@@ -1,0 +1,39 @@
+{
+  "status": {
+    "checked_eastern": "2026-12-07T01:50:59.232854-05:00",
+    "job_id": 7603107,
+    "squeue": {
+      "returncode": 0,
+      "stdout": "             JOBID                   NAME    PARTITION     STATE         TIME          START_TIME NODELIST(REASON)\n           7603107 dml-relative-refinemen coc-gpu,ice-   PENDING         0:00                 N/A (None)\n",
+      "stderr": ""
+    },
+    "squeue_start": {
+      "returncode": 0,
+      "stdout": "             JOBID PARTITION     NAME     USER ST          START_TIME  NODES SCHEDNODES           NODELIST(REASON)\n           7603107 coc-gpu,i dml-rela  yluo432 PD                 N/A      1 (null)               (None)\n",
+      "stderr": ""
+    },
+    "sacct": {
+      "returncode": 0,
+      "stdout": "JobID|State|ExitCode|Start|End|Elapsed|Timelimit|AllocTRES\n7603107|PENDING|0:0|Unknown|Unknown|00:00:00|12:00:00|\n",
+      "stderr": ""
+    },
+    "scontrol": {
+      "returncode": 0,
+      "stdout": "JobId=7603107 JobName=dml-relative-refinement\n   UserId=yluo432(3184198) GroupId=gtperson(2626) MCS_label=N/A\n   Priority=583335 Nice=0 Account=coc QOS=coc-ice\n   JobState=PENDING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A\n   SubmitTime=2026-12-06T21:46:14 EligibleTime=2026-12-06T21:46:14\n   AccrueTime=2026-12-06T21:46:15\n   StartTime=Unknown EndTime=Unknown Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T01:50:50 Scheduler=Main\n   Partition=coc-gpu,ice-gpu AllocNode:Sid=login-ice-gnr-1.pace.gatech.edu:815064\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=\n   NumNodes=1-1 NumCPUs=12 NumTasks=1 CPUs/Task=12 ReqB:S:C:T=0:0:*:*\n   ReqTRES=cpu=12,mem=64G,node=1,billing=12,gres/gpu=1\n   AllocTRES=(null)\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   MinCPUsNode=12 MinMemoryNode=64G MinTmpDiskNode=0\n   Features=H100|H200|A100-80GB|A100-40GB|L40S|A40 DelayBoot=00:00:00\n   Prefer=H100|H200|A100-80GB|A100-40GB|L40S|A40\n   OverSubscribe=NO Exclusive=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)\n   Command=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   SubmitLine=sbatch --parsable --chdir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm --output=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.out --error=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-%j.err --export=ALL,DML_BUNDLE=/storage/ice1/9/8/yluo432/dml-inputs/relative-refinement-2026-12-06,DML_BUNDLE_MANIFEST_SHA256=196b588c7af0adce8c1811694d3b05400da03ef1deacd3b8dd6928ec3205eb03,DML_RESULTS=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06,DML_PRIOR_ALLOCATION_SECONDS=0 /storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/pilot.sbatch\n   WorkDir=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm\n   StdErr=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.err\n   StdIn=/dev/null\n   StdOut=/storage/ice1/9/8/yluo432/dml-runs/relative-refinement-2026-12-06-slurm/relative-refinement-7603107.out\n   TresPerNode=gres/gpu:1\n   TresPerTask=cpu=12\n\n",
+      "stderr": ""
+    },
+    "run_exists": false,
+    "files": {},
+    "completed_sources": []
+  },
+  "test_only_probe": {
+    "checked_eastern": "2026-12-07T01:51:18.157933-05:00",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 7607553 to start at 2026-12-08T02:11:48 a using 12 processors on nodes atl1-1-03-004-23-0 in partition coc-gpu\n",
+    "allocation_created": false
+  },
+  "actual_start_unknown": true,
+  "forecast_eastern": "2026-12-08T02:11:48-05:00",
+  "job_modified": false
+}

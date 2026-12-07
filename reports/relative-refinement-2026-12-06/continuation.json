@@ -103,9 +103,9 @@
     6
   ],
   "estimate_scope": "Observed predecessor workload plus setup and node audit; independent download verification follows. Conservative full-horizon projection 10.65h before setup; actual node gate mandatory.",
-  "queue_forecast_eastern": "2026-12-07T21:06:07-05:00",
+  "queue_forecast_eastern": "2026-12-08T02:11:48-05:00",
   "queue_forecast_is_guarantee": false,
-  "deadline_risk": "If forecast holds, results would arrive after Dec7 midnight. Do not shrink cohort, weaken checks or change frozen model to force timing.",
+  "deadline_risk": "Latest unchanged-request test-only forecast is after the December7 midnight deadline. Actual job has no assigned start. Prepare deliverables from verified existing evidence.",
   "monitor": [
     "squeue/sacct job7603107",
     "Slurm output/error",
@@ -130,9 +130,9 @@
   ],
   "ssh": "bash /Users/yluo/Downloads/Projects/DML/cluster/ssh.sh",
   "reconnect": "bash /Users/yluo/.local/bin/ice-connect",
-  "last_updated_unix": 1796615441.5522099,
-  "last_checked_eastern": "2026-12-06T22:50:00.836674-05:00",
-  "last_status_receipt": "status-20261206-2250.json",
+  "last_updated_unix": 1796626312.146131,
+  "last_checked_eastern": "2026-12-07T01:51:18.157933-05:00",
+  "last_status_receipt": "status-20261207-0151.json",
   "scheduler_assigned_start": null,
   "pending_reason_last": "None",
   "pending_reason_observed": "QOSGrpGRES"
