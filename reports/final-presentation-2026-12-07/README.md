@@ -1,5 +1,11 @@
 # Final presentation
 
+[Download the final PowerPoint](output/DML-final-presentation-v7-2026-12-07.pptx) · [Speaker notes and Q&A](SPEAKER_NOTES-v7.md)
+
+Slide 3 introduces Diff-DAgger, FAIL-Detect, Mulligan, Foresight and FIERCE. It connects each paper’s original use of its score to the baseline evaluated in pick-and-place or assembly. The speaker notes contain the paper references and explain which components were adapted, reconstructed or used directly. The main talk runs 12 minutes across 13 slides, followed by two optional appendices. [Editable source](source-v7/build.mjs) · [Verification](delivery-verification-v7.json)
+
+## Version 6
+
 [Download the full-project PowerPoint](output/DML-final-presentation-v6-2026-12-07.pptx) · [Speaker notes and Q&A](SPEAKER_NOTES-v6.md)
 
 Version 6 follows the original project from failure monitoring to action selection. The opening introduces the motivating grasp example, the research questions and the matched-state evaluation in two manipulation tasks. The early seven-score pilot and its larger replication lead into experiments on supervision, action-family transfer, policy proposals and trajectory refinement. The discussion explains what the results establish, their limitations and a controlled test of training coverage.
