@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "original_results_sha256": "820716d0f94f94bc13b1601717a456f734993d43c9ea1bee23d866dd202d073b",
+  "verifier_sha256": "62c2e0ec7a18c762639a8340e72ed916688a282f7005f408d889139a1d5de8c5",
+  "negative_controls": [
+    {
+      "case": "corrupt_result",
+      "rejected": true,
+      "reason": "result.sizes.6.methods.native.success.mean numerical mismatch"
+    },
+    {
+      "case": "wrong_denominator",
+      "rejected": true,
+      "reason": "result.sizes.6.methods.uniform_expected.success.source_denominator mismatch"
+    },
+    {
+      "case": "changed_subset",
+      "rejected": true,
+      "reason": "result.source_records[0].sizes.6.subsets[0].slots[2] mismatch"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "tests_passed": 47,
+  "test_seconds": 0.52,
+  "independent_audit_passed": true,
+  "actual_result_negative_controls_passed": 3,
+  "figure_png_visually_inspected": true,
+  "no_new_simulator_trials": true,
+  "queued_experiment_modified": false,
+  "files_sha256": {
+    "protocol.json": "276e00e4a744d988d426d359b3be7ce058ced9488d11b7ece47d2e984233c1eb",
+    "results.json": "820716d0f94f94bc13b1601717a456f734993d43c9ea1bee23d866dd202d073b",
+    "verification.json": "cfb53b87851eeb0af0d1c1cc8f028f51e422e7a4a79a1d5390242ca3de178bb5",
+    "negative-controls.json": "a3e30f453f9649311498e7881212950a816e015eb85dfbf1740b5ef13d382f95",
+    "candidate-size-curve.png": "98a88b31c4adbbf6f586f02504c190cc08eb9da9371a0a82fba57e692fd2b878",
+    "candidate-size-curve.svg": "a440a77fcfc3e85619341d111c69d0bd08fa26cbc7e3baca095df7f0d1fc9370",
+    "candidate-size-curve.pdf": "f8aee36844d4569ad6bd5941553a1e617ce3c19022b0a1e40183275f59c9dcdd"
+  },
+  "created_unix": 1796645597.534209
+}

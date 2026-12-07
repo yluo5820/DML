@@ -1,0 +1,287 @@
+{
+  "schema": "dml-refinement-candidate-size-protocol-v1",
+  "created_utc": "2026-12-07T12:05:14.651953+00:00",
+  "status": "exploratory_existing_data",
+  "prior_results_seen": true,
+  "parent_audit_sha256": "0c0669eb528c34ed69c7bde1fc11b6238e4ac15e6b66e24a9506ff8a35b21876",
+  "parent_revision": "8d005843db0925ff54c25e8fca4550c6b1a4a5bb",
+  "source_ids": [
+    69100,
+    69101,
+    69102,
+    69103,
+    69104,
+    69105,
+    69106,
+    69107,
+    69108,
+    69109,
+    69110,
+    69111,
+    69112,
+    69113,
+    69114,
+    69115,
+    69116,
+    69117,
+    69118,
+    69119,
+    69120,
+    69121,
+    69122,
+    69123,
+    69124,
+    69125,
+    69126,
+    69127,
+    69128,
+    69129,
+    69130,
+    69131
+  ],
+  "future_ids": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "excluded_development_ids": [
+    69000,
+    69001,
+    69002,
+    69003,
+    69004,
+    69005,
+    69006,
+    69007
+  ],
+  "fixed_controls": [
+    0,
+    1
+  ],
+  "candidate_counts": [
+    2,
+    6,
+    10,
+    14,
+    18
+  ],
+  "blocks": [
+    [
+      2,
+      3,
+      10,
+      11
+    ],
+    [
+      4,
+      5,
+      12,
+      13
+    ],
+    [
+      6,
+      7,
+      14,
+      15
+    ],
+    [
+      8,
+      9,
+      16,
+      17
+    ]
+  ],
+  "block_meaning": [
+    "x_2.5mm",
+    "y_2.5mm",
+    "x_5mm",
+    "y_5mm"
+  ],
+  "block_definition": "Each block contains both signs and both families at the same axis/radius. Every subset balances endpoint and bend and signs; axes/radii are balanced by averaging all subset combinations, not necessarily within an individual small subset.",
+  "nested_block_orders": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "subset_rule": "At K=2+4m include controls and first m blocks of each of all24 permutations. Average equally across24 paths within each source, then equally across32 sources. Equivalent to equally averaging all distinct m-block subsets. No subset picked by score or outcome.",
+  "scorers": {
+    "native": "maximize_minimum_Q",
+    "foresight": "minimize_risk",
+    "fierce": "minimize_risk"
+  },
+  "methods": [
+    "nominal",
+    "native",
+    "foresight",
+    "fierce",
+    "uniform_expected",
+    "opposite_half_selector"
+  ],
+  "ties": "earliest_global_logical_slot",
+  "outcome_reference": "Maximize observed success count using only futures100-103, evaluate104-107; reverse the selection/evaluation halves; average all8. Earliest global slot breaks ties. Privileged finite-label diagnostic, not oracle.",
+  "early_success": "retain every source with utility1; force choice0; excluded only from conditional diagnostics",
+  "duplicate_commands": "validate bit-exact command representatives and equal duplicate scores/outcomes; retain logical slot weights; report average distinct executable candidates",
+  "bootstrap": {
+    "unit": "source_after_averaging_subset_orders_and_futures",
+    "draws": 10000,
+    "seed": 2026120701,
+    "interval": 0.95
+  },
+  "comparisons": [
+    "each_size_versus_nominal",
+    "full18_minus_small6",
+    "adjacent_size_changes"
+  ],
+  "primary_parent_result_unchanged": true,
+  "new_simulator_trials": 0,
+  "training": false,
+  "new_relative_absolute_heads_included": false,
+  "fresh64_followup_rule": "Freeze the same subset construction and aggregation before examining the queued fresh64 outcomes; apply later as a separately declared secondary analysis without changing that experiment primary.",
+  "figure": "Point estimates without displayed confidence intervals, per user presentation preference; paired intervals remain in machine-readable results and report."
+}
