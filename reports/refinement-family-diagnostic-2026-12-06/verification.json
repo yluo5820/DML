@@ -1,0 +1,24 @@
+{
+  "schema": "dml-refinement-family-independent-audit-v1",
+  "passed": true,
+  "created_utc": "2026-12-07T02:03:04.361898+00:00",
+  "checks": 1099,
+  "consumed_raw_files": 200,
+  "cohorts": {
+    "dev": {
+      "sources": 8,
+      "futures_per_source": 4,
+      "scorers": 3
+    },
+    "fresh": {
+      "sources": 32,
+      "futures_per_source": 8,
+      "scorers": 3
+    }
+  },
+  "results_sha256": "be0420b7807d549661cbc16d10746b7b9799b5cbc5a6d5882a7265a72662bb62",
+  "protocol_sha256": "f5c69ad6f2c12e7ff2f839150b87d0a768354438dee78cb94d84ea5cf9892783",
+  "parent_audit_sha256": "0c0669eb528c34ed69c7bde1fc11b6238e4ac15e6b66e24a9506ff8a35b21876",
+  "auditor_sha256": "87cbd3e8b57158f910b0a3a5213dc2676fb02b2ac5c9302fccb6deafe1dd303e",
+  "scientific_scope": "Exploratory existing-data diagnostic; no new simulator trials or fitted gate."
+}

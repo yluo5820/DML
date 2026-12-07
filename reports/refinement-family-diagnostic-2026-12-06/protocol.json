@@ -1,0 +1,143 @@
+{
+  "schema": "dml-refinement-family-diagnostic-protocol-v1",
+  "created_utc": "2026-12-07T01:58:11.794843+00:00",
+  "status": "exploratory_existing_data",
+  "prior_results_seen": true,
+  "parent_audit_sha256": "0c0669eb528c34ed69c7bde1fc11b6238e4ac15e6b66e24a9506ff8a35b21876",
+  "parent_revision": "8d005843db0925ff54c25e8fca4550c6b1a4a5bb",
+  "source_ids": {
+    "dev": [
+      69000,
+      69001,
+      69002,
+      69003,
+      69004,
+      69005,
+      69006,
+      69007
+    ],
+    "fresh": [
+      69100,
+      69101,
+      69102,
+      69103,
+      69104,
+      69105,
+      69106,
+      69107,
+      69108,
+      69109,
+      69110,
+      69111,
+      69112,
+      69113,
+      69114,
+      69115,
+      69116,
+      69117,
+      69118,
+      69119,
+      69120,
+      69121,
+      69122,
+      69123,
+      69124,
+      69125,
+      69126,
+      69127,
+      69128,
+      69129,
+      69130,
+      69131
+    ]
+  },
+  "futures": {
+    "dev": [
+      100,
+      101,
+      102,
+      103
+    ],
+    "fresh": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ]
+  },
+  "banks": {
+    "endpoint": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "path_bend": [
+      0,
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "union": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "scorers": {
+    "native": "maximize_minimum_Q",
+    "foresight": "minimize_risk",
+    "fierce": "minimize_risk"
+  },
+  "shortlist": "One score-selected winner per existing family bank, retaining nominal/neutral controls within both banks. Two winners may be bit-identical. No extra nominal candidate is added.",
+  "between_family_diagnostic": "Choose between the two frozen score winners using outcomes on the first half, evaluate only on the second; reverse and average. The original score-selected union action must equal the best-scored shortlist action with global earliest-slot ties.",
+  "within_family_diagnostic": "Compare each original family score winner with opposite-half outcome selection within the same family bank.",
+  "full_bank_diagnostic": "Original opposite-half union selection, preserved as a separate privileged reference.",
+  "optimistic_control": "Select between the two score winners on all futures and evaluate on the same futures, explicitly labeled optimistic.",
+  "ties": "Earliest global logical slot, even when the nominal/neutral candidate is shared between families.",
+  "early_success": "Retain utility one for every method; no decision after early success.",
+  "duplicate_commands": "Require recorded representative mapping and identical duplicate scores/outcomes; retain logical slots; record identical shortlist actions.",
+  "bootstrap": {
+    "unit": "source",
+    "draws": 10000,
+    "seed": 2026120602,
+    "interval": 0.95
+  },
+  "interpretation": "All new comparisons are exploratory, not multiplicity-adjusted, not additive causal attribution, not a deployable outcome-informed gate, and not a true oracle. Negative held-out label-selection gains remain reported.",
+  "primary_parent_result_unchanged": true,
+  "new_simulator_trials": 0,
+  "training": false,
+  "model_or_choice_updates": false,
+  "followup_launch": false
+}

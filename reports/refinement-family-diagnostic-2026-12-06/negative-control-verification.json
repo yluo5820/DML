@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "changed_heldout_choice",
+      "rejected": true,
+      "reason": "Every choice, split, record and executed outcome native"
+    },
+    {
+      "case": "changed_rescue_count",
+      "rejected": true,
+      "reason": "Paired counts gate_minus_learned_union"
+    },
+    {
+      "case": "changed_source_denominator",
+      "rejected": true,
+      "reason": "Nested denominators"
+    }
+  ],
+  "auditor_sha256": "87cbd3e8b57158f910b0a3a5213dc2676fb02b2ac5c9302fccb6deafe1dd303e"
+}

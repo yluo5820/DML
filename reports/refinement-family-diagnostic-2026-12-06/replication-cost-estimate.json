@@ -1,0 +1,14 @@
+{
+  "basis": "Completed 32 fresh states on L40S / 12 CPUs / 64 GiB; observed, not a new allocation guarantee",
+  "fresh_sources": 32,
+  "mean_source_seconds": 205.55368509996333,
+  "max_source_seconds": 428.77040783828124,
+  "source_bytes_total": 2128931776,
+  "projected_64_source_hours": 3.6542877351104592,
+  "projected_64_source_hours_with_1_5_margin": 5.481431602665689,
+  "projected_64_source_GiB": 3.9654444456100464,
+  "excludes": "Setup, platform/controller gates, audit, downloads, filesystem overhead and queue time",
+  "current_quota_checked": false,
+  "job_submitted": false,
+  "primary_diagnostic_verified": true
+}
