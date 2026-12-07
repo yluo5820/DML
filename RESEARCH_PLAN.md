@@ -41,7 +41,7 @@ The full bank expands the previously inspected 128-source comparison; it is a me
 
 ## The current refinement pilot
 
-**Latest verified status, December 6 at 18:06 Eastern:** retry **7595720** is running on an L40S since17:32:59. Allocated-node engineering, exact replay/order and full-cohort runtime/storage gates passed;3/8development and0/32fresh sources are complete. Conservative node completion is around00:16December7, followed by independent local verification. These are execution forecasts, not verified scientific findings. The [continuation record](reports/policy-refinement-pilot-2026-12-01/continuation.json) and [deadline resource assessment](reports/policy-refinement-pilot-2026-12-01/COMPUTE_FEASIBILITY.md) record the evidence.
+**Latest verified status, December 6 at 19:58 Eastern:** retry **7595720** is running, with all 8 development states and 29 of 32 fresh states complete. Allocated-node engineering, exact replay/order and full-cohort runtime/storage gates passed. Collection is expected around 20:10, followed by node audit and independent downloaded-data verification. No final scientific finding is claimed. The [continuation record](reports/policy-refinement-pilot-2026-12-01/continuation.json) records the latest evidence.
 
 | Element | Frozen design |
 |---|---|

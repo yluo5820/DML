@@ -1,0 +1,214 @@
+{
+  "checked_unix": 1796605112.6562371,
+  "job_id": 7595720,
+  "output_remote": "/storage/ice1/9/8/yluo432/dml-runs/policy-refinement-2026-12-06-budget-repair",
+  "squeue": "             JOBID                         NAME        STATE           START_TIME   TIME_LIMIT                     NODELIST(REASON)\n           7595720        dml-refinement-repair      RUNNING  2026-12-06T17:32:59      7:38:00                   atl1-1-03-004-21-0\n",
+  "sacct": "7595720|RUNNING|2026-12-06T17:32:59|Unknown|8733|07:38:00|atl1-1-03-004-21-0|0:0\n",
+  "workflow_status.json": {
+    "state": "running",
+    "passed": false,
+    "phase": "collection",
+    "allocation_start_unix": 1796596379.0,
+    "allocation_end_unix": 1796623859.0,
+    "updated_unix": 1796605031.486313,
+    "config_sha256": "a10167192dc8e5ea9065f9cefc4efa01c461a2e53113a089d31b5021b3ace2cf",
+    "source": 69129,
+    "role": "fresh",
+    "completed_engineering_banks": 3,
+    "completed_scientific_sources": 37
+  },
+  "failure-status.json": null,
+  "completion.json": null,
+  "verification.json": null,
+  "sources": {
+    "dev": [
+      {
+        "source": 69000,
+        "complete": true,
+        "elapsed_seconds": 151.61798608489335
+      },
+      {
+        "source": 69001,
+        "complete": true,
+        "elapsed_seconds": 188.4783845548518
+      },
+      {
+        "source": 69002,
+        "complete": true,
+        "elapsed_seconds": 174.6330615603365
+      },
+      {
+        "source": 69003,
+        "complete": true,
+        "elapsed_seconds": 126.90711163869128
+      },
+      {
+        "source": 69004,
+        "complete": true,
+        "elapsed_seconds": 202.45927622169256
+      },
+      {
+        "source": 69005,
+        "complete": true,
+        "elapsed_seconds": 105.12625492271036
+      },
+      {
+        "source": 69006,
+        "complete": true,
+        "elapsed_seconds": 219.8878160621971
+      },
+      {
+        "source": 69007,
+        "complete": true,
+        "elapsed_seconds": 153.6897053369321
+      }
+    ],
+    "fresh": [
+      {
+        "source": 69100,
+        "complete": true,
+        "elapsed_seconds": 428.77040783828124
+      },
+      {
+        "source": 69101,
+        "complete": true,
+        "elapsed_seconds": 145.193819118198
+      },
+      {
+        "source": 69102,
+        "complete": true,
+        "elapsed_seconds": 233.50766379199922
+      },
+      {
+        "source": 69103,
+        "complete": true,
+        "elapsed_seconds": 206.9833856797777
+      },
+      {
+        "source": 69104,
+        "complete": true,
+        "elapsed_seconds": 138.84079044731334
+      },
+      {
+        "source": 69105,
+        "complete": true,
+        "elapsed_seconds": 188.40949385194108
+      },
+      {
+        "source": 69106,
+        "complete": true,
+        "elapsed_seconds": 254.3263072972186
+      },
+      {
+        "source": 69107,
+        "complete": true,
+        "elapsed_seconds": 170.2472672010772
+      },
+      {
+        "source": 69108,
+        "complete": true,
+        "elapsed_seconds": 161.21819618716836
+      },
+      {
+        "source": 69109,
+        "complete": true,
+        "elapsed_seconds": 114.94989674305543
+      },
+      {
+        "source": 69110,
+        "complete": true,
+        "elapsed_seconds": 121.89890084695071
+      },
+      {
+        "source": 69111,
+        "complete": true,
+        "elapsed_seconds": 208.6227245470509
+      },
+      {
+        "source": 69112,
+        "complete": true,
+        "elapsed_seconds": 235.264583138749
+      },
+      {
+        "source": 69113,
+        "complete": true,
+        "elapsed_seconds": 263.34702820377424
+      },
+      {
+        "source": 69114,
+        "complete": true,
+        "elapsed_seconds": 151.60249055409804
+      },
+      {
+        "source": 69115,
+        "complete": true,
+        "elapsed_seconds": 160.566830676049
+      },
+      {
+        "source": 69116,
+        "complete": true,
+        "elapsed_seconds": 249.96577858366072
+      },
+      {
+        "source": 69117,
+        "complete": true,
+        "elapsed_seconds": 229.5386237539351
+      },
+      {
+        "source": 69118,
+        "complete": true,
+        "elapsed_seconds": 155.31146223377436
+      },
+      {
+        "source": 69119,
+        "complete": true,
+        "elapsed_seconds": 232.01856714487076
+      },
+      {
+        "source": 69120,
+        "complete": true,
+        "elapsed_seconds": 202.07062948821113
+      },
+      {
+        "source": 69121,
+        "complete": true,
+        "elapsed_seconds": 160.61406572675332
+      },
+      {
+        "source": 69122,
+        "complete": true,
+        "elapsed_seconds": 171.93431680090725
+      },
+      {
+        "source": 69123,
+        "complete": true,
+        "elapsed_seconds": 221.00480112200603
+      },
+      {
+        "source": 69124,
+        "complete": true,
+        "elapsed_seconds": 136.18978926492855
+      },
+      {
+        "source": 69125,
+        "complete": true,
+        "elapsed_seconds": 213.55843764729798
+      },
+      {
+        "source": 69126,
+        "complete": true,
+        "elapsed_seconds": 272.0608822098002
+      },
+      {
+        "source": 69127,
+        "complete": true,
+        "elapsed_seconds": 195.47563857212663
+      },
+      {
+        "source": 69128,
+        "complete": true,
+        "elapsed_seconds": 248.16083199018613
+      }
+    ]
+  }
+}

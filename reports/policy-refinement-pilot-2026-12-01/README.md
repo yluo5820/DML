@@ -1,6 +1,6 @@
 # Policy-centered refinement: implementation and controller gate
 
-**Latest verified update — December 6,18:06 Eastern:** job7595720 is RUNNING on anL40S since17:32:59. Engineering/native replay and whole-cohort runtime/storage gates passed;3/8development and0/32fresh sources are complete. Conservative node completion is around00:16December7, followed by download/local verification. See [current execution receipt](status-started-20261206.json) and [Colab/local deadline assessment](COMPUTE_FEASIBILITY.md). Earlier queue forecasts below are historical.
+**Latest verified update — December 6, 19:58 Eastern:** job 7595720 is RUNNING on an L40S. All 8 development states and 29 of 32 fresh states are complete; source 69129 is being processed. Engineering, replay and runtime/storage gates passed, with no recorded failure. Collection is now expected around 20:10, followed by node audit, download and independent verification. No final scientific findings are available yet. See the [current execution receipt](status-collection-20261206.json); earlier estimates below are historical.
 
 Updated from the latest verified check, December 6, 2026, 17:01 Eastern. **The launcher-budget repair is tested and ICE job 7595720 was still PENDING at that check.** It had no reserved start time. The previous job7590794 started on anL40S at11:50:21 and failed two seconds later, before setup or science: Slurm reported EndTime one second beyond StartTime+TimeLimit, which the old exact-duration guard incorrectly rejected.
 
