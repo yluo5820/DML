@@ -1,0 +1,46 @@
+{
+  "status": "uploaded_and_download_verified",
+  "completed_utc": "2026-12-07T00:10:14.932728+00:00",
+  "release_url": "https://github.com/yluo5820/DML/releases/tag/untagged-ce19959132e52f8ab11b",
+  "release_tag": "h2-artifacts-2026-12-06",
+  "release_id": 471584206,
+  "draft": true,
+  "archive_name": "geometry-fresh-2026-11-01-inputs.tar.gz",
+  "archive_bytes": 1869475,
+  "archive_sha256": "729d1a4fa4dd55bcb8115932d75f98b7da4b7619c94ac3486b4970c3cdda7bdd",
+  "original_manifest_sha256": "2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049",
+  "original_files": 13,
+  "all_payload_hashes_passed": true,
+  "downloaded_four_assets_match_local_and_github_digests": true,
+  "downloaded_extraction_verified": true,
+  "original_h2_archive_retained": true,
+  "original_files_modified": false,
+  "large_files_in_git": false,
+  "current_ice_job_modified": false,
+  "assets": {
+    "geometry-fresh-2026-11-01-inputs.tar.gz": {
+      "digest": "sha256:729d1a4fa4dd55bcb8115932d75f98b7da4b7619c94ac3486b4970c3cdda7bdd",
+      "id": 843127648,
+      "name": "geometry-fresh-2026-11-01-inputs.tar.gz",
+      "size": 1869475
+    },
+    "GEOMETRY_INPUTS_README.txt": {
+      "digest": "sha256:68097f680f512e7b340b741644d15c3c97119e6c1026345551a556d61d96785f",
+      "id": 843127647,
+      "name": "GEOMETRY_INPUTS_README.txt",
+      "size": 2706
+    },
+    "VERIFY_GEOMETRY_INPUTS.py": {
+      "digest": "sha256:77224ae63de25ca153d75758d0e44719d7161c4f399d0eb375819c4aa6d37978",
+      "id": 843127650,
+      "name": "VERIFY_GEOMETRY_INPUTS.py",
+      "size": 1135
+    },
+    "GEOMETRY_SHA256SUMS": {
+      "digest": "sha256:b6943e63388197e01799f32740709de14d6e6b06214c326c4862e02f11a2b84b",
+      "id": 843127649,
+      "name": "GEOMETRY_SHA256SUMS",
+      "size": 291
+    }
+  }
+}

@@ -1,0 +1,36 @@
+Geometry fresh input bundle — additional teammate handoff
+
+Download location (same draft release as the H2 bundle):
+https://github.com/yluo5820/DML/releases/tag/untagged-ce19959132e52f8ab11b
+
+Accept your DML collaborator invitation and sign into GitHub first. Draft-release access requires write permission. This separate attachment is not a replacement for the H2 archive and is not added to Git history.
+
+Download into a new folder, verify, then extract:
+
+  gh release download h2-artifacts-2026-12-06 --repo yluo5820/DML --pattern 'geometry-fresh-2026-11-01-inputs.tar.gz' --pattern 'GEOMETRY_*' --pattern 'VERIFY_GEOMETRY_INPUTS.py' --dir geometry-inputs-download
+  cd geometry-inputs-download
+  shasum -a 256 -c GEOMETRY_SHA256SUMS
+  tar -xzf geometry-fresh-2026-11-01-inputs.tar.gz
+  python3 VERIFY_GEOMETRY_INPUTS.py --root .
+
+This restores runs/geometry-fresh-2026-11-01-inputs/. Copy that folder into your DML checkout's runs/ directory if it is missing; do not overwrite a different existing bundle. Python verification uses only the standard library, with no training or simulation.
+
+Contents (13 files, about 2 MB uncompressed):
+- absolute-{11,22,33}.pt: the three frozen absolute-coordinate members, selected at update 250.
+- object_centered-{11,22,33}.pt: the three frozen object-centered members, selected at update 100; these are also the frozen heads used by the continuous-correction pilot.
+- parent-{11,22,33}.pt: the three frozen parent checkpoints.
+- development-gold.npz: development inputs/reference predictions for portable inference checks.
+- selection.json: the fixed common development-selection rule and receipts.
+- source-evidence.json: hashes and historical paths of the original training/selection evidence.
+- manifest.json: original file hashes.
+
+Original manifest SHA256:
+2bda16343348deca3e5be3b156541ef73a49f410231a2a8653062a3316151049
+
+The original files are unmodified. Historical absolute paths in source-evidence.json document provenance; they are not locations that must exist on your machine. The test_seen=false records were written at selection time and are preserved as historical receipts, not a claim that the fresh results have never subsequently been examined.
+
+This is exactly the requested model/input bundle. It does not contain the fresh evaluation rollout banks or all original geometry training data. Existing H2 raw data remain in the separate H2 bundle; do not assume the two datasets or experiment protocols are interchangeable.
+
+Code and experiment details are on main:
+https://github.com/yluo5820/DML/blob/main/reports/geometry-fresh-2026-11-01/README.md
+https://github.com/yluo5820/DML/blob/main/reports/continuous-geometry-2026-11-01/README.md
