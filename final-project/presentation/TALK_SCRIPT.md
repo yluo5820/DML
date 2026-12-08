@@ -16,7 +16,9 @@ Imagine a robot about to pick up a can. The fingers are closing, and the can is 
 
 Prior work uses learned scores for several different decisions. Diff-DAgger uses a diffusion policy’s denoising loss to decide when to ask an expert for help. FAIL-Detect learns from successful demonstrations and flags unfamiliar behavior. For Can pick-and-place, we adapted three scores from those papers and compared them with four small learned networks.
 
-For square-nut assembly, we used Mulligan’s released controller, reconstructed the visual scorer from Foresight, and built a FIERCE-inspired scorer. Mulligan’s critic already ranks action proposals. Foresight predicts visual features to estimate failure risk. FIERCE uses progress and failure feedback to train a policy. Our contribution is to measure what a score is useful for at a decision point. We restore the same simulator state and execute the alternatives, so we can compare the outcomes of actions the robot could have chosen.
+For square-nut assembly, we used Mulligan’s released controller, reconstructed the visual scorer from Foresight, and built a FIERCE-inspired scorer. Mulligan’s critic already ranks action proposals. Foresight predicts visual features to estimate failure risk. FIERCE uses progress and failure feedback to train a policy.
+
+Our contribution is a controlled test of when a failure score helps a robot choose its next action. We replay alternative motions from the same simulator state and use separate rollouts to estimate how much improvement the available actions offer. This lets us ask whether the candidates contain a better move and whether a learned scorer can find it. We then test how to spend a fixed budget for collecting training data and whether an advantage carries over to a motion family the scorer has never seen.
 
 ### Slide 4 — Problem statement
 
@@ -84,7 +86,7 @@ The eight continuations help us estimate what different actions do from the same
 
 ### Slide 13 — Conclusions and future work
 
-Our experiments separate three questions. Can the model tell when a state is risky? Is there a better action available? Can the model recognize which action is better? On Can, the strongest alarm could not rank actions, extra branches showed no clear benefit at the tested budget, and the geometry advantage shrank on held-out bends. On Square-Narrow, structured candidates sometimes improved the outcome, and the learned selectors struggled to capture that gain consistently.
+In Can pick-and-place, the best failure detector gave all three actions the same score. Extra branches showed no clear benefit at the tested budget, and the geometry advantage shrank on held-out bends. In square-nut assembly, changing how we generated candidates exposed useful alternatives in the pilot. On fresh states, the learned refinement scorer showed no clear gain over the original policy. Together, these results show why we need to measure both the quality of the available actions and the scorer’s ability to choose among them.
 
 A next test would hold the label budget fixed and train one scorer on pulses alone and another on both pulses and bends. Evaluating both on the same fresh bends would tell us whether broader training coverage helps.
 
